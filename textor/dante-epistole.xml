@@ -5,13 +5,13 @@
  <teiHeader>
   <fileDesc>
    <titleStmt>
-    <title>Epistole</title>
-    <author ref="https://www.mirabileweb.it/author/dantes-alagherii-n-1265-m-13-14-9-1321-author/19212 https://www.wikidata.org/wiki/Q1067 https://viaf.org/viaf/97105654">Dante Alighieri</author>
+    <title>Epistolae</title>
+    <author ref="https://www.mirabileweb.it/author/dantes-alagherii-n-1265-m-13-14-9-1321-author/19212 https://www.wikidata.org/wiki/Q1067 https://viaf.org/viaf/97105654">Dantes Alagherii</author>
     <editor>Fulvio Delle Donne e Laura Galluccio</editor>
    </titleStmt>
    <publicationStmt>
     <publisher>CESURA</publisher>
-    <date when="2026-12-17">Generato da Textor 2.0.26 il 2026-12-17</date>
+    <date when="2026-12-22">Generato da Textor 2.0.28 il 2026-12-22</date>
     <idno type="URI">https://www.cesura.info/textor/dante-epistole</idno>
     <idno type="DOI">10.5281/zenodo.24565438</idno>
     <idno type="ISBN">978-88-31309-53-0</idno>
