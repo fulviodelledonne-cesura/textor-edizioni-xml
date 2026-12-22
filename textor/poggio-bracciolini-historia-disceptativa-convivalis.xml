@@ -6,13 +6,14 @@
   <fileDesc>
    <titleStmt>
     <title>Historia disceptativa tripartita convivalis</title>
-    <author ref="https://www.wikidata.org/wiki/Q318254 https://viaf.org/viaf/19722038">Poggio Bracciolini</author>
+    <author ref="https://www.mirabileweb.it/author/poggius-bracciolinus-n-11-2-1380-m-30-10-1459-author/22271 https://www.wikidata.org/wiki/Q318254 https://viaf.org/viaf/19722038">Poggius Bracciolinus</author>
     <editor>Fulvio Delle Donne, Teodosio Armignacco, Gian Galeazzo Visconti</editor>
    </titleStmt>
    <publicationStmt>
     <publisher>CESURA</publisher>
-    <date when="2026-12-20">Generato da Textor 2.0.26 il 2026-12-20</date>
+    <date when="2026-12-22">Generato da Textor 2.0.28 il 2026-12-22</date>
     <idno type="URI">https://www.cesura.info/textor/poggio-bracciolini-historia-disceptativa-convivalis</idno>
+    <idno type="DOI">10.5281/zenodo.25509753</idno>
     <availability status="free">
      <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
     </availability>
