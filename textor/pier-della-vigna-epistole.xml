@@ -6,12 +6,12 @@
   <fileDesc>
    <titleStmt>
     <title>Epistole in 5 libri</title>
-    <author ref="https://geschichtsquellen.de/autor/4418 https://www.mirabileweb.it/author/petrus-de-vinea-n-1190-ca-m-1249-author/20400 https://www.wikidata.org/wiki/Q1394860 https://viaf.org/viaf/122196429">Pier della Vigna</author>
+    <author ref="https://geschichtsquellen.de/autor/4418 https://www.mirabileweb.it/author/petrus-de-vinea-n-1190-ca-m-1249-author/20400 https://www.wikidata.org/wiki/Q1394860 https://viaf.org/viaf/122196429">Petrus de Vinea</author>
     <editor>Debora Riso</editor>
    </titleStmt>
    <publicationStmt>
     <publisher>CESURA</publisher>
-    <date when="2026-12-16">Generato da Textor 2.0.25 il 2026-12-16</date>
+    <date when="2026-12-22">Generato da Textor 2.0.28 il 2026-12-22</date>
     <idno type="URI">https://www.cesura.info/textor/pier-della-vigna-epistole</idno>
     <idno type="DOI">10.5281/zenodo.25013513</idno>
     <idno type="ISSN">2784-9988</idno>
