@@ -1,0 +1,1151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>De viris illustribus</title>
+    <author ref="https://www.mirabileweb.it/author/bartholomaeus-facius-n-ante-1410-m-1457-author/22369 https://www.wikidata.org/wiki/Q809500 https://viaf.org/viaf/44430547">Bartolomeo Facio</author>
+    <editor>Fulvio Delle Donne</editor>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-20">Generato da Textor 2.0.26 il 2026-12-20</date>
+    <idno type="URI">https://www.cesura.info/textor/facio-de-viris-illustribus</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese, a cura di Fulvio Delle Donne. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Persone, luoghi ed enti sono marcati e collegati alle banche dati di autorità (Wikidata, VIAF, GeoNames, Pleiades) in &lt;standOff&gt;.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.autorialita">
+     <desc>Autorialità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.denominazione-opera">
+      <catDesc xml:lang="it">Denominazione dell’opera. Parole con cui il testo, una rubrica o un titolo designano l’opera (historia, chronica, annales, diurnalia, gesta, opus). Il campo «dove» distingue il testo, la rubrica di un testimone e il titolo dato dall’editore: le denominazioni possono risalire agli autori, ai copisti o agli editori.</catDesc>
+      <catDesc xml:lang="en">Name of the work</catDesc>
+     </category>
+     <category xml:id="an.designazione-scrivente">
+      <catDesc xml:lang="it">Designazione di chi scrive. Termini per chi scrive, compila o viene citato come autore (auctor, scriptor, compilator, stilographus, rhetor, historicus). Il campo «riferimento» indica se designano lo scrivente, una fonte o la persona cui un copista attribuisce l’opera.</catDesc>
+      <catDesc xml:lang="en">Designation of the writer</catDesc>
+     </category>
+     <category xml:id="an.tutela-forma">
+      <catDesc xml:lang="it">Tutela della forma. Richieste ai copisti o ai lettori di non alterare il testo; rivendicazione della forma data dall’autore (Boncompagno, Rolandino).</catDesc>
+      <catDesc xml:lang="en">Protection of the form</catDesc>
+     </category>
+     <category xml:id="an.destinatario">
+      <catDesc xml:lang="it">Dedica, committenza e destinatari. Dedicatari, committenti, pubblico supposto, posteri: per chi l’opera dichiara di essere scritta.</catDesc>
+      <catDesc xml:lang="en">Dedication, commission and addressees</catDesc>
+     </category>
+     <category xml:id="an.testimonianza">
+      <catDesc xml:lang="it">Testimonianza e accesso ai fatti. Visione diretta, ascolto, relazione di testimoni, prove addotte: il tipo di accesso agli eventi che lo scrivente dichiara.</catDesc>
+      <catDesc xml:lang="en">Testimony and access to the facts</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.virtus">
+      <catDesc xml:lang="it">Virtù e onestà (in generale). La virtù nominata in generale, l’onestà, la probità, la lode delle qualità morali.</catDesc>
+      <catDesc xml:lang="en">Virtue and honesty (in general)</catDesc>
+     </category>
+     <category xml:id="an.ignavia">
+      <catDesc xml:lang="it">Viltà e inerzia (vizio). Il contrario della fortezza e della diligenza: viltà, pigrizia, inerzia.</catDesc>
+      <catDesc xml:lang="en">Cowardice and sloth (vice)</catDesc>
+     </category>
+     <category xml:id="an.spes">
+      <catDesc xml:lang="it">Speranza. Virtù teologale: fiducia in Dio e nell’esito delle imprese giuste.</catDesc>
+      <catDesc xml:lang="en">Hope</catDesc>
+     </category>
+     <category xml:id="an.studium">
+      <catDesc xml:lang="it">Amore delle lettere. Studio, dottrina, eloquenza, favore verso i dotti e i libri (studiose).</catDesc>
+      <catDesc xml:lang="en">Love of letters</catDesc>
+     </category>
+     <category xml:id="an.humanitas">
+      <catDesc xml:lang="it">Umanità e benignità. Benevolenza, cortesia e affabilità verso sudditi, nemici e inferiori (humaniter, benigne, comiter, urbane).</catDesc>
+      <catDesc xml:lang="en">Humanity and kindness</catDesc>
+     </category>
+     <category xml:id="an.sapientia">
+      <catDesc xml:lang="it">Sapienza e prudenza. Saggezza nel giudicare, nel consigliare e nel provvedere, accortezza nelle decisioni (nel Panormita: sapienter, prudenter, sagaciter, attente, perite).</catDesc>
+      <catDesc xml:lang="en">Wisdom and prudence</catDesc>
+     </category>
+     <category xml:id="an.diligentia">
+      <catDesc xml:lang="it">Diligenza e operosità. Cura, vigilanza, rapidità ed efficacia nell’agire (diligenter, attente, celeriter).</catDesc>
+      <catDesc xml:lang="en">Diligence and industry</catDesc>
+     </category>
+     <category xml:id="an.avaritia">
+      <catDesc xml:lang="it">Avidità (vizio). Il contrario della liberalità: avarizia, cupidigia, rapacità.</catDesc>
+      <catDesc xml:lang="en">Greed (vice)</catDesc>
+     </category>
+     <category xml:id="an.pietas">
+      <catDesc xml:lang="it">Pietà e religione. Devozione verso Dio e i santi, rispetto dei genitori e della patria, osservanza dei riti (pie, religiose, reverenter).</catDesc>
+      <catDesc xml:lang="en">Piety and religion</catDesc>
+     </category>
+     <category xml:id="an.temperantia">
+      <catDesc xml:lang="it">Temperanza e moderazione. Misura nei desideri, nel cibo, nella vittoria e nella fortuna; modestia, continenza, frugalità (moderate, modeste, continenter, abstinenter, frugaliter).</catDesc>
+      <catDesc xml:lang="en">Temperance and moderation</catDesc>
+     </category>
+     <category xml:id="an.decorum">
+      <catDesc xml:lang="it">Decoro. Qualità etica del comportamento: ciò che conviene alla persona, al rango, al tempo e al luogo (decorum ciceroniano; nel De principe di Pontano regola portamento, abito e parola).</catDesc>
+      <catDesc xml:lang="en">Decorum</catDesc>
+     </category>
+     <category xml:id="an.superbia">
+      <catDesc xml:lang="it">Superbia e arroganza (vizio). Il contrario della modestia e della magnanimità: superbia, arroganza, insolenza.</catDesc>
+      <catDesc xml:lang="en">Pride and arrogance (vice)</catDesc>
+     </category>
+     <category xml:id="an.ambitio">
+      <catDesc xml:lang="it">Ambizione (vizio). Ricerca smodata di onori e cariche, contraria al merito.</catDesc>
+      <catDesc xml:lang="en">Ambition (vice)</catDesc>
+     </category>
+     <category xml:id="an.prodigalitas">
+      <catDesc xml:lang="it">Prodigalità (vizio). L’eccesso della liberalità: dissipare senza misura.</catDesc>
+      <catDesc xml:lang="en">Prodigality (vice)</catDesc>
+     </category>
+     <category xml:id="an.maiestas">
+      <catDesc xml:lang="it">Maestà (qualità della virtù sovrana). Non una virtù fra le altre, ma la qualità che le virtù assumono nel sovrano: gravitas, constantia e decoro della persona regia, che suscitano reverenza e ammirazione (centrale nel De principe di Pontano).</catDesc>
+      <catDesc xml:lang="en">Majesty (quality of sovereign virtue)</catDesc>
+     </category>
+     <category xml:id="an.liberalitas">
+      <catDesc xml:lang="it">Liberalità. Generosità nel donare e nel premiare, secondo il merito e con misura (liberaliter); fra l’avarizia e la prodigalità.</catDesc>
+      <catDesc xml:lang="en">Liberality</catDesc>
+     </category>
+     <category xml:id="an.fortitudo">
+      <catDesc xml:lang="it">Fortezza e coraggio. Coraggio in battaglia e nei pericoli, fermezza fisica e morale (fortiter, animose, strenue).</catDesc>
+      <catDesc xml:lang="en">Fortitude and courage</catDesc>
+     </category>
+     <category xml:id="an.perfidia">
+      <catDesc xml:lang="it">Perfidia e tradimento (vizio). Il contrario della fedeltà: inganno, spergiuro, tradimento.</catDesc>
+      <catDesc xml:lang="en">Perfidy and treason (vice)</catDesc>
+     </category>
+     <category xml:id="an.iustitia">
+      <catDesc xml:lang="it">Giustizia. Rendere a ciascuno il suo, giudicare e punire secondo la legge, rispetto delle leggi e dei patti (iuste). L’equità è una categoria a sé (aequitas).</catDesc>
+      <catDesc xml:lang="en">Justice</catDesc>
+     </category>
+     <category xml:id="an.luxuria">
+      <catDesc xml:lang="it">Lussuria e intemperanza (vizio). Il contrario della temperanza: lussuria, lusso, libidine, intemperanza.</catDesc>
+      <catDesc xml:lang="en">Lust and intemperance (vice)</catDesc>
+     </category>
+     <category xml:id="an.magnificentia">
+      <catDesc xml:lang="it">Magnificenza e splendore. La spesa pubblica e grande del principe: edifici, feste, cerimonie, apparati, doni regali (magnifice; nei trattati di Pontano anche splendor).</catDesc>
+      <catDesc xml:lang="en">Magnificence and splendour</catDesc>
+     </category>
+     <category xml:id="an.fidelitas">
+      <catDesc xml:lang="it">Fedeltà e lealtà (virtù politica). Rispetto della parola data, dei patti e della fedeltà verso il signore, il re o gli alleati (fidem servare, fidelitas, fideliter, observanter). La fides come credibilità di una testimonianza (fidem facere, fide dignus) non è una virtù.</catDesc>
+      <catDesc xml:lang="en">Faithfulness and loyalty (political virtue)</catDesc>
+     </category>
+     <category xml:id="an.fides">
+      <catDesc xml:lang="it">Fede (virtù teologale). La fede in Dio e nella dottrina cristiana: credere, la fede cattolica, la difesa e la propagazione della fede. Si distingue dalla fedeltà (fidelitas) secondo il contesto.</catDesc>
+      <catDesc xml:lang="en">Faith (theological virtue)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.politica">
+     <desc>Concetti politici — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.gloria">
+      <catDesc xml:lang="it">Gloria e fama. La gloria e la fama come fine e premio dell’azione virtuosa, la memoria presso i posteri.</catDesc>
+      <catDesc xml:lang="en">Glory and fame</catDesc>
+     </category>
+     <category xml:id="an.fortuna">
+      <catDesc xml:lang="it">Fortuna. La fortuna avversa o propizia con cui la virtù del principe si misura.</catDesc>
+      <catDesc xml:lang="en">Fortune</catDesc>
+     </category>
+     <category xml:id="an.tyrannis">
+      <catDesc xml:lang="it">Tirannide (vizio). Il potere esercitato contro la giustizia e il bene comune, la figura del tiranno.</catDesc>
+      <catDesc xml:lang="en">Tyranny (vice)</catDesc>
+     </category>
+     <category xml:id="an.pax">
+      <catDesc xml:lang="it">Pace e concordia. Pace, concordia e tranquillità del regno come effetti del buon governo.</catDesc>
+      <catDesc xml:lang="en">Peace and concord</catDesc>
+     </category>
+     <category xml:id="an.consilium">
+      <catDesc xml:lang="it">Consiglio e consiglieri. Il principe che si avvale di consiglieri saggi o che decide contro il loro parere.</catDesc>
+      <catDesc xml:lang="en">Counsel and counsellors</catDesc>
+     </category>
+     <category xml:id="an.obedientia">
+      <catDesc xml:lang="it">Obbedienza. L’obbedienza dei sudditi come obbligazione reciproca verso il principe giusto.</catDesc>
+      <catDesc xml:lang="en">Obedience</catDesc>
+     </category>
+     <category xml:id="an.exemplar">
+      <catDesc xml:lang="it">Esemplarità del principe (exemplar mundi). Il principe come modello e specchio per i sudditi e per il mondo: exemplar, speculum, norma.</catDesc>
+      <catDesc xml:lang="en">Exemplarity of the prince (exemplar mundi)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.altra-opera">
+      <catDesc xml:lang="it">un’altra opera</catDesc>
+      <catDesc xml:lang="en">another work</catDesc>
+     </category>
+     <category xml:id="an.rif.fonte">
+      <catDesc xml:lang="it">una fonte</catDesc>
+      <catDesc xml:lang="en">a source</catDesc>
+     </category>
+     <category xml:id="an.rif.scrivente">
+      <catDesc xml:lang="it">chi scrive</catDesc>
+      <catDesc xml:lang="en">the writer</catDesc>
+     </category>
+     <category xml:id="an.rif.questa-opera">
+      <catDesc xml:lang="it">quest’opera</catDesc>
+      <catDesc xml:lang="en">this work</catDesc>
+     </category>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+     <category xml:id="an.rif.giudizio">
+      <catDesc xml:lang="it">lode o biasimo di chi scrive</catDesc>
+      <catDesc xml:lang="en">praise or blame by the writer</catDesc>
+     </category>
+     <category xml:id="an.rif.precetto">
+      <catDesc xml:lang="it">precetto o sentenza generale</catDesc>
+      <catDesc xml:lang="en">general precept or maxim</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listPerson>
+   <person xml:id="agostino">
+    <persName>Agostino d’Ippona</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q8018</idno>
+   </person>
+   <person xml:id="alberico">
+    <persName>Alberico</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="alberto">
+    <persName>Alberto</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="alessandro">
+    <persName>Alessandro</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="alfonso-v">
+    <persName>Alfonso V d’Aragona</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q312304</idno>
+   </person>
+   <person xml:id="ambrogio">
+    <persName>Ambrogio</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="andrea">
+    <persName>Andrea</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="panormita">
+    <persName>Antonio Beccadelli (Panormita)</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q599858</idno>
+   </person>
+   <person xml:id="aristotele2">
+    <persName>Aristotele</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q868</idno>
+   </person>
+   <person xml:id="basilio">
+    <persName>Basilio</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="benedetto">
+    <persName>Benedetto</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="boezio">
+    <persName>Boezio</persName>
+   </person>
+   <person xml:id="callisto">
+    <persName>Callisto</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="costantino">
+    <persName>Costantino</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="cristoforo">
+    <persName>Cristoforo</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="enrico">
+    <persName>Enrico</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="eugenio">
+    <persName>Eugenio</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="eusebio">
+    <persName>Eusebio</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="federico">
+    <persName>Federico</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="ferdinando-i-aragona">
+    <persName>Ferdinando I d’Aragona</persName>
+   </person>
+   <person xml:id="filippo">
+    <persName>Filippo</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="giacobbe">
+    <persName>Giacomo / Giacobbe</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="cesare">
+    <persName>Giulio Cesare</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q1048</idno>
+   </person>
+   <person xml:id="giuseppe">
+    <persName>Giuseppe</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="giustiniano">
+    <persName>Giustiniano</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="gregorio">
+    <persName>Gregorio</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="lorenzo">
+    <persName>Lorenzo</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="valla">
+    <persName>Lorenzo Valla</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q214115</idno>
+   </person>
+   <person xml:id="manuele">
+    <persName>Manuele</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="marco">
+    <persName>Marco</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="cicerone">
+    <persName>Marco Tullio Cicerone</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q1541</idno>
+   </person>
+   <person xml:id="martino">
+    <persName>Martino</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="michele">
+    <persName>Michele</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="mose">
+    <persName>Mosè</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q9077</idno>
+   </person>
+   <person xml:id="nicola">
+    <persName>Nicola</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="numa">
+    <persName>Numa Pompilio</persName>
+   </person>
+   <person xml:id="omero">
+    <persName>Omero</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q6691</idno>
+   </person>
+   <person xml:id="origene">
+    <persName>Origene</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q170472</idno>
+   </person>
+   <person xml:id="ottaviano">
+    <persName>Ottaviano</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="paolo">
+    <persName>Paolo</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="pietro">
+    <persName>Pietro</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="platone">
+    <persName>Platone</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q859</idno>
+   </person>
+   <person xml:id="plinio">
+    <persName>Plinio</persName>
+   </person>
+   <person xml:id="prisciano">
+    <persName>Prisciano</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q356433</idno>
+   </person>
+   <person xml:id="regolo">
+    <persName>Regolo</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="ruggero">
+    <persName>Ruggero</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="socrate">
+    <persName>Socrate</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q913</idno>
+   </person>
+   <person xml:id="stefano">
+    <persName>Stefano</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="tito">
+    <persName>Tito</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="tommaso">
+    <persName>Tommaso</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="tucidide">
+    <persName>Tucidide</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q41683</idno>
+   </person>
+   <person xml:id="virgilio">
+    <persName>Virgilio</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q1398</idno>
+   </person>
+   <person xml:id="vittore">
+    <persName>Vittore</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="zenobio">
+    <persName>Zenobio di Firenze</persName>
+   </person>
+  </listPerson>
+  <listPlace>
+   <place xml:id="adige">
+    <placeName>Adige</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q13696</idno>
+   </place>
+   <place xml:id="alessandria-piemonte">
+    <placeName>Alessandria</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q6088</idno>
+   </place>
+   <place xml:id="aquitania">
+    <placeName>Aquitania</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q1179</idno>
+   </place>
+   <place xml:id="aragona-reg">
+    <placeName>Aragona</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q204920</idno>
+   </place>
+   <place xml:id="burgundia">
+    <placeName>Borgogna</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q1173</idno>
+   </place>
+   <place xml:id="capua">
+    <placeName>Capua</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q58477</idno>
+   </place>
+   <place xml:id="costantinopoli">
+    <placeName>Costantinopoli</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q16869</idno>
+   </place>
+   <place xml:id="cremona">
+    <placeName>Cremona</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q6231</idno>
+   </place>
+   <place xml:id="firenze">
+    <placeName>Firenze</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q2044</idno>
+   </place>
+   <place xml:id="gaeta">
+    <placeName>Gaeta</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q128089</idno>
+   </place>
+   <place xml:id="gallia">
+    <placeName>Gallia</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q38060</idno>
+   </place>
+   <place xml:id="cisalpina">
+    <placeName>Gallia Cisalpina</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q199728</idno>
+   </place>
+   <place xml:id="germania">
+    <placeName>Germania</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q175211</idno>
+   </place>
+   <place xml:id="inghilterra">
+    <placeName>Inghilterra</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q179876</idno>
+   </place>
+   <place xml:id="italia">
+    <placeName>Italia</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q3155864</idno>
+   </place>
+   <place xml:id="liguria">
+    <placeName>Liguria</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q1256</idno>
+   </place>
+   <place xml:id="milano">
+    <placeName>Milano</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q490</idno>
+   </place>
+   <place xml:id="napoli">
+    <placeName>Napoli</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q2634</idno>
+   </place>
+   <place xml:id="nicea">
+    <placeName>Nicea</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q217125</idno>
+   </place>
+   <place xml:id="parma">
+    <placeName>Parma</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q2683</idno>
+   </place>
+   <place xml:id="pavia">
+    <placeName>Pavia</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q6259</idno>
+   </place>
+   <place xml:id="pisa">
+    <placeName>Pisa</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q13375</idno>
+   </place>
+   <place xml:id="puglia">
+    <placeName>Puglia</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q1447</idno>
+   </place>
+   <place xml:id="roma">
+    <placeName>Roma</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q220</idno>
+   </place>
+   <place xml:id="spagna">
+    <placeName>Spagna</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q12837</idno>
+   </place>
+   <place xml:id="toscana">
+    <placeName>Toscana</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q1273</idno>
+   </place>
+   <place xml:id="troia-asia">
+    <placeName>Troia (Asia Minore)</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q22647</idno>
+   </place>
+   <place xml:id="venezia">
+    <placeName>Venezia</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q641</idno>
+   </place>
+   <place xml:id="verona">
+    <placeName>Verona</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q2028</idno>
+   </place>
+  </listPlace>
+  <listOrg>
+   <org xml:id="belgi">
+    <orgName>Belgi</orgName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q206443</idno>
+   </org>
+   <org xml:id="cartaginesi">
+    <orgName>Cartaginesi</orgName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q6343</idno>
+   </org>
+   <org xml:id="galli">
+    <orgName>Galli</orgName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q38060</idno>
+   </org>
+   <org xml:id="germani">
+    <orgName>Germani</orgName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q62646</idno>
+   </org>
+   <org xml:id="latini">
+    <orgName>Latini</orgName>
+   </org>
+   <org xml:id="siciliani">
+    <orgName>Siciliani</orgName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q4951156</idno>
+   </org>
+   <org xml:id="turchi">
+    <orgName>Turchi</orgName>
+   </org>
+   <org xml:id="ungari">
+    <orgName>Ungari</orgName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q171150</idno>
+   </org>
+  </listOrg>
+  <listBibl>
+   <bibl xml:id="mehus-1745">Bartholomaei Facii De viris illustribus liber, ed. L. Mehus, Florentiae, ex typographio Joannis Pauli Giovannelli, 1745.</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-ee1b069b46f7" ana="#an.denominazione-opera">Nota: Contesto (probabile): altra opera citata o letta</seg>
+<seg type="analisi" corresp="#an-31c2e0b022c6" ana="#an.denominazione-opera">Nota: Contesto (probabile): altra opera citata o letta («ut legitur in…»)</seg>
+<seg type="analisi" corresp="#an-4513044659ad" ana="#an.designazione-scrivente">Nota: Contesto (probabile): autore citato o designato come scrittore</seg>
+<seg type="analisi" corresp="#an-6572fbdd6b5a" ana="#an.designazione-scrivente">Nota: Contesto (probabile): autore citato o designato come scrittore</seg>
+<seg type="analisi" corresp="#an-900ac56fb4b6" ana="#an.designazione-scrivente">Nota: Contesto (probabile): autore citato o designato come scrittore</seg>
+<seg type="analisi" corresp="#an-56e9e994d955" ana="#an.tutela-forma">Nota: Contesto (probabile): alterazione o correzione di un testo</seg>
+<seg type="analisi" corresp="#an-a98385d8de71" ana="#an.denominazione-opera">Nota: Contesto (probabile): altra opera citata o letta («ut legitur in…»)</seg>
+<seg type="analisi" corresp="#an-8cf45993c71f" ana="#an.destinatario">Nota: Contesto (certa): dichiarazione esplicita: dedica dell’opera</seg>
+<seg type="analisi" corresp="#an-41146ec0a771" ana="#an.denominazione-opera">Nota: Contesto (probabile): altra opera citata o letta</seg>
+<seg type="analisi" corresp="#an-44065d1d6d6a" ana="#an.denominazione-opera">Nota: Contesto (probabile): altra opera citata o letta</seg>
+<seg type="analisi" corresp="#an-7f3fa3b02661" ana="#an.denominazione-opera">Nota: Contesto (certa): dichiarazione esplicita: designazione accanto a un verbo dello scrivere o del narrare</seg>
+<seg type="analisi" corresp="#an-78a24a104d80" ana="#an.denominazione-opera">Nota: Contesto (certa): dichiarazione esplicita: designazione accanto a un verbo dello scrivere o del narrare</seg>
+<seg type="analisi" corresp="#an-5b95387aea13" ana="#an.denominazione-opera">Nota: Contesto (certa): dichiarazione esplicita: designazione accanto a un verbo dello scrivere o del narrare</seg>
+<seg type="analisi" corresp="#an-6c63526bc63e" ana="#an.designazione-scrivente">Nota: Contesto (probabile): designazione in un discorso su opere, generi o scrittori</seg>
+<seg type="analisi" corresp="#an-929ff3725fcc" ana="#an.denominazione-opera">Nota: Contesto (probabile): l’opera è indicata come questa (dimostrativo o possessivo)</seg>
+<seg type="analisi" corresp="#an-6bb3c53c01aa" ana="#an.testimonianza">Nota: Contesto (probabile): accesso diretto ai fatti o testimoni degni di fede</seg>
+<seg type="analisi" corresp="#an-3231c5f031dd" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-904cb3c3ef9d" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-abb584a770d9" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-f0fe7039ea04" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-724b0ae61c86" ana="#an.ignavia"><bibl>Alfonso V d’Aragona</bibl>. Nota: Contesto (azione narrata): vizio, di Alfonso V d’Aragona</seg>
+<seg type="analisi" corresp="#an-db3a44d35aba" ana="#an.spes">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-5e359b72ff2d" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-216bd7e83153" ana="#an.virtus"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-da25efb491f2" ana="#an.studium"><bibl>Alfonso V d’Aragona</bibl>. Nota: Contesto (azione narrata): virtù, di Alfonso V d’Aragona</seg>
+<seg type="analisi" corresp="#an-e7e2d5093d7c" ana="#an.humanitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-72c1853e7829" ana="#an.studium"><bibl>Alfonso V d’Aragona</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di Alfonso V d’Aragona</seg>
+<seg type="analisi" corresp="#an-671699130ac8" ana="#an.virtus"><bibl>Alfonso V d’Aragona</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di Alfonso V d’Aragona</seg>
+<seg type="analisi" corresp="#an-6c977f374378" ana="#an.spes"><bibl>Alfonso V d’Aragona</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di Alfonso V d’Aragona</seg>
+<seg type="analisi" corresp="#an-2fde0fafc195" ana="#an.sapientia"><bibl>Platone</bibl>. Nota: Contesto (azione narrata): virtù, di Platone</seg>
+<seg type="analisi" corresp="#an-6203122c4f79" ana="#an.sapientia"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-b47d2a8f07fc" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-9399773b8198" ana="#an.studium">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-fa1ef9703ad9" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-7ea0065bf174" ana="#an.studium"><bibl>Basilio</bibl>. Nota: Contesto (azione narrata): virtù, di Basilio</seg>
+<seg type="analisi" corresp="#an-5ace58bc698a" ana="#an.diligentia"><bibl>Cristoforo</bibl>. Nota: Contesto (azione narrata): virtù, di Cristoforo</seg>
+<seg type="analisi" corresp="#an-7377ecb65c0d" ana="#an.studium"><bibl>Ambrogio</bibl>. Nota: Contesto (azione narrata): virtù, di Ambrogio</seg>
+<seg type="analisi" corresp="#an-5d2c11462ddd" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-5a5b8abf1b44" ana="#an.diligentia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-9f8a218e2a26" ana="#an.diligentia"><bibl>Nicola</bibl>. Nota: Contesto (azione narrata): virtù, di Nicola</seg>
+<seg type="analisi" corresp="#an-b47979035a5c" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-b3c1bda01471" ana="#an.studium">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-07e799e7fc0b" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-d8c33cbfd1cf" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-af57f24726bc" ana="#an.studium"><bibl>Antonio Beccadelli (Panormita)</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di Antonio Beccadelli (Panormita)</seg>
+<seg type="analisi" corresp="#an-f8af406d8a12" ana="#an.studium"><bibl>Platone</bibl>. Nota: Contesto (azione narrata): virtù, di Platone</seg>
+<seg type="analisi" corresp="#an-80d4ec3935b0" ana="#an.avaritia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-fe407ba67318" ana="#an.pietas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-44357c40e381" ana="#an.temperantia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-4c8ca2f2e41d" ana="#an.studium"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-a5a96e8646ee" ana="#an.pietas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-b91d8e6afe61" ana="#an.virtus"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-82b18510e854" ana="#an.avaritia"><bibl>Platone</bibl>. Nota: Contesto (azione narrata): vizio, di Platone</seg>
+<seg type="analisi" corresp="#an-d8913b15fabd" ana="#an.studium">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-f608658a7629" ana="#an.studium"><bibl>Alfonso V d’Aragona</bibl>. Nota: Contesto (azione narrata): virtù, di Alfonso V d’Aragona</seg>
+<seg type="analisi" corresp="#an-6cd98f49cb52" ana="#an.studium">Nota: Contesto (precetto generale): virtù</seg>
+<seg type="analisi" corresp="#an-d58fb316d50c" ana="#an.studium"><bibl>sovrano</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-1d4edba93e19" ana="#an.studium">Nota: Contesto (precetto generale): virtù</seg>
+<seg type="analisi" corresp="#an-611f280848fd" ana="#an.studium"><bibl>Gregorio</bibl>. Nota: Contesto (azione narrata): virtù, di Gregorio</seg>
+<seg type="analisi" corresp="#an-d316df71f513" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-5b215a57d3ca" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-e7f7cee7833c" ana="#an.diligentia"><bibl>Nicola</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di Nicola</seg>
+<seg type="analisi" corresp="#an-c4fba1a77efc" ana="#an.humanitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-83723accdd39" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-1a9fc9b47211" ana="#an.humanitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-fceb00a67368" ana="#an.studium">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-bde6c9fe448e" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-e37d1aa7ff06" ana="#an.studium">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-0cb69a9871a0" ana="#an.diligentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-2cde21607f8a" ana="#an.decorum">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-f2417335e6b7" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-6f468ac01e53" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-bf08b89cd183" ana="#an.avaritia">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-e06cf600ce82" ana="#an.diligentia"><bibl>Nicola</bibl>. Nota: Contesto (azione narrata): virtù, di Nicola</seg>
+<seg type="analisi" corresp="#an-0bd33b6b8fdc" ana="#an.humanitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-a8143740aa4b" ana="#an.pietas"><bibl>Nicola</bibl>. Nota: Contesto (azione narrata): virtù, di Nicola</seg>
+<seg type="analisi" corresp="#an-580376a4ede6" ana="#an.sapientia"><bibl>Filippo</bibl>. Nota: Contesto (azione narrata): virtù, di Filippo</seg>
+<seg type="analisi" corresp="#an-792bd48e1725" ana="#an.pietas"><bibl>Platone</bibl>. Nota: Contesto (azione narrata): virtù, di Platone</seg>
+<seg type="analisi" corresp="#an-7c556b012e55" ana="#an.sapientia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-6327f47115d9" ana="#an.avaritia">Nota: Contesto (precetto generale): vizio</seg>
+<seg type="analisi" corresp="#an-e572fa1f73a7" ana="#an.avaritia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-f1ceb176f150" ana="#an.superbia">Nota: Contesto (precetto generale): vizio</seg>
+<seg type="analisi" corresp="#an-5c6d084dd922" ana="#an.ambitio">Nota: Contesto (precetto generale): vizio</seg>
+<seg type="analisi" corresp="#an-583e1ddb9ae7" ana="#an.prodigalitas">Nota: Contesto (precetto generale): vizio</seg>
+<seg type="analisi" corresp="#an-8ffdb7ee6df3" ana="#an.diligentia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-d0d365706f57" ana="#an.maiestas"><bibl>Cristoforo</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di Cristoforo</seg>
+<seg type="analisi" corresp="#an-4f84234e572d" ana="#an.sapientia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-91681e333f57" ana="#an.virtus"><bibl>sovrano</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-6a132847e5ac" ana="#an.ambitio">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-69a3f700ce0d" ana="#an.sapientia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-dadf46660148" ana="#an.sapientia"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-b87c6572096a" ana="#an.studium">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-eb0ad4b27419" ana="#an.diligentia"><bibl>Filippo</bibl>. Nota: Contesto (azione narrata): virtù, di Filippo</seg>
+<seg type="analisi" corresp="#an-fd955c49727b" ana="#an.liberalitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-f1ed911d8ee3" ana="#an.sapientia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-6868d1d91c7d" ana="#an.sapientia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-d2a73c8b146f" ana="#an.sapientia"><bibl>Aristotele</bibl>. Nota: Contesto (azione narrata): virtù, di Aristotele</seg>
+<seg type="analisi" corresp="#an-96deef8e473d" ana="#an.virtus"><bibl>sovrano</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-b78e40602e9f" ana="#an.fortitudo"><bibl>Alberico</bibl>. Nota: Contesto (azione narrata): virtù, di Alberico</seg>
+<seg type="analisi" corresp="#an-67da300aee84" ana="#an.perfidia">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-7db3d215b579" ana="#an.pietas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-006fadb27040" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-31d9e1c574ab" ana="#an.virtus"><bibl>Filippo</bibl>. Nota: Contesto (azione narrata): virtù, di Filippo</seg>
+<seg type="analisi" corresp="#an-c7875c724757" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-e7ba0c9f34ab" ana="#an.virtus"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-f2d1ea4ef5d1" ana="#an.iustitia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-55a84a8d7e43" ana="#an.luxuria"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): vizio, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-8786b679dbb1" ana="#an.humanitas"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-2d8002ba20cc" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-df5c0a9e9c9b" ana="#an.sapientia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-7f59d94c5f6d" ana="#an.iustitia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-954166da10a2" ana="#an.studium"><bibl>Nicola</bibl>. Nota: Contesto (azione narrata): virtù, di Nicola</seg>
+<seg type="analisi" corresp="#an-2d23960d9f4c" ana="#an.sapientia"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-95e80ebffc74" ana="#an.virtus"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-712c07076c01" ana="#an.magnificentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-f24ed6f03a5d" ana="#an.magnificentia"><bibl>Alfonso V d’Aragona</bibl>. Nota: Contesto (azione narrata): virtù, di Alfonso V d’Aragona</seg>
+<seg type="analisi" corresp="#an-6321345e94e5" ana="#an.fides"><bibl>sovrano</bibl>. Nota: Contesto (probabile): fede (virtù teologale); (giudizio di chi scrive): virtù, di un sovrano o un principe</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-in1"><head>L’opera</head><p>Il <hi rend="italic">De viris illustribus</hi>, composto da Bartolomeo Facio a Napoli verso il 1456, dopo i dieci libri delle <hi rend="italic">Res gestae Alfonsi regis</hi>, raccoglie brevi biografie di contemporanei illustri, ordinate per categorie: poeti, oratori, giureconsulti, medici, pittori, scultori, principi e condottieri. Il prologo ne dichiara la funzione esemplare: gli esempi degli uomini del proprio tempo spronano alla virtù e alla gloria più di quelli degli antichi. L’opera fu pubblicata per la prima volta da Lorenzo Mehus nel 1745.</p></div><div xml:id="introduzione-in2"><head>Analisi stilistica e stilometrica</head><p>Il testo appartiene al XV secolo: il ritmo della prosa si misura con le clausole metriche (<hi rend="italic">numerus</hi>), e il <hi rend="italic">cursus</hi> vale come residuo della formazione medievale. Sulle 723 clausole analizzate le forme regolari del cursus sono il 55%, contro il 57% della distribuzione interna (χ² = 12). Le clausole metriche, i confronti a parità di quantità e il confronto stilometrico fra le parti si leggono nella pagina «Cursus e stilometria».</p><p>Le analisi sono state condotte con strumenti automatici e con l’ausilio dell’intelligenza artificiale, secondo le indicazioni di Fulvio Delle Donne; i risultati sono da considerare indizi da verificare sul testo.</p></div>
+</body></text>
+</TEI>
+
+<TEI xml:id="pagina-nota-al-testo" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Nota al testo</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="nota-al-testo-nt1"><head>Il testo</head><p>Il testo riproduce quello dell’edizione a stampa: Bartholomaei Facii <hi rend="italic">De viris illustribus liber</hi>, ed. L. Mehus, Florentiae, ex typographio Joannis Pauli Giovannelli, 1745. L’apparato critico e le note non sono riprodotti; per questi si rinvia all’edizione a stampa.</p></div><div xml:id="nota-al-testo-nt2"><head>Criteri della conversione</head><p>Le sezioni corrispondono al prologo (0) e alle biografie, raccolte per categorie (poeti, oratori, giureconsulti, medici, pittori e scultori, principi e uomini illustri): 2.5 è la quinta biografia della seconda categoria, 2.0 la sua introduzione. Il corsivo dell’edizione è conservato; i numeri di pagina dell’edizione sono indicati nel testo.</p><p>Persone, luoghi e popoli sono stati marcati automaticamente con un dizionario comune alle edizioni di Textor, con i collegamenti a Wikidata per le identificazioni sicure; i nomi portati da più personaggi sono raccolti, in questa prima marcatura, sotto una voce comune, da distinguere nella revisione.</p></div>
+</body></text>
+</TEI>
+
+<TEI xml:id="pagina-cursus-stilometria" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Cursus e stilometria</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="cursus-stilometria-sez1"><head>Metodo</head><p>L’analisi riguarda il testo latino dell’edizione digitale (testo critico approvato, senza apparato e note). Per il cursus si sono considerate le clausole, cioè le ultime parole prima di ogni pausa forte (punto, punto e virgola, due punti, punti interrogativo ed esclamativo), escluse le parti in versi e le parole in corsivo, che nell’edizione dei MGH segnalano i passi ripresi da altre fonti; i monosillabi si uniscono alla parola seguente. Le clausole sono classificate secondo la posizione degli accenti contati dalla fine (secondo la proposta di Janson): <hi rend="italic">planus</hi> (5ª e 2ª sillaba), <hi rend="italic">tardus</hi> (6ª e 3ª), <hi rend="italic">velox</hi> (7ª e 2ª), <hi rend="italic">trispondaicus</hi> (6ª e 2ª); le altre, comprese quelle che terminano con un monosillabo, sono «altro». I principali tre, tuttavia, rispondono sostanzialmente ai seguenti schemi. Il <hi rend="italic">cursus planus</hi> è formato da un polisillabo parossitono (o piano che dir si voglia) seguito da un trisillabo pure parossitono, ed è esemplificabile con <hi rend="italic">víncla perfrégit</hi>, <hi rend="italic">retributiónem merétur</hi>, o anche <hi rend="italic">ópis est nóstrae</hi> (perché è legittima la soluzione del trisillabo in un monosillabo e in un bisillabo). Il <hi rend="italic">tardus</hi>, detto anche <hi rend="italic">ecclesiasticus</hi>, risulta da un polisillabo parossitono seguito da un quadrisillabo proparossitono (o sdrucciolo): esempî, <hi rend="italic">víncla perfrégeret</hi>, <hi rend="italic">felicitátis percípient</hi>, o anche, con l’ammesso scioglimento del quadrisillabo, <hi rend="italic">examinátis quae tángimus</hi>. Il <hi rend="italic">velox</hi> consta di un polisillabo proparossitono seguito da un quadrisillabo parossitono, <hi rend="italic">vínculum fregerámus</hi>, <hi rend="italic">consíliis et respónsis</hi>, e perfino <hi rend="italic">cándida nostra sígna</hi>. Il <hi rend="italic">trispondaicus</hi> è costituito da un polisillabo seguito da un quadrisillabo, ambedue parossitoni: <hi rend="italic">ésse videátur</hi>, (<hi rend="italic">una</hi>) <hi rend="italic">vóce clamavérunt</hi>. Oltre al <hi rend="italic">trispondaicus</hi>, tra i <hi rend="italic">cursus</hi> più problematici (prevalentemente per il XIV secolo) è da annoverare anche lo <hi rend="italic">scaber</hi>, denominato da Giovanni del Virgilio anche <hi rend="italic">velox trisillabus</hi>, che costituisce una forma alternativa del <hi rend="italic">tardus</hi>, del quale conserva la distribuzione degli accenti sulla sesta e sulla terza sillaba dalla fine, distinguendosene tuttavia per la successione di due proparossitoni, il secondo dei quali trisillabico (<hi rend="italic">celéstis cúrie glória</hi>). Le fonti medievali qui considerate, tutte consultabili in Textor, sono: Giovanni del Virgilio, <hi rend="italic">Ars dictaminis</hi>, che distingue quattro <hi rend="italic">cursus</hi>: <hi rend="italic">velox</hi> o <hi rend="italic">velox quatrisillabus</hi> (<ref target="https://www.cesura.info/textor/giovanni-del-virgilio-ars-dictaminis/edizione?sec=1&amp;n=11">§ 11</ref>), <hi rend="italic">contrarius</hi> o <hi rend="italic">planus quatrisillabus</hi>, detto anche <hi rend="italic">semivelox</hi>, cioè il <hi rend="italic">tardus</hi> (<ref target="https://www.cesura.info/textor/giovanni-del-virgilio-ars-dictaminis/edizione?sec=1&amp;n=12">§ 12</ref>), <hi rend="italic">scaber</hi> o <hi rend="italic">velox trisillabus</hi> (<ref target="https://www.cesura.info/textor/giovanni-del-virgilio-ars-dictaminis/edizione?sec=1&amp;n=13">§ 13</ref>), <hi rend="italic">planus</hi> o <hi rend="italic">contrarius trisillabus</hi> (<ref target="https://www.cesura.info/textor/giovanni-del-virgilio-ars-dictaminis/edizione?sec=1&amp;n=14">§ 14</ref>); Guido Faba, <hi rend="italic">Summula dictaminis</hi>, che descrive senza nome lo schema dello <hi rend="italic">scaber</hi> (<hi rend="italic">vestra subveniat bonitas</hi>, <hi rend="italic">annuet pietas</hi>: <ref target="https://www.cesura.info/textor/guido-faba-summula-dictaminis/edizione?sec=13&amp;n=1">cap. 13</ref>); Bichilino da Spello, <hi rend="italic">Pomerium rethorice</hi>, che conta un <hi rend="italic">velox</hi> e tre <hi rend="italic">plani</hi>: il <hi rend="italic">planus in prima regula</hi> corrisponde al <hi rend="italic">tardus</hi>, quello <hi rend="italic">in secunda regula</hi> al <hi rend="italic">planus</hi>, quello <hi rend="italic">in tercia regula</hi> (<hi rend="italic">vestra michi subveniat pietas</hi>) allo <hi rend="italic">scaber</hi> (<ref target="https://www.cesura.info/textor/alim-bichilinus-de-spelo-pomerium-rethorice/edizione?sec=1.32">I 32</ref>); Bene da Firenze, <hi rend="italic">Candelabrum</hi>, che misura le chiuse per numero di sillabe, considerando «spondeo» ogni bisillabo e «dattilo» ogni trisillabo proparossitono (<ref target="https://www.cesura.info/textor/bene-da-firenze-candelabrum/edizione?sec=VI.42&amp;n=2">VI 42</ref>). Nell’analisi automatica lo <hi rend="italic">scaber</hi> è contato insieme al <hi rend="italic">tardus</hi>, perché ha gli stessi accenti.</p><p>Per la stilometria si sono calcolati parole, rapporto forme/parole (TTR, che dipende dalla lunghezza del testo) e lunghezza media dei periodi, e la distanza Delta di Burrows sulle 80 parole più frequenti, su segmenti consecutivi di 3000 parole.</p></div><div xml:id="cursus-stilometria-sez2"><head>Il cursus</head><table><row><cell role="label">parte</cell><cell role="label">clausole</cell><cell role="label">planus %</cell><cell role="label">tardus %</cell><cell role="label">velox %</cell><cell role="label">trisp. %</cell><cell role="label">cursus %</cell></row><row><cell>0</cell><cell>19</cell><cell>5,3</cell><cell>26,3</cell><cell>10,5</cell><cell>26,3</cell><cell>68</cell></row><row><cell>1</cell><cell>39</cell><cell>25,6</cell><cell>17,9</cell><cell>2,6</cell><cell>17,9</cell><cell>64</cell></row><row><cell>2</cell><cell>238</cell><cell>16,0</cell><cell>14,3</cell><cell>7,6</cell><cell>14,3</cell><cell>52</cell></row><row><cell>3</cell><cell>48</cell><cell>25,0</cell><cell>6,2</cell><cell>8,3</cell><cell>10,4</cell><cell>50</cell></row><row><cell>4</cell><cell>73</cell><cell>13,7</cell><cell>9,6</cell><cell>6,8</cell><cell>24,7</cell><cell>55</cell></row><row><cell>5</cell><cell>56</cell><cell>10,7</cell><cell>17,9</cell><cell>7,1</cell><cell>12,5</cell><cell>48</cell></row><row><cell>6</cell><cell>11</cell><cell>9,1</cell><cell>18,2</cell><cell>18,2</cell><cell>27,3</cell><cell>73</cell></row><row><cell>7</cell><cell>53</cell><cell>17,0</cell><cell>15,1</cell><cell>5,7</cell><cell>28,3</cell><cell>66</cell></row><row><cell>8</cell><cell>82</cell><cell>28,0</cell><cell>9,8</cell><cell>1,2</cell><cell>14,6</cell><cell>54</cell></row><row><cell>9</cell><cell>72</cell><cell>16,7</cell><cell>13,9</cell><cell>1,4</cell><cell>15,3</cell><cell>47</cell></row><row><cell>11</cell><cell>32</cell><cell>34,4</cell><cell>6,2</cell><cell>9,4</cell><cell>18,8</cell><cell>69</cell></row><row><cell>totale</cell><cell>723</cell><cell>18,4</cell><cell>13,3</cell><cell>6,1</cell><cell>17,0</cell><cell>55</cell></row><row><cell>distribuzione interna</cell><cell>4848</cell><cell>23,1</cell><cell>11,7</cell><cell>6,8</cell><cell>15,0</cell><cell>57</cell></row></table><p>Nell’insieme le clausole regolari sono il 55% (planus 18%, tardus 13%, velox 6%, trispondaicus 17%), contro il 57% della distribuzione interna, in cui il velox è al 7%; χ² = 12 (con 4 gradi di libertà il valore critico per p = 0,001 è 18,5). Il cursus non si discosta dal caso, e la forma più cercata rispetto all’atteso è il <hi rend="italic">trispondaicus</hi>.</p></div><div xml:id="cursus-stilometria-sez3"><head>L’analisi stilometrica</head><p><figure><graphic url="media/facio-de-viris-illustribus-delta-dendrogramma.png"/><figDesc>Dendrogramma della distanza Delta di Burrows fra segmenti di 3000 parole (80 parole più frequenti, legame medio).</figDesc></figure></p><p>La distanza media fra i 6 segmenti è 1,25. Il segmento più isolato è «2 (1)» (Δ medio 1,38).</p><table><row><cell role="label">parte</cell><cell role="label">parole</cell><cell role="label">TTR</cell><cell role="label">parole per periodo</cell></row><row><cell>0</cell><cell>379</cell><cell>0,75</cell><cell>20</cell></row><row><cell>1</cell><cell>481</cell><cell>0,73</cell><cell>12</cell></row><row><cell>2</cell><cell>3077</cell><cell>0,47</cell><cell>13</cell></row><row><cell>3</cell><cell>636</cell><cell>0,65</cell><cell>13</cell></row><row><cell>4</cell><cell>1210</cell><cell>0,61</cell><cell>17</cell></row><row><cell>5</cell><cell>1221</cell><cell>0,61</cell><cell>22</cell></row><row><cell>6</cell><cell>159</cell><cell>0,79</cell><cell>14</cell></row><row><cell>7</cell><cell>962</cell><cell>0,69</cell><cell>18</cell></row><row><cell>8</cell><cell>1335</cell><cell>0,63</cell><cell>16</cell></row><row><cell>9</cell><cell>1345</cell><cell>0,68</cell><cell>19</cell></row><row><cell>11</cell><cell>467</cell><cell>0,80</cell><cell>15</cell></row><row><cell>totale</cell><cell>11272</cell><cell></cell><cell></cell></row></table></div><div xml:id="cursus-stilometria-sez4"><head>Avvertenze</head><p>L’analisi è automatica e riguarda solo i testi approvati dell’edizione. La punteggiatura è quella dell’editore moderno, e l’attribuzione dell’accento può sbagliare nelle forme rare e nei nomi propri. I risultati sono indizi da verificare sul testo. L’analisi è stata condotta con l’ausilio dell’intelligenza artificiale (Claude, Anthropic), secondo le indicazioni fornite da Fulvio Delle Donne.</p></div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo critico</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="0">
+  <head>Prologo</head>
+  <p n="1">Cum ab historiae componendae diuturnis laboribus aliquando requiescerem absolutis libris decem <persName ref="#alfonso-v">Alphonsi</persName> Regis, nec possem pro ingenio meo nihil agere, ne <seg xml:id="an-724b0ae61c86" type="virtu" subtype="ignavia" ana="#an.ignavia #an.rif.azione">desidiae</seg> reprehensionem incurrerem, aliquid hoc tempore scribere institui, quod et fastidium levaret, et nostri seculi hominibus probari posse videretur. Ex multis autem, quae mihi occurrebant digna, quae <seg xml:id="an-ddd4f91af33e" type="politica" subtype="gloria" ana="#an.gloria">posteritati</seg> mandarentur, illud prae caeteris iucundum fore existimavi, si de illustribus viris aetatis, memoriaeque nostrae scriberem. In quo illud saltem assequi me posse arbitratus sum, quod in eiusmodi viris celebrandis multorum mihi mortalium gratiam compararem. Habet enim in se non parum voluptatis, ac fructus clarorum hominum cognitio, quorum exempla animos natura bene constitutos, quasi stimuli quidam ad decus, ad <seg xml:id="an-f0fe7039ea04" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">honestatem</seg>, ad <seg xml:id="an-c385def56097" type="politica" subtype="gloria" ana="#an.gloria">gloriam</seg> concitant. Nam cum illorum nomen immortale factum alienis scriptis vident, et ipsi toto studio ac nixu <seg xml:id="an-3231c5f031dd" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtuti</seg> incumbunt, quo immortalem <seg xml:id="an-9ceb3522fa25" type="politica" subtype="gloria" ana="#an.gloria">gloriam</seg> consequantur. Accedit eodem, quod cum nobis veterum exempla proponimus, subit animus desperatio quaedam, ne eorum <seg xml:id="an-978973642d16" type="politica" subtype="gloria" ana="#an.gloria">gloriam</seg> adaequare valeamus, cum plane illos veluti Numina quaedam habeamus, atque admiremur: usque adeo a scriptoribus celebrati, atque illustrati sunt. Praesentes autem, etiamsi excellentes, magnificique fuerint, quoniam in oculis nostris obversantur, nobis non omnino auferre <seg xml:id="an-db3a44d35aba" type="virtu" subtype="spes" ana="#an.spes #an.rif.azione">spem</seg> videntur, quin iis vel <seg xml:id="an-904cb3c3ef9d" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtute</seg>, vel <seg xml:id="an-5e0b63cb52c5" type="politica" subtype="gloria" ana="#an.gloria">gloria</seg> pares esse valeamus. Admirari autem soleo, cur ex tot seculis tam pauci de illustribus viris scripserint, cum quidem singulis aetatibus aliqui scriptores extitisse debuerint, qui eos viros, qui sua aetate in aliqua arte, aut studio excelluerunt, literarum monumentis commendarent, ut singularum aetatum praestantissimos quosque viros scire possemus. Neque vero unquam ulla aetas adeo inculta, atque <seg xml:id="an-abb584a770d9" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtutum</seg> expers fuit, quin aliqui praeclari, atque praestantes viri in ea extiterint. Sed quoniam caruerunt disertorum hominum praeconio, propterea illorum nomen una cum vita finitum est. Meum vero institutum fuit de cuiusque facultatis, atque ordinis viris claris memorare, qui tempestate mea claruerunt. Quod si fortasse quempiam per oblivionem, vel per inscientiam omisero, ne sit quaeso, qui mihi succenseat. Post enim, ubi commeminero, vel admonitus fuero, in alterum librum conferetur. Ego tamen neque dignitatem, neque excellentiam hominum in suo genere in iis commemorandis observabo, sed ut quisque mihi prior occurrerit, ita a me literis mandabitur. Unum illud curae fuerit, ut de singulis quibusque ordinibus, ac generibus seorsim scribam. Sic enim res, ut opinor, fiet cognitu iucundior. A poetis vero, quoniam ii antiquissimi, et ante oratores fuisse traduntur, scribere ordiar. Deinceps ad oratores, ac caeteros ordines veniam.</p>
+</div>
+<div n="1.1">
+  <head>[De Poetis]</head>
+  <ab type="head">ANTONIUS LUSCUS VICENTINUS</ab>
+  <p n="1">Antonius Luscus Vicentinus heroico versu epistolas atque epigrammata complura edidit, quae postea collecta filius et ipse doctissimus in octo libros digessit. Soluta quoque oratione adornata <seg xml:id="an-5e359b72ff2d" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">eloquentiae</seg> operam dedit. Scripsit in undecim <persName ref="#cicerone">Ciceronis</persName> orationes <seg xml:id="an-ee1b069b46f7" type="autorialita" subtype="denominazione-opera" ana="#an.denominazione-opera #an.rif.altra-opera" cert="medium">opus</seg> utile, ac vel doctis probatum. Scripsit item exempla quaedam, et veluti formulas, quibus romana curia in scribendo uteretur, quae etiam ab eruditissimis viris in usum recepta sunt. <placeName ref="#roma">Romam</placeName> profectus in magna sui expectatione a <persName ref="#gregorio">Gregorio</persName> P. M. in Secretariorum Collegium admissus est. Ad multam senectutem vixit, nec unquam a poeticae studio cessavit.</p>
+</div>
+<div n="1.2">
+  <head>ANTONIUS PANORMITA</head>
+  <p n="1">Antonius <persName ref="#panormita">Panormita</persName> in hoc genere clarus habetur. Allectus ab adolescentia poeticae, atque oratoriae suavitate, omissis legibus, illarum rerum studiis incubuit. In utro magis excelluerit, non facile iudices. Res gestas omnes antiquitatis memoria tenet. Lusit in Hermaphrodito <persName ref="#virgilio">Virgilii</persName> exemplo. Eodem ferme tempore scripsit in Antonium Raudensem ab eo lacessitus libellum elegiaco versu, quem inscripsit Rhodum, et item poematum, ac prosarum libros duos. Epigrammata quoque multa, et epistolas versu pulcherrimas edidit. Elegiam, quae perdiu iacuerat, rursus in lucem excitavit. A Sigismundo imperatore in <placeName ref="#italia">Italiam</placeName> profecto poeta comprobatus laurea corona veteri more repetito donatus est. Non temere alius quispiam aliena in dicendo vitia, aut <seg xml:id="an-216bd7e83153" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtutes</seg> acrius animadvertit, quod ei aliquando a Leonardo Arretino doctissimo viro in praecipuam laudem tributum est. <persName ref="#alfonso-v">Alphonsi</persName> regis, qui eo doctore perdiu usus est, atque utitur, dicta, factaque memoratu digna quatuor libris explicuit. Permagnum librorum numerum ex omni bonarum artium facultate congessit. Legationibus, ac summis honoribus regis functus, quibuscumque viris doctis, et probis potest, enixissime semper favit, ac favet.</p>
+</div>
+<div n="1.3">
+  <head>FRANCISCUS PHILELPHUS TOLENTINAS</head>
+  <p n="1">Franciscus Philelphus tolentinas latinis, et graecis literis <seg xml:id="an-da25efb491f2" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">eruditus</seg> satyras centum scripsit, dedicavitque <persName ref="#alfonso-v">Alphonso</persName> regi, a quo ob eam rem et multa pecunia, et equestri dignitate donatus est. Lyricorum quoque versuum grande opus magno impetu aggressus. A Francisco Sfortia <placeName ref="#milano">Mediolanensium</placeName> principe conductus res ab eo gestas heroico carmine complexus est. Scripsit etiam prosa oratione symposium quoddam, ac de exilio libros tres. Orationes praeterea invectivas plerasque. Lacedaemoniorum rempublicam ex Xenophonte, <persName ref="#numa">Numae</persName> Pompilii, ac Licurgi vitas, et Apophtegmata ex Plutarcho in latinam linguam convertit.</p>
+</div>
+<div n="1.4">
+  <head>MARRASIUS SICULUS</head>
+  <p n="1">Marrasius quoque <orgName ref="#siciliani">Siculus</orgName> nonnulla ingeniosi poetae indicia edidit. Angelinetum poema amatorium elegiaco versu composuit. Leonardi Arretini laudes carmine cecinit, fuissetque in hoc genere maior evasurus, si poeticae studia persecutus esset. Sed medicinae deditus, ac deinde sacerdos factus ab eo studio discessit.</p>
+</div>
+<div n="1.5">
+  <head>TITUS STROCIUS FLORENTINUS</head>
+  <p n="1"><persName ref="#tito">Titi</persName> quoque Strozae florentini nobilis adolescentis initia singularem quemdam poetam nobis pollicentur. Cum ad prosam, et carmen natura aptus esset, elego carmine delectatus epistolarum librum de re amatoria elegantem composuit. Epigrammata quoque multa edidit, quae ab eruditis viris laudantur.</p>
+</div>
+<div n="1.6">
+  <head>JOVIANUS PONTANUS</head>
+  <p n="1">Succrescit aetati nostrae Jovianus Pontanus ex ea familia ortus, quae prope omnis ad poeticam nata est. Literarum latinarum doctissimus soluta oratione, sed magis carmine commendatur. Lyrico versu Catullum imitatus epigrammata quaedam praeclare conscripsit. Astrologiam <seg xml:id="an-31c2e0b022c6" type="autorialita" subtype="denominazione-opera" ana="#an.denominazione-opera #an.rif.altra-opera" cert="medium">opus</seg> multi laboris, atque ingenii hexametris versibus exorsus est. Ab adolescentibus quibusdam <seg xml:id="an-e7e2d5093d7c" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.azione">humanitatis</seg> studia ingredi cupientibus rogatus ludum aperuit. Propter <seg xml:id="an-72c1853e7829" type="virtu" subtype="studium" ana="#an.studium #an.rif.giudizio">doctrinae</seg>, ac <seg xml:id="an-671699130ac8" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">virtutis</seg> opinionem ab <persName ref="#alfonso-v">Alphonso</persName> rege in Johannis nepotis sui Navarrae regis filii permagnae <seg xml:id="an-6c977f374378" type="virtu" subtype="spes" ana="#an.spes #an.rif.giudizio">spei</seg> adolescentuli praeceptorem adscitus est.</p>
+</div>
+<div n="2.0">
+  <head>DE ORATORIBUS</head>
+  <ab type="head">[Introduzione]</ab>
+  <p n="1">A poetis ad oratores transgrediar. His enim maxime cum poetis illa cognatio, atque affinitas est, quod utrique circa vim, ac proprietatem verborum prope aeque desudant, et quod poeta, nisi dicendi rationem teneat, jejunus, atque ineptus in concionibus videatur. Saepe enim in poemateorationes incidunt necessariae vel ad concitandos, vel ad deprimendos animorum motus, ut ad varios affectus permovendos, quibus in rebus, quanta sit vis oratoris, dignoscitur. Sed oratorum semper utique maior numerus, quam poetarum fuit, quod liberioribus adstricta numeris illorum dictio est, atque ideo contextu facilior. Quamquam si tria genera causarum persequeremur, quae antiqui oratores tractare consueverunt, fortasse non minus admirandus orator, quam poeta videretur. Sed ex tribus generibus unum modo oratoribus nostris relictum est. Nam ex iudiciale totum iureconsultorum est, et deliberativum omisimus. Neque enim amplius in Senatu, aut apud principes eo utimur, sed vulgari sermone aut suadere, aut dissuadere aliquid nitimur. Caeterum omissa longiori disputatione de iis <seg xml:id="an-4513044659ad" type="autorialita" subtype="designazione-scrivente" ana="#an.designazione-scrivente #an.rif.fonte" cert="medium">auctoribus</seg>, qui temporibus nostris floruerunt, scribere persequar.</p>
+</div>
+<div n="2.1">
+  <head>MANUEL CHRYSOLORA CONSTANTINOPOLITANUS</head>
+  <p n="1"><persName ref="#manuele">Manuel</persName> Chrysolora constantinopolitanus literas graecas, quae iam supra septingentos ferme annos in <placeName ref="#italia">Italia</placeName> obsoleverant, primus ad latinos ex Graecia reportavit. Venetiis, <placeName ref="#roma">Romae</placeName>, <placeName ref="#firenze">Florentiae</placeName> graecis literis quamplures erudivit litterarum quoque latinarum non ignarus. <persName ref="#platone">Platonis</persName> Politicorum libros, ut potuit, primus latinos fecit, quo divini illius philosophi <seg xml:id="an-2fde0fafc195" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">sapientiam</seg> nostris ostenderet. Magnam apud italicos auctoritatem propter <seg xml:id="an-6203122c4f79" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">sapientiae</seg> <seg xml:id="an-1cd5499089c6" type="politica" subtype="gloria" ana="#an.gloria">famam</seg> adeptus, et ob id ad Constantiense Concilium a Joanne, qui tum erat Pontifex Maximus, a quo diligebatur, evocatus, in morbum incidit, quo affectus iam grandis natu mortem obiit.</p>
+</div>
+<div n="2.2">
+  <head>PETRUS PAULUS VERGERIUS</head>
+  <p n="1"><persName ref="#pietro">Petrus</persName> <persName ref="#paolo">Paulus</persName> Vergerius iustinopolitanus iuris civilis in primis peritus fuit. Philosophiam quoque, et Mathematicas artes tenuit. <seg xml:id="an-b47d2a8f07fc" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">Eloquentiam</seg> summo studio secutus in ea re excelluit. Graecas quoque literas attigit. Scripsit de ingenuis moribus librum unum valde laudatum tum rebus, tum ipso nitore verborum. Sigismundi imperatoris, ut ipse scribit, rogatu Arrianum, qui res gestas <persName ref="#alessandro">Alexandri</persName> graece scripsit, e graeco in latinum vertit nulla tamen elegantiae cura adhibita, idque de industria, ut scribit, ne Sigismundus, qui parum latine sciret, interpretis opera legens indigeret. Carolum Malatestam invectus, <persName ref="#virgilio">Virgilii</persName> statua, quam ille Mantuae in foro everterat, quoniam gentilis fuisset, ut ibidem restitueretur, effecit. Sub extremum vitae tempus mente captus est, ita tamen, ut nonnumquam respiceret. Apud hungaros vitam finiit dignus et perpetua animi sanitate, et qui totam in <placeName ref="#italia">Italia</placeName> vitam scribens exegisset.</p>
+</div>
+<div n="2.3">
+  <head>JACOBUS ANGELUS FLORENTINUS</head>
+  <p n="1">Jacobus Angelus florentinus ex Chrysolorae schola utriusque linguae peritus fuit. Ptolomaeum cosmographum e graeco in latinum traduxit. Pompeii, ac Bruti vitas a Plutarcho scriptas latinas reddidit. Alia putatur fuisse scripturus, vel traducturus, nisi eum in ipso iuventae flore immatura mors oppressisset.</p>
+</div>
+<div n="2.4">
+  <head>LEONARDUS ARRETINUS</head>
+  <p n="1">Leonardus Arretinus graecis, ac latinis literis in primis <seg xml:id="an-9399773b8198" type="virtu" subtype="studium" ana="#an.studium #an.rif.giudizio">eruditus</seg>, nec iuris quoque civilis expers fuit. Caeteras artes non aspernatus <seg xml:id="an-fa1ef9703ad9" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">eloquentiae</seg> sese dedit. Poetarum quoque amator fuit. In graecis literis Chrysolorae auditor multa scripsit, plura etiam graeca latina fecit, nec fere alius quisquam nostri temporis aeque multa monumenta <seg xml:id="an-5ace58bc698a" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">industriae</seg> suae reliquit. Prima enim traductio <persName ref="#basilio">Basilius</persName> fuit, quem Colucio Salutato studiorum suorum adiutori dicavit, ex quo magnam sibi laudem <seg xml:id="an-7ea0065bf174" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">eloquentiae</seg> peperit. Ex Demosthene orationes duas pro Corona, et alias octo in latinum transtulit. Rerum florentinarum libros decem scripsit valde probatos. Scripsit et in hypocritas, et item de bello italico, de origine urbis Mantuae, de militia, de laudibus urbis <placeName ref="#firenze">Florentiae</placeName>. Orationem quandam etiam pro se ipso scriptam reliquit. <persName ref="#aristotele2">Aristotelis</persName> Ethicorum, Politicorum, et Oeconomicorum libros denuo traduxit, ac latinos, cum prius semibarbari essent, reddidit. <persName ref="#marco">Marci</persName> Antonii, Caii Sertorii, <persName ref="#marco">Marci</persName> Catonis Uticensis, Tiberii, et Caii Gracchorum, Pirri regis, Demosthenis, ac <persName ref="#paolo">Pauli</persName> Aemilii vitas ex Plutarcho in latinum convertit. <persName ref="#aristotele2">Aristotelis</persName>, et <persName ref="#marco">Marci</persName> <persName ref="#cicerone">Ciceronis</persName> vitas ex variis <seg xml:id="an-6572fbdd6b5a" type="autorialita" subtype="designazione-scrivente" ana="#an.designazione-scrivente #an.rif.fonte" cert="medium">auctoribus</seg> sumptas composuit. Ex <persName ref="#platone">Platone</persName> Critonem, Phaedonem, Gorgiam, et epistolas nonnullas transtulit. Scripsit de literis, ac studiis ad Baptistam Malatestam matronam nobilem: Isagogicon moralis disciplinae, de recta interpretatione. Eiusdem est oratio in nebulonem maledicum; Laudatio Joannis Strozae florentini, ac Dialogorum liber. Apud Pontifices Maximos diu <placeName ref="#roma">Romae</placeName> magno in honore fuit. Demum in cancellarium Reipublicae a florentinis receptus eum honorem, dum vixit, perpetuo gessit.</p>
+</div>
+<div n="2.5">
+  <head>AMBROSIUS MONACHUS FLORENTINUS</head>
+  <p n="1"><persName ref="#ambrogio">Ambrosius</persName> Monachus florentinus <seg xml:id="an-7377ecb65c0d" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">eloquentia</seg> claruit. Literarum graecarum doctus Chrysostomum in vituperatores vitae monasticae, et alia quaedam eiusdem opera latina reddidit. Diogenem Laertium philosophorum quamplurium vitas, et egregia dicta memorantem e graeco in latinum convertit. In Basileensi Concilio, quo aliquando profectus est superioris iussu, aliquot graves orationes habuit, ex quibus magnam laudem adeptus est. Ob haec, sed vel maxime propter vitae puritatem totius ordinis sui praeses creatus est.</p>
+</div>
+<div n="2.6">
+  <head>NICOLAUS NICOLUS FLORENTINUS</head>
+  <p n="1"><persName ref="#nicola">Nicolaus</persName> Nicolus florentinus et ipse Chrysolorae auditor in huiuscemodi virorum notis referendus est. Graecae, et latinae linguae, omnisque antiquitatis studiosus picturam, statuariam, ac veterem elementorum formam, caeterasque artes nobiles, quae vel ingenio, vel manu artificium commendantur, quae iamdiu apud nos consenuerant, in usum revocavit. Librorum quoque exornandorum inventor, operum <persName ref="#cicerone">Ciceronis</persName>, et aliorum illustrium auctorum <seg xml:id="an-5a5b8abf1b44" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.giudizio">diligentissimus</seg> inquisitor fuit. Librorum magnam copiam tum graecorum, tum latinorum cuiuscumque artis, et <seg xml:id="an-5d2c11462ddd" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">doctrinae</seg> comparavit. Nihil tamen latine, aut graece scripsit scriptis veterum contentus. Moriens bibliothecae, quae erat in <persName ref="#marco">Marci</persName> evangelistae templo, quam Cosmus Medices effecerat, libros suos, ut mortuus etiam viventibus prodesset, dedicavit.</p>
+</div>
+<div n="2.7">
+  <head>AROLUS ARRETINUS</head>
+  <p n="1">Carolus Arretinus latinae, ac graecae linguae doctissimus artem rhetoricam pluribus annis <placeName ref="#firenze">Florentiae</placeName> professus est, plusque temporis in docendo, quam in scribendo posuit. Carmen etiam adamavit. <persName ref="#omero">Homeri</persName> Myobatrachomachiam traduxit versu hexametro. Epistolas paucas admodum reliquit. Ob scientiae opinionem a florentinis cancellarius factus eum honorem gessit, quoad in vita fuit.</p>
+</div>
+<div n="2.8">
+  <head>LEONARDUS IUSTINIANUS</head>
+  <p n="1">Leonardus <persName ref="#giustiniano">Iustinianus</persName> venetus in hoc numero honestissimum locum tenuit. Epistolas multas, et orationes, in quibus unam illam nobilem in Caroli Zeni funere a se habitam, scriptas reliquit. Philosophorum quoque amator graecorum veterum more studiis suis musicam addidit, nonnullisque cantilenis amatoriis, ratione quoque cantus tradita, in iuventa primum editis, eam scientiam iam senior ad Mariae Virginis laudes totam retulit. Amplissimos in Republica honores consecutus, quotiens ei in senatu dicendum fuit, (tanta erat ei in rebus, ac verbis copia, tanta in pronunciando dignitas) sine fastidio prolixitatis audiebatur. Ex Plutarcho <persName ref="#cicerone">Ciceronis</persName>, et Luculli vitas in latinum transtulit. Divi <persName ref="#nicola">Nicolai</persName> vitam ex graeco sumptam magna <seg xml:id="an-9f8a218e2a26" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">diligentia</seg> latinam fecit.</p>
+</div>
+<div n="2.9">
+  <head>BAPTISTA ALBERTUS FLORENTINUS</head>
+  <p n="1">Baptista <persName ref="#alberto">Albertus</persName> florentinus non eloquens modo, verum et ad omnes reliquas liberales artes natus videtur. <seg xml:id="an-b47979035a5c" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">Eloquentiae</seg>, ac philosophiae mathematicas addidit. Picturae studiosus, ac doctus de artis ipsius principiis librum unum edidit. Scripsit et de architectura libros duos, quos intercoenales inscripsit. Inter philosophos tamen magis, quam inter oratores numerandus.</p>
+</div>
+<div n="2.10">
+  <head>VICTORINUS FELTRENSIS</head>
+  <p n="1">Victorinus Feltrensis nobis inter huiusmodi viros celebrandus est. <orgName ref="#latini">Latinae</orgName> simul, et graecae linguae doctus philosophiam amplexus est. Hisce artibus mathematicas adiunxit. Ad docendos adolescentes conversus rhetoricae professor multos erudivit, qui in claros viros evasere. Hac <seg xml:id="an-f2e7206ae844" type="politica" subtype="gloria" ana="#an.gloria">gloria</seg> contentus omne studium suum ad docendum, quam ad scribendum contulit. A Ioanne Francisco Gonzaga mantuanorum principe accersitus eius liberos erudivit, atque instituit.</p>
+</div>
+<div n="2.11">
+  <head>NICOLAUS PEROTTUS FANENSIS</head>
+  <p n="1"><persName ref="#nicola">Nicolaum</persName> Perottum fanensem Victorino merito subiunxerim. Fuit enim eius auditor, et vel unus ex iis, qui apud illum iudicio omnium magis profecerit. <orgName ref="#latini">Latinis</orgName>, ac graecis literis <seg xml:id="an-b3c1bda01471" type="virtu" subtype="studium" ana="#an.studium #an.rif.giudizio">eruditus</seg>, atque in primis eloquens habetur. Ex Polybio <seg xml:id="an-900ac56fb4b6" type="autorialita" subtype="designazione-scrivente" ana="#an.designazione-scrivente #an.rif.fonte" cert="medium">historico</seg> de primo bello <orgName ref="#cartaginesi">Punico</orgName> libros quinque, ex Plutarcho de <seg xml:id="an-969ae8def296" type="politica" subtype="fortuna" ana="#an.fortuna">fortuna</seg>, vel <seg xml:id="an-07e799e7fc0b" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtute</seg> <persName ref="#alessandro">Alexandri</persName> libros duos, ex eodem de <seg xml:id="an-823f31cba1ed" type="politica" subtype="fortuna" ana="#an.fortuna">fortuna</seg> romanorum librum unum, de differentia inter odium, et invidiam librum alterum latinos reddidit. Eiusdem est traductio magni <persName ref="#basilio">Basilii</persName> de invidia, Epicteti Enchiridion, <persName ref="#platone">Platonis</persName> liber de precatione, Hippocratis iuramentum. Scripsit de arte metrica librum unum: de metris, quibus Horatius, et <persName ref="#boezio">Boetius</persName> usi sunt, librum alterum. Epigrammatum item librum edidit.</p>
+</div>
+<div n="2.12">
+  <head>GUINIFORTUS BARZISIUS</head>
+  <p n="1">Guinifortus Barzisius Gasparini filius, et ipse merito inter oratores reponetur. <orgName ref="#latini">Latina</orgName>, ac graeca literatura ornatus inter disertos numeratur. Philosophia quoque excultus legum studia secutus est. Propter haec idoneus visus est Francisco Sfortiae <placeName ref="#milano">Mediolanensium</placeName> principi, cui liberos suos erudiendos, formandosque commendaret.</p>
+</div>
+<div n="2.13">
+  <head>LEODRISIUS CRIBELLUS</head>
+  <p n="1">Leodrisius Cribellus mediolanensis non parvum etiam in <seg xml:id="an-d8c33cbfd1cf" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">eloquentia</seg> nomen obtinet. Epistolis multis notus Francisci Sfortiae res gestas prosa oratione perscripsit, quas in libros digessit.</p>
+</div>
+<div n="2.14">
+  <head>FRANCISCUS ARRETINUS</head>
+  <p n="1">Franciscus Arretinus utriusque linguae peritia simul, et dicendi laude in hoc ordine numeratur. Phalaridis <seg xml:id="an-dd826c764e75" type="politica" subtype="tyrannis" ana="#an.tyrannis">tyranni</seg> epistolas, quas ille graece scriptas reliquit, latinas effecit. Ex Chrysostomo Homelias super Ioannem apostolum, ex <persName ref="#origene">Origene</persName> Philocalia, idest flosculos quosdam traduxit. A poetarum studio non abhorrens epigrammatum librum edidit.</p>
+</div>
+<div n="2.15">
+  <head>FRANCISCUS BARBARUS VENETUS</head>
+  <p n="1">Franciscus Barbarus venetus latinis, ac graecis literis praeditus philosophiae quoque, et logicae operam dedit. Scripsit de re uxoria librum unum. Epistolarum, in quibus scribendis multam curam adhibuit, libros aliquot reliquit. Traduxit ex Plutarcho Aristidis, et Censorii Catonis vitas. Omnes in Republica Veneta honores summos est consecutus, legationibus multis honestissimis aditis non solum <seg xml:id="an-92ff13dfe2bd" type="politica" subtype="pax" ana="#an.pax">pacis</seg>, sed etiam belli muneribus.</p>
+</div>
+<div n="2.16">
+  <head>ANTONIUS CASSARINUS</head>
+  <p n="1">Antonius Cassarinus siculus latinis literis, ac graecis <seg xml:id="an-af57f24726bc" type="virtu" subtype="studium" ana="#an.studium #an.rif.giudizio">eruditus</seg> artem rhetoricam aliquot annis Genuae professus est. Politicos <persName ref="#platone">Platonis</persName> libros, quoniam non satis latini sibi videbantur, neque digni, ut aiebat, <persName ref="#platone">Platonis</persName> <seg xml:id="an-f8af406d8a12" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">eloquentia</seg>, novo labore assumpto latiniores fecit. Tamen morte praeventus <seg xml:id="an-56e9e994d955" type="autorialita" subtype="tutela-forma" ana="#an.tutela-forma #an.rif.scrivente" cert="medium">emendare</seg> non valuit, quem librum <persName ref="#alfonso-v">Alphonso</persName> regi dicavit. Symposium septem Sapientum e graeco in latinum convertit ex Plutarcho sumptum: Axiochum de morte ex <persName ref="#platone">Platone</persName>, quem <persName ref="#giacobbe">Iacobo</persName> Curto familiari suo docto homini dedicavit. Transtulit quoque haec ex Plutarcho, Apophthegmatum videlicet libros duos, et item quomodo quis sine reprehensione laudare se possit: quomodo amicus ab adulatore dignoscatur: quae utilitas ex inimicis capiatur, de moderanda ira, cumque plura adhuc traducturus videretur, e vita concessit.</p>
+</div>
+<div n="2.17">
+  <head>POGGIUS FLORENTINUS</head>
+  <p n="1">Poggius florentinus in hoc numero eloquentium virorum singulare nomen obtinet. Scripsit de nobilitate, de <seg xml:id="an-80d4ec3935b0" type="virtu" subtype="avaritia" ana="#an.avaritia #an.rif.azione">avaritia</seg>, de principum infelicitate, de moribus Indorum, facetiarum quoque librum unum. Ab adversariis exagitatus orationes plerasque invectivas edidit. In epistolis etiam laudatur. Cyripaediam, quam Xenophon ille scripsit, latinam reddidit, atque <persName ref="#alfonso-v">Alphonso</persName> regi dedicavit, pro qua a rege magnam mercedem accepit. Eiusdem est traductio Diodori <orgName ref="#siciliani">Siculi</orgName> historiographi ad <persName ref="#nicola">Nicolaum</persName> Quintum pontificem maximum libri sex. Ingravescente aetate a florentinis accitus mortuo Carolo Arretino in reipublicae cancellarium, quod honor apud florentinos magnus habetur, susceptus est.</p>
+</div>
+<div n="2.18">
+  <head>GUARINUS VERONENSIS</head>
+  <p n="1">Guarinus veronensis praeceptor meus latine, ac graece iuxta doctus non soluta modo oratione, sed etiam carmine commendatur. Plutarchum de liberis educandis ex graeco latinum fecit. <persName ref="#cesare">Caesaris</persName>, et <persName ref="#alessandro">Alexandri</persName> vitas in latinum vertit ab eodem Plutarcho conscriptas. Orationes complures a se habitas vel in amicorum funere, vel in magistratibus collaudandis edidit. Strabonem Cosmographum ex graeco in latinum vertit. Artem rhetoricam profitetur, qua in re supra quinque, et triginta annos sese exercuit. Ab hoc uno plures docti, et eloquentes viri facti sunt, quam a ceteris omnibus huius ordinis, ut non immerito quidam de eo dixerit, quod de Isocrate dictum ferunt, plures ex eius schola viros eruditos, quam ex equo troiano milites prodiisse. Quum ex Leonardo Arretino aliquando quaesitum esset, quem nam nostrae tempestatis doctum virum existimaret, unum sibi Guarinum videri respondit. Eius quoque praestantiae singulare testimonium est epigramma hoc nobile Antonii <persName ref="#panormita">Panormitae</persName> editum ab illo, quum vita functum audivisset:</p>
+  <p n="2">Quantum Romulidae sanctum videre Catonem,</p>
+  <p n="3">quantum Cepheni volitantem Persea caelo,</p>
+  <p n="4">Alciden Thebe pacantem viribus orbem:</p>
+  <p n="5">tantum laeta suum vidit <placeName ref="#verona">Verona</placeName> Guarinum.</p>
+  <p n="6"><persName ref="#nicola">Nicolao</persName> Marchioni Estensi, ac Leonello eius filio, quem latinis, ac graecis litteris erudivit, percarus, ac periucundus fuit.</p>
+</div>
+<div n="2.19">
+  <head>IOANNES AURISPA SICULUS</head>
+  <p n="1">Ioannes Aurispa siculus et ipse graece, ac latine doctus, atque eloquens habetur. Extant in hoc genere nonnulla eius epigrammata. Hieroclem in Pythagorae carmina, quae aurea appellant, latinum reddidit. Apud <persName ref="#nicola">Nicolaum</persName> pontificem secretarius in honore fuit. Ingentem librorum tum graecorum, tum latinorum numerum congessit. Epistolarum librum edidit. <seg xml:id="an-a98385d8de71" type="autorialita" subtype="denominazione-opera" ana="#an.denominazione-opera #an.rif.altra-opera" cert="medium">Opuscula</seg> nonnulla Luciani, ac Xenophontis librum, qui Oeconomicus inscribitur, in latinum traduxit, quem <persName ref="#cicerone">Cicero</persName> adolescens, ut scriptum reliquit, e graeco in latinum converterat.</p>
+</div>
+<div n="2.20">
+  <head>IANNOTIUS MANETTUS FLORENTINUS</head>
+  <p n="1">Iannotius Manettus florentinus litterarum non latinarum tantum, et graecarum, sed etiam hebraicarum cognitione laudatur. Scripsit de viris senioribus omnium superiorum aetatum: de <seg xml:id="an-fe407ba67318" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.giudizio">religione</seg> libros viginti quatuor. Scripsit item de dignitate hominis, quem librum <persName ref="#alfonso-v">Alphonso</persName> regi <seg xml:id="an-8cf45993c71f" type="autorialita" subtype="destinatario" ana="#an.destinatario #an.rif.scrivente" cert="high">dedicavit</seg>, nescius, ut ipse ait, de eadem re me paulo ante licet alio titulo scripsisse. Sacrarum quoque litterarum amator a <persName ref="#nicola">Nicolao</persName> Pontifice inter secretarios, et ab <persName ref="#alfonso-v">Alphonso</persName> rege inter <seg xml:id="an-238fb75ed4ee" type="politica" subtype="consilium" ana="#an.consilium">consiliarios</seg> receptus est.</p>
+</div>
+<div n="2.21">
+  <head>IACOBUS BRACELLUS</head>
+  <p n="1"><persName ref="#giacobbe">Iacobus</persName> Bracellus conterraneus meus in hoc numero non in postremis censetur. Rerum antiquarum studiosus, et doctus scripsit de situ <placeName ref="#liguria">Liguriae</placeName> librum unum: item de bellis ianuensium cum <placeName ref="#aragona-reg">Aragonum</placeName> regibus. Ob ingenii, <seg xml:id="an-4c8ca2f2e41d" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">doctrinaeque</seg> praestantiam a ianuensibus cancellarius factus grandem epistolarum numerum publico nomine scripsit, quae valde laudantur. <seg xml:id="an-44357c40e381" type="virtu" subtype="temperantia" ana="#an.temperantia #an.rif.giudizio">Moderatione</seg> animi civibus meis carus, et iucundus.</p>
+</div>
+<div n="2.22">
+  <head>BESSARION GRAECUS</head>
+  <p n="1">Bessarion Graecus cardinalis graece, ac latine doctus, atque in primis eloquens metaphysicorum <persName ref="#aristotele2">Aristotelis</persName> librum e graeco in latinum transtulit, effecitque, ut quum prius obscurus, et impolitus esset, nunc denique clarus, ac latinus videatur. E Xenophonte <persName ref="#socrate">Socratis</persName> dicta, factaque memoratu digna in latinam linguam convertit. Philosophia quoque excultus theologiam summo studio amplexus est. <seg xml:id="an-a5a96e8646ee" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.giudizio">Religione</seg> vitae, ac sanctimonia cardinalem dignitatem consecutus.</p>
+</div>
+<div n="2.23">
+  <head>GEORGIUS TRAPEZUNTIUS</head>
+  <p n="1">Nec Georgius Trapezuntius nobis praetereundus est. <orgName ref="#latini">Latinae</orgName> linguae, ac graecae multam cognitionem habet. Artem rhetoricam Venetiis, ac <placeName ref="#roma">Romae</placeName> pluribus annis docuit. Nec modo rhetoricae, verum et mathematicarum artium doctus multa composuit, plura etiam ex graecis traduxit. Scripsit compendium artis grammaticae ex <persName ref="#prisciano">Prisciano</persName>, dialecticae praecepta, de suavi genere orationis, de consolatione, de Spiritus Sancti processione contra graecos, librum rhetoricorum, in orationem Q. Ligarii, in Almagestum Ptolemaei, in Centiloquium eiusdem commentarios. Chrysostomum in Matthaei Evangelium in latinum vertit, Cyrillum in Evangelium Ioannis, eiusdem Cyrilli Thesauros, <persName ref="#eusebio">Eusebium</persName> de evangelica praeparatione, <persName ref="#platone">Platonis</persName> leges, orationem Demosthenis pro corona, Athanasii, ac <persName ref="#basilio">Basilii</persName> vitas ex <persName ref="#gregorio">Gregorio</persName> Nazianzeno, ex <persName ref="#aristotele2">Aristotele</persName> rhetoricorum libros, ac physicorum libros, de generatione, et corruptione, ex eodem metheororum, ac metaphysicorum libros; problemata de caelo, et mundo, de anima, de animalibus: ex <persName ref="#basilio">Basilio</persName> vero de vita <persName ref="#mose">Moysis</persName>, de Spiritus Sancti processione ad Amphilochium, librum in Eunomium. <persName ref="#eugenio">Eugenio</persName>, ac deinde <persName ref="#nicola">Nicolao</persName> pontificibus maximis carus in secretarium apostolicum admissus est.</p>
+</div>
+<div n="2.24">
+  <head>NICOLAUS SAGUNDINUS CALCIDENSIS</head>
+  <p n="1"><persName ref="#nicola">Nicolaus</persName> Sagundinus calcidensis in hoc coetu singulare nomen obtinet. Litterarum graecarum, ac latinarum scientia aeque clarus scripsit de latinae linguae, ac graecae cognatione, de origine, ac Sectis philosophorum. Scripsit item in <persName ref="#aristotele2">Aristotelem</persName>, quod non tam amore veritatis, quam <seg xml:id="an-a0a4b6bf4307" type="politica" subtype="gloria" ana="#an.gloria">gloriae</seg> <seg xml:id="an-82b18510e854" type="virtu" subtype="avaritia" ana="#an.avaritia #an.rif.azione">cupiditate</seg> <persName ref="#platone">Platonem</persName> impugnaverit, orationem ad <persName ref="#alfonso-v">Alphonsum</persName> regem, de natura, ac moribus Mahometi turcarum principis, urbis atheniensium situm, epistolas plerasque ad familiares. Orationes nonnullas Demosthenis latinas fecit. Quaedam etiam graece non aspernenda composuit. Onosandrum de imperatoris officio latinum reddidit. <placeName ref="#firenze">Florentino</placeName> Concilio, quo &lt;Ioannes Paleologus&gt; graecorum imperator <persName ref="#eugenio">Eugenio</persName> pontifice max. cum Graeciae principibus viris convenit, propter scientiae, ac <seg xml:id="an-b91d8e6afe61" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">probitatis</seg> opinionem interpres delectus inter graecos, ac latinos argumenta singula, quae fuere prope innumerabilia, et varia pro rerum magnitudine, ac pondere utrinque prolata, vel confirmando, vel confutando statim, ut erant enuntiata, sine mora <seg xml:id="an-92b70d0c3dd9" type="virtu" subtype="fidelitas" ana="#an.fidelitas #an.rif.azione">fidelissime</seg> interpretabatur, idque hoc magis mirum visum est, quod de recondita, atque intima theologiae parte, idest de Spiritus Sancti processione disputatio habebatur. Cuius rei <seg xml:id="an-41349895e3aa" type="politica" subtype="gloria" ana="#an.gloria">fama</seg>, adiuncta opinione bonitatis, a venetis in secretarium adscitus est.</p>
+</div>
+<div n="2.25">
+  <head>HIERONYMUS TIFERNAS</head>
+  <p n="1">Hieronymus Tifernas physicus latina simul, et graeca <seg xml:id="an-d8913b15fabd" type="virtu" subtype="studium" ana="#an.studium #an.rif.giudizio">doctrina</seg> praeditus insignis existimatur: nec prosa solum oratione notus, sed etiam carmine. Orationem habuit luculentam Ferrariae ad <persName ref="#federico">Fridericum</persName> imperatorem de illius laudibus, ac funebrem ad Leonellum ferrariensem principem <seg xml:id="an-f608658a7629" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">litteratissimum</seg> de Mariae uxoris <persName ref="#alfonso-v">Alphonsi</persName> regis filiae obitu. Alias etiam quamplurimas orationes, atque epistolas edidit. Omnis praeterea philosophiae doctus medicinae studia persecutus inter medicos clarus evasit.</p>
+</div>
+<div n="2.26">
+  <head>LAMPUS BIRAGUS</head>
+  <p n="1">Lampus Biragus mediolanensis hisce viris disertis adiicietur. Latine doctus graecas quoque litteras persecutus est. Xenophontis librum, qui Oeconomicus inscribitur, et ipse latinum reddidit. M. Bruti epistolas graece scriptas latinas fecit. Militiae quoque operam dedit, neque inter militares labores litterarum studia praetermisit. Dionysium Halicarnasseum de origine romanorum e graeco in latinum vertit.</p>
+</div>
+<div n="2.27">
+  <head>LAURENTIUS VALLA</head>
+  <p n="1"><persName ref="#lorenzo">Laurentius</persName> <persName ref="#valla">Valla</persName> romanus artem rhetoricam diu tum <placeName ref="#napoli">Neapoli</placeName>, tum <placeName ref="#roma">Romae</placeName> professus est. Multa legit, multa etiam litteris mandavit. Scripsit de elegantia latinae linguae, quem librum Elegantiarum inscripsit; de summo bono, quod in voluptate constituit. In dialectica quoque nonnulla, quae logicae repastinationem appellavit. Contra donationem <persName ref="#costantino">Constantini</persName> Ecclesiae Romanae factam librum edidit. Linguae praeterea graecae doctus <persName ref="#tucidide">Thucydidem</persName> gravissimum apud graecos historiarum scriptorem in latinum convertit, quem <persName ref="#nicola">Nicolao</persName> pontifici max. dedicavit. Herodotum deinde historiographum elegantissimum latinum a se factum <persName ref="#alfonso-v">Alphonso</persName> regi detulit, a quo multa pecunia muneratus est.</p>
+</div>
+<div n="2.28">
+  <head>PETRUS CANDIDUS MEDIOLANENSIS</head>
+  <p n="1"><persName ref="#pietro">Petrus</persName> Candidus mediolanensis latinis, ac graecis litteris <seg xml:id="an-6cd98f49cb52" type="virtu" subtype="studium" ana="#an.studium #an.rif.precetto">eruditus</seg> nobis in hunc coetum clarorum hominum referendus est. Scripsit epistolarum libros decem, et septem, declamationum libros duos, Peregrinae historiae libros quinque, Nocturnalium libros totidem. De <persName ref="#filippo">Philippi</persName> Mariae vita, de <persName ref="#nicola">Nicolai</persName> Picinini, de mediolanensium laudibus libros singulos, orationem funebrem ad Leonellum Marchionem Ferrariensem, Romanarum historiarum epitoma. Ex graeco autem in latinum vertit Politicorum <persName ref="#platone">Platonis</persName> libros decem; eiusdem de amicitia librum unum, <persName ref="#omero">Homeri</persName> vitam, ex eiusdem poetae Iliade libros quinque, Appiani <placeName ref="#alessandria-piemonte">Alexandrini</placeName> primae partis libros quatuor, eiusdem Illyrici, ac civilium bellorum libros sex, quos <persName ref="#alfonso-v">Alphonso</persName> regi dedicavit. <placeName ref="#roma">Romam</placeName> profectus a <persName ref="#nicola">Nicolao</persName> pontifice max.. <seg xml:id="an-d58fb316d50c" type="virtu" subtype="studium" ana="#an.studium #an.rif.giudizio">Litteratorum</seg> patre secretariorum ordini adiectus est.</p>
+</div>
+<div n="2.29">
+  <head>TIMOTHEUS VERONENSIS</head>
+  <p n="1">His adiiciendus est Timotheus Maffaeus veronensis canonicus regularis non sacris modo litteris, verum et liberalibus <seg xml:id="an-1d4edba93e19" type="virtu" subtype="studium" ana="#an.studium #an.rif.precetto">eruditus</seg>. Extat eius liber unus in monachos saecularium auctorum studia vituperantes, quem <persName ref="#nicola">Nicolao</persName> pontifici max. dedicavit. Extant et eius nonnullae orationes, et epistolae ad amicos laudate. In praedicationibus rerum divinarum excellens, maximeque celebris habetur.</p>
+</div>
+<div n="2.30">
+  <head>IOANNES ARRETINUS</head>
+  <p n="1">His addiderimus Ioannem Arretinum latinae, graecaeque linguae doctum, ac in primis disertum. Theologiae quoque, et philosophiae doctor <persName ref="#nicola">Nicolao</persName> pontifici max. gratissimus fuit, et ab eo in cubicularium adscitus <seg xml:id="an-41146ec0a771" type="autorialita" subtype="denominazione-opera" ana="#an.denominazione-opera #an.rif.altra-opera" cert="medium">Commentarios</seg> artis grammaticae edidit. Scripsit de origine medicinae librum unun. Alia nonnulla ex graecis sumpta latina effecit, quae a doctis commendantur.</p>
+</div>
+<div n="2.31">
+  <head>GREGORIUS TIFERNATIS</head>
+  <p n="1"><persName ref="#gregorio">Gregorius</persName> Tifernatis, quam nunc urbem Castellanam vocant, graece latineque doctus, simulque eloquens philosophiam, et mathematicas <seg xml:id="an-611f280848fd" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">eloquentiae</seg> adiunxit. Medicinae quoque operam aliquandiu dedit. <placeName ref="#roma">Romam</placeName> ad <persName ref="#nicola">Nicolaum</persName> pontificem max. profectus apud eum in precio fuit. Ethicorum <persName ref="#aristotele2">Aristotelis</persName> ad Eudemum libros octo pontificis iussu latinos fecit: Ethicam item alteram, quam ipse idem <persName ref="#aristotele2">Aristoteles</persName> magna Moralia inscripsit. Ex Luciano quoque nonnulla in latinum convertit. Strabonem Cosmographum eiusdem pontificis rogatu ex graeco in latinum transtulit.</p>
+</div>
+<div n="2.32">
+  <head>AENEAS SENENSIS</head>
+  <p n="1">Aeneas senensis eiusdem urbis episcopus his viris illustribus merito annumerandus est liberalibus disciplinis, sacrisque institutus, et in primis eloquens. Scripsit de regia educatione, de miseria curialium, ita eum librum inscribit, de auctoritate concilii per dialogum libros singulos. Scripsit item de egregiis dictis, ac factis clarorum hominum ad <persName ref="#alfonso-v">Alphonsum</persName> regem. Secretarius trium pontificum Felicis, <persName ref="#eugenio">Eugenii</persName>, ac deinde <persName ref="#nicola">Nicolai</persName> a <persName ref="#federico">Friderico</persName> imperatore romanorum in secretarium, et <seg xml:id="an-d0f548d248e1" type="politica" subtype="consilium" ana="#an.consilium">consiliarium</seg> receptus est. <placeName ref="#germania">Germaniam</placeName>, quae natio diu romanis pontificibus minus obsequens fuerat, <seg xml:id="an-16b391216f15" type="politica" subtype="obedientia" ana="#an.obedientia">obsequium</seg> <persName ref="#eugenio">Eugenio</persName> primum, ac mox post <persName ref="#eugenio">Eugenii</persName> mortem <persName ref="#nicola">Nicolao</persName> Quinto ipse legatus a germanis detulit. Inter ipsum quoque <persName ref="#federico">Fridericum</persName>, atque <persName ref="#alfonso-v">Alphonsum</persName> regem affinitatem iunxit. In conventu apud germanos acto causa expeditionis in <orgName ref="#turchi">Turcas</orgName> imperatoris locum tenuit.</p>
+</div>
+<div n="2.33">
+  <head>IACOBUS CREMONENSIS</head>
+  <p n="1"><persName ref="#giacobbe">Iacobus</persName> <placeName ref="#cremona">Cremonensis</placeName> nobis in hoc numero reponendus est, qui et ipse latinae, graecaeque linguae <seg xml:id="an-d316df71f513" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">eruditus</seg> <seg xml:id="an-5b215a57d3ca" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">eloquentia</seg> valuit. Philosophiae quoque, et mathematicarum artium haud inscius Archimedis nonnulla opera ex graeco in latinum vertit. Ex Diodori <orgName ref="#siciliani">Siculi</orgName>, quem supra nominavimus, historiis libros octo latinos fecit. Quum alia ex eo expectarentur, ex hac vita ereptus est.</p>
+</div>
+<div n="2.34">
+  <head>THEODORUS GRAECUS THESSALONICENSIS</head>
+  <p n="1">Theodorus Graecus thessalonicensis utriusque linguae doctus, sed in graeca maxime praecellens huic ordini annumerandus est. In transferendis graecis <seg xml:id="an-e7f7cee7833c" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.giudizio">diligentissimus</seg>, <persName ref="#nicola">Nicolai</persName> pontificis max. rogatu, apud quem in magno precio, et honore extitit, <persName ref="#aristotele2">Aristotelis</persName> problemata, et <persName ref="#alessandro">Alexandri</persName> Aphrodisaei et celebrem illum de animalibus librum, ac Theophrastum de plantis in libros decem digestum e graeco in latinum traduxit, ipsique pontifici dedicavit. Eiusdem est traductio Mauritius de re militari in duodecim libros distinctus ad <persName ref="#alfonso-v">Alphonsum</persName> regem, a quo receptus annuo salario honestatus est. Eiusdem est traductio Aelianus et ipse de re militari ad Antonium <persName ref="#panormita">Panormitam</persName>. Praeter haec philosophiae doctus medicinae quoque operam dedit, ex quo et inter physicos non immerito referendus videtur.</p>
+</div>
+<div n="2.35">
+  <head>GASPARINUS BERGOMENSIS</head>
+  <p n="1">Gasparinus Bergomensis unus ex iis vel in primis fuit, qui consopitam diu <seg xml:id="an-83723accdd39" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">eloquentiam</seg> excitaverunt. Arte rhetorica perdiu tum Paduae, tum <placeName ref="#milano">Mediolani</placeName> adolescentes instituit: lingua tamen, et sermone, quam scriptis clarior. Scripsit de ortographia librum unum. Orationes multas scriptas reliquit non modo suo ipsius, sed etiam alieno nomine. Scripsit item de compositione, et elegantia praecepta quaedam non inutilia iis, qui <seg xml:id="an-c4fba1a77efc" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.azione">humanitatis</seg> studia ingredi cupiunt. In epistolas Senecae commentaria reliquit. Iam grandis natu mortem obiit.</p>
+</div>
+<div n="3.0">
+  <head>DE IURIS CONSULTIS</head>
+  <ab type="head">[Introduzione]</ab>
+  <p n="1">Nunc de iuris consultis dicendum. Iis etenim suus dandus est honor, quorum studia pertinent ad conservationem societatis <seg xml:id="an-1a9fc9b47211" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.azione">humanae</seg>, atque ob eam quidem causam semper eiusmodi viri in civitatibus bene constitutis summo honore affecti sunt. Frustra enim aedificaremus urbes, nisi eaedem stabilitatae essent, atque innixae legibus, quae ut bonis praemia, ita malis supplicia decernant. Quod si qui reperti sunt, qui iis perperam utantur, easque ad bonorum perniciem convertant, non leges ipsae, sed qui illis male utuntur culpandi sunt. Sed sane admodum pauci hac nostra tempestate memoriaque floruerunt, nec porro tam multi, ut in dicendo, aut in scribendo oratores <seg xml:id="an-bccb59761f0d" type="politica" subtype="gloria" ana="#an.gloria">gloriam</seg> consecuti sunt, sive quod ars illa sit cognitu difficilior, sive, quod multi propter angustias rei familiaris, magnam enim librorum vim postulant haec studia, amplecti non possunt. Ceterum his omissis de huiusmodi viris dicere valeamus.</p>
+</div>
+<div n="3.1">
+  <head>FLORIANUS BONONIENSIS</head>
+  <p n="1">Floriani Bononiensis in hoc genere amplissimum nomen fuit. Ius civile multis annis Bononiae magno ad se undique concursu docuit. Commentaria in leges quasdam scripta reliquit, quae valde probata in causis gravioribus magnum auctoritatis locum obtinent. Eius est summa, ac singularis laus Aquiliae Legis famosissimae interpretatio. Ad multam senectutem vixit, nec unquam ab hac professione cessavit.</p>
+</div>
+<div n="3.2">
+  <head>IOANNES IMOLENSIS</head>
+  <p n="1">Fuit et in magno honore, et existimatione Ioannes Imolensis. Bononiae multo tempore publice instituit. In totum paene ius civile, ac pontificium commentaria edidit, quae in magno precio habentur. In utra vero facultate praestantior fuerit, haud facile iudicium est. Multum vixit, nec unquam hoc vitae genus deseruit.</p>
+</div>
+<div n="3.3">
+  <head>ANTONIUS BUTRIENSIS</head>
+  <p n="1">Antonius Butriensis iuris civilis scientia, cuius Bononiae professor fuit, late cognitus est. Iuris quoque pontificii in primis peritus fuit, in qua facultate quosdam etiam commentarios reliquit valde probatos. Multis eius viri <seg xml:id="an-fceb00a67368" type="virtu" subtype="studium" ana="#an.studium #an.rif.giudizio">doctrina</seg> in utroque iure praestantes facti sunt. Id unum in eo viro notandum est, quod neminem unquam, adeo excellere homines in eo studio volebat, ut doctoratu dignum in examine comprobavit.</p>
+</div>
+<div n="3.4">
+  <head>RAPHAEL FRUGOSIUS PATAVINUS</head>
+  <p n="1">Raphael Frugosius patavinus in hoc ordine celebris fuit. Ingentem ex omnibus orbis terrarum partibus auditorum concursum habuit propter nominis sui <seg xml:id="an-bcce0c924d1e" type="politica" subtype="gloria" ana="#an.gloria">gloriam</seg>. Erat in legibus exponendis disertus, atque elegans iuris consultorum veterum elegantiam sequens. Multa huius viri consilia laudantur, atque in usu habentur Commentarios etiam in quasdam leges condidisse fertur, quorum magna est apud omnes auctoritas. Denique Paduae publice docens consenuit.</p>
+</div>
+<div n="3.5">
+  <head>RAPHAEL COMENSIS</head>
+  <p n="1">Raphael alter comensis eadem tempestate in hac scientia claruit, et ipse Patavii docuit, fuitque tanta utriusque praestantia, ut quum quis illos nominaret, duos Raphaeles, perinde ac duos Laelios, aut duos Catones diceret. Huius quoque ingenii, ac scientiae eximia documenta sunt responsa quaedam de maximis, et gravissimis causis tradita. Nonnullas praeterea leges interpretatus est. Hi duo Raphaeles mirum dictu, quum diu Paduae ius civile docuissent, in eadem urbe eodem anno mortui sunt.</p>
+</div>
+<div n="3.6">
+  <head>FRANCISCUS ZABARELLA PATAVINUS</head>
+  <p n="1">Francisci Zabarellae patavini nomen in iure pontificio praeclarum est, in quod etiam cum magna sua laude commentatus fertur. Propter singularem <seg xml:id="an-dcada2574190" type="politica" subtype="gloria" ana="#an.gloria">famam</seg> a <persName ref="#martino">Martino</persName> Quinto pontifice max. inter cardinales cooptatus magnam auctoritatem tenuit.</p>
+</div>
+<div n="3.7">
+  <head>PAULUS CASTRENSIS</head>
+  <p n="1"><persName ref="#paolo">Paulus</persName> Castrensis inter primos legum Bononiae, Paduaeque celebratus est. Sed et consilia, quae de gravissimis causis edidit, illum nonnihil illustriorem reddiderunt, quae apud ipsius facultatis peritos magnum sibi auctoritatis locum vendicarunt. Nonnulla etiam in leges scripta reliquisse fertur, quae valde laudantur.</p>
+</div>
+<div n="3.8">
+  <head>LODOVICUS PONTANUS</head>
+  <p n="1">Lodovicus Pontanus iuris consultus in primis scientissimus fuit. Aliquot annis tum Bononiae, tum <placeName ref="#firenze">Florentiae</placeName>, tum Senis publice conductus leges professus est. Memoria incredibili fuit. In disputatione, in causis gravioribus mirum est, quot legum capita memoriter recitaret. Extant eiusdem consilia in causis amplissimis, quarum patrocinium suscipiebat, et de quibus consuli solitus, magna <seg xml:id="an-bde6c9fe448e" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">doctrinae</seg> eius argumenta. Scripsit etiam aliqua in leges, quae valde probantur. Quum plura editurus videretur, iuvenis adhuc ad Basileense Concilium cum <persName ref="#nicola">Nicolao</persName> <orgName ref="#siciliani">Siculo</orgName> <persName ref="#alfonso-v">Alphonsi</persName> regis legatus profectus e vita discessit.</p>
+</div>
+<div n="3.9">
+  <head>NICOLAUS SICULUS ABBAS</head>
+  <p n="1"><persName ref="#nicola">Nicolaus</persName> <orgName ref="#siciliani">Siculus</orgName> abbas appellatus iuris pontificii sine controversia omnium nostri temporis doctissimus iudicatus. Bononiae, ac Senis publice docens magnam auditorum frequentiam habuisse fertur. Iuris quoque civilis non ignarus fuit. Multa circumferuntur eius <seg xml:id="an-e37d1aa7ff06" type="virtu" subtype="studium" ana="#an.studium #an.rif.giudizio">doctrinae</seg> monumenta. <persName ref="#alfonso-v">Alphonsi</persName> regis legatus una cum Lodovico Pontano in Basileensi Concilio, quod contra <persName ref="#eugenio">Eugenium</persName> pontificem max. institutum fuerat, ingentem laudem, et <seg xml:id="an-377003281818" type="politica" subtype="gloria" ana="#an.gloria">gloriam</seg> consecutus est.</p>
+</div>
+<div n="4.0">
+  <head>DE MEDICIS</head>
+  <ab type="head">[Introduzione]</ab>
+  <p n="1">Iuris consultis aequissimo iure, ut mihi quidem videtur, medici proxime adiicientur. Ut enim illorum rempublicam regere, et conservare legibus, ac sanctissimis institutis, sic medicorum officium est bonam civium valetudinem suis artibus tueri: et quemadmodum illi civiles discordias, et intestinas seditiones, sic hi morbos, atque aegritudines tollere, ac sanare omni ingenio, atque <seg xml:id="an-0cb69a9871a0" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">industria</seg> conari debent, atque haud scio hi ne magis, aut illi humano generi prosint. Nam neque sine legibus civitas stare, neque sine physicorum artibus valetudo perpetuo conservari, aut amissa recuperari potest, ob eamque causam in bene institutis civitatibus summus semper honos his duobus hominum generibus habitus est. Quamquam iuris consultis aliquanto maior, quod eorum actio honestior sit, et magno viro, claroque dignior, ex quo quidem plures amplissimo genere viros in legum studiis versatos, et quotidie versari videmus. Nam quod ad scientiam pertinet, nihil profecto dici potest cum re ipsa praestantius, tum cognitu iucundius. Quid enim altius ipsarum indagatione, et cognitione causarum, rerumque omnium, quibus universa natura continetur? Quid ingeniosius, quam corporis nostri compositionem, structuram, ordinem, tum ipsas aegritudinum causas ratione comprehendere? Quid porro decentius, quam quibus remediis tam varia, tamque diversa morborum genera curentur, agnoscere? Quid denique beatius, quam eorum omnium, quae animata, et quae inanimata sunt, vim, ac proprietatem sapere? Sed de hac re nobis satis hoc loco dictum sit. Non erit autem <seg xml:id="an-2cde21607f8a" type="virtu" subtype="decorum" ana="#an.decorum #an.rif.azione">indecens</seg>, ut arbitror, claros aliquot philosophos, et theologos medicis adiungere, quandoquidem absque philosophia medici esse nulli possunt.</p>
+</div>
+<div n="4.1">
+  <head>MARSILIUS BONONIENSIS</head>
+  <p n="1">Marsilius Bononiensis in medicina temporibus nostris floruit, vir et ingenio, et <seg xml:id="an-f2417335e6b7" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">doctrina</seg> singulari. Eius opera multi praestantes medici effecti sunt, nec quidquam est in tota philosophia, et medicorum artibus, quod ignorasse existimetur, scientia quidem admirabilis, ceterum in docendo, quam medendo admirabilior habitus. Namque omne prope vitae tempus in docendis adolescentibus posuit, ex eaque re magnam laudem, et <seg xml:id="an-95f65866fddd" type="politica" subtype="gloria" ana="#an.gloria">gloriam</seg> adeptus est. Scripsit et ipse multa de hac ipsa facultate, quae doctorum iudicio comprobantur.</p>
+</div>
+<div n="4.2">
+  <head>IACOBUS FORLIVIENSIS</head>
+  <p n="1"><persName ref="#giacobbe">Iacobus</persName> forliviensis singulari inter medicos <seg xml:id="an-b4add51e187b" type="politica" subtype="gloria" ana="#an.gloria">fama</seg>, ac nomine apud patavinos in magna auditorum copia physicas artes, ac medicinam professus est. Ceterum artes ipsas magis ad scientiam, et <seg xml:id="an-6f468ac01e53" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">doctrinam</seg>, quam ad exercitationem retulit. In docendo occupatus raro aegrotantibus operam exhibebat. Multos viros erudivit, qui clari evaserunt. Magno in honore non solum apud venetos, sed etiam apud omnes italicos fuit, et quamvis usque occupatus in docendo, multa tamen scripsit in physicis, quae valde laudantur, praecipue librum unum, quem de physicis quaestionibus inscripsit.</p>
+</div>
+<div n="4.3">
+  <head>ANTONIUS CREMISONUS PATAVINUS</head>
+  <p n="1">Antonius Cremisonus patavinus inter paucos memoriae meae medicos numeratus est. Paduae physicorum scripta, et ceteras medicorum artes in publico auditorio perdiu legit. Multis tamen claris viris aegrotantibus operam dedit. Plusquam ceteri superiores ad usum, et exercitationem eam scientiam convertit. Nec id tamen <seg xml:id="an-bf08b89cd183" type="virtu" subtype="avaritia" ana="#an.avaritia #an.rif.giudizio">avaritiae</seg>, aut quaestus causa: nihil enim pro mercede postulabat. Litteris tamen nihil mandavit satis de hisce rebus a veteribus traditum esse arbitratus.</p>
+</div>
+<div n="4.4">
+  <head>UGO SENENSIS</head>
+  <p n="1">Ugo senensis magno in primis vir ingenio, ac memoria singulari, tum scientia incredibili, dialecticae, atque omnium artium peritissimus Senis, Bononiae, <placeName ref="#pavia">Papiae</placeName>, Paduae, <placeName ref="#firenze">Florentiae</placeName> ingenti auditorum frequentia medicas artes adolescentes publice docuit, magisque eam scientiam ad docendum, quam ad medendum iunior contulit. Senior postmodum aegrotantibus frequentius operam dedit. Eius consilia circa aegritudines quasdam pro Hippocratis dictis habentur. Id unum in primis de hoc viro admiratione dignum praedicatur. Quum aliquot egregii medici neptem eius Senis aegrotantem viserent vi morbi paene consumptam, peregre adveniens, ut urinam contemplentur, rogat. Ipse deinde accuratius inspicit, post quid morbi sit, ex iis quaerit, qui quum dixissent, quod sentirent: O infelicem, inquit, feminam, cuius aegritudo ignorata sit! Conversusque ad eos: haec, inquit, matricem corruptam habet, et sanari potuit, si congrua ab initio remedia adhibita fuissent. Nunc vero ea parte corporis prorsus putrefacta nulla iam ratione amplius sanari potest, nec ultra quadragesimam horam fomentis ullis in vita retineri, secutaque mulieris mors hora, quam praedixerat, ipsum postea admirabiliorem inter medicos reddidit. Scripsit nonnulla in medicina, et physicis, quae apud medicos in precio habentur.</p>
+</div>
+<div n="4.5">
+  <head>BRANCA PATER, ET ANTONIUS BRANCA FILIUS SICULI</head>
+  <p n="1">Singulari quoque memoria dignos putavi, et in hunc numerum referendos Brancam patrem, et filium siculos chirurgicos egregios, ex quibus Branca pater admirabilis, ac prope incredibilis rei inventor fuit. Is excogitavit quo nam modo desectos, mutilatosque nasos reformaret, suppleretque, quae omnia mira arte componebat. Ceterum Antonius huius filius pulcherrimo patris invento non parum adiecit. Nam praeter nares, quo nam modo et labia, et aures mutilatae resarcirentur excogitavit. Praeterea quod carnis pater secabat pro sufficiendo naso ex illius ore, qui mutilatus esset, ipse ex eiusdem lacerto detruncabat, ita ut nulla oris deformitas sequeretur, in secto lacerto, et in eo vulnere infixis mutilati nasi reliquiis usque arctissime constrictis adeo, ne mutilato commovendi quopiam capitis potestas esset, post quintum decimum, interdum vicesimum, dum carnunculam, quae naso cohaeserat, desectam paulatim, postea cultro circumcisam in nares reformabat tanto artificio, ut vix discerni oculis iunctam posset, omni oris deformitate penitus sublata. Multa vulnera sanavit, quae nulla arte, aut ope medica sanari posse videbantur.</p>
+</div>
+<div n="4.6">
+  <head>NICOLAUS FABA</head>
+  <p n="1">Nostris etiam temporibus in philosophia floruit <persName ref="#nicola">Nicolaus</persName> Faba, cuius scientiae multis annis Bononiae professor fuit multorum auditorum concursu celeber, ex quibus multi eius <seg xml:id="an-e06cf600ce82" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">diligentia</seg>, atque opera docti evaserunt. Nihil tamen composuit, quod posteris proderet. In disputando acer, ac subtilis existimatur.</p>
+</div>
+<div n="4.7">
+  <head>PAULUS VENETUS</head>
+  <p n="1"><persName ref="#paolo">Pauli</persName> veneti illustre nomen fuit. Philosophiam et ipse professus plerosque adolescentes Venetiis, ac Paduae ornavit. Multa in omni philosophia scripta reliquit, quae valde utilia existimantur. In theologia quoque non obscurus est habitus. Viam ad dialecticam facilem, et adolescentibus perutilem brevibus quibusdam praeceptis aperuit, quae in magno usu sunt.</p>
+</div>
+<div n="4.8">
+  <head>ANDREAS MEDIOLANENSIS</head>
+  <p n="1"><persName ref="#andrea">Andreas</persName> mediolanensis ex D. <persName ref="#agostino">Augustini</persName> ordine inter philosophos ac theologos clarus Senis, et alibi philosophiam professus est. Studia quoque <seg xml:id="an-0bd33b6b8fdc" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.azione">humanitatis</seg> coluit: <seg xml:id="an-44065d1d6d6a" type="autorialita" subtype="denominazione-opera" ana="#an.denominazione-opera #an.rif.altra-opera" cert="medium">historiam</seg> sui temporis scripsit, in qua, quae sua aetate contigerint, annotavit. Volumen praeterea de verborum latinorum interpretatione haud parvum reliquit. Inter oratores non multo minor, quam inter philosophos iudicatus ex praedicationibus quoque magnam laudem promeruit.</p>
+</div>
+<div n="4.9">
+  <head>IOANNES EX MONTE NIGRO IENUENSIS</head>
+  <p n="1">Inter philosophos, ac theologos nostri temporis non mediocrem locum tenuit Ioannes ex Monte Nigro ienuensis, cuius praestantia non solum in docendo Ienuae cognita est, verum etiam alibi, <placeName ref="#firenze">Florentiae</placeName> praesertim, quo tempore graecorum Concilium in ea urbe celebratum est. Hic enim unus ex iis paucis fuit, qui communi consensu totius Conventus ad graecorum errores confutandos delecti sunt, in qua disputatione superatis graecis ingentem laudem, et <seg xml:id="an-655b571617fd" type="politica" subtype="gloria" ana="#an.gloria">gloriam</seg> adeptus est.</p>
+</div>
+<div n="4.10">
+  <head>BERNARDINUS SENENSIS</head>
+  <p n="1">Senae urbs etrusca Bernardino theologo, ac philosopho non parum illustratae sunt. Magnus hic memoria nostra, atque admirabilis vir in praedicando visus est. Quocumque se conferebat, totum populum in se convertebat. Fuit in praedicando copiosus, ac vehemens, memoria incredibili, pronuntiatione adeo apta, ut nunquam satietatem circumstantibus sermo eius afferret. Porro autem ita firma, et constanti voce, ut nunquam inter dicendum deficeret, quodque mirum est magis, in maximo hominum conventu, atque frequentia ita ab eo, qui erat remotissimus, quemadmodum ab eo, qui erat proximus, facile exaudiebatur. Multos oratione sua ex sordidissima vitiorum sentina extraxit, multorum animas variis morbis affectas sanavit, plerasque etiam contemptis rebus humanis ad <seg xml:id="an-a8143740aa4b" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.azione">religionis</seg> amorem perduxit, quibus meritis, tum vitae puritate, ac sanctitate a <persName ref="#nicola">Nicolao</persName> Quinto pontifice max. in sanctorum numero relatus est.</p>
+</div>
+<div n="4.11">
+  <head>RAPHAEL PRONASSIUS</head>
+  <p n="1">Raphael Pronassius natione ienuensis ordinis D. Dominici dialecticae, ac philosophiae, itemque divinarum rerum artibus ornatus inter theologos nostri temporis singularis iudicatur. Rerum antiquarum studiosus, earum maxime, quae ad mores, et <seg xml:id="an-792bd48e1725" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.azione">religionis</seg> cultum pertinent, <persName ref="#platone">Platonis</persName>, <persName ref="#aristotele2">Aristotelis</persName>, ac ceterorum philosophorum veterum scripta, quae consentire cum Evangeliis, et Chrysti veri, ac summi Dei nostri dicti viderentur, in unum volumen collegit, dictaque cum dictis contulit, ut summam <seg xml:id="an-580376a4ede6" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">sapientiam</seg>, hoc est Dei Verbum, ac Filium omnium philosophorum sententias non aequasse modo, sed etiam superasse doceat. Scripsit item alia quaedam in eo genere non contemnenda. In disputationibus subtilis, atque acerrima vitae innocentia, ac puritate.</p>
+</div>
+<div n="5.0">
+  <head>DE PICTORIBUS</head>
+  <ab type="head">[Introduzione]</ab>
+  <p n="1">Nunc ad pictores veniamus, quamquam fortasse convenientius fuit, ut post poetas pictores locarentur. Est enim, ut scis, inter pictores, ac poetas magna quaedam affinitas. Neque enim aliud est pictura, quam poema tacitum: namque in inventione, ac dispositione operis utriusque cura propemodum par, nec pictor ullus praestans est habitus, nisi qui in rerum physicarum proprietatibus effingendis excelluerit. Aliud enim est <seg xml:id="an-f1ceb176f150" type="virtu" subtype="superbia" ana="#an.superbia #an.rif.precetto">superbum</seg> pingere, aliud <seg xml:id="an-6327f47115d9" type="virtu" subtype="avaritia" ana="#an.avaritia #an.rif.precetto">avarum</seg>, aliud <seg xml:id="an-5c6d084dd922" type="virtu" subtype="ambitio" ana="#an.ambitio #an.rif.precetto">ambitiosum</seg>, aliud <seg xml:id="an-583e1ddb9ae7" type="virtu" subtype="prodigalitas" ana="#an.prodigalitas #an.rif.precetto">prodigum</seg>, et reliqua item huiusmodi, atque in his proprietatibus rerum exprimendis tam pictori, quam poetae elaborandum est, et in ea sane re utriusque ingenium, ac facultas maxime agnoscitur. Nam si <seg xml:id="an-e572fa1f73a7" type="virtu" subtype="avaritia" ana="#an.avaritia #an.rif.azione">avarum</seg> fingere quis volens leoni, aut aquilae illum comparaverit, aut si liberalem lupo, aut milvio, is nimirum, sive poeta, sive pictor fuerit, desipere videatur. Oportet enim comparatorum naturam similem esse. Et sane saepe saepius magnus honos nec immerito picturae fuit: est enim ars magni ingenii, ac solertiae, nec temere alia inter operosas maiorem <seg xml:id="an-7c556b012e55" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">prudentiam</seg>, desiderat, utpote quae non solum, ut os, ut facies, ac totius corporis lineamenta, sed multo etiam magis interiores sensus, ac motus exprimantur postulat; ita ut vivere, ac sentire pictura illa, et quodammodo moveri, ac gestire videatur. Alioquin similis fuerit poemati pulchro illi quidem, et eleganti, sed languido, et nihil moventi. Verum ut non satis est poemata pulcra esse, quemadmodum ait Horatius, oportet enim dulcia sint, ut quacumque in parte velint, animos hominum, sensusque permoveant, ita et picturam non solum colorum varietate exornatam, sed multo magis vivacitate quadam, ut ita loquar, figuratam esse convenit, et quemadmodum de pictura, ita et de sculptura, fusura, architectura, quae omnes artes a pictura ortum habent, dicendum est. Nec enim quisquam probatus in his generibus artifex esse potest, cui pingendi ratio ignota sit. Ceterum praetermissa longiori disputatione de iis paucis pictoribus, atque sculptoribus, qui hac aetate nostra claruerunt, scribere pergamus, ac de infinitis eorum <seg xml:id="an-7f3fa3b02661" type="autorialita" subtype="denominazione-opera" ana="#an.denominazione-opera #an.rif.questa-opera" cert="high">operibus</seg> ea solum attingemus, quorum clara notitia ad nos pervenit.</p>
+</div>
+<div n="5.1">
+  <head>GENTILIS FABRIANENSIS</head>
+  <p n="1">Gentilis fabrianensis ingenio ad omnia pingenda habili, atque accommodato fuit. Maxime vero in aedificiis pingendis eius ars, atque <seg xml:id="an-8ffdb7ee6df3" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.giudizio">industria</seg> cognita est. Eius est <placeName ref="#firenze">Florentiae</placeName> in Sanctae Trinitatis Templo nobilis illa tabula, in qua Maria Virgo, Christus infans in manibus eius, ac tres Magi Christum adorantes, muneraque offerentes conspiciuntur. Eius est opus Senis in foro eadem Maria mater Christum itidem Puerum gremium tenens tenui linteo illum velare cupienti adsimilis: Ioannes Baptista, <persName ref="#pietro">Petrus</persName>, ac <persName ref="#paolo">Paulus</persName> Apostoli, et <persName ref="#cristoforo">Christophorus</persName> Christum humero sustinens mirabili arte, ita ut ipsos quoque corporis motus, ac gestus repraesentare videatur. Eius est opus apud Urbem veterem in maiore Templo eadem virgo, et Christus infantulus in manibus ridens, cui nihil addi posse videatur. Pinxit et Brixiae sacellum amplissima mercede Pandulpho Malatestae. Pinxit et Venetiis in Palatio terrestre praelium contra <persName ref="#federico">Friderici</persName> imperatoris filium a Venetis pro summo pontifice susceptum, gestumque, quod tamen parietis vitio paene totum excidit. Pinxit item in eadem urbe turbinem arbores, ceteraque id genus radicitus evertentem, cuius est ea facies, ut vel perspicientibus horrorem, ac metum incutiat. Eiusdem est opus <placeName ref="#roma">Romae</placeName> in Ioannis Laterani Templo Ioannis ipsius <seg xml:id="an-78a24a104d80" type="autorialita" subtype="denominazione-opera" ana="#an.denominazione-opera #an.rif.questa-opera" cert="high">historia</seg>, ac supra eam <seg xml:id="an-5b95387aea13" type="autorialita" subtype="denominazione-opera" ana="#an.denominazione-opera #an.rif.questa-opera" cert="high">historiam</seg> prophetae quinque ita expressi, ut non picti, sed e marmore facti esse videantur, quo in opere, quasi mortem praesagiret, seipsum superasse putatus est. Quaedam etiam in eo opere adumbrata modo, atque imperfecta more praeventus reliquit. Eiusdem est etiam altera tabula, in qua <persName ref="#martino">Martinus</persName> pontifex max., et cardinales decem ita expressi, ut naturam ipsam aequare, et nulla re dissimiles videantur. De hoc viro ferunt, quum <persName ref="#ruggero">Rogerius</persName> Gallicus insignis pictor, de quo post dicemus, Iubilaei anno in ipsum Ioannis Baptistae Templum accessisset, eamque picturam contemplatus esset, admiratione operis captum <seg xml:id="an-6c63526bc63e" type="autorialita" subtype="designazione-scrivente" ana="#an.designazione-scrivente #an.rif.fonte" cert="medium">auctore</seg> requisito eum multa laudem cumulatum ceteris italicis pictoribus anteposuisse. Eiusdem etiam tabulae praeclarae in diversis locis esse perhibentur, de quibus non scripsi, quoniam de iis haud satis comperi.</p>
+</div>
+<div n="5.2">
+  <head>IOANNES GALLICUS</head>
+  <p n="1">Ioannes Gallicus nostri saeculi pictorum princeps iudicatus est, litterarum nonnihil doctus geometriae praesertim, et earum artium, quae ad picturae ornamentum accederent, putaturque ob eam rem multa de colorum proprietatibus invenisse, quae ab antiquis tradita ex <persName ref="#plinio">Plinii</persName>, et aliorum auctorum lectione didicerat. Eius est tabula insignis in penetralibus <persName ref="#alfonso-v">Alphonsi</persName> regis, in qua est Maria Virgo ipsa venustate, ac verecundia notabilis, Gabriel Angelus Dei Filium ex ea nasciturum annuntians excellenti pulchritudine capillis veros vincentibus, Ioannes Baptista vitae sanctitatem, et austeritatem admirabilem praeseferens, Hieronymus viventi persimilis, Bibliotheca mirae artis, quippe quae, si paulum ab ea discedas, videatur introrsus recedere, et totos libros pandere, quorum capita modo appropinquanti appareant. In eiusdem tabulae exteriori parte pictus est Baptistae Lomellinus, cuius fuit ipsa tabula, cui solam vocem deesse iudices, et mulier, quam amabat praestanti forma, et ipsa, qualis erat, ad unguem expressa, inter quos solis radius veluti per rimam illabebatur, quem verum solem putes. Eius est mundi comprehensio orbiculari forma, quam <persName ref="#filippo">Philippo</persName> <orgName ref="#belgi">Belgarum</orgName> principi pinxit, quo nullum consummatius <seg xml:id="an-929ff3725fcc" type="autorialita" subtype="denominazione-opera" ana="#an.denominazione-opera #an.rif.questa-opera" cert="medium">opus</seg> nostra aetate factum putatur, in quo non solum loca, situsque regionum, sed etiam locorum distantiam metiendo dignoscas. Sunt item picturae eius nobiles apud <persName ref="#ottaviano">Octavianum</persName> Cardinalem virum illestrem eximia forma feminae e balneo exeuntes occultiores corporis partes tenui linteo velatae notabili rubore, e quis unius os tantummodo, pectusque demostrans posteriores corporis partes per <seg xml:id="an-af5eb20c789e" type="politica" subtype="exemplar" ana="#an.exemplar">speculum</seg> pictum lateri oppositum ita expressit, ut et terga, quemadmodum pectus videas. In eadem tabula est in balneo lucerna ardenti simillima, et anus, quae sudare videatur, catulus aquam lambens, et item equi, hominesque perbrevi statura, montes, nemora, pagi, castella tanto artificio elaborata, ut alia ab aliis quinquaginta millibus passuum distare credas. Sed nihil prope admirabilius in eodem opere, quam <seg xml:id="an-f37ad8e8dff2" type="politica" subtype="exemplar" ana="#an.exemplar">speculum</seg> in eadem tabula depictum, in quo quaecumque inibi descripta sunt, tanquam in vero <seg xml:id="an-33775f1ff186" type="politica" subtype="exemplar" ana="#an.exemplar">speculo</seg> prospicias. Alia complura opera fecisse dicitur, quorum plenam notitiam habere non potui.</p>
+</div>
+<div n="5.3">
+  <head>PISANUS VERONENSIS</head>
+  <p n="1"><placeName ref="#pisa">Pisanus</placeName> veronensis in pingendis rerum formis, sensibusque exprimendis ingenio prope poetico putatus est. Sed in pingendis equis, ceterisque animalibus peritorum iudicio ceteros antecessit. Mantuae aediculam pinxit, et tabulas valde laudatas. Pinxit Venetiis in Palatio <persName ref="#federico">Fridericum</persName> Barbarussam Romanorum imperatorem, et eiusdem filium supplicem: magnum quoque ibidem Comitum coetum germanico corporis cultu, orisque habitu: sacerdotem digitis os distorquentem, et ob id ridentes pueros tanta suavitate, ut aspicientes ad hilaritatem excitent. Pinxit et <placeName ref="#roma">Romae</placeName> in Ioannis Laterani templo, quae Gentilis D. Ioannis Baptistae historia inchoata reliquerat, quod tamen opus postea, quantum ex eo <seg xml:id="an-6bb3c53c01aa" type="autorialita" subtype="testimonianza" ana="#an.testimonianza #an.rif.scrivente" cert="medium">audivi</seg>, parietis humectatione paene oblitteratum est. Sunt et eius ingenii atque artis exemplaria aliquot picturae in tabellulis, ac membranulis, in quis Hieronymus Christum crucifixum adorans ipso gestu, atque oris <seg xml:id="an-d0d365706f57" type="virtu" subtype="maiestas" ana="#an.maiestas #an.rif.giudizio">maiestate</seg> venerabilis, et item Eremus, in qua multa diversi generis animalia, quae vivere existimes. Picturae adiecit fingendi artem. Eius opera in plumbo, atque aere sunt <persName ref="#alfonso-v">Alphonsus</persName> rex <placeName ref="#aragona-reg">Aragonum</placeName>, <persName ref="#filippo">Philippus</persName> <placeName ref="#milano">Mediolanensium</placeName> princeps, et alii plerisque <placeName ref="#italia">Italiae</placeName> <persName ref="#regolo">Reguli</persName>, quibus propter artis praestantiam carus fuit.</p>
+</div>
+<div n="5.4">
+  <head>ROGERIUS GALLICUS</head>
+  <p n="1"><persName ref="#ruggero">Rogerius</persName> Gallicus Ioannis discipulus, et conterraneus multa artis suae monumenta singularia edidit. Eius est tabula praeinsignis Ienuae, in qua mulier in balneo sudans, iuxtaque eam catulus, ex adverso duo adolescentes illam clanculum per rimam prospectantes ipso risu notabiles. Eius est tabula altera in penetralibus principis Ferrariae, in cuius alteris valvis Adam, et Eva nudis corporibus e terrestri paradiso per angelum eiecti, quibus nihil desit ad summam pulchritudinem: in alteris <persName ref="#regolo">Regulus</persName> quidam supplex: in media tabula Christus e cruce demissus, Maria Mater, Maria Magdalena, <persName ref="#giuseppe">Iosephus</persName> ita expresso dolore, ac lacrymis, ut a veris discrepare non existimes. Eiusdem sunt nobiles in linteis picturae apud <persName ref="#alfonso-v">Alphonsum</persName> regem eadem Mater Domini renuntiata Filii captivitate consternata profluentibus lacrymis servata dignitate consummatissimum opus. Item contumeliae, atque supplicia, quae Christus Deus noster a Iudaeis perpessus est, in quibus pro rerum varietate sensuum, atque animorum varietatem facile discernas. Bursellae, quae urbs in <placeName ref="#gallia">Gallia</placeName> est, aedem sacram pinxit absolutissimi operis.</p>
+</div>
+<div n="6.1">
+  <head>DE SCULPTORIBUS</head>
+  <ab type="head">RENTIUS FLORENTINUS</ab>
+  <p n="1">Ex sculptoribus paucos in tanta multitudine claros habemus, quamquam aliqui hodie sunt, quos aliquando nobiles fore existimamus. Sed de Rentio florentino prius verba faciam. Testamentum Novum, deinde Vetus tam diffusa, tam varia <placeName ref="#firenze">Florentiae</placeName> in valvis Templi Ioannis Baptistae inenarrabilis operis ex aere finxit. Eius item sunt <placeName ref="#firenze">Florentiae</placeName> in aede reparatae D. <persName ref="#zenobio">Zenobii</persName> Sepulcrum ex aere, in Hortis <persName ref="#michele">Michaelis</persName> Archangeli Ioannes Baptista, ac <persName ref="#stefano">Stephanus</persName> Protomartyr opus utique magni ingenii, artificiique.</p>
+</div>
+<div n="6.2">
+  <head>VICTOR</head>
+  <p n="1">Nec inferior putatur <persName ref="#vittore">Victor</persName> eius filius, cuius manus, atque ars in iisdem valvis Ioannis Baptistae elaborandis cognita est. Ita enim inter se utriusque opera conveniunt, ut unius, et eiusdem manu facta esse videantur.</p>
+</div>
+<div n="6.3">
+  <head>DONATELLUS FLORENTINUS</head>
+  <p n="1">Donatellus et ipse florentinus ingenii quoque, et artis praestantia excellet non aere tantum, sed etiam marmore notissimus, ut vivos vultus ducere, et ad antiquorum <seg xml:id="an-063a8408a323" type="politica" subtype="gloria" ana="#an.gloria">gloriam</seg> proxime accedere videatur. Eius est Paduae D. Antonius, atque alia Sanctorum quorundam in eadem tabula praeclara simulacra. Eiusdem est in eadem urbe Gattamelata egregius copiarum dux ex aere equo insidens mirifici operis.</p>
+</div>
+<div n="7.0">
+  <head>DE QUIBUSDAM CIVIBUS PRIVATIS</head>
+  <p n="1">Consentaneum videbatur, ut post medicorum mentionem de paucis quibusdam privatis civibus, qui duce <seg xml:id="an-91681e333f57" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">virtute</seg>, comite <seg xml:id="an-70072d1028e2" type="politica" subtype="fortuna" ana="#an.fortuna">fortuna</seg> ad amplissimam dignitatem evecti sunt, verba faceremus. Sed nescio quo nam modo ad pictores nostra divertit oratio. Nam ut medicorum est bonae civium valetudini consulere, eamque <seg xml:id="an-4f84234e572d" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.giudizio">prudentia</seg>, atque artibus suis conservare, ita pricipum virorum est bene respublicas gubernare, ac tueri. De iis viris loquor, qui honestis rationibus magni in civitatibus suis fieri student, non de iis, qui malis artibus, et <seg xml:id="an-6a132847e5ac" type="virtu" subtype="ambitio" ana="#an.ambitio #an.rif.azione">ambitione</seg> corrupti quacunque ratione sibi ad principatum viam moliuntur, cuius generis civium magna penuria est. Sed quod rarius, id praeclarius ac preciosius multo haberi solet. Hac parte absoluta, reliqua deinceps propositi nostri persequemur.</p>
+</div>
+<div n="7.1">
+  <head>IOANNES CARAZULUS</head>
+  <p n="1">Ioannes Carazulus eques neapolitanus inter rarissima privatorum civium, qui magni, atque illustres evaserunt, exempla reponendus est. Consilio excellens, animo excellentior ad omnia <seg xml:id="an-c6d5ec9fe3b3" type="politica" subtype="pax" ana="#an.pax">pacis</seg>, ac belli munera natus esse videbatur. Commendabat <seg xml:id="an-69a3f700ce0d" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">prudentiam</seg> eius formae dignitas egregia. Ob eas res in Ioannae reginae gratiam haud mediocriter venit. Magnus senescalcus, ita eam dignitatem vocant, ab ea factus unus erat, qui apud illam posset, honores conferret, delictorum gratiam faceret. Solum regium nomen deerat. Multis oppidis a regina sibi traditis civilem modum longe supergressus est. Eiusdem reginae statum sua <seg xml:id="an-dadf46660148" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">prudentia</seg> diu conservavit. Auctoritatem suam <persName ref="#alfonso-v">Alphonsi</persName> regis praesentia diminutam eodem rege digresso recuperavit, omniaque rursus pro arbitrio agere, ac moderari coepit. Demum stimulante quorundam invidia quum in odium reginae incidisset, sive consentiente ea, sive dissimulante in Arce <placeName ref="#capua">Capuana</placeName> ab inimicis in cubiculo noctu interemptus est.</p>
+</div>
+<div n="7.2">
+  <head>FRANCISCUS SPINULA</head>
+  <p n="1">Franciscus Spinula Otobono patre praeclaro viro natus Genuae temporibus nostris in primis floruit. Natura ad conciliandos multitudinis animos comparatus omissis mercaturae studiis ad rempublicam gerendam animum convertit. In cognoscendis rebus acer, nec minus in agendis, exequendisque impiger, ingenio miti iniurias facile remittere, <seg xml:id="an-b87c6572096a" type="virtu" subtype="studium" ana="#an.studium #an.rif.giudizio">litteratorum</seg> amator omne ociosum tempus in legendo consumere. <persName ref="#filippo">Philippo</persName> Maria mediolanensium principe urbem Genuam imperio tenente cuncta de eius consilio a <persName ref="#filippo">Philippi</persName> praesidibus administrari, ac geri, amicos alios dignitate, alios <seg xml:id="an-f01427ebdd81" type="politica" subtype="fortuna" ana="#an.fortuna">fortunis</seg> augere eniti. Conditione privatus, at dignitate civitatis suae princeps habebatur. Urbem Genuam clientum, et amicorum opibus ab adversariis <persName ref="#filippo">Philippi</persName> saepius defendit. <placeName ref="#gaeta">Caietam</placeName>, ad quam tuendam cum praesidio missus fuerat ab eodem <persName ref="#filippo">Philippo</persName>, quamdiu in ea mansit, servavit, quo adversus venetos bellum gerente tractis in idem bellum genuensibus dux classis, quem genuenses Admiratum vocant, creatus triremes ad viginti, mirum dictu, intra quintum, ac vicesimum diem sua <seg xml:id="an-eb0ad4b27419" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">diligentia</seg> ex publico comparavit, deduxit, armavit. Nuntiantibus quibusdam hostilem classem metu fugam arripere, cum octo triremibus insecutus abeuntes hostibus in se conversis, priusquam cetera classis opitulari posset, circumventus, captusque est. Captivitate liberatus Genuam rediens tanta civium frequentia domum reductus est, ut non ex captivitate reverti, sed devictis hostibus triumphum reportare videretur. Universis civibus tam suae, quam diversae factionis rempublicam vexari, ac perdi indignantibus, eiecto <persName ref="#filippo">Philippi</persName> praesidio, patriam in pristinam libertatem restituit. Patronus libertatis totius civitatis consensu constitutus aliis quibusdam civibus in societatem allectis, quum seditio orta esset, et <persName ref="#tommaso">Thomas</persName> Fregosus contrariae factionis alioquin vir magnus, atque illustris rempublicam occupasset, ob suspicionem patria cedens <persName ref="#filippo">Philippo</persName> reconciliatus est. <placeName ref="#nicea">Niceam</placeName> profectus dum cum Raphaele Adiano triremibus comparatis <persName ref="#tommaso">Thomae</persName> statum evertere conatur, aegritudine in cursu gravatus apud Finarium vita excessit.</p>
+</div>
+<div n="7.3">
+  <head>VITALIANUS BORROMEUS MEDIOLANENSIS</head>
+  <p n="1">Ad haec magnum civem cognovimus Vitalianum Borromeum mediolanensem origine Pisarum, cui divitiae tantae fuere, ut <persName ref="#filippo">Philippum</persName> Mariam mediolanensium principem in maximis belli discriminibus, quum a Venetis diuturno bello fatigaretur, sua ipsius pecunia saepenumero sustentaverit, cuius rei gratia, et a <persName ref="#filippo">Philippo</persName> admodum dilectus est, et in magnam praeterea dignitatem, et statum evectus. Hospitalitate maxime laudatus est, qua in magnos quosque, et illustres, ac principes viros uti solebat, eoque genere <seg xml:id="an-fd955c49727b" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.azione">liberalitatis</seg> multos sibi mortales obstrinxit. Domum divitiis, ac dignitati convenientem paravit, ceteroque vitae cultu splendidum se se, atque elegantem virum exhibuit.</p>
+</div>
+<div n="7.4">
+  <head>FRANCISCUS FUSCARUS</head>
+  <p n="1">Franciscus Fuscarus venetus <seg xml:id="an-f1ed911d8ee3" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">prudentia</seg>, an naturali facundia magis valeat incertum. Sermone gravis, ac promptus, consilio validus, memoria insigni saepe eorum civium, qui ante se sententiam in senatu dixerunt, argumenta, ac verba ipsa repetere, saepe etiam legatorum in senatu mandata exponentium ad tricena, interdum ad quinquagena orationis capita memoriter referre, eaque omnia singillatim, atque ex ordine vel confirmare, vel diluere cum totius consessus admiratione prospectus est. Summos quosque honores apud cives suos gradatim consecutus est. Postremo cunctorum civium suffragio dux, et princeps reipublicae mortuo <persName ref="#tommaso">Thoma</persName> Mozenigo creatus est multis prius legationibus honestissimis pro republica susceptis, atque aditis. Eius consilio bellum adversus <persName ref="#filippo">Philippum</persName> Mariam mediolanensium principem susceptum, ac gestum est, Brixiaque, et magna parte <placeName ref="#gallia">Galliae</placeName> <placeName ref="#cisalpina">Cisalpinae</placeName> in venetorum ditionem redacta. Iam admodum senex, ingenio tamen firmo, ac memoria integra, curiaeque laborum supra fidem patiens.</p>
+</div>
+<div n="7.5">
+  <head>COSMUS MEDICES FLORENTINUS</head>
+  <p n="1">Cosmus Medices florentinus <seg xml:id="an-6868d1d91c7d" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.giudizio">prudentia</seg> in primis laudatur. In administranda republica, atque adeo in his omnibus, quae ad rem bellicam pertinent, consilio multum valere existimatur. Litteris non tam latinis modo, sed etiam graecis instructus vitam inter philosophos, et eos, qui rempublicam gerunt, mediam agit tantum litteris temporis impertiens, quantum sibi a negociis reipublicae superest. Bibliothecam, quam amplissimam aedificavit, infinitis librorum voluminibus tum graecorum, tum latinorum cuiusque ordinis, ac facultatis exornavit partim undique magno impendio quaesitis, partim conductis librariis exscriptis. Divitiis civilem modum longe excessit omnium non tantum privatorum hominum nostrae tempestatis locupletissimus, sed etiam cum non mediocribus principibus ea re conferendus. <persName ref="#marco">Marci</persName> Evangelistae aedem ornatissimam sua ipsius pecunia <placeName ref="#firenze">Florentiae</placeName> extruxit. Hierosolymis Christi Dei nostri templum eiusdem Sepulcro contiguum ingenti sumptu refecit, auxitque annua pecunia in sacerdotum alimenta constituta. Multa praeterea aedificia tum sacra, tum publica partim sustentavit, partim eversa restituit. In egentes beneficus multos locupletavit, multos ad reipublicae honores evexit, atque in dies evehit. In externos quoque, ne dum in cives liberalis, atque hospitalis. Domum etrusco marmore mirum in modum exornavit, illustravitque. Auctoritate, et existimatione haud dubie civitatis suae princeps: nec famulatu tamen, nec cetero vitae cultu supra mediocrem civem se se effert; quin etiam magistratus quosque, et aetate antecedentes tamquam superiores colere, observareque. Vexatus aliquando ab adversariis, et ex urbe cedere coactus apud venetos relegatus degere maluit, quam rempublicam sumptis armis in discrimen adducere. Revocatus in patriam Francisco Sfortiae singulari amicitia coniunctus illum saepenumeo grandi pecunia adiuvit, ac fovit.</p>
+</div>
+<div n="8.0">
+  <head>DE COPIARUM DUCIBUS</head>
+  <p n="1">Civitatem voluit <seg xml:id="an-d2a73c8b146f" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">sapiens</seg> ille Hippodamus Milesius, ut <persName ref="#aristotele2">Aristoteles</persName> tradit, eam, quae esset bene constituta, ex triplici genere hominum constare: opificibus, militibus, colonis, et eam, quae ita constituta esset, non dubitabat stabilem, atque optimam fore. Nam per artifices, quae usui singulari civibus sunt, efficiuntur, per colonos vero res frumentaria suppeditatur putabatque eam civitatem mancam, atque imperfectam esse, quae horum trium aliquo careret. Nam et opifex, et colonus militis tutela, et miles opificis, ac coloni ope indiget. Quo nam enim modo aut artifex, aut colonus res suas tueri, aut miles sine iis sustentari possit? Erit itaque proposito instituto nostro conveniens, postquam de claris civibus dictum est, claros copiarum duces memorare, et eos dumtaxat paucos, qui <seg xml:id="an-c17773051529" type="politica" subtype="gloria" ana="#an.gloria">fama</seg>, et rebus gestis praecelluerunt nullo tamen dignitatis, ut ad hunc locum feci, ordine servato.</p>
+</div>
+<div n="8.1">
+  <head>PAULUS URSINUS</head>
+  <p n="1">Hoc loco nobis commemorandus est <persName ref="#paolo">Paulus</persName> Ursinus. Huius potissimum consilio, ac <seg xml:id="an-96deef8e473d" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">virtute</seg> Lodovicus Andegavensium princeps, rex postea appellatus Ladislaum <placeName ref="#napoli">Neapolitanorum</placeName> regem, qui Ioannem tum pontificem max. oppugnaverat, apud Roccam Siccam fudit, magnaque parte copiarum capta trepidum in regnum redire coegit, aliquot prius in <placeName ref="#toscana">Tuscia</placeName> factis memorabilis.</p>
+</div>
+<div n="8.2">
+  <head>ANGELUS PERGULENSIS</head>
+  <p n="1">Neque vero Angelus Pergulensis indignus videtur, qui claris ducibus inferatur duabus maxime rebus, victoria apud Zagonacram de venetis insigni, quum <persName ref="#filippo">Philippi</persName> Mariae exercitum duceret, et clade ingenti Sviceris populis alpinis praeferocibus illata nobilitatus.</p>
+</div>
+<div n="8.3">
+  <head>OTOBONUS TERTIUS PARMENSIS</head>
+  <p n="1">Otobonus Tertius parmensis rei militaris peritissimus <persName ref="#martino">Martinum</persName> Faventinum, Lancialotum Beccarium, ac plerosque claros ductores, et equites apud Sutrium <placeName ref="#toscana">Tusciae</placeName> oppidum proelio vicit. Faventiae florentinorum, ac sociorum exercitum fudit. Imperatorem romanorum, quem Novum electum appellabant, cum ingentibus copiis in <placeName ref="#italia">Italiam</placeName> profectum, ut <placeName ref="#milano">Mediolani</placeName> principatum invaderet, in Brixensi agro profligavit, multis interfectis, et captis. Facinum Canem nominatissimum in armis virum, magnaque potentia subnixum inter Rosatum, et Belreguardum in mediolanensi signis collatis fregit. <placeName ref="#verona">Veronensis</placeName>, et carrariensis principum copias, queis praeerat Chechus Sanseverinus, in <placeName ref="#verona">Veronensi</placeName> apud vallem Policellam in fugam vertit <placeName ref="#adige">Athesi</placeName> flumine praerapido vado pertransito. Apud Brixellum in parmensi pontificis max., ac Ferrariensis principis equitatum recuperata praeda, multisque captis fugavit. A Ioannis Galeatii mediolanensium principis, et a pontificis max., ac sociorum coniunctis exercitibus in Reginum, ac <placeName ref="#parma">Parmensem</placeName> agrum <persName ref="#paolo">Paulo</persName> Ursino duce profectis oppida tutatus est, et <seg xml:id="an-3543280b40a5" type="politica" subtype="pax" ana="#an.pax">pacem</seg> honestam obtinuit. Nemo tot proeliis eius signa retro conversa semel vidit, parmensium, placentinorum, ac reginorum princeps. Ad postremum a <persName ref="#nicola">Nicolai</persName> Marchionis ferrariensis copiis inopinato interfectus est.</p>
+</div>
+<div n="8.4">
+  <head>BRACCIUS MONTONIUS</head>
+  <p n="1">Braccius Montonius sub <persName ref="#alberico">Alberico</persName> Balbuano eo viro, qui equestrem disciplinam in <placeName ref="#italia">Italia</placeName> denuo excitavit (nam ante multis iam annis <orgName ref="#germani">Germano</orgName> equite mercenario apud nos bella gerebantur) militaribus institutis ornatus a florentinis, a Malatestis, et aliis nonnullis <placeName ref="#italia">Italiae</placeName> regulis mercede conductus praeclare, <seg xml:id="an-b78e40602e9f" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortiterque</seg> res gessit. Perusiam cepit clientum, et amicorum auxilio. Ab <persName ref="#alfonso-v">Alphonso</persName> rege auxilio Ioannae reginae accersitus Sfortiam copiarum ducem ab obsidione neapolitana depulit multis ibidem egregiis facinoribus editis. Ad Aquilae urbis expugnationem profectus dum urbem ipsam arctius obsidet, sibi praefidens a <persName ref="#martino">Martini</persName> tum pontificis max. ducibus castris direptis caesus est. Vir animo, consilioque excellens: ceterum corpore ob acceptum in cervice vulnus minus validus.</p>
+</div>
+<div n="8.5">
+  <head>SFORTIAS CONTINIOLEUS</head>
+  <p n="1">Sfortias Continioleus unus ex eiusdem <persName ref="#alberico">Alberici</persName> disciplina animo, et corpore aeque bonus stipendia sub florentinis primum Braccii socius, et amicus multa fecit multis proeliis insignis habitus. Aemulatione exinde inter eum, ac Braccium de rei militaris <seg xml:id="an-49a2d86d5e63" type="politica" subtype="gloria" ana="#an.gloria">gloria</seg> exorta quum ab amicitia, et societate discessissent, alter adversus alterum, Braccius adversus ipsum militare coeperunt. A Lodovico rege conductus contra Ioannam reginam in neapolitanum cum exercitu profectus urbem <placeName ref="#napoli">Neapolim</placeName> obsedit. Eidem reginae non multo post tempore reconciliatus adversarios iuxta <placeName ref="#napoli">Neapolim</placeName> acie vicit. Urbem praeter arcem expugnavit. Reginam rebus suis diffidentem appulsa <placeName ref="#napoli">Neapolim</placeName> <persName ref="#alfonso-v">Alphonsi</persName> classe, quum urbem aliquandiu frustra defendisset, ex arce <placeName ref="#capua">Capuana</placeName> Nolam traduxit. <persName ref="#martino">Martini</persName> pontificis max. rogatu adversus Braccium a regina proficiscens in Aterno flumine, quod nunc Piscariam vocant, dum provoluto vadis armigero succurrit, interiit.</p>
+</div>
+<div n="8.6">
+  <head>FRANCISCUS CARMAGNOLA</head>
+  <p n="1">Franciscus cognomento Carmagnola Carmagnolae ortus in hoc numero merito celebrandus est. Facinum Canem praestantissimum in armis virum magistrum, ac ducem in re militari habuit. <persName ref="#filippo">Philippi</persName> Mariae Facino mortuo dux copiarum factus paternum illi imperium restituit. Comum, Bergomum, <placeName ref="#cremona">Cremonam</placeName>, Brixiam <seg xml:id="an-23740f4b197b" type="politica" subtype="tyrannis" ana="#an.tyrannis">tyrannis</seg> inde expulsis, qui urbes illas occupaverant, recepit. Urbem Genuam exulibus adiuvantibus <persName ref="#filippo">Philippi</persName> ditioni adiecit. In obsidendis, oppugnandisque urbibus sollers maxime habitus. Urbi Genuae a <persName ref="#filippo">Philippo</persName> missus aliquandiu praefuit. Eiusdem <persName ref="#filippo">Philippi</persName> statum, quamdiu apud illum mansit, conservavit. <persName ref="#martino">Martinum</persName> Faventinum principem copiarum ducem ipse paucioribus copiis acie vicit. Abalienatus a <persName ref="#filippo">Philippo</persName>, et ob id ad venetos profectus, duxque eorum exercitus factus Brixiam, et aliquot praeterea oppida <persName ref="#filippo">Philippo</persName> ademit. Sexaginta fere millibus hominum partim equitum, partim peditum, quo maior memoria mea exercitus in <placeName ref="#italia">Italia</placeName> non est visus, praefuit. De <seg xml:id="an-67da300aee84" type="virtu" subtype="perfidia" ana="#an.perfidia #an.rif.giudizio">proditione</seg> suspectus, et ob eam rem <placeName ref="#venezia">Venetias</placeName> e castris dissimulanter accitus capitali supplicio affectus est.</p>
+</div>
+<div n="8.7">
+  <head>IOANNES HUNNACIUS BLANCUS</head>
+  <p n="1">Ioannes Hunnacius cognomento Blancus natione Valacus, quam gentem Dacos Veteres appellabant, nobis hoc loco haudquaquam reticendus est, cuius hoc maior <seg xml:id="an-a7dc5a925d70" type="politica" subtype="gloria" ana="#an.gloria">gloria</seg> habenda est, quod contra <seg xml:id="an-7db3d215b579" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.azione">religionis</seg> nostrae adversarios bella gessit. Hic et seorsum, et una cum Ladislao Polonorum rege, qui pro defendenda sanctissima fide nostra traiecto Danubio <orgName ref="#turchi">Turcarum</orgName> fines ingressus ad extremum proelio infeliciter commisso vitam amisit, cum <orgName ref="#turchi">Turcis</orgName> pugnavit. Quotiescumque ipse exercitus dux fuit, prospere rem gessit, et nunc, dum haec proderem, Maomettum Ottomanum ab Albae graecae, quam vulgo Belgradum vocant, obsidione depulit, multisque militibus hostium caesis fudit, ac fugavit eiusdem classe apud Danubium profligata, atque exusta, tormentisque omnibus ereptis.</p>
+</div>
+<div n="8.8">
+  <head>NICOLAUS PICININUS</head>
+  <p n="1"><persName ref="#nicola">Nicolaus</persName> Picininus unus e Braccianae familiae alumnis omnium celeberrimus primum dum ad <persName ref="#filippo">Philippum</persName> Mariam ex <placeName ref="#toscana">Tuscia</placeName> cum copiis proficiscitur, inter inimicas, infestasque <persName ref="#filippo">Philippo</persName> gentes sibi per vim transitum fecit. Padana venetorum classis ingens eius <seg xml:id="an-006fadb27040" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtute</seg>, quamquam et Franciscus Sfortia magnam quoque ex ea victoria laudem meruit, profligata est. Porciferae vallem Genuae propinquam ferocibus viris incultam bis, terve excitatis castellis aliquot in collibus, qua in vallem descensus erat, solus memoria patrum nostrorum sine exercitus detrimento intravit, docuitque agrestes viros vinci posse. <placeName ref="#firenze">Florentinorum</placeName> exercitum ex multis copiarum ducibus comparatum ad octo millia equitum praeter peditatum haud procul a Luca oppido traiecto per summam hyemen Sertio amne, Ansere, ut reor, ab antiquis appellato, qui per eos dies continuis imbribus intumuerat, acie vicit magna hostium parte capta. In <placeName ref="#toscana">Tusciam</placeName> cum exercitu a <persName ref="#filippo">Philippo</persName> missus una dumtaxat aestate maximam partem agri pisani, ac pistoriensis in <persName ref="#filippo">Philippi</persName> ditionem redegit, ipsis quoque <placeName ref="#firenze">Florentiae</placeName> urbis finibus depopulatis, vexatisque. In valle Telina insigni clade venetos fregit capto <persName ref="#gregorio">Gregorio</persName> Cornaro castrensi legato. Rursus florentinorum, venetorum, et <persName ref="#eugenio">Eugenii</persName> pontificis max. coniunctos exercitus, a quibus obsidebatur, ingenti apud Imolam proelio superavit, omnibus prope hostilium copiarum ducibus eo proelio captis. Secundum eam pugnam Forlivium, Imolam, Bononiam, quae oppida <persName ref="#eugenio">Eugenio</persName> parebant, uno prope die illi eripuit. Idem postea, <persName ref="#filippo">Philippo</persName> <persName ref="#eugenio">Eugenio</persName> reconciliato, Sacrosanctae Romanae Ecclesiae statum summa vi tutatus est. Parva manu maiores ipse hostium copias saepe aggredi non dubitavit. Quum ex vulnere debilitatus esset, a <persName ref="#filippo">Philippo</persName> totius status sui summae praepositus in eo honore vitam finivit, cuius filius <persName ref="#giacobbe">Iacobus</persName> Picininus propter praestantem <seg xml:id="an-31d9e1c574ab" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtutem</seg> olim etiam celebrabitur.</p>
+</div>
+<div n="8.9">
+  <head>CAROLUS MALATESTA</head>
+  <p n="1">Carolus Malatesta celebrati nominis in re militari fuit. Consilio, atque animo multum valere iudicatus est. Aliquot proelia prospere fecit. Apud copiarum duces, et <placeName ref="#italia">Italiae</placeName> principes in magna auctoritate, et extimatione fuit. Rei militari <seg xml:id="an-c7875c724757" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">doctrinam</seg> adiecit, ex quo nonnihil habitus est illustrior.</p>
+</div>
+<div n="8.10">
+  <head>FRANCISCUS SFORTIA</head>
+  <p n="1">Franciscus Sfortia in castris propriis natus, atque educatus usque adeo ab adolescentia florere incoepit. Unus vel ex primis ducibus fuit, quorum <seg xml:id="an-e7ba0c9f34ab" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtute</seg> Braccius apud Aquilam cecidit, paterni exercitus dux summo militum consensu factus. Brixensi bello a <persName ref="#filippo">Philippo</persName> Maria conductus quotidianis ad Brixiae portas excursionibus magni mox futuri ducis opinionem de se praebuit. Eiusdem urbis arcem a venetis obsessam contra venetorum opes diu defendit. Padanae <persName ref="#filippo">Philippi</persName> victoriae, quae fuit maxima de venetorum classe, una cum <persName ref="#nicola">Nicolao</persName> Picinino praecipuus auctor extitit. A <persName ref="#filippo">Philippo</persName> digressus magno exercitu comparato Picentes populos in potestatem suam redegit. Sedendo, et quiescendo hostium vires saepe frustratus est. Veneti exercitus dux <placeName ref="#verona">Veronam</placeName> recepit <persName ref="#filippo">Philippi</persName> copiis, quae clandestino per noctem introitu arce occupata urbem invaserant, excedere coactis. Fremente bello <placeName ref="#italia">Italia</placeName> ipse dux venetorum, ac florentinorum arbiter electus communis <seg xml:id="an-101cd9644616" type="politica" subtype="pax" ana="#an.pax">pacis</seg> conditiones dixit. Blancam <persName ref="#filippo">Philippi</persName> filiam praestantissimam in uxorem cepit. A mediolanensibus conductus post <persName ref="#filippo">Philippi</persName> mortem venetorum exercitum ingenti equitatu, ac peditatu praeter delectus subnixum magna parte hostium capta proelio devicit. Ab iisdem mediolanensibus studio partium inter se dissidentibus irritatus <placeName ref="#milano">Mediolanum</placeName> obsedit, ac cepit. Arrepto imperio adversus venetos cum exercitu profectus, plerisque oppidis circa Olium, et Abduam amnes captis, Brixiam obsedit. Felicitate inter priora exempla reponendus tum imperio, ac rebus gestis, tum <persName ref="#filippo">Philippi</persName>, <persName ref="#alfonso-v">Alphonsi</persName>, ac <persName ref="#ferdinando-i-aragona">Ferdinandi</persName> eius filii affinitatibus.</p>
+</div>
+<div n="9.0">
+  <head>DE REGIBUS AC PRINCIPIBUS</head>
+  <ab type="head">[Introduzione]</ab>
+  <p n="1">Recensitis copiarum ducibus iis, qui rei militaris <seg xml:id="an-fb358d7e7fd7" type="politica" subtype="gloria" ana="#an.gloria">gloria</seg> eminuerunt, consequens videtur, ut de iis regibus, ac principibus verba faciamus, qui vel rerum gestarum amplitudine, vel auctoritate, et existimatione ceteris praestiterunt, qui sane admodum pauci sunt, ut plane omnia praeclara rara. Nec tamen id cuique mirum videri debet. Nam si paucissimos in unoquoque genere reperiri contigit, multo minus profecto mirandum est, si pauci existant praestantes reges, aut principes, quum per summam omnium rerum, quae expeti possint, copiam, per summas opes, ac licentiam ad ocium, et ad <seg xml:id="an-55a84a8d7e43" type="virtu" subtype="luxuria" ana="#an.luxuria #an.rif.azione">luxum</seg> proni ferantur, nisi divino quodam munere, ac naturae beneficio adiuti, et conservati fuerint. Ceterum ut a poetis ad oratores, ab oratoribus ad iurisconsultos, a iurisconsultis ad medicos, a medicis ad pictores, a pictoribus ad singulares cives, et a civibus ad copiarum duces, ita a ducibus ad reges, ac principes convenienter oratio nostra delabitur. Principes enim, ac reges duces fovent, atque extollunt, et veluti corpus membra, ita omnia genera, quae supra memoravimus, regunt, ac tuentur. Nam si boni, <seg xml:id="an-f2d1ea4ef5d1" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.azione">iustique</seg> fuerint, ii plane omnes bene habent, ac sibi beati videntur. Sin vero mali, atque improbi, miseri, infortunatique habentur, quod illorum vitia in eos, quibus imperant, redundare soleant. Ab hos igitur nostra se convertit oratio, quibus commemoratis labori nostro modum statuemus.</p>
+</div>
+<div n="9.1">
+  <head>LADISLAUS REX</head>
+  <p n="1">Ladislaus neapolitanorum rex Ludovicum regem Ludovici posterioris patrem, quum nihil paene praeter <placeName ref="#gaeta">Caietam</placeName> teneret, adolescens e regno, quod ille per occasionem occupaverat, expulit. Dissensione inter se, et Ioannem pontificem max. exorta exercitu comparato <placeName ref="#roma">Romam</placeName> cepit, pontificem <placeName ref="#roma">Roma</placeName> pepulit. Ductis deinde in <placeName ref="#toscana">Tusciam</placeName> contra florentinos pontificis fautores copiis Cortonam cepit. Undeviginti millia equitum praeter pedites in senensi agro habuit, quibuscum <placeName ref="#firenze">Florentiam</placeName> <placeName ref="#toscana">Tusciae</placeName> caput obsidere constituerat, putaturque frenos liberae civitati iniecturus fuisse, nisi eum in ipsa expeditione mors oppressisset. Octo, et triginta annos, aut paulo plus natus in ipso iuventae flore, et in magna de se expectatione e vita ereptus est.</p>
+</div>
+<div n="9.2">
+  <head>PHILIPPUS MARIA</head>
+  <p n="1"><persName ref="#filippo">Philippus</persName> Maria mediolanensium princeps multa, ac magna per duces suos gessit. Paternum imperium mortuo Facino Cane paterno duce, <placeName ref="#milano">Mediolanum</placeName>, Comum, Bergomum, <placeName ref="#cremona">Cremonam</placeName>, Brixiam pulsis <seg xml:id="an-64349792ba55" type="politica" subtype="tyrannis" ana="#an.tyrannis">tyrannis</seg>, qui ea oppida occupaverant, per Franciscum Carmagnolam, aliosque duces suos recepit. Paternae ditioni exulibus adiuvantibus Genuam urbem addidit. Cum florentinis, ac venetis supra viginti annos vario eventu bella gessit. Armis in <placeName ref="#toscana">Tusciam</placeName> translatis magna parte agri pisani, ac pistoriensis per <persName ref="#nicola">Nicolaum</persName> Picininum capta <placeName ref="#firenze">Florentiam</placeName> ipsam belli caput tumultu complevit, <placeName ref="#italia">Italiam</placeName> omnem conterruit. Svicerorum ferociam per Angelum Pergulensem uno proelio fregit. Carolum Malatestam inimicum capitalem, ac Nestorem Faventinum principem, atque alios plerosque regulos copiarum duces in pugna captos sine precio dimissos magnis insuper muneribus affecit. Manfredo Malatestae sibi infenso oppida, quae per duces ei ademerat, et libertatem restituit. A nemine unquam adeo graviter laesus est, quin illi veniam petenti facile ignoverit. <persName ref="#martino">Martinum</persName> Quintum pontificem max. in Constantiensi Concilio recens factum <placeName ref="#roma">Romam</placeName> revertentem <seg xml:id="an-641f54ad4b36" type="politica" subtype="obedientia" ana="#an.obedientia">obsequio</seg> exhibito <placeName ref="#milano">Mediolani</placeName> honorificentissime suscepit, atque habuit. Sigismundum imperatorem coronae gratia <placeName ref="#milano">Mediolano</placeName> <placeName ref="#roma">Romam</placeName> petentem pecunia adiuvit, eique praeterea pro viribus favit. Legatis quibuscunque ad se euntibus et hospitium, et sumptum large praebuit. Domum suam quasi quoddam ordinis <seg xml:id="an-f631fdba7903" type="politica" subtype="exemplar" ana="#an.exemplar">exemplar</seg> esse voluit sermone gravis, consilio bonus.</p>
+</div>
+<div n="9.3">
+  <head>AMADEUS SABAUDIENSIUM DUX</head>
+  <p n="1">Inter illustres principes celebrandus est nobis Amadeus Sabaudiensium dux. Hic primum ex comite dux factus paternum imperium <seg xml:id="an-f4c2084cdf7d" type="politica" subtype="pax" ana="#an.pax">pacis</seg> magis, quam belli artibus longe auxit. <placeName ref="#nicea">Niceam</placeName> urbem in <placeName ref="#italia">Italiae</placeName> finibus sitam haud procul a Varo flumine ditionis suae fecit. Pedemontanam provinciam, quae ad eum hereditario iure pervenit, sublatis civilibus discordiis, quibus ea provincia diu conquassata fuerat, pacavit. Phriburgum urbem amplam in ea provincia sitam, quam olim Helvetii tenuere, imperio suo adiecit. Populares suos procul a belli incendiis perpetuo servavit nullis hostibus, quamdiu vixit, quum omnis reliqua <placeName ref="#italia">Italia</placeName> bello flagraret, in eius agro conspectis. Filias summis principibus, ac regibus locavit. Regum item amplissimorum filias liberis suis uxores dedit. Basileensi Concilio contra <persName ref="#eugenio">Eugenium</persName> pontificem max. per discordiam principum christianorum max. pontifex factus post <persName ref="#eugenio">Eugenii</persName> mortem <persName ref="#nicola">Nicolao</persName> Quinto in <persName ref="#eugenio">Eugenii</persName> locum suffecto cardinalis titulo, ac nomine contentus pontificatu cessit, pauloque post iam natu grandior mortem obiit.</p>
+</div>
+<div n="9.4">
+  <head>CAROLUS GALLORUM REX</head>
+  <p n="1">Carolus gallorum rex quum ab <persName ref="#enrico">Henrico</persName> Britanniae rege, quam nunc insulam <placeName ref="#inghilterra">Angliam</placeName> vocant, <persName ref="#filippo">Philippo</persName> <orgName ref="#belgi">Belgarum</orgName>, nunc <placeName ref="#burgundia">Burgundiorum</placeName> principe potentissimo sibi adverso, atque <persName ref="#enrico">Henrici</persName> socio, et amico facto, amissa Parisiorum urbe, et maxima regni parte opprimeretur, videreturque toto regno cessurus virginis primo rusticanae consilio, quam ad eum divinitus missam <orgName ref="#galli">Galli</orgName> putabant, Aurelianensi urbe, quam britanni obsidebant, conservata, multa deinde proelia adversus hostes secunda fecit, ingentique exercitu peditum, atque equitum comparato britannos non solum iis provinciis, quas ante bellum possederat, a patre acceptis, sed et omni reliqua <placeName ref="#gallia">Gallia</placeName> cedere coegit, <placeName ref="#aquitania">Aquitania</placeName>, quam galli perdiu amiserant, in ditionem suam redacta.</p>
+</div>
+<div n="9.5">
+  <head>SIGISMUNDUS IMPERATOR</head>
+  <p n="1">Sigismundus imperator adversus Zalapinum Maometi huius, qui nunc contra christianos bellum gerit, progenitorem ingentes bis exercitus ex variis gentibus comparavit, dimicavitque quam instructa acie. Dissensionem, quae diu fuit inter Christianos de pontifice max. (nam alii <persName ref="#benedetto">Benedicto</persName>, alii aliis pontificibus favebant) ipse usque in <placeName ref="#spagna">Hispaniam</placeName> Citeriorem, quam Cataloniam appellamus, ea de re profectus sustulit, ac Sacrosanctam Romanam Ecclesiam ad unius pontificis <seg xml:id="an-058272994e03" type="politica" subtype="obedientia" ana="#an.obedientia">obsequium</seg>, atque auctoritatem redegit. Is primus poetas more maiorum laurea corona exornavit. <placeName ref="#roma">Romam</placeName> sui coronandi gratia proficiscens, quum per <placeName ref="#italia">Italiam</placeName> iter haberet, ab omnibus principibus, ac populis italicis et <seg xml:id="an-8786b679dbb1" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.azione">benigne</seg> susceptus, et pecunia adiutus. Cum omnium italicorum gratia coronatus <orgName ref="#ungari">Hungariam</orgName> rediit, ibique iam natu grandior diem suum obiit.</p>
+</div>
+<div n="9.6">
+  <head>ALBERTUS BRANDEBURGENSIS</head>
+  <p n="1"><persName ref="#alberto">Albertus</persName> brandeburgensis princeps natione germanus finitimis aliquot regulis in societatem adscitis adversus liberas <placeName ref="#germania">Germaniae</placeName> civitates bellum suscepit, diuque gessit. Novies cum hoste conflixit semel modo <seg xml:id="an-4a9e1193765c" type="politica" subtype="fortuna" ana="#an.fortuna">fortunam</seg> adversam tot proeliis expertus multis millibus captis, caesisque. Ad postremum hostes, ut <seg xml:id="an-f9f5abe5aac3" type="politica" subtype="pax" ana="#an.pax">pacem</seg> paterent, compulit. In oppugnatione cuiusdam oppidi moenibus, ac fossa communiti ab ea parte, qua rem gerebat, tertius appulsis scalis murum conscendit, atque inde in oppidum se se iniecit, conversisque in se oppidanis, cum duobus illis modo eorum impetum diu sustinuit. Quum traiecto aliquando flumine hostes in citeriorem ripam transissent, ex insidiis progressus ut primum in hostium conspectum venit, arrepta lancea in eos equo invectus usque ad signa militaria inter confertam aciem <seg xml:id="an-2d8002ba20cc" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortissime</seg> dimicans ignotus hostibus contendit, eorumque impetum solus pertulit, donec accurrentibus suis universum proelium commissum est, in quo victoriam est consecutus. Quum in eo flumine unum modo vadum propter altitudinem esset, qua peditatus hostium transire posset, sagittariorum manu in insidiis collocata, qui vadum occuparent, postquam equites traiecerunt, omnem hostilem peditatum repulit.</p>
+</div>
+<div n="9.7">
+  <head>ODUS COLUMNA</head>
+  <p n="1">Odus Columna <persName ref="#martino">Martinus</persName> Quintus appellatus in maximis Ecclesiae procellis pontifex max. factus discissam primum, ac labantem Ecclesiam multitudine pontificum inter se dissidentium composuit, confirmavitque. <seg xml:id="an-230940ddb942" type="politica" subtype="tyrannis" ana="#an.tyrannis">Tyrannos</seg>, qui in Piceno, in Flaminia, in Umbria Ecclesiae oppida, agrosque occupaverant, copiis, ac ducibus comparatis expulit tributariis regulis parere iussis. Tantum opibus valuit, ut omnes reges, ac principes christiani neglectis ceteris pontificium nomen usurpantibus se se eius auctoritati subiecerunt. Graecorum ad orthodoxam <seg xml:id="an-6321345e94e5" type="virtu" subtype="fides" ana="#an.fides #an.rif.giudizio">fidem</seg> adigendorum suasor, atque auctor fuit oratoribus bis ad graecorum imperatorem missis, a quibus graeci persuasi sunt, ut in <placeName ref="#italia">Italiam</placeName> ad Concilium proficiscerentur. Tanta denique eius auctoritas fuit, ut omni prope <placeName ref="#italia">Italiae</placeName> praescripserit vitae <seg xml:id="an-7f59d94c5f6d" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.azione">integritate</seg>, ac <seg xml:id="an-df5c0a9e9c9b" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">sapientia</seg> spectatus.</p>
+</div>
+<div n="9.8">
+  <head>THOMAS SARZANENSIS</head>
+  <p n="1"><persName ref="#tommaso">Thomas</persName> Sarzanensis, qui postea <persName ref="#nicola">Nicolaus</persName> Quintus pontifex max. vocitatus est, philosophiae, nec minus theologiae artibus claruit. Earum scientiarum doctor <placeName ref="#roma">Romae</placeName>, Bononiaeque in magna aestimatione est habitus. <persName ref="#nicola">Nicolao</persName> cardinali, qui Bononiensibus praefuit, viro praecellenti ob ingenii, ac <seg xml:id="an-954166da10a2" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">doctrinae</seg> praestantiam usque adeo carus, ut omnem ei administrationem rerum suarum permiserit. Opinione quoque bonitatis commendatus post eiusdem <persName ref="#nicola">Nicolai</persName> mortem Bononiensium episcopus factus. Legatus ab <persName ref="#eugenio">Eugenio</persName> in <placeName ref="#germania">Germaniam</placeName> missus quum re confecta ex pontificis sententia reverteretur, cardinalis insignia, priusquam <placeName ref="#roma">Romam</placeName> pervenisset, in itinere accepit. Mortuo <persName ref="#eugenio">Eugenio</persName> summo totius Apostolici Collegii consensu pontifex max. creatus est, hique honores omnes, quod magis mirandus est, illi intra annum contigere. Graecarum litterarum doctos ad se proficiscentes annuis salariis sustentare, atque extollere graeca in latinam linguam transferendi negocio iis dato. Innumerabiles prope e Graecia theologorum, ac philosophorum, ceterarumque honestissimarum facultatem libros nobis antea incognitos ad se afferri curavi. Templa aliquot vetustate collapsa restituit. Palatium <persName ref="#pietro">Petri</persName> Apostolorum Principis templo contiguum mirum in modum ampliavit, exornavitque circumducto antqui operis muro, quem tamen morte praeventus perficere non potuit. Bibliothecam condidit innumerabilium prope librorum tum graecorum, tum latinorum ingenti sumptu missis in Graeciam, <placeName ref="#germania">Germaniam</placeName>, <placeName ref="#gallia">Galliam</placeName> viris doctis, qui amissos bellorum casibus auctores conquirerent. Capta urbe <placeName ref="#costantinopoli">Constantinopoli</placeName> a Maometo turcarum principe, convocatis totius <placeName ref="#italia">Italiae</placeName> civitatum, ac principum oratoribus, et ad <persName ref="#alfonso-v">Alphonsum</persName> regem missis, per Dominicum Capranicensem Sacrosancte Romanae Ecclesiae cardinalem Firmanum sublatis ex <placeName ref="#italia">Italia</placeName> discordiis, quo bellum contra <orgName ref="#turchi">Turcas</orgName> suscipi posset, italicam <seg xml:id="an-823fa3cfa6c7" type="politica" subtype="pax" ana="#an.pax">pacem</seg> composuit, dumque expeditioni intendit, in ipso rerum apparatu mortuus est.</p>
+</div>
+<div n="10.0">
+  <head>Epilogo</head>
+</div>
+<div n="11.0">
+  <head>[Introduzione]</head>
+  <p n="1">Commemoratis tempestatis nostrae viris illustribus iis, qui memoriae meae in praesentiarum occurrerunt, labori nostro modum impositurus in <persName ref="#alfonso-v">Alphonso</persName> rege scribendi finem faciam. Hic erit ille, qui librum claudet, et in quo se nostra terminabit oratio. Namque eo memorato, in quo uno tam multa <seg xml:id="an-95e80ebffc74" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtutum</seg> exempla reperiuntur, quam multa vix in ceteris aetatis nostrae principibus reperire facile est, quippe qui vel <seg xml:id="an-2d23960d9f4c" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">sapientia</seg>, vel <seg xml:id="an-54f48aef0346" type="politica" subtype="fortuna" ana="#an.fortuna">fortuna</seg>, vel <seg xml:id="an-2f74dd3e1ebb" type="politica" subtype="gloria" ana="#an.gloria">gloria</seg> cunctos anteire existimatur, haudquaquam par videtur, ut de alio quocumque post eum verba fiant. Illo igitur suis laudibus ornato, et concelebrato nihil erit, quod a me in hoc libro ulterius quisquam expectet.</p>
+</div>
+<div n="11.1">
+  <head>ALPHONSUS REX</head>
+  <p n="1"><persName ref="#alfonso-v">Alphonsus</persName> rex <placeName ref="#aragona-reg">Aragonum</placeName> multis, <seg xml:id="an-f24ed6f03a5d" type="virtu" subtype="magnificentia" ana="#an.magnificentia #an.rif.azione">magnificisque</seg> rebus gestis gloriosus Joannam <placeName ref="#napoli">Neapolitanorum</placeName> reginam a Lodovico rege oppressam in pristinum statum restituit. Urbem <placeName ref="#napoli">Neapolim</placeName>, regina postea a se dissidente, classe e Catalonia profecta vi cepit. Aenariae insulae appulsa classe oppidum in ea munitissimum expugnavit. Massiliam in cursu cepit, ac diripuit. <persName ref="#enrico">Henricum</persName> fratrem e potestate Joannis ulterioris <placeName ref="#spagna">Hispaniae</placeName> regis in <placeName ref="#spagna">Hispaniam</placeName> Citeriorem profectus vindicavit. Lotophagoram insulam occupato ponte, quanto insula ex continenti aditur, obsedit. Bofferium Paenorum regem ponte fugatum castris exuit multis militaribus signis, ac tormentis ablatis. In regnum neapolitanum reversus multorum regulorum vocatu per <persName ref="#pietro">Petrum</persName> fratrem <placeName ref="#gaeta">Caietam</placeName> recepit. Adversarios apud <placeName ref="#troia-asia">Troiam</placeName>, quae est in <placeName ref="#puglia">Apulia</placeName>, collatis signis fregit. Ad extremum <placeName ref="#napoli">Neapoli</placeName> potitus speciose triumphavit. Antonium Caudolam ad Carpenonum oppidum commisso proelio superavit: dimisso paterna oppida restituit. <persName ref="#eugenio">Eugenii</persName> pontificis max. rogatu armis in Picenum translatis Franciscum Sfortiam ipsius provinciae cedere coegit. Tiburi dum esset, mortuo interim <persName ref="#eugenio">Eugenio</persName> pontifice max., quum ex novi pontificis electione alii aliis faverent, viderenturque vim facturi, ad Collegium misit e suis summos viros, qui Collegio adessent, suamque operam, ac vires pollicerentur, omnesque ab iniuria deterrerent. Quum ex eo quaesitum esset, quem ex omnibus cardinalibus potissimum deligi vellet, eum, qui Deo placeret, cuique sors eveniret, respondit. A florentinis lacessitus ducto in <placeName ref="#toscana">Tusciam</placeName> exercitu Castilionem, et alia quaedam oppida iis ademit. Pro venetis tum sociis, et amicis bello iterum contra florentinos suscepto <persName ref="#ferdinando-i-aragona">Ferdinandum</persName> filium cum copiis in <placeName ref="#toscana">Tusciam</placeName> misit. <seg xml:id="an-28c5218a91c1" type="politica" subtype="pax" ana="#an.pax">Pacem</seg> deinde, quibus voluit, conditionibus, profectis ad se adversariorum legatis, fecit. <persName ref="#federico">Fridericum</persName> imperatorem romanorum, cui neptem locaverat, visendi gratia ad se profectum una cum uxore miro honore excepit, et cum amplissimis muneribus a se dimisit. In omnes gentes liberalis legationibus quibuscumque se adeuntibus hospitia, atque cibaria laute, opipareque exhibet. Philosophiae, theologiae, atque omnis antiquitatis studiosus, ceterisque liberalibus disciplinis excultus, memoriaque admirabili a natura donatus eruditos quosque nostri saeculi viros ornat, ac fovet. Urbem <placeName ref="#napoli">Neapolim</placeName> denuo constravit, vicos direxit, molem ampliavit. Librorum volumina prope infinita in bibliothecam suam mirifice ornatam coniecit. Arcem instauravit cum arcu triumphali <seg xml:id="an-712c07076c01" type="virtu" subtype="magnificentia" ana="#an.magnificentia #an.rif.azione">magnificentia</seg>, structura, opere nulli omnium in orbe terrarum secundam. Aureis, argenteisque vasis, simulacrisque, tum gemmis, et cetero regali cultu omnes saeculi nostri reges longe superavit. Magnus opibus, maior auctoritate a <persName ref="#callisto">Calixto</persName> pontifice unus ex omnibus regibus delectus est, cui bellum adversus Maomettum turcarum principem maximum, et opulentissimum demandet.</p>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>

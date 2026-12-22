@@ -1,0 +1,17 @@
+{
+ "data": "2026-12-22",
+ "edizioni": 7177,
+ "scaricate": 7177,
+ "per_fonte": {
+  "alim": 402,
+  "mgh": 197,
+  "altro": 940,
+  "textor": 62,
+  "lta": 11,
+  "pl": 2237,
+  "corpus": 2308,
+  "mirabile": 568,
+  "pdi": 452
+ },
+ "mancanti": []
+}

@@ -1,0 +1,700 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>De principe</title>
+    <author ref="https://www.mirabileweb.it/author/iohannes-iovianus-pontanus-n-7-5-1422-1429-m-1503-author/22320 https://www.wikidata.org/wiki/Q714946 https://viaf.org/viaf/9919481">Giovanni Pontano</author>
+    <editor>Fulvio Delle Donne</editor>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-16">Generato da Textor 2.0.25 il 2026-12-16</date>
+    <idno type="URI">https://www.cesura.info/textor/pontano-de-principe</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <listWit>
+     <witness xml:id="wit_n" n="n" type="ed">Napoli, Mattia Moravo, settembre 1490 (editio princeps, curata dall’autore)</witness>
+     <witness xml:id="wit_B" n="B" type="ms">New Haven, Yale University, Beinecke Library, ms. 348</witness>
+     <witness xml:id="wit_M" n="M" type="ms">Venezia, Biblioteca Nazionale Marciana, Lat. XIV 107 (4708), copiato nel 1469 e rivisto nel 1471</witness>
+     <witness xml:id="wit_L" n="L" type="ms">Holkham Hall, Biblioteca del conte di Leicester, ms. 492</witness>
+     <witness xml:id="wit_R" n="R" type="ms">Valencia, Biblioteca Universitaria, ms. 833 (1823)</witness>
+     <witness xml:id="wit_U" n="U" type="ms">Valencia, Biblioteca Universitaria, ms. 781 (1822), copiato nel 1468</witness>
+     <witness xml:id="wit_D" n="D" type="ms">Dublino, Chester Beatty Library, ms. W. 108</witness>
+    </listWit>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese, a cura di Fulvio Delle Donne. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Persone, luoghi ed enti sono marcati e collegati alle banche dati di autorità (Wikidata, VIAF, GeoNames, Pleiades) in &lt;standOff&gt;.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.autorialita">
+     <desc>Autorialità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.testimonianza">
+      <catDesc xml:lang="it">Testimonianza e accesso ai fatti. Visione diretta, ascolto, relazione di testimoni, prove addotte: il tipo di accesso agli eventi che lo scrivente dichiara.</catDesc>
+      <catDesc xml:lang="en">Testimony and access to the facts</catDesc>
+     </category>
+     <category xml:id="an.denominazione-opera">
+      <catDesc xml:lang="it">Denominazione dell’opera. Parole con cui il testo, una rubrica o un titolo designano l’opera (historia, chronica, annales, diurnalia, gesta, opus). Il campo «dove» distingue il testo, la rubrica di un testimone e il titolo dato dall’editore: le denominazioni possono risalire agli autori, ai copisti o agli editori.</catDesc>
+      <catDesc xml:lang="en">Name of the work</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.virtus">
+      <catDesc xml:lang="it">Virtù e onestà (in generale). La virtù nominata in generale, l’onestà, la probità, la lode delle qualità morali.</catDesc>
+      <catDesc xml:lang="en">Virtue and honesty (in general)</catDesc>
+     </category>
+     <category xml:id="an.sapientia">
+      <catDesc xml:lang="it">Sapienza e prudenza. Saggezza nel giudicare, nel consigliare e nel provvedere, accortezza nelle decisioni (nel Panormita: sapienter, prudenter, sagaciter, attente, perite).</catDesc>
+      <catDesc xml:lang="en">Wisdom and prudence</catDesc>
+     </category>
+     <category xml:id="an.iustitia">
+      <catDesc xml:lang="it">Giustizia. Rendere a ciascuno il suo, giudicare e punire secondo la legge, rispetto delle leggi e dei patti (iuste). L’equità è una categoria a sé (aequitas).</catDesc>
+      <catDesc xml:lang="en">Justice</catDesc>
+     </category>
+     <category xml:id="an.clementia">
+      <catDesc xml:lang="it">Clemenza e misericordia. Perdono dei vinti e dei colpevoli, mitezza nel punire, compassione (clementer, misericorditer, mansuete).</catDesc>
+      <catDesc xml:lang="en">Clemency and mercy</catDesc>
+     </category>
+     <category xml:id="an.liberalitas">
+      <catDesc xml:lang="it">Liberalità. Generosità nel donare e nel premiare, secondo il merito e con misura (liberaliter); fra l’avarizia e la prodigalità.</catDesc>
+      <catDesc xml:lang="en">Liberality</catDesc>
+     </category>
+     <category xml:id="an.pietas">
+      <catDesc xml:lang="it">Pietà e religione. Devozione verso Dio e i santi, rispetto dei genitori e della patria, osservanza dei riti (pie, religiose, reverenter).</catDesc>
+      <catDesc xml:lang="en">Piety and religion</catDesc>
+     </category>
+     <category xml:id="an.temperantia">
+      <catDesc xml:lang="it">Temperanza e moderazione. Misura nei desideri, nel cibo, nella vittoria e nella fortuna; modestia, continenza, frugalità (moderate, modeste, continenter, abstinenter, frugaliter).</catDesc>
+      <catDesc xml:lang="en">Temperance and moderation</catDesc>
+     </category>
+     <category xml:id="an.superstitio">
+      <catDesc xml:lang="it">Superstizione (vizio). Il rovescio della religione (Cicerone, De inventione II 54); Pontano ne mostra anche l’uso politico.</catDesc>
+      <catDesc xml:lang="en">Superstition (vice)</catDesc>
+     </category>
+     <category xml:id="an.adulatio">
+      <catDesc xml:lang="it">Adulazione (vizio). Il vizio di corte che corrompe il giudizio del principe; il principe virtuoso la rifiuta.</catDesc>
+      <catDesc xml:lang="en">Flattery (vice)</catDesc>
+     </category>
+     <category xml:id="an.studium">
+      <catDesc xml:lang="it">Amore delle lettere. Studio, dottrina, eloquenza, favore verso i dotti e i libri (studiose).</catDesc>
+      <catDesc xml:lang="en">Love of letters</catDesc>
+     </category>
+     <category xml:id="an.ambitio">
+      <catDesc xml:lang="it">Ambizione (vizio). Ricerca smodata di onori e cariche, contraria al merito.</catDesc>
+      <catDesc xml:lang="en">Ambition (vice)</catDesc>
+     </category>
+     <category xml:id="an.superbia">
+      <catDesc xml:lang="it">Superbia e arroganza (vizio). Il contrario della modestia e della magnanimità: superbia, arroganza, insolenza.</catDesc>
+      <catDesc xml:lang="en">Pride and arrogance (vice)</catDesc>
+     </category>
+     <category xml:id="an.constantia">
+      <catDesc xml:lang="it">Costanza e pazienza. Fermezza nei propositi, sopportazione delle avversità e delle offese (constanter, patienter).</catDesc>
+      <catDesc xml:lang="en">Constancy and patience</catDesc>
+     </category>
+     <category xml:id="an.humanitas">
+      <catDesc xml:lang="it">Umanità e benignità. Benevolenza, cortesia e affabilità verso sudditi, nemici e inferiori (humaniter, benigne, comiter, urbane).</catDesc>
+      <catDesc xml:lang="en">Humanity and kindness</catDesc>
+     </category>
+     <category xml:id="an.gravitas">
+      <catDesc xml:lang="it">Gravità e dignità. Serietà e dignità nel parlare e nel comportarsi, autorevolezza (graviter, auctoritas).</catDesc>
+      <catDesc xml:lang="en">Gravity and dignity</catDesc>
+     </category>
+     <category xml:id="an.spes">
+      <catDesc xml:lang="it">Speranza. Virtù teologale: fiducia in Dio e nell’esito delle imprese giuste.</catDesc>
+      <catDesc xml:lang="en">Hope</catDesc>
+     </category>
+     <category xml:id="an.fortitudo">
+      <catDesc xml:lang="it">Fortezza e coraggio. Coraggio in battaglia e nei pericoli, fermezza fisica e morale (fortiter, animose, strenue).</catDesc>
+      <catDesc xml:lang="en">Fortitude and courage</catDesc>
+     </category>
+     <category xml:id="an.luxuria">
+      <catDesc xml:lang="it">Lussuria e intemperanza (vizio). Il contrario della temperanza: lussuria, lusso, libidine, intemperanza.</catDesc>
+      <catDesc xml:lang="en">Lust and intemperance (vice)</catDesc>
+     </category>
+     <category xml:id="an.magnificentia">
+      <catDesc xml:lang="it">Magnificenza e splendore. La spesa pubblica e grande del principe: edifici, feste, cerimonie, apparati, doni regali (magnifice; nei trattati di Pontano anche splendor).</catDesc>
+      <catDesc xml:lang="en">Magnificence and splendour</catDesc>
+     </category>
+     <category xml:id="an.diligentia">
+      <catDesc xml:lang="it">Diligenza e operosità. Cura, vigilanza, rapidità ed efficacia nell’agire (diligenter, attente, celeriter).</catDesc>
+      <catDesc xml:lang="en">Diligence and industry</catDesc>
+     </category>
+     <category xml:id="an.ignavia">
+      <catDesc xml:lang="it">Viltà e inerzia (vizio). Il contrario della fortezza e della diligenza: viltà, pigrizia, inerzia.</catDesc>
+      <catDesc xml:lang="en">Cowardice and sloth (vice)</catDesc>
+     </category>
+     <category xml:id="an.facetia">
+      <catDesc xml:lang="it">Arguzia e urbanità. Motti arguti, battute pronte, scherzo garbato (facete, urbane, iocose).</catDesc>
+      <catDesc xml:lang="en">Wit and urbanity</catDesc>
+     </category>
+     <category xml:id="an.crudelitas">
+      <catDesc xml:lang="it">Crudeltà (vizio). Il contrario della clemenza e dell’umanità: ferocia, efferatezza, punizioni smodate.</catDesc>
+      <catDesc xml:lang="en">Cruelty (vice)</catDesc>
+     </category>
+     <category xml:id="an.avaritia">
+      <catDesc xml:lang="it">Avidità (vizio). Il contrario della liberalità: avarizia, cupidigia, rapacità.</catDesc>
+      <catDesc xml:lang="en">Greed (vice)</catDesc>
+     </category>
+     <category xml:id="an.maiestas">
+      <catDesc xml:lang="it">Maestà (qualità della virtù sovrana). Non una virtù fra le altre, ma la qualità che le virtù assumono nel sovrano: gravitas, constantia e decoro della persona regia, che suscitano reverenza e ammirazione (centrale nel De principe di Pontano).</catDesc>
+      <catDesc xml:lang="en">Majesty (quality of sovereign virtue)</catDesc>
+     </category>
+     <category xml:id="an.iracundia">
+      <catDesc xml:lang="it">Ira e furore (vizio). Il contrario della moderazione: ira smodata, furore, collera.</catDesc>
+      <catDesc xml:lang="en">Wrath and fury (vice)</catDesc>
+     </category>
+     <category xml:id="an.perfidia">
+      <catDesc xml:lang="it">Perfidia e tradimento (vizio). Il contrario della fedeltà: inganno, spergiuro, tradimento.</catDesc>
+      <catDesc xml:lang="en">Perfidy and treason (vice)</catDesc>
+     </category>
+     <category xml:id="an.decorum">
+      <catDesc xml:lang="it">Decoro. Qualità etica del comportamento: ciò che conviene alla persona, al rango, al tempo e al luogo (decorum ciceroniano; nel De principe di Pontano regola portamento, abito e parola).</catDesc>
+      <catDesc xml:lang="en">Decorum</catDesc>
+     </category>
+     <category xml:id="an.fidelitas">
+      <catDesc xml:lang="it">Fedeltà e lealtà (virtù politica). Rispetto della parola data, dei patti e della fedeltà verso il signore, il re o gli alleati (fidem servare, fidelitas, fideliter, observanter). La fides come credibilità di una testimonianza (fidem facere, fide dignus) non è una virtù.</catDesc>
+      <catDesc xml:lang="en">Faithfulness and loyalty (political virtue)</catDesc>
+     </category>
+     <category xml:id="an.aequitas">
+      <catDesc xml:lang="it">Equità (virtù della sovranità). Il giudizio «ex aequo et bono» con cui chi detiene il potere tempera il rigore della legge e la adatta al caso: non la giustizia cardinale che rende a ciascuno il suo secondo la legge, ma la virtù del sovrano come giudice supremo (epieikeia aristotelica, aequitas dei giuristi).</catDesc>
+      <catDesc xml:lang="en">Equity (virtue of sovereignty)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.politica">
+     <desc>Concetti politici — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.amor-metus">
+      <catDesc xml:lang="it">Amore e timore dei sudditi. Se il principe debba essere amato o temuto: benevolenza, mutua caritas, odio, paura.</catDesc>
+      <catDesc xml:lang="en">Love and fear of the subjects</catDesc>
+     </category>
+     <category xml:id="an.gloria">
+      <catDesc xml:lang="it">Gloria e fama. La gloria e la fama come fine e premio dell’azione virtuosa, la memoria presso i posteri.</catDesc>
+      <catDesc xml:lang="en">Glory and fame</catDesc>
+     </category>
+     <category xml:id="an.fortuna">
+      <catDesc xml:lang="it">Fortuna. La fortuna avversa o propizia con cui la virtù del principe si misura.</catDesc>
+      <catDesc xml:lang="en">Fortune</catDesc>
+     </category>
+     <category xml:id="an.exemplar">
+      <catDesc xml:lang="it">Esemplarità del principe (exemplar mundi). Il principe come modello e specchio per i sudditi e per il mondo: exemplar, speculum, norma.</catDesc>
+      <catDesc xml:lang="en">Exemplarity of the prince (exemplar mundi)</catDesc>
+     </category>
+     <category xml:id="an.tyrannis">
+      <catDesc xml:lang="it">Tirannide (vizio). Il potere esercitato contro la giustizia e il bene comune, la figura del tiranno.</catDesc>
+      <catDesc xml:lang="en">Tyranny (vice)</catDesc>
+     </category>
+     <category xml:id="an.pax">
+      <catDesc xml:lang="it">Pace e concordia. Pace, concordia e tranquillità del regno come effetti del buon governo.</catDesc>
+      <catDesc xml:lang="en">Peace and concord</catDesc>
+     </category>
+     <category xml:id="an.defensor">
+      <catDesc xml:lang="it">Difensore e custode (defensor, custos, propulsator). Chi difende, custodisce o protegge un bene politico: defensor, custos, propulsator, propugnator di libertas, civitas, patria, res publica, regnum, ecclesia, fides, pax, leges, populus. Si propone solo quando nel passo c’è l’oggetto politico; il custode di una porta, di un carcere o di un gregge non è pertinente.</catDesc>
+      <catDesc xml:lang="en">Defender and guardian (defensor, custos, propulsator)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.scrivente">
+      <catDesc xml:lang="it">chi scrive</catDesc>
+      <catDesc xml:lang="en">the writer</catDesc>
+     </category>
+     <category xml:id="an.rif.questa-opera">
+      <catDesc xml:lang="it">quest’opera</catDesc>
+      <catDesc xml:lang="en">this work</catDesc>
+     </category>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+     <category xml:id="an.rif.detto">
+      <catDesc xml:lang="it">detto o discorso di un personaggio</catDesc>
+      <catDesc xml:lang="en">saying or speech of a character</catDesc>
+     </category>
+     <category xml:id="an.rif.giudizio">
+      <catDesc xml:lang="it">lode o biasimo di chi scrive</catDesc>
+      <catDesc xml:lang="en">praise or blame by the writer</catDesc>
+     </category>
+     <category xml:id="an.rif.precetto">
+      <catDesc xml:lang="it">precetto o sentenza generale</catDesc>
+      <catDesc xml:lang="en">general precept or maxim</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listPerson>
+   <person xml:id="alessandro">
+    <persName>Alessandro</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="alfonso-v">
+    <persName>Alfonso V d’Aragona</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q312304</idno>
+   </person>
+   <person xml:id="panormita">
+    <persName>Antonio Beccadelli (Panormita)</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q599858</idno>
+   </person>
+   <person xml:id="astiage">
+    <persName>Astiage</persName>
+   </person>
+   <person xml:id="caldora">
+    <persName>Caldora</persName>
+    <note>più personaggi della famiglia (Iacopo, Antonio)</note>
+   </person>
+   <person xml:id="ciro">
+    <persName>Ciro</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="claudio">
+    <persName>Claudio</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="cornelio">
+    <persName>Cornelio</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="ferrante">
+    <persName>Ferdinando I di Napoli (Ferrante)</persName>
+   </person>
+   <person xml:id="giacobbe">
+    <persName>Giacomo / Giacobbe</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="lorenzo">
+    <persName>Lorenzo</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="valla">
+    <persName>Lorenzo Valla</persName>
+   </person>
+   <person xml:id="marco">
+    <persName>Marco</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="cicerone">
+    <persName>Marco Tullio Cicerone</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q1541</idno>
+   </person>
+   <person xml:id="nicola">
+    <persName>Nicola</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="omero">
+    <persName>Omero</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q6691</idno>
+   </person>
+   <person xml:id="ovidio">
+    <persName>Ovidio</persName>
+   </person>
+   <person xml:id="platone">
+    <persName>Platone</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q859</idno>
+   </person>
+   <person xml:id="scipione">
+    <persName>Scipione</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="tito">
+    <persName>Tito</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="tommaso">
+    <persName>Tommaso</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+  </listPerson>
+  <listPlace>
+   <place xml:id="africa">
+    <placeName>Africa</placeName>
+   </place>
+   <place xml:id="calabria">
+    <placeName>Calabria</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q1458</idno>
+   </place>
+   <place xml:id="europa">
+    <placeName>Europa</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q46</idno>
+   </place>
+   <place xml:id="napoli">
+    <placeName>Napoli</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q2634</idno>
+   </place>
+   <place xml:id="roma">
+    <placeName>Roma</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q220</idno>
+   </place>
+  </listPlace>
+  <listOrg>
+   <org xml:id="assiri">
+    <orgName>Assiri</orgName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q41137</idno>
+   </org>
+   <org xml:id="galli">
+    <orgName>Galli</orgName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q38060</idno>
+   </org>
+  </listOrg>
+  <listBibl>
+   <bibl xml:id="cappelli-2003">Giovanni Pontano, De principe, a cura di G. M. Cappelli, Roma, Salerno Editrice, 2003.</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-9051aeab8a38" ana="#an.testimonianza">Nota: Contesto (probabile): accesso diretto ai fatti o testimoni degni di fede</seg>
+<seg type="analisi" corresp="#an-638c9b11cf6f" ana="#an.denominazione-opera">Nota: Contesto (certa): dichiarazione esplicita: l’opera è indicata come questa (dimostrativo o possessivo)</seg>
+<seg type="analisi" corresp="#an-f3a666b274fe" ana="#an.virtus"><bibl>Alfonso V d’Aragona</bibl>. Nota: Contesto (azione narrata): virtù, di Alfonso V d’Aragona</seg>
+<seg type="analisi" corresp="#an-311195745273" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-8e51904610e9" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-a2e5090c4b6c" ana="#an.sapientia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-335daee03837" ana="#an.iustitia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-72137bca938d" ana="#an.iustitia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-1183f9e3e3d7" ana="#an.iustitia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-5e28fc8d9c2c" ana="#an.iustitia">Nota: Contesto (detto o discorso di un personaggio): virtù</seg>
+<seg type="analisi" corresp="#an-c72b032b9202" ana="#an.clementia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-9a1a247f2530" ana="#an.liberalitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-6f154a1fb7d1" ana="#an.pietas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-a047f4d5b84f" ana="#an.pietas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-0dbfc8bd3b97" ana="#an.iustitia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-75bc646cdbde" ana="#an.iustitia"><bibl>Ciro</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di Ciro</seg>
+<seg type="analisi" corresp="#an-4d72aede3b76" ana="#an.temperantia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-82b9a3ea372e" ana="#an.virtus"><bibl>Ciro</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di Ciro</seg>
+<seg type="analisi" corresp="#an-11977a21d38a" ana="#an.pietas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-ea5f21a3e782" ana="#an.virtus"><bibl>Alfonso V d’Aragona</bibl>. Nota: Contesto (azione narrata): virtù, di Alfonso V d’Aragona</seg>
+<seg type="analisi" corresp="#an-ef7e07bb46e0" ana="#an.superstitio">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-962f395ab86f" ana="#an.clementia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-65f3aaac7284" ana="#an.clementia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-2dbbc6a4ab85" ana="#an.liberalitas"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-b076e425d072" ana="#an.adulatio">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-413788653355" ana="#an.studium">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-a26d8d207d1a" ana="#an.ambitio">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-0eae97c94fcb" ana="#an.superbia"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): vizio, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-7581bf52b34a" ana="#an.superbia"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): vizio, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-e7223ced79b2" ana="#an.constantia"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-a8623bcde2e7" ana="#an.humanitas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-16d4eacdc902" ana="#an.gravitas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-264f0a56b168" ana="#an.spes"><bibl>sovrano</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-deaa8b24f38f" ana="#an.fortitudo">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-eda4b0514395" ana="#an.temperantia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-a76aac70e815" ana="#an.superbia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-ff1d2c47b573" ana="#an.luxuria">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-e29466045ef7" ana="#an.magnificentia"><bibl>Ferdinando I di Napoli (Ferrante)</bibl>. Nota: Contesto (azione narrata): virtù, di Ferdinando I di Napoli (Ferrante)</seg>
+<seg type="analisi" corresp="#an-43b32fe49013" ana="#an.sapientia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-8179fd4e33fe" ana="#an.temperantia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-ae33907f65b5" ana="#an.superbia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-f392d710474d" ana="#an.sapientia"><bibl>Platone</bibl>. Nota: Contesto (detto o discorso di un personaggio): virtù, di Platone</seg>
+<seg type="analisi" corresp="#an-d7eef3e6c493" ana="#an.sapientia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-b3bcc435ea7b" ana="#an.sapientia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-0ed6c9c22eb6" ana="#an.sapientia"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-d80bb66fb128" ana="#an.diligentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-ab3ebfe659d4" ana="#an.virtus">Nota: Contesto (detto o discorso di un personaggio): virtù</seg>
+<seg type="analisi" corresp="#an-df927c63f7b2" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-c151bfa1b859" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-fe76779cafab" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-6ae682ea3c7f" ana="#an.sapientia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-7b936c3c9694" ana="#an.ignavia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-4f4aa860590b" ana="#an.ignavia">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-50a96f0c008d" ana="#an.facetia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-23cf315d6810" ana="#an.sapientia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-2ac87476059b" ana="#an.sapientia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-6bb12ac5cad2" ana="#an.liberalitas"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-c015e1542ab0" ana="#an.humanitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-084c0c8f4c9a" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-974c16a4389a" ana="#an.liberalitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-042c05a594c6" ana="#an.liberalitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-46acc8183c0e" ana="#an.humanitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-49537713b9c5" ana="#an.humanitas"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-15f77ebaf594" ana="#an.virtus">Nota: Contesto (precetto generale): virtù</seg>
+<seg type="analisi" corresp="#an-f45db14f90ad" ana="#an.crudelitas">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-235acbb55f92" ana="#an.crudelitas">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-2e36da8b7641" ana="#an.avaritia">Nota: Contesto (precetto generale): vizio</seg>
+<seg type="analisi" corresp="#an-dc302aee9b45" ana="#an.superbia">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-7e15f613067a" ana="#an.superbia"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): vizio, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-1f56b49005fd" ana="#an.iustitia"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-7ebbb6049c58" ana="#an.virtus"><bibl>sovrano</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-0f2249bc6166" ana="#an.virtus"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-ad29148d5a9a" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-2edde304f4aa" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-595b3ff88a64" ana="#an.virtus"><bibl>Antonio Beccadelli (Panormita)</bibl>. Nota: Contesto (azione narrata): virtù, di Antonio Beccadelli (Panormita)</seg>
+<seg type="analisi" corresp="#an-c29cdba305ac" ana="#an.virtus"><bibl>Antonio Beccadelli (Panormita)</bibl>. Nota: Contesto (detto o discorso di un personaggio): virtù, di Antonio Beccadelli (Panormita)</seg>
+<seg type="analisi" corresp="#an-c572fde7821a" ana="#an.virtus">Nota: Contesto (detto o discorso di un personaggio): virtù</seg>
+<seg type="analisi" corresp="#an-7bee6cc0c56d" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-fd455ee3d3f1" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-418b06c0bc5b" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-442dd60e02cc" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-dda760c41505" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-fc13341d3395" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-e4edf888dbfa" ana="#an.spes">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-ccca5576a587" ana="#an.sapientia"><bibl>Claudio</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di Claudio</seg>
+<seg type="analisi" corresp="#an-86de0d515c72" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-4efdbcde59d9" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-aea238ed1c4b" ana="#an.constantia"><bibl>sovrano</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-f31e1024e843" ana="#an.gravitas"><bibl>sovrano</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-98a89a8c4499" ana="#an.diligentia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-d7f125bf9d03" ana="#an.maiestas">Nota: Contesto (detto o discorso di un personaggio): virtù</seg>
+<seg type="analisi" corresp="#an-9e992717eb9a" ana="#an.gravitas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-7f68958daad7" ana="#an.iracundia">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-b93544d7d657" ana="#an.maiestas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-a6df984f1a43" ana="#an.maiestas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-f24382e67797" ana="#an.iustitia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-7a95ff1e211f" ana="#an.temperantia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-b6638c46faaf" ana="#an.pietas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-fd074b33bd42" ana="#an.gravitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-5591ec460ffb" ana="#an.maiestas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-71781f93a042" ana="#an.liberalitas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-b1e60de6831f" ana="#an.humanitas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-3ac0995df888" ana="#an.diligentia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-25a5db476411" ana="#an.iustitia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-903ad60afbe5" ana="#an.temperantia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-0310a940af72" ana="#an.clementia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-59a7f8a799d7" ana="#an.liberalitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-46f67f7b465e" ana="#an.liberalitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-42a554481c29" ana="#an.pietas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-fb6e3451de12" ana="#an.iustitia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-6faae4eb8374" ana="#an.diligentia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-f2f8926daa3b" ana="#an.humanitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-45269a32448f" ana="#an.iustitia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-893e2db3033e" ana="#an.avaritia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-72bd3bc0ebc3" ana="#an.luxuria">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-9288880d662c" ana="#an.humanitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-63b598b0fe84" ana="#an.iustitia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-52b520c39363" ana="#an.temperantia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-f3de8d4261aa" ana="#an.pietas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-81d16b018514" ana="#an.constantia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-079db6da77d8" ana="#an.constantia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-d3ca6d04f1a3" ana="#an.perfidia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-dca9b86f2df9" ana="#an.maiestas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-6e359f2751bc" ana="#an.constantia"><bibl>sovrano</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-eeb1e295c3df" ana="#an.maiestas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-1432161d3e71" ana="#an.maiestas">Nota: Contesto (detto o discorso di un personaggio): virtù</seg>
+<seg type="analisi" corresp="#an-3d1166b067d2" ana="#an.temperantia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-f2b48424040c" ana="#an.crudelitas">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-4095b831169d" ana="#an.decorum">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-8c93dd0cc58f" ana="#an.maiestas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-ccb3a8bf50ac" ana="#an.maiestas"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-70abc3507e74" ana="#an.diligentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-62f3df09bf81" ana="#an.maiestas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-0d5a0bfea276" ana="#an.gravitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-33fe80a1f538" ana="#an.sapientia"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-1647dded7a40" ana="#an.maiestas"><bibl>Alfonso V d’Aragona</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di Alfonso V d’Aragona</seg>
+<seg type="analisi" corresp="#an-15020173f864" ana="#an.diligentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-df1108d11c30" ana="#an.maiestas"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-5d293314896b" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-1db0211978b0" ana="#an.clementia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-4c9b5cd19557" ana="#an.humanitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-95ef2b4133cd" ana="#an.gravitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-926c500c6ec3" ana="#an.gravitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-6c379eb572d1" ana="#an.superbia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-d503ed4978b3" ana="#an.decorum">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-ba58cd4d2816" ana="#an.maiestas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-d20ffb052611" ana="#an.defensor">Nota: Contesto (probabile): custos con oggetto politico «principatus»</seg>
+<seg type="analisi" corresp="#an-03183cfd83d0" ana="#an.aequitas">Nota: Contesto (precetto generale): virtù</seg>
+<seg type="analisi" corresp="#an-c4ca6c7d5551" ana="#an.defensor">Nota: Contesto (probabile): defensorem con oggetto politico «libertatis»</seg>
+<seg type="analisi" corresp="#an-7229c4afa832" ana="#an.fidelitas">Nota: Contesto (probabile): fedeltà (virtù politica); (azione narrata): virtù</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-in1"><head>L’opera</head><p>Il <hi rend="italic">De principe</hi> è un’epistola-trattato che Giovanni Pontano (1429-1503), umanista umbro al servizio degli Aragonesi di Napoli, scrisse nel 1468 per il giovane Alfonso duca di Calabria, figlio di re Ferrante e suo allievo. È il primo testo della teoria politica aragonese e uno degli specchi del principe più fortunati del Quattrocento.</p><p>La prima parte espone le virtù che procurano al principe l’amore dei sudditi: giustizia, religione, liberalità, clemenza, fede, umanità; vi si aggiungono la temperanza e la fortezza, il rifiuto dell’adulazione e la formazione presso i dotti. Gli esempi antichi (Scipione, Ciro, Cesare) si alternano a quelli moderni di Alfonso il Magnanimo e di Ferrante. La seconda parte riunisce i precetti sotto la nozione di <hi rend="italic">maiestas</hi>, fondata su <hi rend="italic">gravitas</hi> e <hi rend="italic">constantia</hi>: il comportamento negli affari pubblici e privati, nella giustizia, con i cortigiani e gli stranieri, e infine il portamento, l’abito, la voce e la parola del principe.</p><p>Pontano rielabora soprattutto il <hi rend="italic">De officiis</hi> di Cicerone, Seneca, Senofonte e la trattatistica umanistica (Petrarca, Vergerio, Platina, Patrizi), adattando a una monarchia forte, ma vincolata dalla legge, l’etica civile ereditata dagli antichi. Preferisce l’amore dei sudditi al timore, con un’impostazione laica che fa della religione anche uno strumento di governo; il principe vi appare come un esempio pubblico, guidato dall’intellettuale consigliere.</p></div><div xml:id="introduzione-in2"><head>Analisi stilistica e stilometrica</head><p>Il testo appartiene al XV secolo: il ritmo della prosa si misura con le clausole metriche (<hi rend="italic">numerus</hi>), e il <hi rend="italic">cursus</hi> vale come residuo della formazione medievale. Sulle 310 clausole analizzate le forme regolari del cursus sono il 63%, contro il 57% della distribuzione interna (χ² = 45). Le clausole metriche, i confronti a parità di quantità e il confronto stilometrico fra le parti si leggono nella pagina «Cursus e stilometria».</p><p>Le analisi sono state condotte con strumenti automatici e con l’ausilio dell’intelligenza artificiale, secondo le indicazioni di Fulvio Delle Donne; i risultati sono da considerare indizi da verificare sul testo.</p></div>
+</body></text>
+</TEI>
+
+<TEI xml:id="pagina-nota-al-testo" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Nota al testo</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="nota-al-testo-nt1"><head>Il testo</head><p>Il testo riproduce quello dell’edizione critica di Guido M. Cappelli (Roma, Salerno Editrice, 2003), fondata sulla stampa napoletana del 1490, rivista dall’autore (n), con l’apparato dei manoscritti che documentano le fasi redazionali fra il 1468 e il 1490: B (Yale, Beinecke 348), M (Marciano lat. XIV 107, del 1469, rivisto nel 1471), L (Holkham Hall 492), R e U (Valencia, Biblioteca Universitaria 833 e 781; U è del 1468), D (Dublino, Chester Beatty W. 108). Le varianti sono di natura grammaticale e stilistica e non toccano il contenuto.</p><p>La numerazione in 81 paragrafi è quella dell’editore e diventa qui la numerazione delle unità. L’apparato critico è riportato in fondo a ciascuna unità come nell’edizione a stampa. La traduzione italiana e le immagini delle pagine non sono riprodotte; l’introduzione e le note di commento sono state sintetizzate e riscritte per questa edizione digitale, e per la discussione completa si rinvia al volume.</p></div><div xml:id="nota-al-testo-nt2"><head>Criteri della conversione</head><p>Persone, luoghi e popoli sono stati marcati automaticamente con un dizionario comune alle edizioni di Textor; i nomi portati da più personaggi sono raccolti, in questa prima marcatura, sotto una voce comune, da distinguere nella revisione.</p></div>
+</body></text>
+</TEI>
+
+<TEI xml:id="pagina-cursus-stilometria" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Cursus e stilometria</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="cursus-stilometria-sez1"><head>Metodo</head><p>L’analisi riguarda il testo latino dell’edizione digitale (testo critico approvato, senza apparato e note). Per il cursus si sono considerate le clausole, cioè le ultime parole prima di ogni pausa forte (punto, punto e virgola, due punti, punti interrogativo ed esclamativo), escluse le parti in versi e le parole in corsivo, che nell’edizione dei MGH segnalano i passi ripresi da altre fonti; i monosillabi si uniscono alla parola seguente. Le clausole sono classificate secondo la posizione degli accenti contati dalla fine (secondo la proposta di Janson): <hi rend="italic">planus</hi> (5ª e 2ª sillaba), <hi rend="italic">tardus</hi> (6ª e 3ª), <hi rend="italic">velox</hi> (7ª e 2ª), <hi rend="italic">trispondaicus</hi> (6ª e 2ª); le altre, comprese quelle che terminano con un monosillabo, sono «altro». I principali tre, tuttavia, rispondono sostanzialmente ai seguenti schemi. Il <hi rend="italic">cursus planus</hi> è formato da un polisillabo parossitono (o piano che dir si voglia) seguito da un trisillabo pure parossitono, ed è esemplificabile con <hi rend="italic">víncla perfrégit</hi>, <hi rend="italic">retributiónem merétur</hi>, o anche <hi rend="italic">ópis est nóstrae</hi> (perché è legittima la soluzione del trisillabo in un monosillabo e in un bisillabo). Il <hi rend="italic">tardus</hi>, detto anche <hi rend="italic">ecclesiasticus</hi>, risulta da un polisillabo parossitono seguito da un quadrisillabo proparossitono (o sdrucciolo): esempî, <hi rend="italic">víncla perfrégeret</hi>, <hi rend="italic">felicitátis percípient</hi>, o anche, con l’ammesso scioglimento del quadrisillabo, <hi rend="italic">examinátis quae tángimus</hi>. Il <hi rend="italic">velox</hi> consta di un polisillabo proparossitono seguito da un quadrisillabo parossitono, <hi rend="italic">vínculum fregerámus</hi>, <hi rend="italic">consíliis et respónsis</hi>, e perfino <hi rend="italic">cándida nostra sígna</hi>. Il <hi rend="italic">trispondaicus</hi> è costituito da un polisillabo seguito da un quadrisillabo, ambedue parossitoni: <hi rend="italic">ésse videátur</hi>, (<hi rend="italic">una</hi>) <hi rend="italic">vóce clamavérunt</hi>. Oltre al <hi rend="italic">trispondaicus</hi>, tra i <hi rend="italic">cursus</hi> più problematici (prevalentemente per il XIV secolo) è da annoverare anche lo <hi rend="italic">scaber</hi>, denominato da Giovanni del Virgilio anche <hi rend="italic">velox trisillabus</hi>, che costituisce una forma alternativa del <hi rend="italic">tardus</hi>, del quale conserva la distribuzione degli accenti sulla sesta e sulla terza sillaba dalla fine, distinguendosene tuttavia per la successione di due proparossitoni, il secondo dei quali trisillabico (<hi rend="italic">celéstis cúrie glória</hi>). Le fonti medievali qui considerate, tutte consultabili in Textor, sono: Giovanni del Virgilio, <hi rend="italic">Ars dictaminis</hi>, che distingue quattro <hi rend="italic">cursus</hi>: <hi rend="italic">velox</hi> o <hi rend="italic">velox quatrisillabus</hi> (<ref target="https://www.cesura.info/textor/giovanni-del-virgilio-ars-dictaminis/edizione?sec=1&amp;n=11">§ 11</ref>), <hi rend="italic">contrarius</hi> o <hi rend="italic">planus quatrisillabus</hi>, detto anche <hi rend="italic">semivelox</hi>, cioè il <hi rend="italic">tardus</hi> (<ref target="https://www.cesura.info/textor/giovanni-del-virgilio-ars-dictaminis/edizione?sec=1&amp;n=12">§ 12</ref>), <hi rend="italic">scaber</hi> o <hi rend="italic">velox trisillabus</hi> (<ref target="https://www.cesura.info/textor/giovanni-del-virgilio-ars-dictaminis/edizione?sec=1&amp;n=13">§ 13</ref>), <hi rend="italic">planus</hi> o <hi rend="italic">contrarius trisillabus</hi> (<ref target="https://www.cesura.info/textor/giovanni-del-virgilio-ars-dictaminis/edizione?sec=1&amp;n=14">§ 14</ref>); Guido Faba, <hi rend="italic">Summula dictaminis</hi>, che descrive senza nome lo schema dello <hi rend="italic">scaber</hi> (<hi rend="italic">vestra subveniat bonitas</hi>, <hi rend="italic">annuet pietas</hi>: <ref target="https://www.cesura.info/textor/guido-faba-summula-dictaminis/edizione?sec=13&amp;n=1">cap. 13</ref>); Bichilino da Spello, <hi rend="italic">Pomerium rethorice</hi>, che conta un <hi rend="italic">velox</hi> e tre <hi rend="italic">plani</hi>: il <hi rend="italic">planus in prima regula</hi> corrisponde al <hi rend="italic">tardus</hi>, quello <hi rend="italic">in secunda regula</hi> al <hi rend="italic">planus</hi>, quello <hi rend="italic">in tercia regula</hi> (<hi rend="italic">vestra michi subveniat pietas</hi>) allo <hi rend="italic">scaber</hi> (<ref target="https://www.cesura.info/textor/alim-bichilinus-de-spelo-pomerium-rethorice/edizione?sec=1.32">I 32</ref>); Bene da Firenze, <hi rend="italic">Candelabrum</hi>, che misura le chiuse per numero di sillabe, considerando «spondeo» ogni bisillabo e «dattilo» ogni trisillabo proparossitono (<ref target="https://www.cesura.info/textor/bene-da-firenze-candelabrum/edizione?sec=VI.42&amp;n=2">VI 42</ref>). Nell’analisi automatica lo <hi rend="italic">scaber</hi> è contato insieme al <hi rend="italic">tardus</hi>, perché ha gli stessi accenti.</p><p>Per la stilometria si sono calcolati parole, rapporto forme/parole (TTR, che dipende dalla lunghezza del testo) e lunghezza media dei periodi, e la distanza Delta di Burrows sulle 80 parole più frequenti, su segmenti consecutivi di 3000 parole.</p></div><div xml:id="cursus-stilometria-sez2"><head>Il cursus</head><table><row><cell role="label">parte</cell><cell role="label">clausole</cell><cell role="label">planus %</cell><cell role="label">tardus %</cell><cell role="label">velox %</cell><cell role="label">trisp. %</cell><cell role="label">cursus %</cell></row><row><cell>1</cell><cell>310</cell><cell>15,2</cell><cell>20,0</cell><cell>10,6</cell><cell>16,8</cell><cell>63</cell></row><row><cell>totale</cell><cell>310</cell><cell>15,2</cell><cell>20,0</cell><cell>10,6</cell><cell>16,8</cell><cell>63</cell></row><row><cell>distribuzione interna</cell><cell>2706</cell><cell>24,5</cell><cell>10,3</cell><cell>8,2</cell><cell>14,2</cell><cell>57</cell></row></table><p>Nell’insieme le clausole regolari sono il 63% (planus 15%, tardus 20%, velox 11%, trispondaicus 17%), contro il 57% della distribuzione interna, in cui il velox è al 8%; χ² = 45 (con 4 gradi di libertà il valore critico per p = 0,001 è 18,5). Il cursus è ricercato, ma senza regolarità, e la forma più cercata rispetto all’atteso è il <hi rend="italic">tardus</hi>.</p></div><div xml:id="cursus-stilometria-sez3"><head>L’analisi stilometrica</head><p>Il testo è troppo breve per il confronto fra segmenti di 3000 parole.</p><table><row><cell role="label">parte</cell><cell role="label">parole</cell><cell role="label">TTR</cell><cell role="label">parole per periodo</cell></row><row><cell>1</cell><cell>6395</cell><cell>0,45</cell><cell>20</cell></row><row><cell>totale</cell><cell>6395</cell><cell></cell><cell></cell></row></table></div><div xml:id="cursus-stilometria-sez4"><head>Avvertenze</head><p>L’analisi è automatica e riguarda solo i testi approvati dell’edizione. La punteggiatura è quella dell’editore moderno, e l’attribuzione dell’accento può sbagliare nelle forme rare e nei nomi propri. I risultati sono indizi da verificare sul testo. L’analisi è stata condotta con l’ausilio dell’intelligenza artificiale (Claude, Anthropic), secondo le indicazioni fornite da Fulvio Delle Donne.</p></div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo critico</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+  <head>Ioannis Ioviani Pontani ad Alfonsum Calabriae ducem De principe liber</head>
+  <p n="1"><pb n="1"/>Publius <persName ref="#cornelio">Cornelius</persName> <persName ref="#scipione">Scipio</persName>, dux <persName ref="#alfonso-v">Alfonse</persName>, cui post ex <seg xml:id="an-f3a666b274fe" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtute</seg> Africano fuit cognomen, cum sibi aedilitatem petenti tribunos Plebis videret obsistere, quod nondum ad petendum legitima aetas esset: «Satis – inquit – annorum habeo, si me Quirites habilem facere volunt». Fretus enim <seg xml:id="an-311195745273" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtutibus</seg> suis, quanquam adolescens et ante tempus, magistratum tamen petere a populo non dubitavit.<note type="apparato"><p>Africano nD ] Africanus BMLRUD</p></note></p>
+  <p n="2">Te autem, vix dum <pb n="4"/>annos pubertatis egressum nec id petentem, pater vicarium Regni creavit decrevitque provintiam <placeName ref="#calabria">Calabriam</placeName>, videlicet non annis aut aetati haec tribuens tuae, sed <seg xml:id="an-8e51904610e9" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtutibus</seg>, quarum tanta apud omnes sit expectatio ut cunctorum et populorum et procerum Regni oculos in te unum converteris. Et <persName ref="#scipione">Scipio</persName> quidem eum se gessit in aedilitate ut Quirites postea non penituerit tanto favore ad ferenda suffragia in tribus suas discurrisse. Te autem decet anniti ut et patris iudicium et expectationem de te omnium exuperes, quod facile quidem praestabis si tibi ipse non defueris.</p>
+  <p n="3">Non deeris autem tibi si recta praecipientibus, si honesta monentibus obtemperaveris, si et ii quibus praepositus es et coeteri omnes, <seg xml:id="an-335daee03837" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.azione">iustitiam</seg>, <seg xml:id="an-6f154a1fb7d1" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.azione">pietatem</seg>, <seg xml:id="an-9a1a247f2530" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.azione">liberalitatem</seg>, <seg xml:id="an-c72b032b9202" type="virtu" subtype="clementia" ana="#an.clementia #an.rif.azione">clementiam</seg>, in te sitas esse intellexerint. Nihil enim ad conciliandos subiectorum animos tam valet, quam <seg xml:id="an-72137bca938d" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.azione">iustitiae</seg> ac divini cultus opinio. <seg xml:id="an-a2e5090c4b6c" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">Prudenter</seg> igitur Maro Phlegiam illum suum inducit <seg xml:id="an-1183f9e3e3d7" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.azione">iustitiam</seg> <seg xml:id="an-a047f4d5b84f" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.azione">religionemque</seg> collaudantem his verbis: «Discite <seg xml:id="an-5e28fc8d9c2c" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.detto">iustitiam</seg> moniti et non temnere divos».<note type="apparato"><p>liberalitatem BMLRUD ] liberalitem n</p></note></p>
+  <p n="4"><pb n="6"/><seg xml:id="an-0dbfc8bd3b97" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.azione">Iustitia</seg> enim in quo fuerit eius imperium aequo omnes animo patiuntur illiusque <seg xml:id="an-4d72aede3b76" type="virtu" subtype="temperantia" ana="#an.temperantia #an.rif.azione">moderationi</seg> sese etiam sponte subiciunt. Quod de <persName ref="#ciro">Cyro</persName> illo legimus, quem non <seg xml:id="an-75bc646cdbde" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.giudizio">iustitiae</seg> solum, sed omnium etiam regiarum <seg xml:id="an-82b9a3ea372e" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">virtutum</seg> exemplum fuisse creditum est.</p>
+  <p n="5">Quantum autem ad popularem comparandam <seg xml:id="an-3a5f9449d138" type="politica" subtype="amor-metus" ana="#an.amor-metus">benivolentiam</seg> <seg xml:id="an-11977a21d38a" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.azione">religionis</seg> valeat opinio docuit Macedo <persName ref="#alessandro">Alexander</persName>, qui etiam <seg xml:id="an-ef7e07bb46e0" type="virtu" subtype="superstitio" ana="#an.superstitio #an.rif.azione">superstitionem</seg> laudare solitus est, tanquam per eam in plebis animos rectores ipsi illaberentur. Qua <seg xml:id="an-ea5f21a3e782" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtute</seg> et <persName ref="#ciro">Cyrus</persName> hic de quo dixi et Camillus <pb n="8"/>et Africanus et praestantissimi quique viri excelluerunt, et avus tuus <persName ref="#alfonso-v">Alfonsus</persName> omnes aetatis suae multorumque ante seculorum reges superavit, quem sacra stata ritusque christianos ac solemnes cerimonias tanto cultu observasse certum est, ut ne ab ipsis etiam sacrosanctis pontificibus in hoc vinceretur.</p>
+  <p n="6">Qui imperare cupiunt duo sibi proponere imprimis debent: unum ut liberales sint, alterum ut <seg xml:id="an-65f3aaac7284" type="virtu" subtype="clementia" ana="#an.clementia #an.rif.azione">clementes</seg>. Princeps enim qui <seg xml:id="an-2dbbc6a4ab85" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.azione">liberalitatem</seg> exercuerit ex hostibus amicos, ex alienis suos, ex infidis fidos faciet. Peregrinos etiam et in extremis terris agentes ad se se amandum alliciet. <seg xml:id="an-962f395ab86f" type="virtu" subtype="clementia" ana="#an.clementia #an.rif.giudizio">Clementiam</seg> in quo esse senserimus illum omnes admiramur, colim<pb n="10"/>us, pro deo habemus. Utraque autem princeps deo maxime similis efficitur, cuius proprium est benefacere omnibus, parcere delinquentibus.<note type="apparato"><p>debent nMcLRUD ] habent Ma</p></note></p>
+  <p n="7">Fugienda autem omnino est <seg xml:id="an-b076e425d072" type="virtu" subtype="adulatio" ana="#an.adulatio #an.rif.giudizio">adulatio</seg>: aures enim adulantibus qui praebeat, is omnino suus esse desinet, ex aliorum assentationibus quam ex sua conscientia seque suaque ipse metiens.<note type="apparato"><p>praebeat... desinet n ] prebet... desinit BMLRUD</p></note></p>
+  <p n="8"><seg xml:id="an-a26d8d207d1a" type="virtu" subtype="ambitio" ana="#an.ambitio #an.rif.giudizio">Ambitionem</seg> quoque, ut quae multorum ac magnorum malorum altrix et parens sit, ab aula tua eiectam exterminabis, de qua idem sentio quod <persName ref="#tommaso">Thomas</persName> Pontanus gentilis meus, vir et <seg xml:id="an-413788653355" type="virtu" subtype="studium" ana="#an.studium #an.rif.giudizio">doctrina</seg> et multarum rerum usu clarus, quem dicere solitum accepi urbium regnorumque pestem esse ambitionem. Recte imperator Romanus Alex<pb n="12"/>ander quendam ex iis qui popularem auram tanto studio captabat ut in ea bonorum fines poneret, palo affigi iussit excitatoque mox igni ex materia minime arida faucibus fumo conclusis extingui, affirmans iure illum fumo perire quod fumum et vendere et emere solitus esset.</p>
+  <p n="9">Princeps qui se se hominem esse meminerit nunquam <seg xml:id="an-0eae97c94fcb" type="virtu" subtype="superbia" ana="#an.superbia #an.rif.azione">superbia</seg> efferetur, aequabilitatem sectabitur et cum omnia maxime e sententia caedere sibi videbit, tum maxime credet praeesse rebus humanis Deum, cui <seg xml:id="an-7581bf52b34a" type="virtu" subtype="superbia" ana="#an.superbia #an.rif.azione">superbia</seg> ipsa mirum in modum displiceat.<note type="apparato"><p>e sententia nD ] ex sententia BMLRUD praeesse rebus humanis n ] dominari in rebus humanis BMLRUD</p></note></p>
+  <p n="10">Quae promittas et cui etiam promittas videto. Non modo autem facultatum ac meritorum, sed etiam temporum atque ingeniorum habenda est ratio. In quo et alia multa consideranda sunt, et illud maxime quod nihil turpius sit quam <seg xml:id="an-7229c4afa832" type="virtu" subtype="fidelitas" ana="#an.fidelitas #an.rif.azione">fidem</seg> non servare, cuius tanta vis est ut, etiam hosti si data sit, servare tamen eam oporteat. Et cum sit fides, ut ab antiquis definitur, dictorum conventorumve <seg xml:id="an-e7223ced79b2" type="virtu" subtype="constantia" ana="#an.constantia #an.rif.azione">constantia</seg> et veritas, nihil antiquius veritate ipsa principi esse debere, declarat id quod a maioribus nostris sapientissime institutum est: ut liber Evangeliorum, quo divina continetur veritas, diebus singulis osculandus principi offeratur cum in re divina adest ut, ex eo colendae veritatis admonitus, meminerit studiosissimum se eius esse debere.<note type="apparato"><p>illud... quod BMLRUD ] illud... quo n hosti si data n ] si hosti data BMLRUD conventorumve n ] conventorumque BMLRUD</p></note></p>
+  <p n="11"><pb n="14"/>Imprimis autem studere oportet ut qui te adeunt facilem esse intelligant. Nihil enim tam alienum est a principe, nec quod aliorum in se odium tantopere concitet, quam asperitas et ea quae «morositas» dicitur. Contra vero, in omni vita maxime laudatur <seg xml:id="an-a8623bcde2e7" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.giudizio">comitas</seg> <seg xml:id="an-16d4eacdc902" type="virtu" subtype="gravitas" ana="#an.gravitas #an.rif.giudizio">gravitate</seg> temperata. Avus tuus hac una re potissimum <seg xml:id="an-0c17a1007f7e" type="politica" subtype="amor-metus" ana="#an.amor-metus">benivolentiam</seg> hominum sibi conciliabat, quod neminem patiebatur tristem a se abire illudque <persName ref="#tito">Titi</persName> frequens in ore habebat, non oportere quenquam a sermone principis tristem discedere.</p>
+  <p n="12">Qui temperantem te senserit turpia nunquam petere audebit. «O te fortunatum, <persName ref="#marco">Marce</persName> Cato – inquit <persName ref="#cicerone">Cicero</persName> – a quo rem improbam petere nemo audeat». Tum profecto principatu isto dignus iudicaberis et boni regis <seg xml:id="an-264f0a56b168" type="virtu" subtype="spes" ana="#an.spes #an.rif.giudizio">spem</seg> pollicebere, cum improbos insectaberis, oderis intemperantes, reicies mendaces.</p>
+  <p n="13">Admonitores quoque voluptatum, ut pes<pb n="16"/>tem pernitiosissimam, fugito: sunt enim animi quanvis bene instituti conquinatores; quibus qui delectetur impossibile est illum servare aliquem vitae modum: huius erit impudica pueritia, adolescentia effoeminata, senectus infamis. Habebat Nero <persName ref="#claudio">Claudius</persName> plurimos voluptatum conquisitores, quem tamen ipse exitum vitae habuit? Quem et alii multi ac fere omnes ab eo non dissimiles. Ambigam quid fuerit in <persName ref="#scipione">Scipione</persName> laudabilius: <seg xml:id="an-deaa8b24f38f" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.giudizio">fortitudo</seg> ne in bellis gerendis an in omni vita <seg xml:id="an-eda4b0514395" type="virtu" subtype="temperantia" ana="#an.temperantia #an.rif.giudizio">continentia</seg>. Altera enim bis aut ter hostem superavit, altera seipsum semper, quod eo fuit admirabilius, quod plurimi inventi sunt et inveniuntur quotidie, qui hostem vicerint, rarissimi qui se se, praesertim cum victoria <seg xml:id="an-a76aac70e815" type="virtu" subtype="superbia" ana="#an.superbia #an.rif.azione">insolentes</seg> intemperatosque efficiat.<note type="apparato"><p>conquinatores nD ] coinquinatores BMLRU inveniuntur BMLRUD ] iuveniuntur n</p></note></p>
+  <p n="14">Qui aliis praeest omnino vacuus esse debet affectibus. Ira nanque rectum quod sit cernere minime patitur, odium ad iniqua impellit, amor iudicium impedit, trahit ad vim inferendam <seg xml:id="an-ff1d2c47b573" type="virtu" subtype="luxuria" ana="#an.luxuria #an.rif.azione">libido</seg>, stimulat ad vindictam dolor, invidia praecipitem agit.</p>
+  <p n="15">Maxime autem hominis est et eius praesertim hominis qui principatum gerat, praesenti animo in adversis uti, <pb n="18"/>nec adversanti <seg xml:id="an-dd39bf644abc" type="politica" subtype="fortuna" ana="#an.fortuna">fortunae</seg> succumbere. <persName ref="#ferrante">Ferdinandus</persName> pater in initio regni, cum multorum simul procerum ac populorum, nonnunquam etiam integrarum provintiarum, ad Ioannem Andegaviensem defectiones nuntiarentur, nunquam mutavit vultum ne dum ut animo consternaretur, in ipsos defectores nullo unquam contumelioso dicto usus. Nuntiata rebellione magni cuiusdam viri, quem honoris causa non nomino (tametsi <seg xml:id="an-7f7521ed507b" type="politica" subtype="gloria" ana="#an.gloria">famae</seg> suae minime ipse pepercerit), hactenus commotus est, ut diceret dolere se quod talis vir et e tanta familia ortus seque maioribusque suis indignum fecisset. Coeterum Christo gratias agere, quod ne minima quidem ipse tanti patrandi facinoris causam illi praebuisset. Quid illud nonne invicti est et ex adversis etiam vires resumentis animi?<note type="apparato"><p>contumelioso BMLRUDC ] coutumelioso n tametsi famae suae minime ipse pepercerit nUD ] tametsi ipse famae suae minime pepercerit BMR tametsi ille famae suae minime pepercerit Lb e tanta n ] ex tanta BMLRUD</p></note></p>
+  <p n="16">Accepta Sarnensi clade, cum, praeter pauca admodum oppida, universum regnum ab rege descivisset convenissentque Ennecus Gevara comes arianensis et Honoratus Fundanus habendi senatus gratia, in extremis <pb n="20"/>et prope desperatis rebus, <persName ref="#ferrante">Ferdinandus</persName> frequenti senatu adeo <seg xml:id="an-e29466045ef7" type="virtu" subtype="magnificentia" ana="#an.magnificentia #an.rif.azione">magnifice</seg> de rebus suis locutus est ut non modo illorum animos confirmaverit, sed vel affirmaverit brevi se hostem pulsurum traditurumque liberis suis regnum multo stabilius quam sibi fuisset a patre relictum. Illud etiam in adversis confirmare maxime nos debet, quod ad summa non nisi maximis cum laboribus et periculis pervenitur.<note type="apparato"><p>convenissentque nMcLbRUD ] accessissentque ad eum BMaLa</p></note></p>
+  <p n="17">Ad haec quotus est qui aut patre aut praeceptore aut domino ita facili et laeni uti cupiat ut obiurgari se ab illo nunquam velit? <seg xml:id="an-43b32fe49013" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.giudizio">Sapienter</seg> igitur dictum est: «Quos Deus amat corrigit et castigat». Quapropter tenere hoc oportet, quod rerum humanarum et imbecillitatis nostrae moderator et rector Deus, hoc maxime modo temeritati hominum consulat. Multos enim (quod quotidie etiam videmus) secunda <seg xml:id="an-b1f70c4f6916" type="politica" subtype="fortuna" ana="#an.fortuna">fortuna</seg> praecipites egit, cum quibus quanto melius actum esset, si non plenis semper velis, sed adverso interim vento delati essent.<note type="apparato"><p>quanto melius n ] melius BMLRUD</p></note></p>
+  <p n="18">Quid quod non raro videmus adversas res magnorum praebuisse causas bonorum? <persName ref="#alfonso-v">Alfonsus</persName>, de quo dixi et saepius dicam, navali praelio superatus, a Genuense capitur, tanquam regno <placeName ref="#napoli">Neapolitano</placeName>, quod postea contigit, <pb n="22"/>ex captivitate potiturus ac nisi victus prius non esset tandem victor futurus. Adde quod, nescio quo pacto, parta ac retenta cum labore magis nos delectant carioraque multo habemus, quam si aut casu aliquo oblata essent aut si curam eorum nullam habere nos oporteret.</p>
+  <p n="19">Secundae quoque res sunt tanquam <seg xml:id="an-713edba54a2e" type="politica" subtype="exemplar" ana="#an.exemplar">speculum</seg> quoddam nostri quae, ut de magistratu dicere solemus, qualis quisque sit apertissime ostendunt. Quamobrem tum maxime servanda erit <seg xml:id="an-8179fd4e33fe" type="virtu" subtype="temperantia" ana="#an.temperantia #an.rif.azione">continentia</seg>, cum quicquid libuerit licuerit. Cohibendus erit animus ne efferatur, ne insolescat, ne obliviscatur sui ipsius atque ita instituendus ut se e libertate in servitutem, e divitiis in paupertatem et ex alto atque illustri loco in infima obscuraque deici aliquando cogitet. Bellorophontes, ut est in fabulis, cum equo illo alato ferretur et sublimem teneret aëra, praeceps excussus est, quo casu, ut est in vetere versu: «miser ac moerens terris erravit alien<pb n="24"/>is». Quod evenire saepissime iis solet qui, secundis rebus inflati, <seg xml:id="an-ae33907f65b5" type="virtu" subtype="superbia" ana="#an.superbia #an.rif.azione">superbe</seg> nimis et intemperanter agunt.<note type="apparato"><p>Cohibendus... obliviscatur nUD ] Cohibendus erit animus ut non effeipsius atque ita instituendus ut n ] ipsius ut BMaLRUD ipsius sed ut Mc e libertate... e divitiis... aliquando cogitet n ] ex libertate... ex divitiis... aliquando posse cogitet BMLRUD</p></note></p>
+  <p n="20">«Beatum illum – <persName ref="#platone">Plato</persName> dicit et <persName ref="#cicerone">Cicero</persName> refert – cui etiam in senectute contigerit ut <seg xml:id="an-f392d710474d" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.detto">sapientiam</seg> verasque opiniones assequi possit». Praeclare quidem, sed ut in senectute valeamus assequi, iacienda sunt fundamenta ab adolescentia, quibus bene iactis, tanquam in domo bene aedificata non est verendum ut corruamus.</p>
+  <p n="21">Optima autem fundamenta sunt adolescentis ad <seg xml:id="an-d7eef3e6c493" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">sapientiam</seg> assequendam si, cum <seg xml:id="an-b3bcc435ea7b" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">sapiens</seg> id aetatis esse non possit propter teneritatem atque inscitiam qua nec videre nec agere res optimas valet, quod certe potest, eorum qui habentur sapientes consuetudine delectetur; quo de genere est illud eiusdem <persName ref="#cicerone">Ciceronis</persName>, cum ait ita se a patre deductum ad Scevolam sumpta virili toga ut, quoad posset et liceret, a senis latere nunquam discederet.<note type="apparato"><p>teneritatem atque n ] teneritatem et BMLRUD cum ait nMaLRUD ] qui ait BMc</p></note></p>
+  <p n="22">Primum enim est ut colere sapientes assuescat; secundum ut illorum dictis aures libenter adhibeat; tertium ut eorum se quam maxime similem esse velit, quorum non modo facta, sed etiam dicta imitari contendat. Ex quibus principiis usus, deinde progressionibus, ad quam contendit <seg xml:id="an-0ed6c9c22eb6" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">sapientiam</seg> victor consequetur.<note type="apparato"><p>quorum non n ] quorumque non BMLRUD</p></note></p>
+  <p n="23">Delegit pater tuus tum viros primarios, tum in omni genere laudis probat<pb n="26"/>os homines, quorum consiliis et admonitionibus formarere; non quod ipse per te tibi non sufficias, sed quod novellae solent arbores, ut iis tanquam adminiculis quibusdam innitare. Hi tibi de rebus gravioribus disserentes audiendi sunt non minus quam ipsi philosophi: quibus enim ad res gerendas melioribus uti potes magistris quam iis qui multa et magna gesserint?</p>
+  <p n="24">Avus tuus <persName ref="#alfonso-v">Alfonsus</persName>, ne a domesticis recedam exemplis, Antonio poetae incredibili quadam voluptate operam dabat aliquid ex priscorum annalibus referenti, quin etiam veterum ab eo scriptorum lectiones singulis diebus audiebat ac, licet multis magnisque interim gravaretur curis, nunquam tamen passus est horam «libro» dictam a negociis auferri.<note type="apparato"><p>dictam a negociis nD ] dictam negociis BMLRU</p></note></p>
+  <p n="25">Mirum est enim quantum valeat ad optimam vitae institutionem assidua et <seg xml:id="an-d80bb66fb128" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">diligens</seg> lectio. Nam si, ut <persName ref="#scipione">Scipionem</persName> dicere de se solitum scribit Crispus: «maiorum imagines mirum in modum intuentes ad <seg xml:id="an-ab3ebfe659d4" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.detto">virtutem</seg> excitant», quanto magis illorum dicta factaque imitatione digna, saepius animo repetita et ante oculos posita, commov<pb n="28"/>ere debeant!<note type="apparato"><p>excitant nBLRUD ] excitare M debeant nUD ] debent BMLR</p></note></p>
+  <p n="26">Avus nunquam sine libris in expeditionem profectus, tentorium in quo asservabantur iuxta se poni iubebat cumque nullas Fabiorum, Marcellorum, <persName ref="#scipione">Scipionum</persName>, <persName ref="#alessandro">Alexandrorum</persName>, Caesarum haberet imagines alias quas intueretur, libros inspiciebat, quibus gesta ab illis continerentur. Cuius te nomen referentem hoc eius exemplum, ut alia multa, imitari maxime oportet: ut enim avo turpe non esset vinci a nepote in litteris, sic nepotem te <seg xml:id="an-3856ac2cd589" type="politica" subtype="gloria" ana="#an.gloria">gloriae</seg> eius deesse turpe sit et dedecorosum.<note type="apparato"><p>Avus nBLRUD ] Avus tuus M</p></note></p>
+  <p n="27">Neque illis assentiendum est qui litteras accusant, qui si propterea contemnendas ducunt quod discendae non sint tanquam non necessariae, nescio quid sit quod ipsi discendum putent. Quid est enim, per Christum, tam necessarium quam multa scire atque ea tum in cognitione naturae et rerum occultarum, tum in memoria rerum praeteritarum et clarorum virorum exemplis posita? Nisi si quid honestum quid turpe, quid bonum quid malum, quid expetendum contra quid fugiendum, quid aegrotantibus iucund<pb n="30"/>um quid valentibus noxium sit scire ipsi non putent necessarium; qua vero ratione lautius convivium paretur scire solum putent esse necessarium.<note type="apparato"><p>non putent necessarium nMc ] non putent esse necessarium MaBLRUD ratione lautius nBLRUD ] ratione eo lautius M</p></note></p>
+  <p n="28">Sin fortasse quod sint indignae homine, ii falluntur omnino et, quod dici solet, «tota errant via». Quid enim homine dignius quam inter coeteros excellentem esse? Excellere autem <seg xml:id="an-df927c63f7b2" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">doctrina</seg> praeditos vel ex eo iudicari potest, quod in maximis gerendis rebus consiliisque capiendis primum semper locum ii tenent qui docti habentur. Neque enim pueros statim grammaticis esse tradendos a quibus erudiantur consentirent omnes, si litterae indignae illis futurae essent postquam viri pervasissent.</p>
+  <p n="29">Sed sunt quidam qui ut ignorantiam suam, de qua etiam gloriari audent, defendant, ipsi de litteris litteratisque hominibus male sentiant, malo ocio et langori dediti. Licet autem non omnes qui inter doctos numerantur nota car<pb n="32"/>eant, vitium tamen non ad litteras, sed ad ipsorum ingenia referendum, quanquam litterae ipsae propter celebritatem conspectius illud efficiant. Sed et hoc necesse est, ut et ipsi fateantur, ex iis etiam quos idiotas vulgus appellat quique litteras nesciant, plurimos esse teterrimorum vitiorum maculis respersos inquinatosque qui, ut aliis careant, illo certe non carent, quod indocti ignorantesque sunt: quo quid aut esse contemptius aut homine indignius potest?<note type="apparato"><p>ocio et langori nUD ] ocio ac langori BMLR ut et ipsi nUD ] ut ipsi BMLR inquinatosque nD ] coinquinatosque BMLRU quid aut esse contemptius aut homine indignius potest n ] quid potest esse aut</p></note></p>
+  <p n="30">Urbe perterrita et quid consilii caperet incerta metu Catilinae coniuratorumque aliorum, plebis patrumque communi consensu maturatum est ad consulatum demandandum M. Tul. <persName ref="#cicerone">Ciceroni</persName>, quanquam novo homini et inquilino, primariis civitatis viris praeteritis, videlicet non Harpinum aut maiorum imagines tantam ei expectationem comparaverant, sed insignes litterarum tituli et adducta e rhetorum scholis in forum senatumque <seg xml:id="an-c151bfa1b859" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">eloquentia</seg>.<note type="apparato"><p>comparaverant nBMLR ] concitaverant U conconcita paraverant D</p></note></p>
+  <p n="31">Mortuo <persName ref="#nicola">Nicolao</persName> quinto Pontifice Maximo, quod de Marino Tomacello qui per id tempus <placeName ref="#roma">Romae</placeName> agebat <seg xml:id="an-9051aeab8a38" type="autorialita" subtype="testimonianza" ana="#an.testimonianza #an.rif.scrivente" cert="medium">audivi</seg>, cum ei successisset <pb n="34"/>Calistus timereturque ne a <persName ref="#giacobbe">Iacobo</persName> Picinino bellum moveretur atque ad eum accessisset magnus quidam vir, novo tamen quod immineret bello perterritus, non esse – inquit – quod Picininum vereretur: habere enim ecclesiam Christi tria millia et amplius <seg xml:id="an-fe76779cafab" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">litteratorum</seg> hominum, quorum consiliis sapientiaque omnes omnium simul <placeName ref="#europa">Europae</placeName> ducum conatus facile reprimi atque contundi possent. Sed non sit mihi longius nunc cum his certamen; neque enim litterae patrocinio meo indigent, apud te praesertim; locus hic tantum attingendus fuit, non explicandae laudes earum in quibus connumerandis finem facio ne, illas laudans, videar de meis studiis aliquid praedicare.</p>
+  <p n="32">Illud tamen nullo modo praeterierim quod, victo captoque Antonio <persName ref="#caldora">Caldora</persName>, avus tuus cum exercitu in Pelignos profectus, cum pervenisset in locum unde Sulmo poterat despici, percunctatus an ea, ut ferretur, <persName ref="#ovidio">Ovidii</persName> esset patria et qui aderant affirmassent, urbem salutavit gratiasque genio loci egit, in quo tantus olim poeta genitus esset, de cuius laudibus cum non pauca disseruisset, tandem <seg xml:id="an-936cbeb8181f" type="politica" subtype="gloria" ana="#an.gloria">famae</seg> eius magnitudine commotus: «Ego – inquit – huic regioni quae non parva regni <placeName ref="#napoli">Neapolitani</placeName> nec contemnenda pars est, libenter cesserim si temporibus meis datum esset hunc poetam ut haberent, quem mortuum pluris ipse faciam quam omnis Aprutii dominatum».<note type="apparato"><p>nullo modo nBLRUD ] nullo pacto M laudibus nBLRUD ] laude M</p></note></p>
+  <p n="33"><pb n="36"/>Et quoniam non semper agendis negociis occupati esse possumus et a libris secedendum est aliquando faciendaeque sunt intermissiones ac quaerenda tum animi tum corporis laxamenta, videre oportet ut cessatio omnis careat <seg xml:id="an-7b936c3c9694" type="virtu" subtype="ignavia" ana="#an.ignavia #an.rif.azione">ignavia</seg>, ne cum relaxari quaerimus, desidiosi effoeminatique efficiamur; eritque ocium ut sine negocio sic absque <seg xml:id="an-4f4aa860590b" type="virtu" subtype="ignavia" ana="#an.ignavia #an.rif.giudizio">segnitia</seg>: nam ut agrum, quamvis uberi sit solo, <seg xml:id="an-6ae682ea3c7f" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">prudens</seg> tamen agricola cessare patitur, qui tamen, si diutius cesset, sentibus fruticibusque obsitus squalet, sic ubi animum ocio torpere nimio patiemur, efficietur ut iure illa in nos dicantur: «Pluma Sardanapali», «Epicuri de grege porcum», et si qua dici aut fingi possunt indigniora opprobria.<note type="apparato"><p>uberi nBMaUD ] huberi McLR</p></note></p>
+  <p n="34">In hac <pb n="38"/>cessatione dandus erit locus aliquis <seg xml:id="an-50a96f0c008d" type="virtu" subtype="facetia" ana="#an.facetia #an.rif.azione">iocis</seg> facetiisque quibus animus recreetur quodque ait Laberius, facundum comitem in via pro vehiculo esse, ad istam quam dico cessationem transferendum. Adhibendi sunt etiam musici qui tum cantu tum chordis oblectent animum et curas permulceant; dandum quoque aliquid istrionibus. Avus tuus meridianis horis arcu se cum iuvenibus exercebat, Augustus pila et folliculo. Venatio quoque et aucupium corpus animumque maxime reficiunt. Pater tuus istud aetatis equis operam dabat, <persName ref="#ciro">Cyrus</persName>, apud <persName ref="#astiage">Astyagem</persName> avum, puer equum agere et conclusas horto feras iaculo ferire doctus, postquam adolevit, aut aprum aut leonem in silvis petebat. Itaque non iniuria apud Maronem praecipue laudi datur Pico quod esset «equum domitor debellatorque ferarum».<note type="apparato"><p>conclusas horto nD ] conclusas in horto MbLbR conclusas in orto</p></note></p>
+  <p n="35">Omnium autem primum studere oportet ut ab iis potissimum amere quibus corporis ac rerum familiarium curam permiseris; quod faciens vives securior et amor iste, cum inter familiares altius egerit radices, latius postea evag<pb n="40"/>atus, non modo inter populares subiectosque, sed externos quoque diffundetur. Quem enim quisque amat, eum, si fieri possit, vivere perpetuo expetit nullique minus exercitu opus est, quanquam haud scio an ulli maiores sint copiae quam ei qui plurimum ametur. Iure igitur videri potest dictum quod <persName ref="#tommaso">Thomas</persName> Pontanus libenter usurpabat: amorem nunquam fecisse stipendium. Illud etiam eiusdem est non minus <seg xml:id="an-23cf315d6810" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.giudizio">prudens</seg>: amorem inermem quidem incedere, dormire tamen loricatum. Ad conservandum autem et magis indies augendum familiarium et eorum quos intimos habeas amorem illud maxime valet, ut <seg xml:id="an-8740945c5f18" type="politica" subtype="amor-metus" ana="#an.amor-metus">amari</seg> se abs te intelligant. Vetus enim est et <seg xml:id="an-2ac87476059b" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.giudizio">prudens</seg>: «Si vis <seg xml:id="an-e97686ce8dff" type="politica" subtype="amor-metus" ana="#an.amor-metus">amari</seg>, ama», quod ex eo potissimum iudicabunt, si secundis rebus suis senserint te laetari, dolere plurimum adversis.<note type="apparato"><p>est et n ] est illud et BMLRUD senserint nBLRUD ] intellexerint M dolere plurimum n ] dolere autem BMLRUD</p></note></p>
+  <p n="36">Devinciet autem illorum animos ac imprimis fidos faciet <seg xml:id="an-6bb12ac5cad2" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.azione">liberalitas</seg> gratitudini coniuncta, quae in principibus modum non potest excedere, quanquam nec semper nec cum omnibus eadem sit lex tenenda ne, dum assuescunt quotidie accipere, si retrahere aliquando manum necessitas coegerit aut honesta <pb n="42"/>ratio suaserit, mutent animum et, tanquam iniuriam aliquam acceperint, quaerant quonam modo valeant ulcisci.</p>
+  <p n="37">Multum etiam conferet <seg xml:id="an-c015e1542ab0" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.azione">humanitas</seg>, qua <seg xml:id="an-084c0c8f4c9a" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtute</seg> cum excelleas, necesse est non modo ut ab intimis tuis amere multum, sed a coeteris omnibus.<note type="apparato"><p>conferet nBLRD ] confert MU</p></note></p>
+  <p n="38"><persName ref="#ciro">Cyrus</persName> hic, quem imitari te maxime cupio, qua tempestate ob inopiam <seg xml:id="an-974c16a4389a" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.azione">liberalitate</seg> uti minime poterat, <seg xml:id="an-9ecb9b5ea631" type="politica" subtype="amor-metus" ana="#an.amor-metus">benivolentiam</seg> suorum <seg xml:id="an-46acc8183c0e" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.azione">humanitate</seg> conabatur assequi, quippe quibus etiam in faciundo opere adiutor adesset ac laborum socius. Nam postea quam regno <orgName ref="#assiri">Assyriae</orgName> potitus est, nullum in eos <seg xml:id="an-042c05a594c6" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.azione">liberalitatis</seg> genus exercere praetermisit, cum non pecuniam sed amicos, quibus ipse plurimum contulisset divitiarum, suos esse thesauros duceret; quanquam non modo familiares et amicos, sed e subiectis unumquenque, adeo laetaretur copia rerum abundare ut boni regis proprium officium, quin et opus esse diceret etiam civitates beatas efficere.<note type="apparato"><p>in faciundo nBLRUD ] in faciendo M adesset ac n ] adesset et duceret nBMcLRUD ] diceret Ma BMLRUD e subiectis n ] ex subiectis</p></note></p>
+  <p n="39">Non tam autem studendum est ut liberalis habeare <pb n="44"/>atque humanus quam cavendum ab iis vitiis quae his <seg xml:id="an-15f77ebaf594" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.precetto">virtutibus</seg> dicuntur contraria. Non sentiant te avidum alieni neque inhiantem iis quae ipsi in delitiis et cara admodum habeant. Dominum enim cupidum necesse est <seg xml:id="an-2e36da8b7641" type="virtu" subtype="avaritia" ana="#an.avaritia #an.rif.precetto">rapacem</seg> fieri, iure iniuriaque vim inferentem, ut cupito potiatur. Hinc proscriptiones, exilia, cruciatus, caedes; hinc etiam postea contigit vere illud dici: «Ad generum Cereris sine caede et vulnere pauci / descendunt reges et sicca morte <seg xml:id="an-0cc4a0fa0493" type="politica" subtype="tyrannis" ana="#an.tyrannis">tyranni</seg>». Ad haec, quid magis alienum a regibus aut ipsorum securitati minus conducens quam quod, cum ipsi praebere se coeteris debeant <seg xml:id="an-49537713b9c5" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.azione">humanitatis</seg> exemplum, difficiles et <seg xml:id="an-7e15f613067a" type="virtu" subtype="superbia" ana="#an.superbia #an.rif.azione">superbos</seg> agant? <seg xml:id="an-235acbb55f92" type="virtu" subtype="crudelitas" ana="#an.crudelitas #an.rif.giudizio">Inhumanitas</seg> enim mater est odii ut <seg xml:id="an-dc302aee9b45" type="virtu" subtype="superbia" ana="#an.superbia #an.rif.giudizio">superbia</seg> <seg xml:id="an-f45db14f90ad" type="virtu" subtype="crudelitas" ana="#an.crudelitas #an.rif.giudizio">crudelitatis</seg>, malus utraque et vitae et principatus <seg xml:id="an-d20ffb052611" type="politica" subtype="defensor" ana="#an.defensor">custos</seg>.<note type="apparato"><p>habeare atque n ] habeare et BMLRUD sentiant BMLRUD ] sentient n habeant n ] habent BMLRUD contigit nUD ] contingit BMLR praebere se coeteris nUD ] coeteris se praebere B se nRUD ] mali utraque... custodes BM mali... custodes L</p></note></p>
+  <p n="40"><pb n="46"/>Me puero, Angelottus cardinalis, quod asperiorem se et nimis etiam tenacem erga suos praeberet, a famulo quem cubiculi curam habere iusserat, iugulatus est. Quid <seg xml:id="an-ef5d03d4d2da" type="politica" subtype="tyrannis" ana="#an.tyrannis">tyrannis</seg> eveniet, quando ii qui sacrosancti habentur hunc exitum vitae non evadunt? Quem cum semper timeant, quibus eos necesse est curis angi et tanquam adhibitis tormentis cruciari noctesque diesque?</p>
+  <p n="41">Tradunt Masinissam, cuius olim in <placeName ref="#africa">Africa</placeName> late patens fuit imperium, cum ne filiis quidem fideret, corporis custodiam commisisse canibus quos multos et feroces alebat: quam hic securus vixerit ex hoc uno plane iudicari potest, quod canibus quam filiis plus fidei haberet. Quo ut non securiores sic non minus infelices vixerunt Pheraeus <persName ref="#alessandro">Alexander</persName> et Syracusanus Dionysius, quorum alter ad Theben uxorem, quam perdite etiam amabat, cum introire vellet, barbarum quendam et eum notis compunctum threiciis – ut <persName ref="#cicerone">Cicero</persName> refert – stricto gladio iubebat ante ire praemittebatque de stipatoribus suis qui muliebres arculas perscrutarentur et ne quod in vestimentis telum occultaretur exquirerent. Alter vero, cum duas haberet uxores, Aristomaden et Dorida, neutrius unquam complexum petiisse dicitur nisi vestibus prius excussis. In cubiculum quoque, quod lata cinxerat fossa, ligneo <pb n="48"/>ponte se se recipiebat. Quin etiam filias a quibus ante tondebatur ubi adultas vidit, veritus cultrum illis committere, candente carbone capillum sibi aduri faciebat.<note type="apparato"><p>fuit imperium nUbD ] imperium fuit BMLRUa perscrutarentur nBLRUD ] scruptarentur M</p></note></p>
+  <p n="42">Vetus etiam sententia est nec auctoritate carens nec eventu: alienam <seg xml:id="an-7ebbb6049c58" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">virtutem</seg> regibus semper esse formidolosam. Quibus, si tanta esset cura <seg xml:id="an-0f2249bc6166" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtutis</seg> honestandae quantis praemiis minus bonos interdum prosequuntur, profecto regum res quietius haberent nec misceri eas cerneremus aut regna ipsa, pulsis <seg xml:id="an-1f56b49005fd" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.azione">iustis</seg> dominis, ad ignotos non raro transferri. Quamobrem, quoniam regni <placeName ref="#napoli">Neapolitani</placeName> et ampli et opulenti successio ad te pertinet, hortor ac moneo uti, paterna avitaque imitatus vestigia, eum te a puero instituas ut probatissimos quosque et <seg xml:id="an-ad29148d5a9a" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtute</seg> praeditos complecti assuescas. Est autem <seg xml:id="an-2edde304f4aa" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtutis</seg> ea natura ut in quo sit latere diu <pb n="50"/>non possit.<note type="apparato"><p>et virtute praeditos nBMcLRUD ] et opulentissimos, virtute praeditos Ma</p></note></p>
+  <p n="43">Sedebat aliquando Antonius <persName ref="#panormita">Panhormita</persName> de lectione fessus in vestibulo Pliniani sui, quae villa est haud procul <placeName ref="#napoli">Neapoli</placeName> in litore Resinati. Cumque inter eos qui aderant esset de <seg xml:id="an-595b3ff88a64" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtute</seg> quaestio dixissetque Antonius splendidissimum eius lumen esse, praeteriens villicus: «Nescio quam – inquit – <seg xml:id="an-c29cdba305ac" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.detto">virtus</seg> ista quam dicis splendeat, Antoni, sed certe scio me, diutius illius contemplandae desiderio captum, intueri eam nunquam potuisse». Ad quae, surridens Antonius: «Tu quidem, bone vir, de asello quem per imprudentiam amissum nondum invenisti dicere bellissime poteras, sed dic, quaeso, quid putes esse in orbe splendidissimum?». «Solem» inquit ille. «Atqui solem caeci non vident; non vident – respondit – quod ii sint oculis capti: multo ergo splendidior est <seg xml:id="an-c572fde7821a" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.detto">virtus</seg> quam etiam caeci apertissime videant».<note type="apparato"><p>eius lumen esse n ] esse eius lumen BMLRUD</p></note></p>
+  <p n="44">Prima igitur <seg xml:id="an-e4edf888dbfa" type="virtu" subtype="spes" ana="#an.spes #an.rif.azione">spes</seg> quam polliceri de te populis debes (quod quidem facis) illa sit, ut delectari te praestantissimorum hominum consuetudine intelligant; quod cernentes sperabunt futurum te eum in quo sint reposita <seg xml:id="an-7bee6cc0c56d" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtutibus</seg> praemia, quam tui expectationem magis magisque in dies <pb n="52"/>et concitabis et augebis siquo maiorem quis <seg xml:id="an-fd455ee3d3f1" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtutis</seg> opinionem praebuerit, hoc illum in honore maiore haberi abs te cognoverint; quorum hominum etsi exiguus est numerus (<seg xml:id="an-418b06c0bc5b" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtus</seg> enim ut coetera bona rara est), idem tamen circa <seg xml:id="an-442dd60e02cc" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtutem</seg> contingit quod circa bonarum artium quanque videmus solere contingere. Ut enim, si aut poeticae aut phisicae sit honor propositus, magnus erit illorum numerus qui clarere in eis studeant, eodem modo plurimi ut <seg xml:id="an-dda760c41505" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtutem</seg> assequantur contendent, si praemia quoque quae <seg xml:id="an-fc13341d3395" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtuti</seg> debentur, una se consecuturos speraverint. <persName ref="#lorenzo">Laurentius</persName> Vallensis, cum ab eo quaesisset <persName ref="#nicola">Nicolaus</persName> quintus Pontifex Maximus cur senex iam et in latinis litteris consumatus tanto studio graecas disceret: «Ut duplicem – inquit – abs te, Pontifex, mercedem accipiam».<note type="apparato"><p>magis magisque in dies nBMcRUD ] magis in dies Ma magis atque magis</p></note></p>
+  <p n="45">Et quoniam <seg xml:id="an-f2013538e7b4" type="politica" subtype="fortuna" ana="#an.fortuna">fortuna</seg> principum in edito et praelustri sita est loco praebetque se se spectandam omnibus, studendum est ut dicta factaque tua omnia eiusmodi sint quae non modo laudem tibi atque auctoritatem pariant, sed et famil<pb n="54"/>iares et populares ipsos ad <seg xml:id="an-86de0d515c72" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtutem</seg> excitent; ad quam nulla eos res magis excitabit quam spectata ipsis <seg xml:id="an-4efdbcde59d9" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtus</seg> tua et mores quam probatissimi. <seg xml:id="an-ccca5576a587" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.giudizio">Prudentissime</seg> igitur Claudianus: «componitur orbis / regis ad <seg xml:id="an-773333e980fa" type="politica" subtype="exemplar" ana="#an.exemplar">exemplar</seg>». Quid illud? Nonne proverbii locum tenet?: «Dominus qualis sit familiam ostendere».<note type="apparato"><p>studendum est nD ] conandum est BMLRU laudem tibi atque auctoritatem n ] laudem admirationemque tibi BMLRUD</p></note></p>
+  <p n="46">Maxime autem opinionem tum subiectorum tum coeterorum hominum conciliabit ea quae nunc a quibusdametiamnonindoctisviris,quanvisparumproprie,«<seg xml:id="an-d7f125bf9d03" type="virtu" subtype="maiestas" ana="#an.maiestas #an.rif.detto">maiestas</seg>» vocatur. Sed non sit mihi de verbo controversia: vulgus in hoc sequar, in quo veniam mihi dari a te postulo. Est autem ea principum propria comparaturque arte et <seg xml:id="an-98a89a8c4499" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.giudizio">diligentia</seg> multa habetque ortum a natura. Primum igitur oportet teipsum ut cognoscas intelligasque te gerere principis personam: quod intelligens, in omnibus tum dictis tum factis <pb n="56"/><seg xml:id="an-f31e1024e843" type="virtu" subtype="gravitas" ana="#an.gravitas #an.rif.giudizio">gravitatem</seg> servabis atque <seg xml:id="an-aea238ed1c4b" type="virtu" subtype="constantia" ana="#an.constantia #an.rif.giudizio">constantiam</seg>.<note type="apparato"><p>nunc a quibusdam etiam nUD ] nunc etiam a quibusdam BMLR</p></note></p>
+  <p n="47">Cumque omnis tum consultatio tum actio sit de consiliis capiendis, aut de rebus publicis aut privatis, in capiendis consiliis oportet multa audire, plurima circumspicere, causas singulorum quae dicuntur exquirere, non statim assentiri nec semper etiam palam improbare, oculis nutuque multa declarare, multa etiam pensitantem animo vultu praeteferre; sententias aliorum ita examinare ut mentes dicentium videare velle introspicere; quod ipse sentias aut non statim aut solum paucis aperire; in dicendo cautum et brevem esse, pro rerum tamen qualitate; parce reprehendere, rarenter et non nisi maxima ex causa obiurgare; laudare cum <seg xml:id="an-9e992717eb9a" type="virtu" subtype="gravitas" ana="#an.gravitas #an.rif.giudizio">gravitate</seg>, <seg xml:id="an-7f68958daad7" type="virtu" subtype="iracundia" ana="#an.iracundia #an.rif.giudizio">iracundiam</seg> cohibere tanquam <seg xml:id="an-b93544d7d657" type="virtu" subtype="maiestas" ana="#an.maiestas #an.rif.giudizio">maiestatis</seg> inimicam; in nullo ita efferri ut, quod aiunt, lineam transeas. Ex his igitur atque aliis quae natura, tempus, res et ars docuerit, de quibus nulla certa praecepta tradi possent, nascetur admiratio quaedam, sine qua <seg xml:id="an-a6df984f1a43" type="virtu" subtype="maiestas" ana="#an.maiestas #an.rif.azione">maiestas</seg> esse nullo modo potest.<note type="apparato"><p>sit de consiliis n ] sit aut pro consiliis B sit aut de consiliis MLRUD reprehendere rarenter nBMaLRUD ] reprehendere et rarenter Mc possent n ] possunt BMLRUD</p></note></p>
+  <p n="48">Publicae vero res (voco autem publicas quae ad quiet<pb n="58"/>em populorum et regni <seg xml:id="an-7a95ff1e211f" type="virtu" subtype="temperantia" ana="#an.temperantia #an.rif.azione">moderationem</seg> pertineant) arte alia tractandae sunt. Urbium legatis conspectum tuum adeuntibus mansuetum te et facilem praebeas; mandata referentes eo vultu audies ut fiduciam eis ad dicendum des. Cum vero dimittentur, ita eos dimittes ut qui honesta et <seg xml:id="an-f24382e67797" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.azione">iusta</seg> facile abs te impetrari posse intelligant; nec his contentus, honoribus quoque et donis, quae grata illis esse foreque cognoveris, honestabis atque afficies. Quae vero aut minus honesta aut non satis aequa petierint, ea non semper nec palam nec tristiore vultu aut gravioribus verbis deneganda sunt, sed potius ostendendum est non ideo ea te non concedere quod nolis, sed quod illis inutilia iudices quodque ea ratione ipsorum rebus melius consulatur. Ubi autem de iure agitur, nullum a te personarum discrimen habeatur, sed ipsarum legum personam induas, quae eaedem semper sunt omnibus.<note type="apparato"><p>arte alia nUD ] alia arte BML ] aliae arte R agitur nMaUD ] agatur B</p></note></p>
+  <p n="49">Populos etiam oportet tum litteris tum nuntiis pro rebus temporibusque saepius ut horteris, mon<pb n="60"/>eas, excites, nec semper expectabis dum rogent quid, sed ultro et non rogatus beneficium conferes. Praemia quoque proponenda sunt iis artibus quas celebriores in civitate senseris.</p>
+  <p n="50">Praesens eum te erga cives geres ut necessitatibus suis paterfamilias, iuridicendo praetorem, civilibus simultatibus dissensionibusque compositorem adesse sentiant; gaudentem suis secundis ac florentibus rebus, dolentem adversis ac totis viribus pericula vimque propulsantem; demumque et absentem et praesentem, eam te rerum suarum habere curam intelligant, ut tanquam dominum vereantur, colant ut patronum.</p>
+  <p n="51">In iudiciis autem severum, in responsis gravem et circumspectum sentiant; gratum in serm<pb n="62"/>one, acrem in sententiis, minime tamen contentiosum. Sint verba ut sine supercilio sic non absque <seg xml:id="an-fd074b33bd42" type="virtu" subtype="gravitas" ana="#an.gravitas #an.rif.azione">gravitate</seg> et penso. In facinorosos autem et eos quos poenis afficiendos leges sanxerint sic animadvertas ut non hominem, sed crimen insectari ac punire videare. His atque similibus amor conciliabitur et <seg xml:id="an-b6638c46faaf" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.azione">reverentia</seg>, <seg xml:id="an-2d6584d701be" type="virtu" subtype="fidelitas" ana="#an.fidelitas #an.rif.azione">fideles</seg> et diuturni <seg xml:id="an-5591ec460ffb" type="virtu" subtype="maiestas" ana="#an.maiestas #an.rif.azione">maiestatis</seg> comites, quanquam poetae ex Honore et Reverentia natam eam velint.</p>
+  <p n="52">De privatis quoque rebus aliquid praecipiendum est: si enim omnia persequi velim, vereor ne modum excedat praeceptio. Ad haec non pauca sunt quae, ut hic probantur, sic alibi improbanda sunt: mutantur enim multa pro locis, rebus, temporibus, quorum quidem natura ipsa erit optima magistra et ipsarum tum rerum tum temporum atque ingeniorum observatio, ex qua ars constat.<note type="apparato"><p>excedat praeceptio n ] in praecipiendo excedam BMLRUD</p></note></p>
+  <p n="53">Privata igitur, cum aut extrinsecus, erga eos qui privati sint, aut erga teipsum, sint consideranda, quem te gerere erga alios debeas, lex haec erit: ut peregrinos <seg xml:id="an-b1e60de6831f" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.giudizio">humaniter</seg> excipias, attentus audias, <seg xml:id="an-71781f93a042" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.giudizio">liberaliter</seg> tractes, in omnibus facilem te eis et benig<pb n="64"/>num praebeas; studeas etiam antequam te adeant, quoad poteris, nosse quod sit suum ipsorum ingenium, quibus cum vixerint, quas artes fuerint secuti, quas etiam sequantur opiniones factionesve; tristes ne sint an hilares, suaves in sermone an duriores, quae afferant mandata, quid impetrare cupiant, publice veniant an privatim; mores quoque nationum et studia sunt <seg xml:id="an-3ac0995df888" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.giudizio">diligenter</seg> noscenda. His enim cognitis, facile intelliges quid agere teipsum oporteat.<note type="apparato"><p>privati sint nBMaUD ] privati sunt McLR in omnibus nB ] in omnibusque MLRUD</p></note></p>
+  <p n="54">Adhibitos in coenam laute accipies, inter discumbendum alloquere familiariter, multum delectari te illorum sermone ostendes, multa etiam ab ipsis de moribus nationum, de situ locorum, de iis quae inter peregrinandum memoratu digna viderint audierintve, doceri studeas. Invitandi sunt etiam ex iis qui aderint de rebus tum iocosis tum gravibus ut aliquid dicant quod tum admirationem tum voluptatem pariat.<note type="apparato"><p>de rebus... ut aliquid dicant... voluptatem pariat n ] ut de rebus... aliquid dicant... risum moveat BMLRUD</p></note></p>
+  <p n="55">Cum vero in eum sermonem tecum venerint ut impetrare aliquid abs te contendant, tum oportet ut <seg xml:id="an-59a7f8a799d7" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.azione">liberalitatem</seg> <seg xml:id="an-46f67f7b465e" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.azione">munificentiamque</seg> prae te feras et ubi aut dignitas tua aut ea quae ab illis petentur exigent, <seg xml:id="an-42a554481c29" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.azione">religionem</seg>, <seg xml:id="an-25a5db476411" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.azione">iustitiam</seg>, <seg xml:id="an-903ad60afbe5" type="virtu" subtype="temperantia" ana="#an.temperantia #an.rif.azione">continentiam</seg>, <seg xml:id="an-0310a940af72" type="virtu" subtype="clementia" ana="#an.clementia #an.rif.azione">mansuetudinem</seg>. Cum autem dimittendi sunt, blandis verbis et comi sermone alloquere, nec contentus iis quibus eos donaveris, multa quoque et ipse pollicebere et per alios offeres.</p>
+  <p n="56">E subiectis autem, quorum tibi aut ingenium aut fid<pb n="66"/>es aut multa rerum experientia cognita fuerit, praeficies magistratibus, prosequere salariis, alium belli rebus, alium <seg xml:id="an-6b86bfbf9f6a" type="politica" subtype="pax" ana="#an.pax">pacis</seg> designabis: bonis consilio et <seg xml:id="an-fb6e3451de12" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.giudizio">iustitiae</seg> cultoribus urbium aut provintiarum curam demandabis; probatae fidei et ingenii minime varii praeficies arcibus; administrandis pecuniis thesaurisque conservandis quos frugi, diligentes, <seg xml:id="an-6faae4eb8374" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.giudizio">industrios</seg>, abstinentes scieris.<note type="apparato"><p>e subiectis n ] ex subiectis BMLRUD belli rebus... designabis n ] rebus belli... destinabis BMLRUD</p></note></p>
+  <p n="57">In hos severum, in illos facilem, pro causis, ingeniis, temporibus locisque te exhibebis, sciens summum ius summam interdum iniuriam esse; non raro etiam magis <seg xml:id="an-03183cfd83d0" type="virtu" subtype="aequitas" ana="#an.aequitas #an.rif.precetto">ex aequo et bono</seg> quam iure agendum, quaedam etiam magis ignoscenda esse quam punienda, nonnulla etiam praetereunda tanquam ignores aut in aliud tempus differenda.<note type="apparato"><p>quaedam etiam magis nBMLR ] quaedam magis UD nonnulla etiam praetereunda nUD ] nonnulla praetereunda BMLR</p></note></p>
+  <p n="58">Optime etiam haberet si unumq<pb n="68"/>uenque e subiectis domini cognoscerent: nam ut bonis locus et gratia apud illos esset sic malis improbisque paratum supplicium; quod, quoniam tum naturae <seg xml:id="an-f2f8926daa3b" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.azione">humanae</seg> imbecillitas non patitur tum <seg xml:id="an-21cf2ff7c690" type="politica" subtype="fortuna" ana="#an.fortuna">fortunae</seg> incostantia prohibet (cum praeter opinionem plura contingant), praestandum est ut, si non omnes, plurimos tamen cognoscas sciasque quod nullus mercator, in capiendis solvendisque nummis, ignorat quanti quisque sit expendendus.<note type="apparato"><p>e subiectis n ] ex subiectis BMLRUD paratum supplicium n ] supplicium paratum BMLRUD plura contingant praestandum est... quanti quisque sit n ] pleraque contingant conandum est... quanti sit quisque BMLRUD</p></note></p>
+  <p n="59">Summa etiam cura attendes ut quos iuridicendo praefecturus es <seg xml:id="an-893e2db3033e" type="virtu" subtype="avaritia" ana="#an.avaritia #an.rif.azione">avaritia</seg> coeterisque malis <seg xml:id="an-72bd3bc0ebc3" type="virtu" subtype="luxuria" ana="#an.luxuria #an.rif.azione">libidinibus</seg> animum liberum atque invictum gerant. Vim a quoque ita prohibeas ut nullius rei acriorem te quam legum ac libertatis <seg xml:id="an-c4ca6c7d5551" type="politica" subtype="defensor" ana="#an.defensor">defensorem</seg> ostendas nihilque nisi quod <seg xml:id="an-45269a32448f" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.giudizio">iustum</seg> et honestum sit ab ullo exigas.<note type="apparato"><p>iustum et honestum sit nBMHR ] iustum sit et honestum UD</p></note></p>
+  <p n="60">Cum familiaribus quoque negligendum non est qualis ipse futurus sis. Nam, ut est apud Iuvenalem: «Lingua mali pars pessima servi est». Infamia enim, ut <persName ref="#nicola">Nicolaus</persName> Mar<pb n="70"/>ia Buzutus eques <placeName ref="#napoli">Neapolitanus</placeName> dicere solet, domesticum malum est, quae, in domus penetralibus nata, ubi paulum modo adoleverit, furtim se domo surripiens, orbem pervagetur. Quamobrem danda est opera ut familiares quique «aulici» hodie vocantur optime de te sibi persuadeant, quod his moribus artibusque facillime assequeris si facilem, comem, <seg xml:id="an-9288880d662c" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.azione">benignum</seg>, liberalem erga eos te praebueris, facile condonantem peccata ac recte facta in maius etiam extollentem; si unus quisque partes suas pro ministerio, opera ingenioque suo valere apud te intellexerit, si ex iis quae ipse sponte tua in ipsos conferes, sibi polliceantur te et non rogatum maiora in dies in se collaturum et a rogato quae petent facillime exoraturos.<note type="apparato"><p>adoleverit n ] adolevit BMLRUD</p></note></p>
+  <p n="61">Lodovici Pontani, gravissimi viri et sua aetate iurisconsultorum principis, nobilis sententia est, neminem posse in litteris clarum evadere nisi qui plurima legerit, audier<pb n="72"/>it, memoriae mandaverit. Quam si subtilius intueri velimus, intelligemus regem etiam bonum esse nequaquam posse nisi saepe et multum legat, multos multa referentes audiat, lecta atque audita memoriae mandet. Quod etiam <persName ref="#omero">Homerus</persName> comprobare videtur, qui Ulixem, quem sapientem effingere volebat, ab ipso statim operis initio his laudibus tanquam circumscripserit: «Qui mores hominum multorum vidit et urbes».<note type="apparato"><p>nisi saepe et nUD ] nisi et saepe BMLR</p></note></p>
+  <p n="62">Quamobrem, si <seg xml:id="an-7db73aa6e861" type="politica" subtype="amor-metus" ana="#an.amor-metus">amari</seg> a familiaribus, quod unum prae omnibus studes, vis, si futuri boni regis expectationem concitare, quod solum a diis immortalibus optas, id de te imprimis praesta, ut non uni ex omnibus addictus vivas, quod maxime alienum est a principe, sed teipsum omnibus tanquam per vices partire, palam faciens unum te esse ad quem referri omnia et velis et debeant. Ut enim male actum esset cum genere humano, si uni se Deus aut paucis admodum praeberet exorandum, eodem modo male cum principum regumque familiaribus si in tanta multitudine uni aut paucis admodum locus fidesque sit. Nullus enim familiaribus maior est dolor quam ubi cum principe suo veluti per interpretem agendum sit.<note type="apparato"><p>si amari... studes vis nBMaLRUD ] si amari vis... studes Mc</p></note></p>
+  <p n="63">Oportet enim qui <seg xml:id="an-7616c7dc23d1" type="politica" subtype="amor-metus" ana="#an.amor-metus">amari</seg> a suis et minime peccare in republica velit plurimis oculis plurimisque auribus ut utatur. <pb n="74"/><persName ref="#giacobbe">Iacobus</persName> <persName ref="#caldora">Caldora</persName>, dux aetatis suae clarissimus, dicere solebat eo die multum se pecuniae comparasse quo multos audisset, cum multum audire maximos thesauros esse duceret. Vultus etiam bonus et laeta, ut dicitur, frons incredibile est quantum adiuvent. Catum nanque est illud: «Dextera corpus pasci, animum vultu».<note type="apparato"><p>qui amari n ] regem qui amari BMLRUD comparasse... audisset n ] comparare... audiret BMLRUD</p></note></p>
+  <p n="64">Totius autem <seg xml:id="an-dca9b86f2df9" type="virtu" subtype="maiestas" ana="#an.maiestas #an.rif.giudizio">maiestatis</seg> fundamentum est, si tecum ita quidem vivas ut minime a te ipse dissentias in omnibusque tum dictis tum factis fidem ut teneas atque <seg xml:id="an-81d16b018514" type="virtu" subtype="constantia" ana="#an.constantia #an.rif.giudizio">constantiam</seg> quodque in aliis repraehendendum iudices, severus in te iudex, prius correxeris animumque pravis cupidinibus minime obnoxium gesseris; si, quemadmodum potestate et imperio, sic <seg xml:id="an-63b598b0fe84" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.giudizio">iustitia</seg>, <seg xml:id="an-f3de8d4261aa" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.giudizio">pietate</seg>, <seg xml:id="an-079db6da77d8" type="virtu" subtype="constantia" ana="#an.constantia #an.rif.giudizio">constantia</seg>, <seg xml:id="an-52b520c39363" type="virtu" subtype="temperantia" ana="#an.temperantia #an.rif.giudizio">moderatione</seg>, praecedere alios contenderis; si, ut fraudulenti et <seg xml:id="an-d3ca6d04f1a3" type="virtu" subtype="perfidia" ana="#an.perfidia #an.rif.azione">perfidi</seg> nomen abhominabere, ita nec semper nec omnibus tantam fidem adhibebis aut in dicendo aut in consulendo aut in aliis quae <pb n="76"/>plurima in vita mortalium dubia et incerta contingunt, ut non existimes posse aliquando eos decipi, errare, labi, cum veritas plurima habeat diverticula et, ut Narcissus theologus, acutissimus vir, dicere solet, in latebris habitet.<note type="apparato"><p>ita quidem vivas ut minime n ] ita vivas ut minimum BMLRUD gesseris n ] geres BMLRUD contenderis n ] conabere BMLRUD</p></note></p>
+  <p n="65"><seg xml:id="an-6e359f2751bc" type="virtu" subtype="constantia" ana="#an.constantia #an.rif.giudizio">Patientia</seg> quoque aestus, algoris, inediae, non modo commendatur in principibus, sed tanquam necessaria desideratur. Cibo etiam et potu, ut coeteris corporis voluptatibus, maxime temperandum. Quid enim magis contra <seg xml:id="an-eeb1e295c3df" type="virtu" subtype="maiestas" ana="#an.maiestas #an.rif.azione">maiestatem</seg> quam qui aliis imperet, eum vino intemperantiaeque servire? Quod monstro simile est. Si enim, ut est apud Nasonem: «Non bene conveniunt / nec in una sede morantur <seg xml:id="an-1432161d3e71" type="virtu" subtype="maiestas" ana="#an.maiestas #an.rif.detto">maiestas</seg> et amor», quanto minus ebrietas et temulentia, quae sordidis etiam hominibus maximo vitio datur!</p>
+  <p n="66">Somnus quoque immoderatus et non concessae viris delitiae omnino fugiendae: enervat enim somnus, delitiae effoeminant. Principem nanque in umbra et plumis, ut aiunt, assidue agentem multa vitia necesse est circumsistant, cum <pb n="78"/>voluptatum titillantium nutrix sit culcitra, cui morbo multum adiciunt secreta cubiculorum conclavia. Quamobrem, recte ab Horatio dictum est: «Ocium et reges prius et beatas perdidit urbes».</p>
+  <p n="67">Non parum etiam in gestu positum est. Sit igitur incessus non mollis, non concitatus, non dissolutus: medium inter haec tenendum. Absit ab omni corporis motu rusticitas et petulantia, manuum complosio et brachiorum concitata motio omnino inepta. Quid vultus illa contortio quam vitiosa? Quid risus profusio et cachinni pene singultantes quam turpes? Quid capitis cum cervice quassatio quam vulgaris et pene dixerim equis hinnientibus quam hominibus magis conveniens?</p>
+  <p n="68">In oculis quoque non parvam natura posuit motuum animi declarationem. Quamobrem ab eorum motionibus omnis erit abicienda levitas atque impudentia et, cum nulla corporis pars vacare debeat <seg xml:id="an-3d1166b067d2" type="virtu" subtype="temperantia" ana="#an.temperantia #an.rif.azione">continentia</seg>, oculos maxime oportet principem habere continentes: nihil foedum, varium, <seg xml:id="an-f2b48424040c" type="virtu" subtype="crudelitas" ana="#an.crudelitas #an.rif.azione">crudele</seg>, invidum, vanum in illorum appareat motu atque obtutu, nihil in superciliis, nihil in fronte.</p>
+  <p n="69"><pb n="80"/>Vestitus quoque et totius corporis ornatus aptus et <seg xml:id="an-4095b831169d" type="virtu" subtype="decorum" ana="#an.decorum #an.rif.azione">decens</seg> multum conferet et ad retinendam et ad augendam quam dico <seg xml:id="an-8c93dd0cc58f" type="virtu" subtype="maiestas" ana="#an.maiestas #an.rif.azione">maiestatem</seg>; quem, etsi mutare oporteat pro locis, negociis, causis, aetatibus, temporibus – non enim idem est senum qui et iuvenum, idem belli qui et <seg xml:id="an-8821d2354d05" type="politica" subtype="pax" ana="#an.pax">pacis</seg>, idem adversis qui et secundis rebus, idem in iudiciis qui etiam in spectaculis –, danda tamen est opera ut nos et ubique et semper ii simus quos esse convenerit, neu inter triumphantes pullati, in funerum vero pompis sericati diversicoloresque incedamus.<note type="apparato"><p>conferet nBM ] confert R conferent UD conferunt L</p></note></p>
+  <p n="70">Utinam autem non eo impudentiae perventum esset ut inter mercatorem et patritium nullum sit in vestitu coeteroque ornatu discrimen! Sed haec tanta licentia reprehendi potest, coerceri non potest, quanquam <pb n="82"/>mutari vestes sic quotidie videamus ut quas quarto ante mense in delitiis habebamus, nunc repudiemus et tanquam veteramenta abiciamus; quodque tolerari vix potest, nullum fere vestimenti genus probatur quod e <orgName ref="#galli">Galliis</orgName> non fuerit adductum, in quibus levia pleraque in praecio sunt, tametsi nostri persaepe homines modum illis et quasi formulam quandam praescribant. Ut non omnis color nec omne pannorum aut sericorum genus, sic non omnis vestitus et ornatus principem decet, cum vestimenta quaedam gregariorum tantum sint aut remigum eodemque modo colorum alii sint puerorum, alii senum, servorum alii, alii ingenuorum.<note type="apparato"><p>coeteroque ornatu n ] et coetero ornatu BMLRUD</p></note></p>
+  <p n="71">Inter has igitur tantas varietates ac diversitates eligere oportet quid maxime conveniat. Quod si quando in dubium cadet, tunc illa ratio tenenda erit, ut ea minus probes, quae ad dignitatem hominis principisque <seg xml:id="an-ccb3a8bf50ac" type="virtu" subtype="maiestas" ana="#an.maiestas #an.rif.azione">maiestatem</seg> minus facere iudicabis: calceum enim rostratum et reiectum <pb n="84"/>ab occipitio ante oculos capillum quis dubitet non modo principi, sed ne pudenti quidem adolescentulo non convenire?</p>
+  <p n="72">Quanquam remittere aliquid de <seg xml:id="an-62f3df09bf81" type="virtu" subtype="maiestas" ana="#an.maiestas #an.rif.azione">maiestate</seg> aliquando permissum sit, quod licet interdum permittatur, memores tamen esse oportet illius quod, a Nasone dictum, praecepti loco habendum est: «Fine coli modico forma virilis amat». Quo enim pertineat muliebris et in adolescente et in sene cultus nimiaque in comendo <seg xml:id="an-70abc3507e74" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">diligentia</seg> omnes intelligunt. Sit igitur cultus qui dignitatem augeat, non formam venustet, licet forma ipsa de cultu plurimum capiat adiumenti ac nonnunquam etiam quae insunt a natura vitia cultus accessione aut minuantur aut contegantur.<note type="apparato"><p>comendo nMLRD ] ornando U commendo B de cultu n ] ex cultu</p></note></p>
+  <p n="73">Sed quis probet contortos in anulum capillos et ad humeros usque deiectos? Quis non horreat barbam ad pectus promissam et prominentes in collo aut brachiis setas? Quanquam haec quarundam nationum propria sunt. E cultu enim venustatem quaerere mulierum est, horrorem autem barbarorum; nobis vero et virilis et italica disciplina tenenda est, non quod ab aliis gentibus, si qua digna apud eas videbuntur, accipienda non sint, quae quidem quotidie accipimus, sed ut sciamus nullam esse nationem, quae tanto studio quanto italici homines <seg xml:id="an-0d5a0bfea276" type="virtu" subtype="gravitas" ana="#an.gravitas #an.rif.azione">gravitati</seg> inserviat.<note type="apparato"><p>e cultu n ] ex cultu BMLRU et cultu D</p></note></p>
+  <p n="74">Qualis autem ornatus maxime deceat aut in excolendo quae sit meta difficile dictu est, cum nihil sit hodie in his perpetuum nec quod praecept<pb n="86"/>is aut regulis comprehendi satis queat, nisi forte illud perpetuum sit ut medium teneamus, quod ego, etsi in privatis quibusque viris probem, tamen, quoniam in principe augustius quiddam esse et debet et exigimus, vereor ne medium ipsum parum sit.</p>
+  <p n="75">Hanc conservandae augendaeque <seg xml:id="an-1647dded7a40" type="virtu" subtype="maiestas" ana="#an.maiestas #an.rif.giudizio">maiestatis</seg> partem, dux <persName ref="#alfonso-v">Alfonse</persName>, quam adhuc persequor, video totam fuisse ab antiquis philosophis praetermissam: nullus enim quod extet, aut ipse sciam, aliquid de hoc praecepit. Nam quae a <persName ref="#cicerone">Cicerone</persName> et <seg xml:id="an-33fe80a1f538" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">prudenter</seg> et distincte de decoro dicuntur, multa ea tum privatorum tum magistratuum qui a privatis ad certum tempus geruntur personas respiciunt, non regum, quanquam multa illinc transferri ad haec possunt.<note type="apparato"><p>ipse nBMcLRUD ] ego Ma</p></note></p>
+  <p n="76">Quam partem si <seg xml:id="an-15020173f864" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">diligentius</seg> persequi velim (non enim ignoro quam late <seg xml:id="an-638c9b11cf6f" type="autorialita" subtype="denominazione-opera" ana="#an.denominazione-opera #an.rif.questa-opera" cert="high">tractatus</seg> hic pateat), necesse esset avocari me ab his negociis quibus deesse nec ipse possum nec a patre permittitur tuo. Quod si illud quod scriptoribus dari solet <pb n="88"/>ocium mihi concessum esset, nihil quod ad hanc praeceptionem pertineret praetermisissem nec quae nunc attigi breviter perstrinxissem, sed divisa in species ac partes suas, non in una coartassem epistola, sed voluminibus pluribus explicassem. Dixissem nanque qualem conveniret esse in conviviis principem, qualem in ludis, qualem in cerimoniis, qualem in iure dicundo; nec tacitus praeteriissem qualem eius regiam esse oporteret aut quibus instructam ornamentis apparatibusque et, cum <seg xml:id="an-2f5f56719357" type="politica" subtype="gloria" ana="#an.gloria">fama</seg> maxime constet <seg xml:id="an-df1108d11c30" type="virtu" subtype="maiestas" ana="#an.maiestas #an.rif.azione">maiestas</seg> – nam negligendum a principibus non est quid exterae quoque nationes de se sentiant – hanc etiam partem copiosius essem executus. Quod, ut dixi, occupationes meae non patiuntur et epistola finem quaerit; cui tamen hoc etiam accedet ut qualem esse principis orationem deceat breviter explicem.<note type="apparato"><p>persequi nD ] exequi BMLRU ab his nUD ] ab iis BMLR patre permittitur tuo nBMaLRUD ] patre tuo permittitur Mc explicassem n ] explicuissem BMLRUD principibus nBLRUD ] principe M</p></note></p>
+  <p n="77">Cum igitur duo tantum sint quibus ab animantibus coeteris magna cum excellentia differamus, animus et oratio, sitque oratio index eorum quae animo aut conceperimus aut sentiamus, omni arte studendum est talis ut oratio sit quae nihil oscenum, stultum, temerarium, invidum, <seg xml:id="an-6c379eb572d1" type="virtu" subtype="superbia" ana="#an.superbia #an.rif.azione">superbum</seg>, laeve, cupidum, libidinosum, immite animo cogit<pb n="90"/>ationibusque inesse indicet tuis, sed quae prae se ferat in seriis rebus <seg xml:id="an-95ef2b4133cd" type="virtu" subtype="gravitas" ana="#an.gravitas #an.rif.azione">gravitatem</seg>, in iocosis leporem urbanitatemque, in dubiis circumspectionem, veritatem in iudiciis et <seg xml:id="an-926c500c6ec3" type="virtu" subtype="gravitas" ana="#an.gravitas #an.rif.azione">severitatem</seg>, in adversis ac tristibus <seg xml:id="an-5d293314896b" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortitudinem</seg>, in laetis prosperisque <seg xml:id="an-1db0211978b0" type="virtu" subtype="clementia" ana="#an.clementia #an.rif.azione">mansuetudinem</seg>, facilitatem, <seg xml:id="an-4c9b5cd19557" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.azione">humanitatem</seg>. Sint verba rebus convenientia, quibus etiam accedat vultus et totius etiam corporis motus aptus ac <seg xml:id="an-d503ed4978b3" type="virtu" subtype="decorum" ana="#an.decorum #an.rif.azione">decens</seg>.<note type="apparato"><p>talis ut n ] ut talis BMLRUD aptus ac decens nUD ] aptus et decens ne verba ipsa sint nMcLbRUD ] ut verba ipsa non sint MaLa ut... non BMLR aut militaria nMcLbRUD ] aut etiam militaria BMaLa atque n ] est... quid et BMLRUD</p></note></p>
+  <p n="78">Cavere autem oportet ne verba ipsa sint plebeia aut peregrina aut militaria: plebeia nanque sordida sunt et ridicula; peregrina, licet interdum novitate ipsa placeant, tamen non sine dicentis audiuntur reprehensione; in militaribus vero inest temerarium nescio quid atque inconditum.</p>
+  <p n="79">Ipsa tamen oratio sit minime concitata aut trunca; laenem esse cupio et fluentem quaeque simplicitatem quandam indicet et quod velit paucis, apte tamen, colligat. Quanquam nonnunquam res <pb n="92"/>ipsa exigit ut impetum faciat oratio et tanquam manum conserat ac nunc feriat, nunc minetur. Sed quoniam non sine quibusdam irae stimulis et concitatione animi vehementiore fieri hoc potest quandocunque continget ut in dicendo reprehensorem obiurgatoremve agere necesse sit, quoad fieri possit obiurgatio ira vacet, quae ubi est, <seg xml:id="an-ba58cd4d2816" type="virtu" subtype="maiestas" ana="#an.maiestas #an.rif.azione">maiestas</seg> nullo modo retineri potest.<note type="apparato"><p>ac nunc feriat n ] nunc feriat BMLRUD obiurgatoremve... est n ] obiurgatoremque... adest BMLRUD</p></note></p>
+  <p n="80">Vocem nobis ipsa natura nascentibus dedit, cui tamen ex arte non parum accedit adiumenti; maxime autem probatur clara et suavis, nec languens nec canora, quam tamen nunc demittere nunc tollere proque affectibus animi aut inflectere aut mutare oportebit, ut non solum rebus verba, sed vox quoque utrisque conveniat.<note type="apparato"><p>utrisque nBLRUD ] verbis M</p></note></p>
+  <p n="81">Haec ad te scripsi, dux <persName ref="#alfonso-v">Alfonse</persName>, brevius quam tantae rei praeceptio exigit, nec me fallit quam latus hic campus sit et ad disserendum et ad praecipiendum. Sed non fuit propositi mei regem ut instituerem. Quamobrem leges haec tu quidem non eo consilio a me scripta ut aliquid doceare, sed ut, haec legens, teipsum eaque quae cum summa omnium laude agis recognoscas teque in dies magis ad <seg xml:id="an-d9ed1c71ab7d" type="politica" subtype="gloria" ana="#an.gloria">gloriam</seg> excit<pb n="94"/>es. Scias autem qui agendum id cuiquam praecipiat quod ille agat, eum non praecipientis, sed laudantis potius personam induere. Quod ego hac epistola feci, quem si librum appellare malueris, non repugnabo auctoritati tuae, quemque si sensero tibi non displicere (nam ut laudari postulem nimis impudenter ingenio suo blandientis esset) brevi sequentur alii quos futuros arbitror non inutiles.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="commento" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Commento (sintesi)</title></titleStmt><publicationStmt><p>Commento</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="it" type="commento"><body>
+<div n="1">
+  <note n="1"><p>Apertura con Scipione Africano (Livio XXV 2, 6-7), modello repubblicano proposto a un principe: Pontano accosta senza difficoltà exempla repubblicani e monarchici.</p></note>
+  <note n="2"><p>Alfonso fu nominato duca di Calabria nel 1460, a dodici anni. Il parallelo con Scipione e l’eco di Cicerone (De off. II 44) e di Petrarca (Fam. XII 2) legano la legittimità del principe alle virtù.</p></note>
+  <note n="3"><p>Due cardini della trattazione: farsi guidare da buoni consiglieri, cioè dagli umanisti, e praticare le virtù principali, iustitia, pietas, liberalitas, clementia. L’accostamento di giustizia e religione viene da Virgilio (Aen. VI 620).</p></note>
+  <note n="4"><p>La giustizia come fondamento dello Stato, da Aristotele (Eth. V) e Cicerone (De off. I 20-41) fino a Platina, Palmieri, Carafa e Brancato. L’esempio di Ciro anticipa il paragrafo seguente.</p></note>
+  <note n="5"><p>La religione presentata anche come strumento di governo (l’aneddoto di Alessandro deriva da Curzio Rufo IV 10, 7). Ciro, Camillo e Scipione sono esempi di virtù; Alfonso il Magnanimo è il primo exemplum moderno, con la sua proverbiale religiosità.</p></note>
+  <note n="6"><p>Liberalitas e clementia come virtù proprie del principe. La liberalità regola i rapporti con la nobiltà (Aristotele, Cicerone, Seneca De beneficiis); la clemenza limita l’arbitrio e avvicina il principe a Dio (Seneca De clementia, Cicerone Pro Marcello 8).</p></note>
+  <note n="7"><p>Fuggire l’adulazione, vizio di corte per eccellenza (Cicerone De off. I 91); tema comune da Platina a Machiavelli e Castiglione.</p></note>
+  <note n="8"><p>Contro l’ambizione e i titoli di nascita: il merito individuale come criterio per le cariche. La sentenza è attribuita a Tommaso Pontano, zio dell’autore; l’aneddoto di Alessandro Severo viene dall’Historia Augusta.</p></note>
+  <note n="10"><p>Fides: la parola data va mantenuta anche con il nemico (Cicerone De off. I 23 e 39, l’esempio di Attilio Regolo); è un limite posto alla liberalità.</p></note>
+  <note n="11"><p>Comitas temperata dalla gravitas, equilibrio ciceroniano (De off. I 88; Ad Quintum fratrem I 1, 23). La facilità d’accesso di Alfonso è accostata a quella dell’imperatore Tito (Suetonio).</p></note>
+  <note n="12"><p>Catone il Censore come modello di temperanza. Pontano non distingue nettamente temperantia e continentia.</p></note>
+  <note n="13"><p>Nerone, esempio negativo, e Scipione, esempio positivo; si allude alla continenza di Scipione verso la sposa di Allucio (Livio XXVI 50).</p></note>
+  <note n="14"><p>Libertà dalle passioni e soprattutto dall’ira, contraria alla clemenza (Cicerone De off. I 69; Sallustio, Catilina 51). È uno dei passaggi che conducono alla maiestas.</p></note>
+  <note n="15"><p>Fortitudo come fermezza nelle avversità (Cicerone De off. I 80). Ferrante d’Aragona ne è l’esempio, durante la congiura dei baroni (1459-1465).</p></note>
+  <note n="16"><p>Dopo la sconfitta di Sarno (7 luglio 1460) Ferrante parla in senato con Íñigo de Guevara e Onorato Gaetani: la disfatta diventa un esempio di fortezza. La massima ricorre nel Panormita (De dictis I 1).</p></note>
+  <note n="17"><p>Dio che corregge e mette alla prova chi ama (Seneca De providentia IV 7; Ap 3, 19): un richiamo di sapore laico più che devoto.</p></note>
+  <note n="18"><p>La sconfitta di Ponza (6 agosto 1435) e la prigionia di Alfonso, trasformate dalla propaganda in esempio morale (così anche Facio).</p></note>
+  <note n="19"><p>Moderazione nella fortuna favorevole, contro la superbia (Cicerone De off. I 90). Bellerofonte come exemplum di superbia punita (Cicerone, Tusculanae III 63).</p></note>
+  <note n="20"><p>La sapienza nella vecchiaia (Cicerone, De finibus V 58) introduce la necessità della formazione culturale del principe.</p></note>
+  <note n="21"><p>Affidarsi ai sapienti fin dalla giovinezza (Cicerone De off. II 46; Guarino, lettera a Leonello d’Este). Primo exemplum: il De amicitia di Cicerone.</p></note>
+  <note n="23"><p>I precettori scelti da Ferrante, cioè gli umanisti, tra cui lo stesso Pontano, e i politici esperti. La metafora delle giovani piante viene da Seneca o Plutarco.</p></note>
+  <note n="24"><p>Alfonso e il Panormita nella «ora del libro»: l’unione di vita attiva e studio, già nei Dicta aut facta del Panormita (III, proemio).</p></note>
+  <note n="25"><p>Gli exempla degli antichi spingono alla virtù più delle immagini (Sallustio, Iugurtha IV 5; Petrarca Fam. XII 2; Patrizi, De regno).</p></note>
+  <note n="26"><p>Alfonso portava con sé i Commentarii di Cesare (Panormita, Dicta II 13). Pontano alterna exempla repubblicani e monarchici.</p></note>
+  <note n="27"><p>Elogio delle lettere: sapientia e prudentia ciceroniane (De off. I 153; II 5) a cui Pontano aggiunge la storia come memoria degli exempla.</p></note>
+  <note n="28-29"><p>Contro chi disprezza le lettere: eco della disputa fra armi e lettere (Vergerio, Lapo da Castiglionchio, Alberti). Le lettere sono un’etica per il governante e per il soldato.</p></note>
+  <note n="30"><p>Cicerone, giunto al potere per la sua sapienza (Sallustio, Catilina XXIII 5-6): la vera nobiltà viene dal sapere.</p></note>
+  <note n="31"><p>Esempi moderni legati alla corte aragonese: Marino Tomacelli e le minacce di Iacopo Piccinino (1455), in un racconto stilizzato.</p></note>
+  <note n="32"><p>Antonio Caldora, sconfitto e poi riabilitato da Alfonso dopo la presa di Napoli (1442); il detto del re appartiene alla sua costruzione esemplare.</p></note>
+  <note n="33"><p>L’otium del principe: svago sì, pigrizia no (Cicerone De off. I 103-104). Versi di Giovenale (X 362) e di Orazio (Epist. I 4, 16).</p></note>
+  <note n="34"><p>Giochi permessi: musica, palla, scherzi senza scurrilità; condanna dei dadi. La caccia come immagine della guerra (Senofonte, Cyropaedia). Esempi di Alfonso, Augusto, Ciro e Pico.</p></note>
+  <note n="35"><p>Amato o temuto? Gli umanisti scelgono l’amore reciproco fra principe e sudditi (Cicerone De off. II 23; Seneca, «si vis amari, ama»). È il punto che Machiavelli capovolgerà.</p></note>
+  <note n="36"><p>Liberalità e gratitudine per conquistare l’amore dei sudditi, ma con misura (Cicerone De off. II 53-54; Brancato, Oratio ad Ferdinandum 11).</p></note>
+  <note n="37-38"><p>Humanitas verso i familiari e i cortigiani, secondo Seneca (Ad Lucilium 88, 30). L’esempio di Ciro viene dalla Cyropaedia di Senofonte.</p></note>
+  <note n="39"><p>I vizi contrari: l’avidità, che rende rapaci, e l’inhumanitas, che genera odio e pericolo («malus custos diuturnitatis metus», Cicerone De off. II 23). Versi di Giovenale (X 112-113).</p></note>
+  <note n="40"><p>Il cardinale Angelotto Fosco, avaro e crudele, ucciso da un servo nel 1444: esempio del pericolo dell’inhumanitas.</p></note>
+  <note n="41"><p>Massinissa, Alessandro di Fere e Dionisio di Siracusa, tiranni sospettosi (Valerio Massimo IX 13; Cicerone De off. II 25).</p></note>
+  <note n="42"><p>La virtù altrui temuta dai re (Sallustio, Catilina VII 2), immagine del tiranno. Al contrario il principe deve onorare i virtuosi: gli Aragonesi si servirono degli umanisti nell’amministrazione.</p></note>
+  <note n="43"><p>Il Panormita fra i dotti della sua accademia; il detto ricorda Seneca (De beneficiis IV 17, 4). L’aneddoto non ha altri riscontri.</p></note>
+  <note n="44"><p>La compagnia dei saggi spinge il popolo all’emulazione (Cicerone De off. II 46). L’aneddoto di Niccolò V e Lorenzo Valla è noto solo da qui.</p></note>
+  <note n="45"><p>Il principe sta in luogo esposto e i sudditi lo imitano (Cicerone De legibus III 14; Claudiano, De IV consulatu Honorii 299-300). La sentenza torna in Brancato.</p></note>
+  <note n="46"><p>Inizia la seconda parte: la maiestas, categoria centrale del trattato. Il principe deve sapere di rappresentare una persona pubblica (Cicerone De off. I 124); gravitas e constantia ne sono i pilastri.</p></note>
+  <note n="47"><p>Sintesi dei caratteri della maiestas: ascoltare molto, non assentire subito, parlare senza ira; l’admiratio come effetto (Cicerone De off. II 36-38). Confronti con Platina, Vicini e Maio.</p></note>
+  <note n="48"><p>Affari pubblici: ascoltare con mansuetudine le richieste giuste, respingere con fermezza le ingiuste. Uguaglianza davanti alla legge: il principe come legge vivente (lex animata).</p></note>
+  <note n="49"><p>Premiare le arti e gli studi; forse anche le attività artigiane, come l’arte della lana promossa da Ferrante.</p></note>
+  <note n="50"><p>Il principe come padre dei sudditi (pater patriae): Senofonte, Seneca (De clementia I 14, 2), Plinio, Petrarca, Carafa.</p></note>
+  <note n="51"><p>Nei giudizi, severità senza ira e serenità senza parzialità (Cicerone De off. I 88-89; Gellio XIV 4). La nascita mitica di Maiestas da Honor e Reverentia (Ovidio, Fasti V).</p></note>
+  <note n="52"><p>Affari privati: le circostanze variano e i precetti vanno adattati (Cicerone De off. I 60).</p></note>
+  <note n="53-55"><p>Accoglienza degli stranieri con humanitas e facilitas (Cicerone De off. I 149); la conversazione urbana anticipa il De sermone. Paralleli nei Memoriali di Carafa.</p></note>
+  <note n="56"><p>Scelta dei magistrati: funzionari stipendiati, distinti tra cariche militari, civili e finanziarie; tema ripreso nel De obedientia.</p></note>
+  <note n="57"><p>Equità contro rigidità della legge: «summum ius summa iniuria» (Terenzio; Cicerone De off. I 33); l’epieikeia aristotelica.</p></note>
+  <note n="59"><p>Giudici integri e lontani dall’avidità (Cicerone De off. II 75-77); il principe difensore delle leggi e della libertà.</p></note>
+  <note n="60"><p>I familiari e i cortigiani: comitas, benignitas e liberalità secondo il merito. Verso di Giovenale (IX 121) e detto del nobile napoletano Bozzuto sulla fama.</p></note>
+  <note n="61"><p>Ludovico Pontano, giurista e parente dell’autore: l’esperienza si forma viaggiando e osservando (Omero, Odissea I 3).</p></note>
+  <note n="62-63"><p>Non affidarsi a un solo favorito, ma curare tutto il corpo dello Stato (Cicerone De off. I 85; gli «occhi e orecchie del re» di Ciro).</p></note>
+  <note n="63"><p>Il condottiero Iacopo Caldora, rivestito dei panni del dux classico; il volto lieto come segno di humanitas.</p></note>
+  <note n="64"><p>Riepilogo: fides, constantia, iustitia, pietas, moderatio secondo il decorum ciceroniano (De off. I 99). Detto del teologo catalano Narcís Verdún.</p></note>
+  <note n="65"><p>Ultima parte, sull’aspetto esteriore: sopportazione della fatica, sobrietà nel cibo e nel vino (Aristotele, Senofonte, Dione Crisostomo).</p></note>
+  <note n="66"><p>Contro il sonno eccessivo (Isocrate, Ad Nicoclem 29; Dione). Il verso di Catullo è attribuito per errore a Orazio.</p></note>
+  <note n="67"><p>Portamento composto, né molle né rozzo (Cicerone De off. I 126-131; Palmieri).</p></note>
+  <note n="68"><p>Lo sguardo come specchio dell’animo (Cicerone, De oratore III 221-223).</p></note>
+  <note n="69"><p>Vestire con decoro, conveniente al rango ma senza eccessi (Cicerone De off. I; Isocrate; Dione; Vergerio).</p></note>
+  <note n="70"><p>Polemica contro la confusione delle fogge e la moda francese, accusata di leggerezza, contro la gravitas italica; il tema torna nel Galateo.</p></note>
+  <note n="71-72"><p>Dignitas virile e non venustas femminile (Cicerone De off. I 130): stivaletti a punta e capelli alla francese sono biasimati.</p></note>
+  <note n="73"><p>Riccioli e zazzere come mode d’oltralpe; ribadita la superiorità della gravitas italica.</p></note>
+  <note n="74"><p>Pontano si distacca da Cicerone: al principe si chiede un ornato più solenne della semplice moderazione (Dione, Isocrate; così anche Platina).</p></note>
+  <note n="75"><p>Pontano dichiara il suo debito verso il De officiis e la distanza da Cicerone, che non scriveva per un principe.</p></note>
+  <note n="76"><p>Transizione: gli argomenti rimandati ad altre opere prefigurano i trattati delle virtù sociali e il De obedientia.</p></note>
+  <note n="77"><p>L’oratio del principe: la parola rivela l’animo (Cicerone, Quintiliano). Il discorso sia veritiero, severo, umano e decoroso.</p></note>
+  <note n="78"><p>Evitare parole straniere e militaresche (Cicerone, De oratore III 44); il nesso «militare et inconditum verbum» viene dal Panormita.</p></note>
+  <note n="79"><p>Parlare con dolcezza e brevità; rimproverare, se necessario, ma senza ira (Cicerone De off. I 134-136).</p></note>
+  <note n="80"><p>La voce: chiara e soave, variata secondo gli affetti (Cicerone De off. I 133; De oratore III 224-227).</p></note>
+  <note n="81"><p>Congedo: il trattato come specchio in cui il principe riconosce ciò che già fa (Cicerone, Ad Quintum fratrem I 1, 8).</p></note>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>

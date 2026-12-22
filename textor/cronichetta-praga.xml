@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Anonima cronichetta sub specie dictaminis</title>
+    <author>Anonimo</author>
+    <editor>Fulvio Delle Donne</editor>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-16">Generato da Textor 2.0.25 il 2026-12-16</date>
+    <idno type="URI">https://www.cesura.info/textor/cronichetta-praga</idno>
+    <idno type="DOI">10.5281/zenodo.24462348</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <listWit>
+     <witness xml:id="wit_P" n="P" type="ms">Praga, Národní Archiv (Archivio Nazionale), fondo Česká dvorská kancelář (CDK), ms. 1479, libro nr. 145 (olim Wien 107)</witness>
+    </listWit>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese, a cura di Fulvio Delle Donne. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>L’apparato critico è codificato nel testo per segmentazione parallela (&lt;app&gt;, &lt;lem&gt;, &lt;rdg&gt;), con le sigle riferite all’elenco dei 1 testimoni (&lt;listWit&gt;); ogni voce conserva in &lt;note&gt; la forma della stampa. I lemmi di più di tre parole si citano come «prima parola-ultima parola».</p>
+    <p>Persone, luoghi ed enti sono marcati e collegati alle banche dati di autorità (Wikidata, VIAF, GeoNames, Pleiades) in &lt;standOff&gt;.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <variantEncoding method="parallel-segmentation" location="internal"/>
+   <classDecl>
+    <taxonomy xml:id="an.autorialita">
+     <desc>Autorialità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.denominazione-opera">
+      <catDesc xml:lang="it">Denominazione dell’opera. Parole con cui il testo, una rubrica o un titolo designano l’opera (historia, chronica, annales, diurnalia, gesta, opus). Il campo «dove» distingue il testo, la rubrica di un testimone e il titolo dato dall’editore: le denominazioni possono risalire agli autori, ai copisti o agli editori.</catDesc>
+      <catDesc xml:lang="en">Name of the work</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.figure">
+     <desc>Figure retoriche — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.omoteleuto">
+      <catDesc xml:lang="it">Omoteleuto (similiter cadens / desinens). Membri successivi che terminano con la stessa uscita.</catDesc>
+      <catDesc xml:lang="en">Homoeoteleuton (similiter cadens / desinens)</catDesc>
+     </category>
+     <category xml:id="an.annominatio">
+      <catDesc xml:lang="it">Annominatio e figura etimologica. Parole di suono simile o della stessa radice accostate (paronomasia).</catDesc>
+      <catDesc xml:lang="en">Annominatio and figura etymologica</catDesc>
+     </category>
+     <category xml:id="an.allitterazione">
+      <catDesc xml:lang="it">Allitterazione. Parole vicine che cominciano con lo stesso suono.</catDesc>
+      <catDesc xml:lang="en">Alliteration</catDesc>
+     </category>
+     <category xml:id="an.anafora">
+      <catDesc xml:lang="it">Anafora (repetitio). La stessa parola all’inizio di membri successivi.</catDesc>
+      <catDesc xml:lang="en">Anaphora (repetitio)</catDesc>
+     </category>
+     <category xml:id="an.poliptoto">
+      <catDesc xml:lang="it">Poliptoto (traductio). La stessa parola in forme diverse a breve distanza.</catDesc>
+      <catDesc xml:lang="en">Polyptoton (traductio)</catDesc>
+     </category>
+     <category xml:id="an.similitudine">
+      <catDesc xml:lang="it">Similitudine (similitudo). Paragone introdotto da velut, tamquam, quasi, instar.</catDesc>
+      <catDesc xml:lang="en">Simile (similitudo)</catDesc>
+     </category>
+     <category xml:id="an.transumptio">
+      <catDesc xml:lang="it">Transumptio (Boncompagno). Nel senso di Boncompagno da Signa (Rhetorica novissima, De transumptionibus): trasposizione del discorso da un significato a un altro, estesa a più parole o a una frase intera: allegoria, immagine continuata, enigma, proverbio o sentenza figurata, personificazione, uso traslato di immagini bibliche, di animali, astri, elementi naturali. Una singola metafora isolata va nella categoria «metafora».</catDesc>
+      <catDesc xml:lang="en">Transumptio (Boncompagno)</catDesc>
+     </category>
+     <category xml:id="an.metafora">
+      <catDesc xml:lang="it">Metafora (translatio). Tropo singolo: una parola trasferita dal significato proprio a uno improprio per somiglianza (leo per un re, fluctus per i tumulti, flamma per l’ira). Escludere le metafore lessicalizzate del lessico comune e di cancelleria (caput, membra, regimen, gubernaculum in senso tecnico) e le similitudini introdotte da sicut, velut, tamquam, quasi; le immagini estese a più parole vanno nella transumptio.</catDesc>
+      <catDesc xml:lang="en">Metaphor (translatio)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.struttura">
+     <desc>Parti, tempo e fasi — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.datazione">
+      <catDesc xml:lang="it">Datazione. Date e anni del racconto: il campo «riferimento» distingue il tempo dell’evento da quello della registrazione; «responsabilità» indica se la data è dell’annalista, di un copista o dell’editore.</catDesc>
+      <catDesc xml:lang="en">Dating</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.iustitia">
+      <catDesc xml:lang="it">Giustizia. Rendere a ciascuno il suo, giudicare e punire secondo la legge, rispetto delle leggi e dei patti (iuste). L’equità è una categoria a sé (aequitas).</catDesc>
+      <catDesc xml:lang="en">Justice</catDesc>
+     </category>
+     <category xml:id="an.fidelitas">
+      <catDesc xml:lang="it">Fedeltà e lealtà (virtù politica). Rispetto della parola data, dei patti e della fedeltà verso il signore, il re o gli alleati (fidem servare, fidelitas, fideliter, observanter). La fides come credibilità di una testimonianza (fidem facere, fide dignus) non è una virtù.</catDesc>
+      <catDesc xml:lang="en">Faithfulness and loyalty (political virtue)</catDesc>
+     </category>
+     <category xml:id="an.fides">
+      <catDesc xml:lang="it">Fede (virtù teologale). La fede in Dio e nella dottrina cristiana: credere, la fede cattolica, la difesa e la propagazione della fede. Si distingue dalla fedeltà (fidelitas) secondo il contesto.</catDesc>
+      <catDesc xml:lang="en">Faith (theological virtue)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.politica">
+     <desc>Concetti politici — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.bonum-commune">
+      <catDesc xml:lang="it">Bene comune e utilità pubblica. Il fine del governo: utilità comune, salvezza pubblica, bene dei sudditi.</catDesc>
+      <catDesc xml:lang="en">Common good and public utility</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.altra-opera">
+      <catDesc xml:lang="it">un’altra opera</catDesc>
+      <catDesc xml:lang="en">another work</catDesc>
+     </category>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+     <category xml:id="an.rif.giudizio">
+      <catDesc xml:lang="it">lode o biasimo di chi scrive</catDesc>
+      <catDesc xml:lang="en">praise or blame by the writer</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listPerson>
+   <person xml:id="agostino" role="ecclesiastico">
+    <persName>Agostino d’Ippona</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q8018</idno>
+    <note>santo, vescovo di Ippona</note>
+   </person>
+   <person xml:id="boleslao-ii" role="sovrano">
+    <persName>Boleslao II di Polonia</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q53440</idno>
+    <note>duca e re di Polonia</note>
+   </person>
+   <person xml:id="boncompagno" role="letterato">
+    <persName>Boncompagno da Signa</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q542434</idno>
+    <note>maestro di retorica</note>
+   </person>
+   <person xml:id="federico-ii" role="sovrano">
+    <persName>Federico II di Svevia</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q130221</idno>
+    <note>imperatore</note>
+   </person>
+   <person xml:id="goffredo-vinsauf" role="letterato">
+    <persName>Goffredo di Vinsauf</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q1491994</idno>
+    <note>autore della Poetria nova</note>
+   </person>
+   <person xml:id="gregorio-ix" role="ecclesiastico">
+    <persName>Gregorio IX</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q124831</idno>
+    <note>papa</note>
+   </person>
+   <person xml:id="guido-bonatti" role="letterato">
+    <persName>Guido Bonatti</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q426862</idno>
+    <note>astronomo</note>
+   </person>
+   <person xml:id="innocenzo-iii" role="ecclesiastico">
+    <persName>Innocenzo III</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q128076</idno>
+    <note>papa</note>
+   </person>
+   <person xml:id="innocenzo-iv" role="ecclesiastico">
+    <persName>Innocenzo IV</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q160609</idno>
+    <note>papa</note>
+   </person>
+   <person xml:id="cicerone" role="letterato">
+    <persName>Marco Tullio Cicerone</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q1541</idno>
+   </person>
+   <person xml:id="martino-polono" role="letterato">
+    <persName>Martino Polono</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q431054</idno>
+    <note>cronista</note>
+   </person>
+   <person xml:id="onorio-iii" role="ecclesiastico">
+    <persName>Onorio III</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q160182</idno>
+    <note>papa</note>
+   </person>
+   <person xml:id="ottone-iv" role="sovrano">
+    <persName>Ottone IV di Brunswick</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q151457</idno>
+    <note>imperatore</note>
+   </person>
+   <person xml:id="pier-della-vigna" role="funzionario">
+    <persName>Pier della Vigna</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q1394860</idno>
+    <note>protonotaro di Federico II</note>
+   </person>
+   <person xml:id="pietro-prezza" role="letterato">
+    <persName>Pietro da Prezza</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q92136021</idno>
+    <note>dictator</note>
+   </person>
+   <person xml:id="pietro-verona" role="ecclesiastico">
+    <persName>Pietro da Verona</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q238744</idno>
+    <note>santo, frate predicatore</note>
+   </person>
+   <person xml:id="scipione-emiliano" role="militare">
+    <persName>Publio Cornelio Scipione Emiliano</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q2307</idno>
+   </person>
+   <person xml:id="stanislao" role="ecclesiastico">
+    <persName>Stanislao di Cracovia</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q351635</idno>
+    <note>santo, vescovo di Cracovia</note>
+   </person>
+   <person xml:id="tommaso-capua" role="ecclesiastico">
+    <persName>Tommaso da Capua</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q2428445</idno>
+    <note>cardinale</note>
+   </person>
+  </listPerson>
+  <listPlace>
+   <place xml:id="assisi">
+    <placeName>Assisi</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q20103</idno>
+   </place>
+   <place xml:id="san-pietro">
+    <placeName>Basilica di San Pietro</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q810126</idno>
+    <note>Roma, l’antica basilica</note>
+   </place>
+   <place xml:id="cracovia">
+    <placeName>Cracovia</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q31487</idno>
+   </place>
+   <place xml:id="laterano">
+    <placeName>Laterano</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q468405</idno>
+    <note>Roma</note>
+   </place>
+   <place xml:id="milano">
+    <placeName>Milano</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q490</idno>
+   </place>
+   <place xml:id="padova">
+    <placeName>Padova</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q617</idno>
+   </place>
+   <place xml:id="perugia">
+    <placeName>Perugia</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q3437</idno>
+   </place>
+   <place xml:id="puglia">
+    <placeName>Puglia</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q1447</idno>
+   </place>
+   <place xml:id="regno-sicilia">
+    <placeName>Regno di Sicilia</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q188586</idno>
+   </place>
+   <place xml:id="roma">
+    <placeName>Roma</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q220</idno>
+   </place>
+   <place xml:id="sacro-romano-impero">
+    <placeName>Sacro Romano Impero</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q12548</idno>
+   </place>
+  </listPlace>
+  <listOrg>
+   <org xml:id="concilio-lione">
+    <orgName>Concilio di Lione I</orgName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q831522</idno>
+    <note>1245</note>
+   </org>
+   <org xml:id="ordine-predicatori">
+    <orgName>Ordine dei frati predicatori</orgName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q131479</idno>
+   </org>
+   <org xml:id="universita-bologna">
+    <orgName>Università di Bologna</orgName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q131262</idno>
+    <note>Studium di Bologna</note>
+   </org>
+  </listOrg>
+  <listBibl>
+   <bibl xml:id="beggiato1970">F. Beggiato, Goffredo di Vinsauf (Geoffroi de Vinesauf), in Enciclopedia Dantesca, Istituto dell’enciclopedia italiana, Roma 1970, ad vocem.</bibl>
+   <bibl xml:id="benedetti2015">M. Benedetti, Pietro da Verona, santo, in Dizionario Biografico degli Italiani, LXXXIII, Istituto dell’enciclopedia italiana, Roma 2015, ad vocem.</bibl>
+   <bibl xml:id="bloch1990">R.H. Bloch, New Philology and Old French, «Speculum», 65/1 (1990), pp. 38-58.    <ref target="https://doi.org/10.2307/2864471"/>
+   </bibl>
+   <bibl xml:id="bonatti1491">Opus Guidi Bonatti continens decem Tractatus Astronomiae, per Erhardum Radtolt, Augustae Vindelicorum 1491.</bibl>
+   <bibl xml:id="bonaventura1882">S. Bonaventura, Commentaria in quatuor libros Sententiarum Magistri Petri Lombardi, I, ex typ. Collegii S. Bonaventurae, Ad Claras Aquas 1882.</bibl>
+   <bibl xml:id="cerquiglini1989">B. Cerquiglini, Eloge de la variante. Histoire critique de la philologie, Seuil, Paris 1989.</bibl>
+   <bibl xml:id="delledonne2009">F. Delle Donne, Autori, redazioni, trasmissioni, ricezione. I problemi editoriali delle raccolte di dictamina di epoca sveva e dell’epistolario di Pier della Vigna, «ArNoS. Archivio normanno-svevo. Testi e studi sul mondo euromediterraneo dei secoli XI-XIII», 2 (2009), pp. 7-28.</bibl>
+   <bibl xml:id="delledonne2014">F. Delle Donne, Il papa e l’anticristo: poteri universali e attese escatologiche all’epoca di Innocenzo IV e Federico II, «ArNos. Archivio normanno-svevo. Testi e studi sul mondo euromediterraneo dei secoli XI-XIII», 4 (2013-2014), pp. 17-43.</bibl>
+   <bibl xml:id="delledonne2015a">F. Delle Donne, Testi “liquidi” e tradizioni “attive” nella letteratura cronachistica mediolatina, in Il testo nel mondo greco e latino, a cura di A. Prenner, Liguori, Napoli 2015, pp. 41-63.</bibl>
+   <bibl xml:id="delledonne2015b">F. Delle Donne, Pietro da Prezza (Petrus de Prece, Petrus de Precio), in Dizionario Biografico degli Italiani, LXXXIII, Istituto della Enciclopedia Italiana, Roma 2015.</bibl>
+   <bibl xml:id="delledonne2016a">F. Delle Donne, Una costellazione di informazioni cronachistiche: Francesco Pipino, Riccobaldo da Ferrara, codice Fitalia e “Cronica Sicilie”, «Bullettino dell’Istituto storico italiano per il medioevo», 118 (2016), pp. 157-178.</bibl>
+   <bibl xml:id="delledonne2016b">F. Delle Donne, Perché tanti anonimi nel medioevo? Note e provocazioni sul concetto di autore e opera nella storiografia mediolatina, «Rivista di cultura classica e medioevale», 58 (2016), pp. 145-166.</bibl>
+   <bibl xml:id="delledonne2017">F. Delle Donne, Tra retorica e storia: relazioni tra il Chronicon di Francesco Pipino e il Codice Fitalia, in Apprendere ciò che vive. Studi offerti a Raffaele Licinio, a cura di V. Rivera Magos e F. Violante, Edipuglia, Bari 2017, pp. 175-180.</bibl>
+   <bibl xml:id="delledonne2020">F. Delle Donne, Storia e ars dictaminis. Una cronichetta sull’età di Federico II di Svevia conservata a Praga, in Medioevo e Mediterraneo: incontri, scambi e confronti. Studi per Salvatore Fodale, cur. P. Sardina, D. Santoro, M.A. Russo, M. Pacifico, Palermo, Palermo University Press, 2020, pp. 815-823 (ISBN 978-88-5509-201-2).</bibl>
+   <bibl xml:id="dlugosz1820">J. Długosz, Compendio della vita, virtù, e miracoli di S. Stanislao vescovo di Cracovia e protomartire del regno di Polonia, presso Carlo Mordacchini, Roma 1820.</bibl>
+   <bibl xml:id="ducange1883">du Cange, Glossarium mediae et infimae latinitatis, éd. augm., L. Favre, Niort 1883-1887.</bibl>
+   <bibl xml:id="fisher2012">M. Fisher, Scribal Authorship and the Writing of History in Medieval England, The Ohio State University Press, Columbus 2012.</bibl>
+   <bibl xml:id="grevin2008">B. Grévin, Rhétorique du pouvoir médiéval. Les Lettres de Pierre de la Vigne et la formation du langage politique européen XIIIe-XIVe siècle, EFR, Rome 2008.</bibl>
+   <bibl xml:id="iselin1711">Petrus de Vinea, Petri De Vineis Iudicis Aulici Et Cancellarii Friderici II. Imp. Epistolarum ... Libri VI, ed. R. J. Iselin, Basileae, Christ, 1740.</bibl>
+   <bibl xml:id="weiland1872">Martinus Oppaviensis, Chronicon pontificum et imperatorum, ed. L. Weiland, Hahn, Hannoverae 1872 (MGH, SS, XXII).</bibl>
+   <bibl xml:id="muller1913">E. Müller, Peter von Prezza, ein Publizist der Zeit des Interregnums, C. Winter, Heidelberg 1913.</bibl>
+   <bibl xml:id="speculum1990">S.G. Nichols, Introduction: Philology in a Manuscript Culture, «Speculum», 65/1 (1990), pp. 1-10.    <ref target="https://doi.org/10.2307/2864468"/>
+   </bibl>
+   <bibl xml:id="patterson1990">L. Patterson, On the Margin: Postmodernism, Ironic History, and Medieval Studies, «Speculum», 65/1 (1990), pp. 87-108.    <ref target="https://doi.org/10.2307/2864473"/>
+   </bibl>
+   <bibl xml:id="pauli1878">R. Pauli, Englische Analekten, «Neues Archiv der Gesellshaft für ältere deutsche Geschichtskunde», 3 (1878), pp. 208-215.</bibl>
+   <bibl xml:id="pini1969">V. Pini, Boncompagno da Signa, in Dizionario Biografico degli Italiani, XI, Istituto dell’enciclopedia italiana, Roma 1969, ad vocem.</bibl>
+   <bibl xml:id="rockinger1863">L. Rockinger, Briefsteller und Formelbücher des elften bis vierzehnten Jahrhunderts, I, G. Franz, München 1863 (Quellen und Erörterungen zur bayerischen und deutschen Geschichte, 9).</bibl>
+   <bibl xml:id="salomon1911">R. Salomon, Reiseberichte 1908/1909, «Neues Archiv der Gesellschaft für Ältere deutsche Geschichtskunde», 36 (1911), pp. 473-517.</bibl>
+   <bibl xml:id="schaller1956">H.M. Schaller, Zur Entstehung der sogenannten Briefsammlung des Petrus de Vinea, «Deutsches Archiv für Erforschung des Mittelalters» 12 (1956), pp. 114-159 (ristampato in Id., Stauferzeit. Ausgewählte Aufsätze, Hansche Buchhandlung, Hannover 1993, pp. 225-270).</bibl>
+   <bibl xml:id="schaller1989a">H.M. Schaller, Della Vigna, Pietro, in Dizionario Biografico degli Italiani, XXXVII, Istituto dell’enciclopedia italiana, Roma 1989, ad vocem.</bibl>
+   <bibl xml:id="schaller1989b">H.M. Schaller, Eboli, Tommaso di, in Dizionario Biografico degli Italiani, XLII, Istituto dell’enciclopedia italiana, Roma 1989, ad vocem.</bibl>
+   <bibl xml:id="schminckius1745">Petrus de Pretio, Petri de Pretio Adhortatio ad Henricum illustrem, Landgravium Thuringiae et Marchionem Misniae, ed. J.H. Schminckius, Lugduni Batavorum, apud Samuelem Luchtmans et filium, 1745.</bibl>
+   <bibl xml:id="spiegel1990">G.M. Spiegel, History, Historicism, and the Social Logic of the Text in the Middle Ages, «Speculum», 65/1 (1990), pp. 59-86.    <ref target="https://doi.org/10.2307/2864472"/>
+   </bibl>
+   <bibl xml:id="vasoli1969">C. Vasoli, Bonatti, Guido, in Dizionario Biografico degli Italiani, XI, Istituto dell’enciclopedia italiana, Roma 1969, ad vocem.</bibl>
+   <bibl xml:id="wenzel1990">S. Wenzel, Reflections on (New) Philology, «Speculum», 65/1 (1990), pp. 11-18.    <ref target="https://doi.org/10.2307/2864469"/>
+   </bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-f8deb40a7dcd" ana="#an.omoteleuto">Nota: -ntur</seg>
+<seg type="analisi" corresp="#an-ba235b9251ce" ana="#an.annominatio">Nota: imperatores / imperii</seg>
+<seg type="analisi" corresp="#an-d444182a756a" ana="#an.allitterazione">Nota: p- ×3</seg>
+<seg type="analisi" corresp="#an-cb3ac9659576" ana="#an.allitterazione">Nota: c- ×3</seg>
+<seg type="analisi" corresp="#an-9c16c2bf24b9" ana="#an.anafora">Nota: «res» ×2</seg>
+<seg type="analisi" corresp="#an-1d3ff37b49d4" ana="#an.omoteleuto">Nota: -gere</seg>
+<seg type="analisi" corresp="#an-bd33cba3bd37" ana="#an.poliptoto">Nota: populus</seg>
+<seg type="analisi" corresp="#an-42060665392e" ana="#an.denominazione-opera">Nota: Verificato nel contesto: dichiarazione di chi scrive o rubrica dell’opera</seg>
+<seg type="analisi" corresp="#an-54c62eee9c15" ana="#an.denominazione-opera">Nota: Verificato nel contesto: dichiarazione di chi scrive o rubrica dell’opera</seg>
+<seg type="analisi" corresp="#an-630057f38437" ana="#an.omoteleuto">Nota: -uit ×4</seg>
+<seg type="analisi" corresp="#an-3eed0dacb4c9" ana="#an.iustitia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-a639c9f9f5c9" ana="#an.fides"><bibl>Stanislao di Cracovia</bibl>. Nota: Contesto (probabile): fede (virtù teologale); (giudizio di chi scrive): virtù, di Stanislao di Cracovia</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-sez1">
+  <p>È cosa oramai nota che nei secoli finali del Medioevo la scrittura della storia deve molto alla trattatistica retorica, o meglio alla prassi applicativa delle norme contenute nei trattati di <hi rend="italic">ars dictaminis</hi> ed esplicitate nelle <hi rend="italic">summae</hi> dei più illustri <hi rend="italic">dictatores</hi> dell’epoca, tra i quali spicca, in prima luogo Pier della Vigna<note>Sui caratteri e sulle molteplici redazioni, o meglio tipologie di questa <hi rend="italic">summa</hi> epistolare attribuita a Pier della Vigna cfr. soprattutto H.M. Schaller, <hi rend="italic">Zur Entstehung der sogenannten Briefsammlung des Petrus de Vinea</hi>, «Deutsches Archiv für Erforschung des Mittelalters» 12 (1956), pp. 114-159 (ristampato in Id., <hi rend="italic">Stauferzeit. Ausgewählte Aufsätze</hi>, Hansche Buchhandlung, Hannover 1993, pp. 225-270); B. Grévin, <hi rend="italic">Rhétorique du pouvoir médiéval. Les Lettres de Pierre de la Vigne et la formation du langage politique européen XIIIe-XIVe siècle</hi>, EFR, Rome 2008; F. Delle Donne, <hi rend="italic">Autori, redazioni, trasmissioni, ricezione. I problemi editoriali delle raccolte di</hi> dictamina <hi rend="italic">di epoca sveva e dell’epistolario di Pier della Vigna</hi>, «ArNoS. Archivio normanno-svevo. Testi e studi sul mondo euromediterraneo dei secoli XI-XIII», 2 (2009), pp. 7-28.</note>. Già in altre occasioni, chi scrive si è occupato dei rapporti che uniscono storiografia e retorica, che solo nella consuetudine moderna poso essere tenute separate<note>Cfr. F. Delle Donne, <hi rend="italic">Una costellazione di informazioni cronachistiche: Francesco Pipino, Riccobaldo da Ferrara, codice Fitalia e “Cronica Sicilie”</hi>, «Bullettino dell’Istituto storico italiano per il medioevo», 118 (2016), pp. 157-178 (da cui si riprendono alcune considerazioni); Id., <hi rend="italic">Tra retorica e storia: relazioni tra il</hi> Chronicon <hi rend="italic">di Francesco Pipino e il Codice Fitalia</hi>, in <hi rend="italic">Apprendere ciò che vive. Studi offerti a Raffaele Licinio</hi>, a cura di V. Rivera Magos e F. Violante, Edipuglia, Bari 2017, pp. 175-180.</note>. Cronisti e <hi rend="italic">dictatores</hi> avevano, infatti, la stessa formazione retorica (o retorico-giuridica), e, quindi, usavano le stesse fonti, che solo la parcellizzazione dei saperi della nostra epoca ci impedisce, inconsapevolmente, di ricongiungere.</p>
+  <p>A quell’epoca, la scrittura della storia non fu mai oggetto di insegnamento specifico e fu sempre considerata una pratica da riconnettere con lo studio delle <hi rend="italic">artes</hi>. Del resto, raramente gli scrittori di testi storiografici assursero a più alta consapevolezza autoriale, limitandosi, piuttosto, a compilare, ovvero a mettere assieme da più fonti le informazioni che capitavano loro tra le mani, nella convinzione agostiniana e orosiana che la ricostruzione del passato fosse utile perché rappresentazione concreta del disegno universale di Dio<note>Per ulteriori chiarimenti e riflessioni su tali questioni si permetta di rinviare a F. Delle Donne, <hi rend="italic">Perché tanti anonimi nel medioevo? Note e provocazioni sul concetto di autore e opera nella storiografia mediolatina</hi>, «Rivista di cultura classica e medioevale», 58 (2016), pp. 145-166.</note>. Spesso lo fecero senza temere di commettere ciò che per noi sarebbero “plagi”, perché l’originalità compositiva non rientrava necessariamente nei loro orizzonti culturali, così come invece è per noi <hi rend="italic">moderni</hi>, che talvolta tendiamo ad attribuire patenti di letterarietà con troppa disinvoltura. Essi, piuttosto che come <hi rend="italic">auctores</hi>, operarono spesso come <hi rend="italic">scriptores</hi>, o piuttosto come <hi rend="italic">compilatores</hi>, per usare le categorie lessicali di san Bonaventura<note>S. Bonaventura, <hi rend="italic">Commentaria in quatuor libros Sententiarum Magistri Petri Lombardi</hi>, I, ex typ. Collegii S. Bonaventurae, Ad Claras Aquas 1882, p. 14-15 (in I sent., proem., qu. IV, resp.): «quadruplex est modus faciendi librum. Aliquis enim scribit aliena, nihil addendo vel mutando; et iste mere dicitur scriptor. Aliquis scribit aliena addendo, sed non de suo, et iste compilator dicitur. Aliquis scribit et aliena et sua sed aliena tamquam principalia, et sua tamquam annexa ad evidentiam, et iste dicitur commentator non auctor. Aliquis scribit et sua et aliena, sed sua tamquam principalia, aliena tamquam ad confirmationem; et talis debet dici auctor».</note>, perché si limitavano a mettere assieme cose altrui, quasi senza introdurre alcun elemento di più meditata riflessione personale.</p>
+  <p>È questo il caso del testo di cui si offre l’edizione in appendice, che mostra una prassi compositiva piuttosto semplice: esaurito un pezzo tratto da una fonte, vi fa seguire un pezzo tratto da un’altra fonte. L’originalità, se così si può dire, consiste, tuttavia, nel fatto che la cronaca è trattata <hi rend="italic">sub specie dictaminis</hi>, dal momento che tutte le vicende traggono spunto da riferimenti ai coevi autori di <hi rend="italic">ars dictaminis</hi>, dei quali, nel par. 3, viene tracciata una interessante classificazione, nella quale si menzionano Goffredo di Vinsauf, Tommaso di Capua e Pier della Vigna<note>Su Goffredo di Vinsauf cfr. F. Beggiato, <hi rend="italic">Goffredo di Vinsauf (Geoffroi de Vinesauf)</hi>, in <hi rend="italic">Enciclopedia Dantesca</hi>, Istituto dell’enciclopedia italiana, Roma 1970, <hi rend="italic">ad vocem</hi>. Su Tommaso di Capua (della famiglia <hi rend="italic">de Ebulo</hi>) cfr. H.M. Schaller, <hi rend="italic">Eboli, Tommaso di</hi>, in <hi rend="italic">Dizionario Biografico degli Italiani</hi>, XLII, Istituto dell’enciclopedia italiana, Roma 1989, <hi rend="italic">ad vocem</hi>. Su Pier della Vigna, oltre a quanto citato nella prima nota si veda anche H.M. Schaller, <hi rend="italic">Della Vigna, Pietro</hi>, in <hi rend="italic">Dizionario Biografico degli Italiani</hi>, XXXVII, Istituto dell’enciclopedia italiana, Roma 1989, <hi rend="italic">ad vocem</hi>.</note>, per concludersi, poi, con un riferimento a Pietro da Prezza<note>Su Pietro da Prezza cfr. F. Delle Donne, <hi rend="italic">Pietro da Prezza (Petrus de Prece, Petrus de Precio)</hi>, in <hi rend="italic">Dizionario Biografico degli Italiani</hi>, LXXXIII, Istituto della Enciclopedia Italiana, Roma 2015.</note>. Questo dimostra in maniera inequivocabile lo strettissimo intreccio che esiste tra formazione retorica e “vocazione” alla compilazione storiografica.</p>
+  <p>Diverse sono le fonti usate ed esplicitamente citate. Si parte con Boncompagno da Signa<note>Sul personaggio cfr. V. Pini, <hi rend="italic">Boncompagno da Signa</hi>, in <hi rend="italic">Dizionario Biografico degli Italiani</hi>, XI, Istituto dell’enciclopedia italiana, Roma 1969, <hi rend="italic">ad vocem</hi>.</note>, ovvero dalle date di “pubblicazione” che egli stesso appone al termine della sua opera più famosa, quella che portava il suo stesso nome (<hi rend="italic">Boncompagnus</hi>), per poi passare, con nesso non logico ma tematico o terminologico, a sant’Agostino. Si procede poi con un cronista vero e proprio, Martin Polono, notissimo autore di opere che ebbero enorme diffusione, e si conclude con un trattatista di astronomia, Guido Bonatti<note>Sul personaggio cfr. C. Vasoli, <hi rend="italic">Bonatti, Guido</hi>, in <hi rend="italic">Dizionario Biografico degli Italiani</hi>, XI, Istituto dell’enciclopedia italiana, Roma 1969, <hi rend="italic">ad vocem</hi>.</note>, che nella sua opera fornì anche diverse notizie su vicende della sua età. Messe sullo stesso ripiano dello scrittoio, le diverse fonti usate per la compilazione cronachistica perdono i loro tratti identificativi e non sono usate se non come una piattaforma di dati utili alla registrazione di fatti. Tale registrazione non può, dunque, essere sempre e necessariamente riconosciuta come la dimostrazione di una spinta “autoriale”<note>Al contrario di quanto vorrebbe, anche di recente, un inconsapevole reflusso di <hi rend="italic">new philologism</hi>, il cui punto di riferimento iniziale è certamente il suggestivo, ma assai problematico volumetto di B. Cerquiglini, <hi rend="italic">Eloge de la variante. Histoire critique de la philologie</hi>, Seuil, Paris 1989, ripreso, poi, specificamente nel numero monografico di «Speculum», 65/1 (1990), con i saggi di S.G. Nichols, <hi rend="italic">Introduction: Philology in a manuscript culture</hi>, S. Wenzel, <hi rend="italic">Reflection on (new) philology</hi>, R.H. Bloch, <hi rend="italic">New philology and old French</hi>, G.M. Spiegel, <hi rend="italic">History, historicism, and the social logic of the text in the Middle Ages</hi>, L. Patterson, <hi rend="italic">On the margin: Postmodernism, ironic history, and medieval studies</hi>. A tale tradizione risalgono, tuttavia, una serie di pubblicazioni più o meno recenti e più o meno metodologicamente attrezzate, di cui si segnala qui, per il titolo emblematico, solo M. Fisher, <hi rend="italic">Scribal Authorship and the Writing of History in Medieval England</hi>, The Ohio State University Press, Columbus 2012.</note>, nonostante il compilatore si configuri certamente come un maestro di retorica o di grammatica, in considerazione dei suoi interessi. Le annotazioni di fatti ed eventi del passato e del presente risponde a una esigenza di attestazione esistenziale, di necessaria ricostruzione della sequenza lineare e preordinata delle vicende umane<note>Significativa, a questo proposito, è una delle poche attestazioni coeve sulle modalità di compilazione storiografica, in cui un anonimo monaco di Winchester, della fine del XIII sec., comincia i suoi precetti sulla elaborazione annalistica dicendo: «Considerantes pro multis causis in religione chronicas esse necessarias [...]», in R. Pauli, <hi rend="italic">Englische Analekten</hi>, «Neues Archiv der Gesellshaft für ältere deutsche Geschichtskunde», 3 (1878), pp. 208-215: 215. Tuttavia, significativamente, il monaco non si sofferma a spiegare perché la registrazione della storia è necessaria.</note>, di cui non si vuole, o, meglio, non si può comprendere la ragione provvidenziale<note>Per un approfondimento e una più ampia contestualizzazione del peculiare problema della trasmissione testuale e della “autorialità” storiografica medievale, qui solo accennato, si consenta il rimando a F. Delle Donne, <hi rend="italic">Testi “liquidi” e tradizioni “attive” nella letteratura cronachistica mediolatina</hi>, in <hi rend="italic">Il testo nel mondo greco e latino</hi>, a cura di A. Prenner, Liguori, Napoli 2015, pp. 41-63; e Delle Donne, <hi rend="italic">Perché tanti anonimi</hi>, pp. 145-166.</note>.</p>
+  <p>Il testo qui edito è probabilmente una copia: sembrano attestarlo una serie, abbastanza frequente, di lezioni alternative o glosse introdotte da <hi rend="italic">id est</hi>, che sembrano rispondere all’interesse di un grammatico che introduce sinonimi per chiarire il senso di alcuni termini evidentemente poco chiari. Tali lezioni alternative o glosse sono generalmente inglobate nel testo (solo in caso, nel par. 4, si trova a margine: <hi rend="italic">eliminationem id est eradicationem</hi>): ed è soprattutto questo che ci fa immaginare che si tratti di una copia. Vi sono anche alcuni errori, ma questi possono essere generalmente spiegati come banali distrazioni; o anche come la riproduzione di mende già contenute nella fonte da cui si prende spunto: tale può essere il caso dell’incomprensibile <hi rend="italic">fruit</hi> (par. 5), che deriva da <hi rend="italic">fovit</hi> presente nella cronaca di Martin Polono.</p>
+</div>
+<div xml:id="introduzione-sez-cursus-stile">
+<head>Analisi stilistica e stilometrica</head>
+<p>Nel testo sono marcate automaticamente 41 clausole (circa 60 ogni 1.000 parole; 8 con accentazione incerta): 20 <hi rend="italic">velox</hi>, 10 <hi rend="italic">planus</hi>, 6 <hi rend="italic">trispondaici</hi> e 5 <hi rend="italic">tardus</hi>. Davanti a pausa forte il <hi rend="italic">velox</hi> ricorre in 11 casi su 16 (69%). Tra le edizioni di Textor in cui il <hi rend="italic">cursus</hi> è marcato, la quota di <hi rend="italic">velox</hi> nelle clausole davanti a pausa forte è del 75% nell’epistolario di Pier della Vigna, del 69% nella <hi rend="italic">Cronichetta</hi> (su 16 clausole), del 47% nelle Epistole di Dante, del 44% nella <hi rend="italic">Prefatiuncula</hi> di Stefaneschi (18 clausole) e del 35% nella <hi rend="italic">Historia</hi> dello Pseudo Iamsilla. Il campione (678 parole) è troppo esiguo per conclusioni statistiche, ma la preferenza per il <hi rend="italic">velox</hi> in chiusura avvicina la <hi rend="italic">Cronichetta</hi> alla prassi della cancelleria sveva più che alla prosa narrativa dello Pseudo Iamsilla, in accordo con la sua forma <hi rend="italic">sub specie dictaminis</hi>. Per lo stesso motivo non si è proposto un confronto stilometrico con le altre opere; si può notare soltanto l’alta frequenza di gerundi e gerundivi (19 ogni 1.000 parole) e di coordinazioni con <hi rend="italic">ac</hi> e <hi rend="italic">atque</hi> (9 ogni 1.000), più alte che nelle altre edizioni. Il calcolo è condotto sul testo critico (lezioni a testo, senza apparato, rubriche e regesti), con grafia normalizzata (<hi rend="italic">u/v</hi>, <hi rend="italic">i/j</hi>, <hi rend="italic">e/ae</hi>, <hi rend="italic">ci/ti</hi>). Le clausole sono quelle marcate nel testo; per «pausa forte» si intende punto, punto e virgola, due punti o fine di paragrafo, secondo la punteggiatura moderna dell’edizione, dalla quale dipendono in parte anche le lunghezze dei periodi.</p>
+<p><hi rend="italic">L’analisi stilistica e stilometrica e la redazione di questo paragrafo sono state compiute dall’intelligenza artificiale.</hi></p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="pagina-nota-al-testo" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Nota al testo</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="nota-al-testo-sez1">
+  <head>Il manoscritto</head>
+  <p>Questa è una breve descrizione del manoscritto (siglato P)<note>Tengo qui a ringraziare la dr.ssa Alena Pazderova, curatrice dell’Archivio, che con enorme disponibilità e curatrice mi ha messo a disposizione le riproduzioni fotografiche delle carte che mi interessavano; nonché l’amica Francesca Battista, che mi ha aiutato a trovare informazioni sul codice. Una descrizione del ms. si trova in R. Salomon, <hi rend="italic">Reiseberichte 1908/1909</hi>, «Neues Archiv der Gesellschaft für Ältere deutsche Geschichtskunde», 36 (1911), pp. 473-517: 515-517.</note>.</p>
+  <p><hi rend="bold">P</hi> - Praga, Národní Archiv (Archivio Nazionale), fondo Česká dvorská kancelář (CDK), ms. 1479, libro nr. 145 (<hi rend="italic">olim</hi> Wien 107).</p>
+  <p>Dopo il 1918 (nascita della Repubblica Cecoslovacca) il manoscritto – secondo l’accordo tra il nuovo stato e l’Austria sulla separazione degli archivi – fu consegnato da Vienna a Praga all’Archivio degli Interni della Repubblica Cecoslovacca, da dove poi, nel 1953, passò all’Archivio Centrale dello Stato, nato in quell’anno e dal 2005 chiamato l’Archivio Nazionale (Národní Archiv).</p>
+  <p>Il codice, risalente alla prima metà del XV secolo (sicuramente posteriore al 1423, data del documento alle cc. 203<hi rend="italic">v</hi>-208<hi rend="italic">r</hi>), è scritto in una semigotica tarda, chiara e molto leggibile. Cartaceo e coperto in pergamena, misura mm 220 × 150.</p>
+  <p>Il suo contenuto è questo:</p>
+  <list>
+    <item>cc. 1<hi rend="italic">r</hi>-105<hi rend="italic">r</hi>: copie di privilegi del Regno di Boemia risalenti agli anni 1086-1355;</item>
+    <item>cc. 105<hi rend="italic">v</hi>-118<hi rend="italic">r</hi>: costituzione dell’imperatore Arrigo VII, datata Pisa, 2 aprile 1313, con una lunga glossa di Bartolo da Sassoferrato;</item>
+    <item>cc. 118<hi rend="italic">v</hi>-121<hi rend="italic">r</hi>: lettera dell’imperatore Ludovico al marchese di Moravia Carlo, Ratisbona, primo gennaio 1346, e risposta di Carlo, Eger, 10 ottobre 1346;</item>
+    <item>cc. 121<hi rend="italic">r</hi>-123<hi rend="italic">r</hi>: breve storia dell’epoca di Federico II, con speciale riguardo all’<hi rend="italic">ars dictaminis</hi> fiorente in quel tempo: è il testo che qui si pubblica;</item>
+    <item>cc. 123<hi rend="italic">r</hi>-138<hi rend="italic">v</hi>: lettere di Pietro da Prezza;</item>
+    <item>cc. 138<hi rend="italic">v</hi>-143<hi rend="italic">v</hi>: lettera di Carlo I d’Angiò a Pietro III d’Aragona, con risposta: si tratta delle epp. I 38 e I 39 dell’epistolario di Pier della Vigna, secondo l’edizione di R. Iselin, J. Christ, Basileae 1711;</item>
+    <item>cc. 143<hi rend="italic">v</hi>-155<hi rend="italic">r</hi>: <hi rend="italic">Victoria ecclesie invincibilis et ruina eam persequancium inreparabilis declarantur</hi> (dai tempi biblici fino al tempo del concilio di Costanza);</item>
+    <item>cc. 155<hi rend="italic">v</hi>-174<hi rend="italic">r</hi>: <hi rend="italic">Ordo gestorum Cristi cum concurrenciis evangelistarum</hi>;</item>
+    <item>cc. 174<hi rend="italic">r</hi>-184<hi rend="italic">r</hi>: Copie di pergamene di Carlo IV, Venceslao e della città Zittau per il monastero di Oybin;</item>
+    <item>cc. 184<hi rend="italic">r</hi>-203<hi rend="italic">r</hi>: copie di documenti di Gregorio X, Celestino V, Bonifacio VIII e Benedetto IX per i monasteri di Santo Spirito di Maiella e Santo Spirito di Sulmona;</item>
+    <item>cc. 203<hi rend="italic">v</hi>-208<hi rend="italic">r</hi>: copia del privilegio del re Sigismondo per il monastero di Oybin, Budisina, 31 dicembre 1423;</item>
+    <item>cc. 208<hi rend="italic">r</hi>-213<hi rend="italic">v</hi>: costituzione di Benedetto XII <hi rend="italic">super visione animarum</hi>, Avignone, 29 gennaio 1336, con una glossa del sec. XV.</item>
+  </list>
+</div>
+<div xml:id="nota-al-testo-sez2">
+  <head>Criteri di edizione</head>
+  <p>Per l’edizione del testo che si trova alle cc. 121<hi rend="italic">r</hi>-123<hi rend="italic">r</hi> è stata rispettata l’ortografia del ms., uniformando il testo secondo l’uso moderno solo per quanto riguarda la punteggiatura, la divisione delle parole, la regolarizzazione delle maiuscole e delle minuscole, la distinzione tra <hi rend="italic">v</hi> e <hi rend="italic">u</hi>. Infine, il testo è stato paragrafato, per consentirne una più facile gestione.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="pagina-cursus-stilometria" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Cursus e stilometria</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="cursus-stilometria-sez1"><head>Metodo</head><p>L’analisi riguarda il testo latino dell’edizione digitale (testo critico approvato, senza apparato e note). Per il cursus si sono considerate le clausole, cioè le ultime due parole prima di ogni pausa forte (punto, punto e virgola, due punti, punti interrogativo ed esclamativo), in periodi o membri di almeno tre parole. Le clausole sono classificate secondo la posizione degli accenti contati dalla fine (secondo la proposta di Janson): <hi rend="italic">planus</hi> (5ª e 2ª sillaba), <hi rend="italic">tardus</hi> (6ª e 3ª), <hi rend="italic">velox</hi> (7ª e 2ª), <hi rend="italic">trispondaicus</hi> (6ª e 2ª); le altre, comprese quelle che terminano con un monosillabo, sono «altro». I principali tre, tuttavia, rispondono sostanzialmente ai seguenti schemi. Il <hi rend="italic">cursus planus</hi> è formato da un polisillabo parossitono (o piano che dir si voglia) seguito da un trisillabo pure parossitono, ed è esemplificabile con <hi rend="italic">víncla perfrégit</hi>, <hi rend="italic">retributiónem merétur</hi>, o anche <hi rend="italic">ópis est nóstrae</hi> (perché è legittima la soluzione del trisillabo in un monosillabo e in un bisillabo). Il <hi rend="italic">tardus</hi>, detto anche <hi rend="italic">ecclesiasticus</hi>, risulta da un polisillabo parossitono seguito da un quadrisillabo proparossitono (o sdrucciolo): esempî, <hi rend="italic">víncla perfrégeret</hi>, <hi rend="italic">felicitátis percípient</hi>, o anche, con l’ammesso scioglimento del quadrisillabo, <hi rend="italic">examinátis quae tángimus</hi>. Il <hi rend="italic">velox</hi> consta di un polisillabo proparossitono seguito da un quadrisillabo parossitono, <hi rend="italic">vínculum fregerámus</hi>, <hi rend="italic">consíliis et respónsis</hi>, e perfino <hi rend="italic">cándida nostra sígna</hi>. Il <hi rend="italic">trispondaicus</hi> è costituito da un polisillabo seguito da un quadrisillabo, ambedue parossitoni: <hi rend="italic">ésse videátur</hi>, (<hi rend="italic">una</hi>) <hi rend="italic">vóce clamavérunt</hi>. Oltre al <hi rend="italic">trispondaicus</hi>, tra i <hi rend="italic">cursus</hi> più problematici (prevalentemente per il XIV secolo) è da annoverare anche lo <hi rend="italic">scaber</hi>, denominato da Giovanni del Virgilio anche <hi rend="italic">velox trisillabus</hi>, che costituisce una forma alternativa del <hi rend="italic">tardus</hi>, del quale conserva la distribuzione degli accenti sulla sesta e sulla terza sillaba dalla fine, distinguendosene tuttavia per la successione di due proparossitoni, il secondo dei quali trisillabico (<hi rend="italic">celéstis cúrie glória</hi>). Le fonti medievali qui considerate, tutte consultabili in Textor, sono: Giovanni del Virgilio, <hi rend="italic">Ars dictaminis</hi>, che distingue quattro <hi rend="italic">cursus</hi>: <hi rend="italic">velox</hi> o <hi rend="italic">velox quatrisillabus</hi> (<ref target="https://www.cesura.info/textor/giovanni-del-virgilio-ars-dictaminis/edizione?sec=1&amp;n=11">§ 11</ref>), <hi rend="italic">contrarius</hi> o <hi rend="italic">planus quatrisillabus</hi>, detto anche <hi rend="italic">semivelox</hi>, cioè il <hi rend="italic">tardus</hi> (<ref target="https://www.cesura.info/textor/giovanni-del-virgilio-ars-dictaminis/edizione?sec=1&amp;n=12">§ 12</ref>), <hi rend="italic">scaber</hi> o <hi rend="italic">velox trisillabus</hi> (<ref target="https://www.cesura.info/textor/giovanni-del-virgilio-ars-dictaminis/edizione?sec=1&amp;n=13">§ 13</ref>), <hi rend="italic">planus</hi> o <hi rend="italic">contrarius trisillabus</hi> (<ref target="https://www.cesura.info/textor/giovanni-del-virgilio-ars-dictaminis/edizione?sec=1&amp;n=14">§ 14</ref>); Guido Faba, <hi rend="italic">Summula dictaminis</hi>, che descrive senza nome lo schema dello <hi rend="italic">scaber</hi> (<hi rend="italic">vestra subveniat bonitas</hi>, <hi rend="italic">annuet pietas</hi>: <ref target="https://www.cesura.info/textor/guido-faba-summula-dictaminis/edizione?sec=13&amp;n=1">cap. 13</ref>); Bichilino da Spello, <hi rend="italic">Pomerium rethorice</hi>, che conta un <hi rend="italic">velox</hi> e tre <hi rend="italic">plani</hi>: il <hi rend="italic">planus in prima regula</hi> corrisponde al <hi rend="italic">tardus</hi>, quello <hi rend="italic">in secunda regula</hi> al <hi rend="italic">planus</hi>, quello <hi rend="italic">in tercia regula</hi> (<hi rend="italic">vestra michi subveniat pietas</hi>) allo <hi rend="italic">scaber</hi> (<ref target="https://www.cesura.info/textor/alim-bichilinus-de-spelo-pomerium-rethorice/edizione?sec=1.32">I 32</ref>); Bene da Firenze, <hi rend="italic">Candelabrum</hi>, che misura le chiuse per numero di sillabe, considerando «spondeo» ogni bisillabo e «dattilo» ogni trisillabo proparossitono (<ref target="https://www.cesura.info/textor/bene-da-firenze-candelabrum/edizione?sec=VI.42&amp;n=2">VI 42</ref>). Nell’analisi automatica lo <hi rend="italic">scaber</hi> è contato insieme al <hi rend="italic">tardus</hi>, perché ha gli stessi accenti.</p><p>Per la stilometria si sono calcolati parole, rapporto forme/parole (TTR, che dipende dalla lunghezza del testo) e lunghezza media dei periodi; il testo è troppo breve per un calcolo affidabile della distanza Delta.</p></div><div xml:id="cursus-stilometria-sez2"><head>Il cursus</head><table><row><cell role="label">parte</cell><cell role="label">clausole</cell><cell role="label">planus %</cell><cell role="label">tardus %</cell><cell role="label">velox %</cell><cell role="label">trisp. %</cell><cell role="label">cursus %</cell></row><row><cell>1</cell><cell>25</cell><cell>8,0</cell><cell>0,0</cell><cell>44,0</cell><cell>16,0</cell><cell>68</cell></row><row><cell>totale</cell><cell>25</cell><cell>8,0</cell><cell>0,0</cell><cell>44,0</cell><cell>16,0</cell><cell>68</cell></row><row><cell>distribuzione interna</cell><cell>489</cell><cell>13,5</cell><cell>8,8</cell><cell>4,1</cell><cell>5,7</cell><cell>32</cell></row></table><p>Nell’insieme le clausole regolari sono il 68% (planus 8%, tardus 0%, velox 44%, trispondaicus 16%), contro il 32% della distribuzione interna, in cui il velox è al 4%; χ² = 109 (con 4 gradi di libertà il valore critico per p = 0,001 è 18,5). Il cursus è ricercato sistematicamente, e la forma preferita è il <hi rend="italic">velox</hi>. Il numero delle clausole è basso, e i risultati sono solo indicativi.</p><p>Coerentemente con il titolo, la cronichetta «sub specie dictaminis» predilige il <hi rend="italic">velox</hi> (44%), la clausola dell’<hi rend="italic">ars dictaminis</hi>; le clausole sono però soltanto 25.</p></div><div xml:id="cursus-stilometria-sez3"><head>L’analisi stilometrica</head><table><row><cell role="label">parte</cell><cell role="label">parole</cell><cell role="label">TTR</cell><cell role="label">parole per periodo</cell></row><row><cell>1</cell><cell>678</cell><cell>0,65</cell><cell>34</cell></row><row><cell>totale</cell><cell>678</cell><cell></cell><cell></cell></row></table></div><div xml:id="cursus-stilometria-sez-genere"><head>Il genere storiografico a confronto</head>
+<p>La cronichetta sub specie dictaminis applica a una materia cronachistica la forma e il ritmo della lettera: il velox (44%) la avvicina alla prosa di cancelleria di Saba Malaspina più che agli annali.</p>
+<p>Il confronto riguarda le opere storiografiche o di confine pubblicate in Textor. Le misure sono rapportate a mille parole (‰): «figure» somma le figure retoriche proposte dagli algoritmi (poliptoto, annominatio, omoteleuto, allitterazione, isocolo, anafora, epifora, similitudine, esclamazione); «dichiarazioni» somma i segni di autoconsapevolezza (denominazione dell’opera, designazione di sé, destinatario, dichiarazioni di metodo, testimonianza, cura della forma, riflessione sulla lingua o sul genere), giudicati nel loro contesto (chi parla, documenti trascritti, significato della parola) e controllati dal curatore; «velox» è la quota di cursus velox sulle clausole di fine periodo, che nella distribuzione casuale non supera il 5%. Nei testi brevi si danno i numeri assoluti.</p>
+<table><row><cell role="label">opera</cell><cell role="label">forma</cell><cell role="label">parole</cell><cell role="label">figure ‰</cell><cell role="label">dichiarazioni ‰</cell><cell role="label">velox %</cell><cell role="label">riusi e citazioni</cell></row><row><cell>Pseudo-Iamsilla, Historia</cell><cell>prosa</cell><cell>49.187</cell><cell>17,7</cell><cell>0,1</cell><cell>20,7</cell><cell>447 (dalla Chronica di Saba)</cell></row><row><cell>Saba Malaspina, Chronica</cell><cell>prosa</cell><cell>68.295</cell><cell>15,2</cell><cell>0,4</cell><cell>45</cell><cell>447 (trascritti nella Historia)</cell></row><row><cell>Annales Cavenses</cell><cell>annali</cell><cell>6.908</cell><cell>13,8</cell><cell>0,3</cell><cell>7,3</cell><cell>—</cell></row><row><cell>Annales breves de Terra Sancta</cell><cell>annali</cell><cell>349</cell><cell>(2 occ.)</cell><cell>(3 occ.)</cell><cell>6,9</cell><cell>—</cell></row><row><cell>Anonima cronichetta sub specie dictaminis</cell><cell>prosa dettaminale</cell><cell>678</cell><cell>(11 occ.)</cell><cell>(2 occ.)</cell><cell>44,0</cell><cell>—</cell></row><row><cell>Itinerarium</cell><cell>versi e prosa</cell><cell>1.464</cell><cell>25,3</cell><cell>—</cell><cell>10,2</cell><cell>—</cell></row><row><cell>Pietro da Eboli, De rebus Siculis carmen</cell><cell>distici</cell><cell>10.957</cell><cell>17,2</cell><cell>0</cell><cell>—</cell><cell>—</cell></row><row><cell>Castellano da Bassano, Venetiane pacis</cell><cell>versi</cell><cell>8.557</cell><cell>11,8</cell><cell>1,1</cell><cell>—</cell><cell>—</cell></row><row><cell>Iacopo Stefaneschi, De Bonifatii consecratione</cell><cell>versi e prosa</cell><cell>4.229 ca.</cell><cell>10,6</cell><cell>2,1</cell><cell>—</cell><cell>15 citazioni segnalate</cell></row><row><cell>Antonio Panormita, Dicta aut facta Alfonsi</cell><cell>prosa</cell><cell>21.353</cell><cell>15,7</cell><cell>1,4</cell><cell>13,3</cell><cell>2</cell></row><row><cell>Camillo Porzio</cell><cell>prosa volgare</cell><cell>48.405</cell><cell>non confrontabile</cell><cell>0</cell><cell>—</cell><cell>—</cell></row></table>
+<p><hi rend="bold">Stile.</hi> La densità delle figure è sorprendentemente stabile: fra 14 e 18‰ nella prosa storica (Iamsilla, Saba, Panormita, Annales Cavenses) e fra 11 e 17‰ nei versi (Castellano, Pietro da Eboli). L’ornatus, dunque, non distingue la storia dagli altri generi né la prosa dai versi: è un modo dello scrivere, non un criterio del genere. A distinguere davvero è il ritmo: il velox sale al 45% in Saba Malaspina e al 44% nella cronichetta sub specie dictaminis, resta al 21% nella Historia dello Pseudo-Iamsilla e al 13% in Panormita, scende al 7% negli annali, cioè quasi al livello del caso. La scala del cursus segue l’ambiente professionale dello scrivente, la cancelleria e l’ars dictaminis, più che la materia: è la traccia misurabile di quella «forma tractandi varia» che distingue cronista e storico a parità di «intentio».</p>
+<p><hi rend="bold">Uso delle fonti.</hi> Le formule esplicite di citazione sono rare ovunque (da 2 a 13 per opera); fra le opere di Textor il solo riuso esteso è quello della Chronica di Saba nella parte V della Historia dello Pseudo-Iamsilla, che la trascrive per lunghi tratti senza nominarla. La fonte storiografica, in questa tradizione, si assume e si rielabora più che si dichiara: il suo uso si vede nel testo, non nelle formule. La garanzia del racconto viene piuttosto dalla testimonianza: le dichiarazioni di autopsia e di notizia diretta sono 25 in Panormita, 10 in Saba, una sola nella Historia. Le citazioni segnalate in Stefaneschi (15) vengono dall’apparato dell’editore e riguardano soprattutto modelli letterari, non fonti del racconto.</p>
+<p><hi rend="bold">Autoconsapevolezza.</hi> Le dichiarazioni si addensano nei proemi, nelle dediche e nelle chiuse e crescono quanto più l’opera è destinata a un committente o a una cerimonia: 2,1‰ in Stefaneschi, 1,4‰ in Panormita, 1,1‰ in Castellano, contro lo 0,4‰ di Saba, lo 0,3‰ degli Annales Cavenses e lo 0,1‰ della Historia. In Pietro da Eboli le apparenti denominazioni dell’opera erano occorrenze di <hi rend="italic">opus</hi> nel senso di «lavoro» o «necessità», mentre la dedica del <hi rend="italic">libellus</hi> all’imperatore (XLVI, 17-18) sfugge alla ricerca lessicale. Gli annali, che sono storiografia per eccellenza, hanno un’autoconsapevolezza minima, al pari della Historia dello Pseudo-Iamsilla, che non dichiara le proprie fonti: il terzo principio non decide dunque l’appartenenza al genere, ma misura il grado di elaborazione e di professionalizzazione dello storico.</p>
+<p><hi rend="bold">Il tempo.</hi> I segni di datazione e di struttura temporale sono massimi dove il racconto è più scarno (gli anni e le indizioni degli Annales Cavenses, gli anni degli Annales breves) e quasi scompaiono nella Chronica di Saba, dove il tempo è interiorizzato nella successione dei libri e nei nessi causali. Questo conferma l’ipotesi che il genere sia definito anzitutto da una funzione, la narratio rei gestae che ordina il tempo in serie e ne rende intelligibile il nesso, e che stile, uso delle fonti e autoconsapevolezza siano i tre modi, misurabili, in cui quella funzione viene realizzata ed elaborata. Il tempo, più che un quarto principio, è la condizione che li rende storiografici.</p>
+<p><hi rend="bold">I casi di confine.</hi> Pietro da Eboli racconta res gestae in distici, ma in funzione encomiastica: le esclamazioni (34) e le apostrofi al principe ne fanno un dono più che una memoria. Panormita raccoglie dicta et facta esemplari, garantiti dalla testimonianza ma non ordinati in serie, e prende esplicitamente le distanze dalla historia: è il caso in cui gli strumenti dello storico servono a un genere diverso. La cronichetta sub specie dictaminis mostra la mutazione opposta: una materia cronachistica rivestita della forma e del ritmo della lettera. Castellano da Bassano e Stefaneschi narrano un evento solo, la pace di Venezia e la consacrazione di Bonifacio VIII, con la massima consapevolezza autoriale e la minima estensione temporale. Per Camillo Porzio le procedure, tarate sul latino, sovrastimano le figure del volgare e le proposte hanno raggiunto il limite di 500: i suoi dati restano fuori dal confronto. La Chronica di Francesco Pipino, prevista dal progetto, non è ancora in Textor.</p>
+<p><hi rend="bold">Avvertenza.</hi> L’analisi è stata condotta con l’ausilio dell’intelligenza artificiale (Claude, Anthropic), secondo le indicazioni fornite da Fulvio Delle Donne. I dati vengono dalle proposte automatiche dell’analisi per livelli, pubblicate prima del controllo dei curatori; i numeri sono quindi provvisori e i riusi si cercano solo fra le opere presenti in Textor.</p>
+</div>
+<div xml:id="cursus-stilometria-sez4"><head>Avvertenze</head><p>L’analisi è automatica e riguarda solo i testi approvati dell’edizione. La punteggiatura è quella dell’editore moderno, e l’attribuzione dell’accento può sbagliare nelle forme rare e nei nomi propri. I risultati sono indizi da verificare sul testo. L’analisi è stata condotta con l’ausilio dell’intelligenza artificiale (Claude, Anthropic), secondo le indicazioni fornite da Fulvio Delle Donne.</p></div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="cronichetta">
+<teiHeader><fileDesc><titleStmt><title>Testo critico</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+  <p n="1"><pb n="121r"/>Dominus <persName ref="#boncompagno">Boncompagnus</persName>, oratorie artis <seg type="cursus" subtype="tardus">doctor egregius</seg>, floruit temporibus <app><lem>Romanorum</lem><rdg wit="#wit_P">Romanis</rdg><note>Romanorum] Si è emendato il testo di P, che scrive <hi rend="italic">Romanis</hi>.</note></app> pontificum sibi in vicem succedentium, videlicet <persName ref="#innocenzo-iii">Innocencii tercii</persName>, <persName ref="#onorio-iii"><app><lem>Honorii</lem><rdg wit="#wit_P">Honori</rdg><note>Honorii] Si è emendato il testo di P, che scrive <hi rend="italic">Honori</hi>.</note></app></persName> tercii et <persName ref="#gregorio-ix">Gregorii noni</persName>, imperatorum vero <persName ref="#ottone-iv">Ottonis quarti</persName> et <persName ref="#federico-ii">Friderici secundi</persName>. Patet hoc ex finali rubrica <seg type="cursus" subtype="trispondaicus">huius libri sixti</seg>, ubi notantur anni incarnationis Domini, in quibus: presens liber per dominum <persName ref="#boncompagno">Boncompagnum</persName> in generali <orgName ref="#universita-bologna">Bononiensi studio</orgName> recitatur et tandem in noticiam deducitur <seg xml:id="an-d444182a756a" type="figure" subtype="allitterazione" ana="#an.allitterazione">publicam <placeName ref="#padova">Padue</placeName>, presente</seg> universitate omni professorum iuris <seg xml:id="an-cb3ac9659576" type="figure" subtype="allitterazione" ana="#an.allitterazione">canonici et civilis ceterorumque</seg> doctorum et scolarium ibidem commorancium <seg type="cursus" subtype="velox">multitudine numerosa</seg>; qui anni, <seg xml:id="an-f8deb40a7dcd" type="figure" subtype="omoteleuto" ana="#an.omoteleuto"><app><lem>si</lem><rdg wit="#wit_P">se</rdg><note>si] Si è emendato il testo di P, che scrive <hi rend="italic">se</hi>.</note></app> respiciantur et <seg type="cursus" subtype="velox">debite calculentur</seg>, <app><lem>id est numerentur</lem><note>id est numerentur] Questa è evidentemente una glossa grammaticale entrata nel testo.</note></app></seg>, videbitur hiis annis predictos pontifices Romane et <app><lem>universalis</lem><rdg wit="#wit_P">universali</rdg><note>universalis] Si è emendato il testo di P, che scrive <hi rend="italic">universali</hi>.</note></app> ecclesie et <seg xml:id="an-ba235b9251ce" type="figure" subtype="annominatio" ana="#an.annominatio">imperatores prefatos <placeName ref="#sacro-romano-impero">Romani imperii</placeName></seg> rei <seg type="cursus" subtype="velox">publice prefuisse</seg>.</p>
+  <p n="2">Res publica est res <seg xml:id="an-bd33cba3bd37" type="figure" subtype="poliptoto" ana="#an.poliptoto">populi; populus</seg> autem est cetus iuris consensu et utilitatis <seg type="cursus" subtype="velox">communione sociatus</seg>, prout ait <persName ref="#agostino">beatus Augustinus</persName> libro V <hi rend="italic">De civitate <pb n="121v"/>Dei</hi>, capitulo XIX, tractans diffinitionem rei publice datam a <persName ref="#scipione-emiliano">Scipione</persName> et a <persName ref="#cicerone">Tulio</persName> <seg type="cursus" subtype="planus">recitatam ibidem</seg>; et breviter res publica est res populi, <seg xml:id="an-9c16c2bf24b9" type="figure" subtype="anafora" ana="#an.anafora">res <seg type="cursus" subtype="velox">patrie, res communis</seg></seg>: <seg xml:id="an-1d3ff37b49d4" type="figure" subtype="omoteleuto" ana="#an.omoteleuto">ex quo patet quod omnis qui intendit <seg xml:id="an-4292d5b2593d" type="politica" subtype="bonum-commune" ana="#an.bonum-commune">bonum commune</seg> et utilitatem populi vel patrie vel <seg type="cursus" subtype="planus">civitatis augere</seg>, conservare aut protegere</seg>, salva <seg xml:id="an-3eed0dacb4c9" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.azione">iusticia</seg>, intendit rem <seg type="cursus" subtype="velox">publicam conservare</seg>.</p>
+  <p n="3">Floruerunt etam hiis temporibus plures alii notabiles viri in rethorica <seg type="cursus" subtype="velox" cert="low">perfectissime eruditi</seg>, ex quibus fuit unus poetarum eximius dominus <persName ref="#goffredo-vinsauf">Gaufredus</persName>, qui metrice composuit <hi rend="italic"><app><lem>Poetriam</lem><rdg wit="#wit_P">Poetria</rdg><note>Poetriam] Si è emendato il testo di P, che scrive <hi rend="italic">Poetria</hi>.</note></app> novam</hi>, dominus quoque <persName ref="#tommaso-capua">Thomas de Capua</persName>, sancte Romane <seg type="cursus" subtype="velox">ecclesie cardinalis</seg>, et dominus <persName ref="#pier-della-vigna">Petri de Vineis</persName>, dicti <persName ref="#federico-ii">Friderici secundi</persName> imperatoris prothonotarius, quorum quilibet unam summam epistolarum de diversis negociis et illis temporibus actis ac gestis elegantissimo dictandi <seg type="cursus" subtype="velox" cert="low">genere compilavit</seg>. Claret ex hiis multos circa hec tempora se exercuisse in <seg type="cursus" subtype="velox">poeticis disciplinis</seg>, que modernis temporibus <seg type="cursus" subtype="velox">minime advertuntur</seg>.</p>
+  <p n="4">Hoc denique tempore sanctus <persName ref="#stanislao">Stanislaus</persName> <placeName ref="#cracovia">Cracoviensis</placeName> episcopus ab iniquo et impio <persName ref="#boleslao-ii">Cracoviensi duce</persName> ob defensionem libertatis ecclesiastice et <persName ref="#pietro-verona">beatus Petrus natione Veronensis</persName> de <orgName ref="#ordine-predicatori">ordine predicatorum</orgName> obpressionem katholice <seg xml:id="an-a639c9f9f5c9" type="virtu" subtype="fides" ana="#an.fides #an.rif.giudizio">fidei</seg> et <app><lem>eliminationem</lem><note>eliminationem] Nel margine esterno P aggiunge: «eliminationem id est eradicationem».</note></app> pravitatis heretice prope <placeName ref="#milano">Mediolanum</placeName> ab hereticis credulibus occiduuntur. Hos dominus <persName ref="#innocenzo-iv">Innocencius papa quartus</persName> in <seg type="cursus" subtype="planus">locis diversis</seg>, videlicet sanctum <persName ref="#stanislao">Stanislaum</persName> <placeName ref="#perugia">Perusii</placeName> <pb n="122r"/>et <persName ref="#pietro-verona">beatus Petrus</persName> <placeName ref="#assisi">Assisii</placeName>, canonizavit ac <seg type="cursus" subtype="tardus" cert="low">sanctorum kathalogo</seg>, <app><lem>id est ordini vel numero</lem><note>id est ordini vel numero] Anche questa è evidentemente una glossa grammaticale entrata nel testo.</note></app>, annotavit. <persName ref="#federico-ii">Fridericum vero secundum</persName> imperatorem pretactum <seg xml:id="an-438db9050b3d" type="struttura" subtype="datazione" ana="#an.datazione">anno Domini</seg> MCCXLI circa festum apostolorum Petri et Pauli in sacrosancto <orgName ref="#concilio-lione">generali Lugdunensi concilio</orgName>, ex eo quod rebellis ecclesie Romane extitit, ipsum privando imperio velud hereticum et <seg type="cursus" subtype="velox" cert="low">scismaticum condempnavit</seg>.</p>
+  <p n="5">Hic <persName ref="#federico-ii">Fridericus secundus</persName>, vivente adhuc <persName ref="#ottone-iv">Ottone quarto</persName>, in regem Romanorum eligitur in preiudicium, <app><lem>id est dampnum, lesio <seg type="cursus" subtype="planus">seu gravamen</seg></lem><note>id est dampnum, lesio seu gravamen] Altra glossa grammaticale entrata nel testo.</note></app>, ipsius <persName ref="#ottone-iv">Ottonis</persName> <seg type="cursus" subtype="velox">pariter ac ruinam</seg>. <persName ref="#ottone-iv">Otto enim quartus</persName> imperator propter invasionem <placeName ref="#regno-sicilia">Regni Apulie</placeName> axcommunicatur et privatur imperio per dominum <persName ref="#innocenzo-iii">Innocencium papam tercium</persName>, loco cuius eligitur ipse <persName ref="#federico-ii">Fridericus secundus</persName>, qui per dominum <persName ref="#onorio-iii">Honorium papam tercium</persName> <placeName ref="#roma">Rome</placeName> in <placeName ref="#san-pietro">basilica sancti Petri</placeName>, <app><lem>basilica id est ecclesia</lem><note>basilica id est ecclesia] Ulteriore glossa grammaticale entrata nel testo.</note></app>, <seg xml:id="an-07612b7c62f9" type="struttura" subtype="datazione" ana="#an.datazione">anno Domini</seg> MCCXXI in <seg type="cursus" subtype="trispondaicus">imperatorem coronatur</seg>. Processu vero temporis <seg type="cursus" subtype="tardus" cert="low">ipse <persName ref="#federico-ii">Fridericus</persName></seg>, quamvis ab infancia per ecclesiam <seg xml:id="an-73bcbe3332fa" type="figure" subtype="similitudine" ana="#an.similitudine">tamquam</seg> per matrem <seg type="cursus" subtype="velox">fuerit educatus</seg>, et <seg type="cursus" subtype="planus">dampnato <persName ref="#ottone-iv">Ottone</persName></seg>, fastidium, <app><lem>id est summitas <seg type="cursus" subtype="trispondaicus">seu altitudo</seg></lem><note>id est summitas seu altitudo] Glossa grammaticale entrata nel testo.</note></app>, sublimatus ad imperii, <seg xml:id="an-068a7ee448eb" type="figure" subtype="transumptio" ana="#an.transumptio">eam tamen non <seg type="cursus" subtype="trispondaicus"><app><lem>fovit</lem><rdg wit="#wit_P">fruit</rdg><note>fovit] Si è emendato il testo di P, che scrive <hi rend="italic">fruit</hi>, sulla base del testo di Martin Polono, esplicitamente citato: Martinus Oppaviensis, <hi rend="italic">Chronicon pontificum et imperatorum</hi>, ed. L. Weiland, Hahn, Hannoverae 1872 (MGH, SS, XXII), p. 471, r. 28.</note></app> velud matrem</seg>, sed <seg xml:id="an-48290843511a" type="figure" subtype="similitudine" ana="#an.similitudine">tamquam</seg> novercam quantum <seg type="cursus" subtype="velox" cert="low">potuit laceravit</seg></seg>, propter quod dominus <persName ref="#onorio-iii">Honorius papa</persName>, qui eum coronaverat, senciens sibi ipsum rebellem et ecclesie Romane <seg type="cursus" subtype="velox">adversarium existere</seg>, <seg xml:id="an-630057f38437" type="figure" subtype="omoteleuto" ana="#an.omoteleuto"><seg xml:id="an-065a7a19539e" type="figure" subtype="metafora" ana="#an.metafora">processus contra eum in <seg type="cursus" subtype="tardus" cert="low"><placeName ref="#laterano">Laterano</placeName> fulminavit</seg></seg>, quibus eum anathematisavit, <app><lem>id est excommunicavit</lem><note>id est excommunicavit] Altra glossa grammaticale entrata nel testo.</note></app>, et omnes barones a sua <pb n="122v"/><seg type="cursus" subtype="planus"><seg xml:id="an-53115f747c54" type="virtu" subtype="fidelitas" ana="#an.fidelitas #an.rif.azione">fidelitate</seg> absolvit</seg></seg>, quo processus <app><lem>dominus</lem><note>dominus] Dopo <hi rend="italic">dominus</hi> segue <hi rend="italic">imperator</hi> poi espunto.</note></app> <persName ref="#gregorio-ix">Gregorius nonus</persName> in toto confirmavit et tandem dominus <persName ref="#innocenzo-iv">Innocencius papa quartus</persName>, ut ante patuit, eum finaliter in <orgName ref="#concilio-lione">generali Lugdunensi concilio</orgName> condempnavit. Hec patent ex variis cronicis et specialiter ex <rs type="person" ref="#martino-polono">Martiniana</rs> <seg xml:id="an-42060665392e" type="autorialita" subtype="denominazione-opera" ana="#an.denominazione-opera #an.rif.altra-opera">cronica</seg> ac aliis <seg xml:id="an-54c62eee9c15" type="autorialita" subtype="denominazione-opera" ana="#an.denominazione-opera #an.rif.altra-opera">annalibus</seg> imperatorum et pontificum.</p>
+  <p n="6">Notandum autem quod <persName ref="#federico-ii">Fridericus secundus</persName> ante condempnationem suam fuit potentissimus. Nam <placeName ref="#sacro-romano-impero">Romanum imperium</placeName>, <placeName ref="#regno-sicilia">Regnum Sicilie</placeName> ac <placeName ref="#puglia">Apuliam</placeName> sibi subiugando imperavit fere <seg type="cursus" subtype="planus">anni triginta</seg>. Post condempnationem vero a suis propriis intoxicatus interiit <seg xml:id="an-a63cb3bfbbe8" type="figure" subtype="metafora" ana="#an.metafora">totaque <seg type="cursus" subtype="tardus">sua prosapias</seg>, <app><lem>id est progenies</lem><note>id est progenies] Ultima glossa grammaticale entrata nel testo.</note></app>, extirpata</seg>, ita quod nulli <seg xml:id="an-6d0ca0899d1d" type="figure" subtype="similitudine" ana="#an.similitudine">quasi</seg> ex <seg type="cursus" subtype="trispondaicus">eis remanserunt</seg>. Variis enim mortis <seg type="cursus" subtype="velox">generibus interempti sunt</seg>, ut colligi potest ex epistolis <persName ref="#pietro-prezza">Petri de Prece</persName> inmediate sequentibus ac notulis in <seg type="cursus" subtype="velox">marginibus collocatis</seg>. Inductus autem fuit <persName ref="#federico-ii">Fridericus secundus</persName> consilio <persName ref="#pier-della-vigna">Petri de Vineis</persName>, ut domino pape resistat et censuras <seg type="cursus" subtype="velox">ecclesiasticas parvipendat</seg>. Videns vero imperator se prothonotarium sui <persName ref="#pier-della-vigna">Petri de Vineis</persName> consiliis et suasionibus <seg type="cursus" subtype="planus">fore delusum</seg>, eum captivatum <seg type="cursus" subtype="trispondaicus">precepit excecari</seg>. Ipse vero in captivitate <pb n="123r"/>existens dedignatione motus, id est ira percutiendo caput ad quendam murum semetipsum <seg type="cursus" subtype="velox" cert="low">miserrimus interfecit</seg>. Hec dominus <persName ref="#guido-bonatti">Gwido de Forlivio</persName>, modernus astronomus in introductorio <seg type="cursus" subtype="planus">suo tractatu</seg>, de considerationibus super iudicis secundum <seg type="cursus" subtype="planus">motus stellarum</seg>, consideratione CXLII.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="commento" n="cronichetta">
+<teiHeader><fileDesc><titleStmt><title>Commento</title></titleStmt><publicationStmt><p>Commento</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="it" type="commento"><body>
+<div n="1"><note n="1"><label>presens liber … multitudine numerosa</label><p>Cfr. Boncompagno da Signa, <hi rend="italic">Boncompagnus</hi>, libro VI, edito in L. Rockinger, <hi rend="italic">Briefsteller und Formelbücher des elften bis vierzehnten Jahrhunderts</hi>, I, G. Franz, München 1863 (Quellen und Erörterungen zur bayerischen und deutschen Geschichte, 9), pp. 128-174: 174. Alla fine del libro VI si legge, per l’appunto, che il <hi rend="italic">Boncompagnus</hi> fu composto a Bologna, e lì fu «recitatus, approbatus et coronatus lauro... apud s. Iohannem in Monte, in loco qui dicitur Paradisus, anno Domini MCCXV, septimo kal. Apr., coram universitate professorum iuris canonici et civilis, et doctorum aliorum et scolarium multitudine numerosa»; in una seconda redazione ampliata «datus in commune deductus fuit Padue in maiori ecclesia in presentia domini Alatrini summi pontificis capellani tunc apostolice sedis legati, venerabilis Iordani episcopi Paduani, Ciofredi theologi cancellarii Mediolanensis, professorum iuris canonici et civilis et omnium doctorum et scolarium Padue commorantium, anno Domini MCCXXVI, indictione XV, ultimo die mensis Marcii».</p></note><note n="2"><label>prout ait beatus Augustinus … recitatam ibidem</label><p>In verità, citando Cic., <hi rend="italic">De Rep.</hi>, I 25, 39, Agostino, nel <hi rend="italic">De civ. Dei</hi>, afferma ciò in II 21, XIX 21 e XIX 23-24.</p></note><note n="2"><label>res publica … res communis</label><p>Cfr. Aug., <hi rend="italic">De civ. Dei</hi>, V 18. È possibile, dunque, che, in precedenza, citando esplicitamente V 19, l’autore tenesse presente questo passo.</p></note><note n="4"><label>canonizavit … annotavit</label><p>Stanislao fu canonizzato ad Assisi il 17 agosto 1253, mentre san Pietro da Verona lo fu a Perugia il 9 marzo 1253: cfr. J. Długosz, <hi rend="italic">Compendio della vita, virtù, e miracoli di S. Stanislao vescovo di Cracovia e protomartire del regno di Polonia</hi>, presso Carlo Mordacchini, Roma 1820; M. Benedetti, <hi rend="italic">Pietro da Verona, santo</hi>, in <hi rend="italic">Dizionario Biografico degli Italiani</hi>, LXXXIII, Istituto dell’enciclopedia italiana, Roma 2015, <hi rend="italic">ad vocem</hi>.</p></note><note n="4"><label>anno Domini MCCXLI circa festum apostolorum Petri et Pauli</label><p>Federico II, in realtà, non fu deposto il 29 giugno (festa dei ss. Pietro e Paolo) 1241, il 17 luglio 1245. Sulla questione si consenta il rimando a F. Delle Donne, <hi rend="italic">Il papa e l’anticristo: poteri universali e attese escatologiche all’epoca di Innocenzo IV e Federico II</hi>, «ArNos. Archivio normanno-svevo. Testi e studi sul mondo euromediterraneo dei secoli XI-XIII», 4 (2013-2014), pp. 17-43.</p></note><note n="5"><label>fastidium</label><p><hi rend="italic">Fastidium</hi> va inteso nel senso di <hi rend="italic">fastigium</hi>, come attestato dal du Cange, <hi rend="italic">Glossarium mediae et infimae latinitatis</hi>, éd. augm., L. Favre, Niort 1883-1887, III, col. 420.</p></note><note n="5"><label>Martiniana cronica</label><p>Quasi tutto il paragrafo è costruito su Martinus Oppaviensis, <hi rend="italic">Chronicon</hi>, p. 471.</p></note><note n="6"><label>ex epistolis Petri de Prece … in marginibus collocatis</label><p>In effetti, nel ms. seguono due testi di Pietro da Prezza, compresa l’<hi rend="italic">Adhortatio</hi> indirizzata a Federico di Meissen, zio di Corradino di Svevia, per far vendetta contro Carlo I d’Angiò che «contra iustitiam, immo, quod est gravius, contra Deum, [...] contra ius omne belli, contra consuetudinem priscis moribus approbata, que neminem regem, quem in armis cepissent, vita privandum provide statuerunt [...] tanti regis sitivit sanguinem, eius carne non veritus saturari» («contro ogni giustizia, anzi contro Dio stesso, [...] contro ogni diritto di guerra, contro l’antica consuetudine confermata dall’uso, la quale previde che mai nessun re preso in battaglia potesse essere ucciso, [...] ebbe sete del sangue di così grande re, né dubitò di saziarsi delle sue carni»). L’<hi rend="italic">Adhortatio</hi> fu edita per la prima volta da J.H. Schminckius, apud Samuelem Luchtmans et filium, Lugduni Batavorum 1745. Altre lettere sono in E. Müller, <hi rend="italic">Peter von Prezza, ein Publizist der Zeit des Interregnums</hi>, C. Winter, Heidelberg 1913. All’edizione critica delle sue epistole sta ora lavorando, sotto la mia guida, Martina Pavoni.</p></note><note n="6"><label>consideratione CXLII</label><p>Quasi tutto il paragrafo è costruito sulle informazioni contenute nel <hi rend="italic">Tractatus de astronomia</hi> di Guido Bonatti (da Forlì): <hi rend="italic">Opus Guidi Bonatti continens decem Tractatus Astronomiae</hi>, per Erhardum Radtolt, Augustae Vindelicorum 1491, cc. 99<hi rend="italic">v</hi>-100<hi rend="italic">r</hi>, dove il capitolo, tuttavia, è il 141.</p></note></div>
+</body></text>
+</TEI>
+</teiCorpus>

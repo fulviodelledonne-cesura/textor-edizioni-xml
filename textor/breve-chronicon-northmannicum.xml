@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Breve Chronicon Northmannicum</title>
+    <author>Anonimo</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-20">Generato da Textor 2.0.26 il 2026-12-20</date>
+    <idno type="URI">https://www.cesura.info/textor/breve-chronicon-northmannicum</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.fortitudo">
+      <catDesc xml:lang="it">Fortezza e coraggio. Coraggio in battaglia e nei pericoli, fermezza fisica e morale (fortiter, animose, strenue).</catDesc>
+      <catDesc xml:lang="en">Fortitude and courage</catDesc>
+     </category>
+     <category xml:id="an.crudelitas">
+      <catDesc xml:lang="it">Crudeltà (vizio). Il contrario della clemenza e dell’umanità: ferocia, efferatezza, punizioni smodate.</catDesc>
+      <catDesc xml:lang="en">Cruelty (vice)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="cuozzo1971">E. Cuozzo, Il «Breve Chronicon Northmannicum», «Bullettino dell’Istituto storico italiano per il medio evo e Archivio muratoriano», 83 (1971).</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-8fa1bd8f8b4b" ana="#an.fortitudo"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-55b08d39331b" ana="#an.fortitudo"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-6381b84aa880" ana="#an.crudelitas"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): vizio, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-90509f6aa4e8" ana="#an.fortitudo"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Il <hi rend="italic">Breve Chronicon Northmannicum</hi> è una breve serie di notizie annalistiche (1041-1085) sulla conquista normanna della Puglia e della Calabria, dalla prima spedizione guidata da Arduino alla morte di Roberto il Guiscardo; si chiude con l’accenno al duca Guglielmo come signore attuale. Fu pubblicato da Ludovico Antonio Muratori sulla base di una copia trasmessagli da Pietro Polidori, che lo aveva tratto da un codice salentino oggi non rintracciabile. Errico Cuozzo, nello studio del 1971 qui indicato come edizione di riferimento, ne ricostruì la trasmissione e ne difese il valore di fonte; la sua autenticità è stata poi contestata da André Jacob, che vi ha riconosciuto una falsificazione settecentesca dello stesso Polidori. Il testo va quindi letto tenendo presente questa discussione.</p>
+<p>Il testo latino è quello dell’edizione muratoriana, riprodotto da Cuozzo all’inizio del suo studio e qui ricavato con il riconoscimento ottico dei caratteri; le unità corrispondono alle annate. Commento e apparato dello studio non sono riprodotti.</p>
+</div>
+<div xml:id="introduzione-work-en"><head>The work</head>
+<p>Short annalistic notes (1041-1085) on the Norman conquest of Apulia, first printed by Muratori from a copy sent by Pietro Polidori. Errico Cuozzo (1971) defended its value; André Jacob later argued that it is an eighteenth-century forgery by Polidori himself. Latin text as reprinted by Cuozzo from Muratori.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="chronicon">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+<p n="1041">(Anno) 1041. Northmanni duce Harduino Langobardo primum invadunt Apuliam cum exercitu magno et <seg xml:id="an-8fa1bd8f8b4b" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">forti</seg>.</p>
+<p n="1042">1042. Mense martio Northmanni committunt proelium in Apulia cum Michaele Protospatario imperiali, qui vocabatur Dulchianus, et vincunt eum. Mense madio iterum ab iis factum est proelium, et iterum victi sunt Graeci, et Protospatarius. Et in Apulia captae sunt multae civitates, et loca quae, erant Graecorum, et imperatoris Michaelis, cui hoc anno successit Constantinus.</p>
+<p n="1043">1043. Meniachus magister cum exercitu Graecorum fecit proelium contra Northmannos circa Materam, et fuit magna plaga in utroque exercitu.</p>
+<p n="1045">1045. Argyrus Bariensis imperialis catapanus, et dux Graecorum, vadit in Tarentum contra Northmannos, et vincit eos; et deinde vadit in Tranum, et vincitur ab eis, duce Guillielmo Ferrebrachio, qui intitulatus est primus Comes Apuliae.</p>
+<p n="1046">1046. Factum est iterum proelium in Apulia inter Graecos, et Northmannos. Et isti fugaverunt, et dissipaverunt exercitum Graecorum; et fuit Drogo dux eorum, qui fuit secundus Comes Apuliae.</p>
+<p n="1048">1048. Northmanni iverunt contra Graecos in Calabriam, et invaserunt eam, et victi sunt Graeci circa Tricaricum. Humphredus capit Trojam, et facit castrum in Bachareza.</p>
+<p n="1051">1051. Drogo interficitur in Apulia, et succedit Humphredus,</p>
+<p n="1052">1052. Fit proelium cum Argyro catapano Graecorum, et a Northmannis iterum fugatur exercitus eius circa Tarentum. Et item factum est proelium circa Crotonem in Calabria, et victus est Sico Protospata. Et dominium Northmannum factum est magnum in Calabria, et Apulia; et crevit potentia, et timor eorum in omni terra,</p>
+<p n="1053">1053. Northmanni bellum gerunt cum Leone Papa, et Principe Beneventano, et Catapano imperiali in Principatu Beneventi; et fugatur Rodulphus prin‘ ceps, et Leo Papa capitur ab Humphredo, et Northmannis; et fit magna strages in mense iunio.</p>
+<p n="1054">1054. Moritur Constantinus imperator, qui cognominatus est Monomachus; et post eum imperat Theodora, quae fuit Constantini, et soror Zois imperatricis augustae.</p>
+<p n="1055">1055. Humphredus fecit proelium cum Graecis circa Oriam, et vicit eos. Gaufredus comes comprehendit Neritonum, et Litium. Robertus comes ivit super Callipolim, et fugatus est iterum exercitus Graecorum in terra Tarentina, et captum est Hydrontum, et castrum Minervae.</p>
+<p n="1056">1056. Mortuus est Humphredus, et intravit comes Apuliae Robertus, qui dictus est Guiscardus. Factum est proelium mense septembri circa Tarentum, et Graeci victi sunt, et facta est magna strages hominum a Tarento usque ad Hydrontum, et omnes urbes et terrae factae sunt de dominio (vel hominio) Northmannorum. Moritur Theodora Augusta, et succedit Michael, qui dictus est Stratonicus. ,</p>
+<p n="1057">1057. Michael deponit Imperium, et intrat Imperator Isacius.</p>
+<p n="1058">1058. Fuit magna fames in terra Tarentina, et Calabria; et postea venit pestis, et mortui sunt homines cum animalibus in numero maximo in mense madio.</p>
+<p n="1059">1059. Robertus comes Apuliae factus est dux Apuliae, Calabriae, et Siciliae a papa Nicolao in civitate Melphis; et fecit ei hominium de omni terra. Imperator Isacius renuntiat Imperium, et fit Imperator Constantinus Ducas.</p>
+<p n="1060">1060. Mense madio comprehensa est civitas Tarenti per Ducem Robertum: et postea ivit super Brundusium, et cepit eam. Malgerus comes ivit super Oriam, et fugavit Graecos ab ea. Mense octobri venit Miriarcha cum exercitu imperiali, et fecit proelium magnum contra Robertum, et Malgerum, et fugavit Northmannos, et iterum recuperavit eas cum aliis terris, et Hydrunte.</p>
+<p n="1061">1061. Mense ianuario Rogerius comes intravit Mandurium, et Robertus Dux comprehendit Acherontiam, et ivit contra Graecos obsidentes Melphim, et fugavit eos.</p>
+<p n="1062">1062. Robertus Dux cepit iterum Brundusium, et fugavit Graecos, et comprehendit Miriarcham in proelio, et postea ivit super Oriam, et iterum cepit eam, et fecit castrum in Mejana.</p>
+<p n="1063">1063. Mense aprili mortuus est Gauffredus comes, et Goffridus filius eius cepit Tarentum, deinde ivit super castrum Motulae, et comprehendit eam, et castellum eius.</p>
+<p n="1064">1064. Robertus comes cepit Materam in mense aprili; et mense iunio Goffridus comes comprehendit Castanetum. Et mense septembri mortuus est Malgerus comes, et deinde mortuus est in Tarento Guilielmus comes eius.</p>
+<p n="1067">1067. Mabrica cum exercitu magno Graecorum fugavit Northmannos, et iterum intravit Brundusium, et Tarentum. Postea ascendit super Castanetum, et recepit eam. Moritur Constantinus Ducas, et reliquit imperium Eudociae uxori, et filiis eius; quae iterum fecit nuptias cum Romano, qui dictus est Diogenes, et ipse factus Imperator.</p>
+<p n="1068">1068. Goffridus comes obsedit Montem Pillosum, et comprehendit eum in mense iunio. Mense octobri captum est iterum Hydrontum, et fugati sunt Graeci ab ea.</p>
+<p n="1069">1069. Factum est proelium in campo Litii, et fugati sunt Graeci; et Robertus Dux cepit Gavinum, Obbianum, et Barim.</p>
+<p n="1070">1070. Robertus Dux descendit super Brundusium, et Goffridus Comes venit cum exercitu magno et <seg xml:id="an-55b08d39331b" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">forti</seg> in navibus, et facta est inter eos, et Mabrica <seg xml:id="an-6381b84aa880" type="virtu" subtype="crudelitas" ana="#an.crudelitas #an.rif.azione">crudelis</seg> dimicatio, et occisio hominum in obsidione eius.</p>
+<p n="1071">1071. Idem Robertus Dux cepit Brundusium. Moritur Humbertus frater eius. Romanus Imperator deponitur, et excoecatur, et succedit Michael Ducas filius Constantini.</p>
+<p n="1072">1072. Idem Robertus Dux cum exercitu navali vadit ad capiendam Siciliam insulam, et Goffridus Comes obsedit Panormum, et cepit eam. Et mense iunio intravit Robertus gloriosus in Panormum, et fugavit Saracenos ab ea, et fecit triumphum magnum.</p>
+<p n="1073">1073. Northmanni, et Petronius comes mense ianuario ceperunt civitatem Traniensem. Et Robertus Dux gloriosus reversus de Sicilia fugavit Petronium comitem circa Barim, et iterum comprehendit eam, et inimicatus est Petronius Comes cum Rogerio.</p>
+<p n="1074">1074. Idem Robertus Dux ivit in Campaniam, et cepit multas civitates cum civitate Salerni, et inimicatus est cum Papa Gregorio.</p>
+<p n="1078">1078. Petronius comes cepit Tranium. Michael Ducas privatur imperio a Nicephoro, qui dictus est Botoniates, et ipse factus est Imperator.</p>
+<p n="1079">1079. Petronius comes intravit iterum Barim. Abiligardus comes ivit super Trojam, et fugavit Boamundum filium Roberti Ducis, et obsedit, et cepit Asculum, et iterum Robertus Dux recuperavit eam. Postea factum est proelium ibidem, et fugatus est Abiligardus cum militibus suis, et fugit in Constantinopolim, et ibi mortuus est inimicus Duci Roberto.</p>
+<p n="1080">1080. Robertus Dux intravit iterum Tarentum, et Castanetum. Postea ivit cum exercitu super Barim, et fugavit Petronium, et iterum comprehendit eam cum civitate Trani. Et amicatus est cum Gregorio Papa in mense iunio, et confirmata fuit ab illo omnis terra, quam habebat Robertus Dux in Apulia, Calabria, et Sicilia, Nichephorus Imperator deponitur, et fit Imperator Alexius.</p>
+<p n="1081">1081. Michael Ducas, qui fuerat expulsus a Nichephoro venit in Brundusium, et petiit auxilia contra Alexium a Duce Roberto; et Dux Robertus ivit cum eo ad Hydrontem, et ordinavit pro eo exercitum navalem multarum navium, et deinde cum eodem Michaele ivit ad insulam Corcyram, et cepit eam. Deinde ivit contra Dyrrachium cum quindecim millibus hominum; et factum est praelium in Dyrrachio, et a Roberto fugatus est Alexius. Et Robertus Dux cepit Dyrrachium, et obtinuit victoriam magnam contra Graecos super eum.</p>
+<p n="1084">1084. Gregorius Papa obsidetur Romae ab Henrico Rege, qui constituerat Papam Guibertum archiepiscopum Ravennatensem, et fecit schisma in Ecclesia, et fuit ibidem coronatus ab eo. Gregorius vero vocavit ad auxilium suum Robertum Ducem cum multitudine maxima Northmannorum in mense madio, et liberatur ab eo, et adductus fuit in Salernum, et Henricus Rex fugatus est de civitate Romae, et rediit in Teutoniam.</p>
+<p n="1085">1085. Robertus Dux venit Brundusium cum exercitu Northmannorum magno et <seg xml:id="an-90509f6aa4e8" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">forti</seg>, et misit se in navibus in mari in mense aprili, et ivit contra Venetos ad expugnandam Cassiopim. Et factum fuit proelium in mari, et victi sunt Veneti a Duce Roberto. Moritur Salerni mense madio Gregorius Papa, et ipse Dux moritur in Cassiopi mense iulio. Corpus eius reportatum est in Brundusium in mense septembri, et fuit sepultum in ecclesia Sancti Sabini in civitate Venusii, sicut ipse ante mortem praeceperat. Cor autem et interiora eius sepulta sunt in Hydronte. Succedit Roberto Rogerius filius eius Pater Willelmi III Ducis Apuliae, qui nunc feliciter ducatur.</p>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
