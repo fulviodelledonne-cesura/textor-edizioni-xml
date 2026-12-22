@@ -6,13 +6,14 @@
   <fileDesc>
    <titleStmt>
     <title>De verbis Romanae locutionis</title>
-    <author ref="https://www.mirabileweb.it/author/blondus-flavius-n-1392-m-4-6-1463-author/22648 https://www.wikidata.org/wiki/Q434834 https://viaf.org/viaf/27092943">Biondo Flavio</author>
+    <author ref="https://www.mirabileweb.it/author/blondus-flavius-n-1392-m-4-6-1463-author/22648 https://www.wikidata.org/wiki/Q434834 https://viaf.org/viaf/27092943">Blondus Flavius</author>
     <editor>Fulvio Delle Donne</editor>
    </titleStmt>
    <publicationStmt>
     <publisher>CESURA</publisher>
-    <date when="2026-12-20">Generato da Textor 2.0.26 il 2026-12-20</date>
+    <date when="2026-12-22">Generato da Textor 2.0.28 il 2026-12-22</date>
     <idno type="URI">https://www.cesura.info/textor/biondo-flavio-de-verbis-romanae-locutionis</idno>
+    <idno type="DOI">10.5281/zenodo.25509755</idno>
     <availability status="free">
      <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
     </availability>
