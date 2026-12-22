@@ -1,0 +1,38 @@
+name: Raccolta degli XML di Textor
+# Scarica da cesura.info il TEI di tutte le edizioni, aggiorna nel repository le edizioni originali di Textor
+# (cartella textor/) e l'elenco, e pubblica una release con un archivio .tar.gz per ogni fonte.
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/raccolta-richiesta']
+  schedule:
+    - cron: '17 3 1 * *'   # il primo di ogni mese
+permissions:
+  contents: write
+concurrency: raccolta
+jobs:
+  raccolta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scarica le edizioni
+        run: python3 scripts/raccogli.py "$RUNNER_TEMP/out"
+      - name: Aggiorna textor/ ed elenco.csv
+        run: |
+          rm -rf textor && cp -r "$RUNNER_TEMP/out/xml/textor" textor
+          cp "$RUNNER_TEMP/out/elenco.csv" "$RUNNER_TEMP/out/riepilogo.json" .
+          git config user.name "Textor (CESURA)"
+          git config user.email "textor@cesura.info"
+          git add -A textor elenco.csv riepilogo.json
+          git diff --cached --quiet || git commit -m "Raccolta del $(date +%Y-%m-%d)"
+          git push
+      - name: Release con gli archivi
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="corpus-$(date +%Y-%m-%d)"
+          gh release delete "$TAG" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "$TAG" "$RUNNER_TEMP"/out/textor-xml-*.tar.gz "$RUNNER_TEMP/out/elenco.csv" \
+            --title "Corpus Textor del $(date +%d/%m/%Y)" \
+            --notes "TEI-XML di tutte le edizioni pubblicate su https://www.cesura.info/textor/, un archivio per fonte. Riepilogo e mancanti in riepilogo.json; elenco completo in elenco.csv." --latest
