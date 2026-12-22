@@ -5,14 +5,15 @@
  <teiHeader>
   <fileDesc>
    <titleStmt>
-    <title>Questio de aqua et terra</title>
-    <author ref="https://www.mirabileweb.it/author/dantes-alagherii-n-1265-m-13-14-9-1321-author/19212 https://www.wikidata.org/wiki/Q1067 https://viaf.org/viaf/97105654">Dante Alighieri</author>
+    <title>Quaestio de aqua et terra</title>
+    <author ref="https://www.mirabileweb.it/author/dantes-alagherii-n-1265-m-13-14-9-1321-author/19212 https://www.wikidata.org/wiki/Q1067 https://viaf.org/viaf/97105654">Dantes Alagherii</author>
     <editor>Fulvio Delle Donne</editor>
    </titleStmt>
    <publicationStmt>
     <publisher>CESURA</publisher>
-    <date when="2026-12-16">Generato da Textor 2.0.26 il 2026-12-16</date>
+    <date when="2026-12-22">Generato da Textor 2.0.28 il 2026-12-22</date>
     <idno type="URI">https://www.cesura.info/textor/dante-questio-de-aqua-et-terra</idno>
+    <idno type="DOI">10.5281/zenodo.25509728</idno>
     <availability status="free">
      <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
     </availability>
