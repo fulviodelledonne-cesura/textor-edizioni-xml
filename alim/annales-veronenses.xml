@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Annales Veronenses</title>
+    <author>Anonimi veronesi</author>
+    <editor>Fulvio Delle Donne</editor>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-22">Generato da Textor 2.0.28 il 2026-12-22</date>
+    <idno type="URI">https://www.cesura.info/textor/annales-veronenses</idno>
+    <idno type="DOI">10.5281/zenodo.25013687</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese, a cura di Fulvio Delle Donne. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Persone, luoghi ed enti sono marcati e collegati alle banche dati di autorità (Wikidata, VIAF, GeoNames, Pleiades) in &lt;standOff&gt;.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.fonti">
+     <desc>Fonti — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.fonte-nominata">
+      <catDesc xml:lang="it">Fonte nominata. Autore o opera indicati esplicitamente come fonte del racconto.</catDesc>
+      <catDesc xml:lang="en">Named source</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.figure">
+     <desc>Figure retoriche — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.omoteleuto">
+      <catDesc xml:lang="it">Omoteleuto (similiter cadens / desinens). Membri successivi che terminano con la stessa uscita.</catDesc>
+      <catDesc xml:lang="en">Homoeoteleuton (similiter cadens / desinens)</catDesc>
+     </category>
+     <category xml:id="an.annominatio">
+      <catDesc xml:lang="it">Annominatio e figura etimologica. Parole di suono simile o della stessa radice accostate (paronomasia).</catDesc>
+      <catDesc xml:lang="en">Annominatio and figura etymologica</catDesc>
+     </category>
+     <category xml:id="an.allitterazione">
+      <catDesc xml:lang="it">Allitterazione. Parole vicine che cominciano con lo stesso suono.</catDesc>
+      <catDesc xml:lang="en">Alliteration</catDesc>
+     </category>
+     <category xml:id="an.poliptoto">
+      <catDesc xml:lang="it">Poliptoto (traductio). La stessa parola in forme diverse a breve distanza.</catDesc>
+      <catDesc xml:lang="en">Polyptoton (traductio)</catDesc>
+     </category>
+     <category xml:id="an.similitudine">
+      <catDesc xml:lang="it">Similitudine (similitudo). Paragone introdotto da velut, tamquam, quasi, instar.</catDesc>
+      <catDesc xml:lang="en">Simile (similitudo)</catDesc>
+     </category>
+     <category xml:id="an.anafora">
+      <catDesc xml:lang="it">Anafora (repetitio). La stessa parola all’inizio di membri successivi.</catDesc>
+      <catDesc xml:lang="en">Anaphora (repetitio)</catDesc>
+     </category>
+     <category xml:id="an.epifora">
+      <catDesc xml:lang="it">Epifora (conversio). La stessa parola alla fine di membri successivi.</catDesc>
+      <catDesc xml:lang="en">Epiphora (conversio)</catDesc>
+     </category>
+     <category xml:id="an.interrogazione">
+      <catDesc xml:lang="it">Interrogazione retorica (interrogatio). Domanda che non attende risposta.</catDesc>
+      <catDesc xml:lang="en">Rhetorical question (interrogatio)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.struttura">
+     <desc>Parti, tempo e fasi — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.datazione">
+      <catDesc xml:lang="it">Datazione. Date e anni del racconto: il campo «riferimento» distingue il tempo dell’evento da quello della registrazione; «responsabilità» indica se la data è dell’annalista, di un copista o dell’editore.</catDesc>
+      <catDesc xml:lang="en">Dating</catDesc>
+     </category>
+     <category xml:id="an.documento-inserito">
+      <catDesc xml:lang="it">Documento trascritto. Privilegi, lettere, atti trascritti nel racconto: la memoria di un diritto entra nella narrazione.</catDesc>
+      <catDesc xml:lang="en">Transcribed document</catDesc>
+     </category>
+     <category xml:id="an.genealogia">
+      <catDesc xml:lang="it">Genealogia. Serie genealogiche che regolano la rappresentazione di una successione.</catDesc>
+      <catDesc xml:lang="en">Genealogy</catDesc>
+     </category>
+     <category xml:id="an.transitio">
+      <catDesc xml:lang="it">Transizione (commissura). Formule che segnano il passaggio da una serie di fatti a un’altra, contemporanea o in un altro luogo («interim», «dum haec geruntur», «per id tempus»): le commissurae che Pontano, nell’Actius, chiede chiare e poste in apertura.</catDesc>
+      <catDesc xml:lang="en">Transition (commissura)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.fortitudo">
+      <catDesc xml:lang="it">Fortezza e coraggio. Coraggio in battaglia e nei pericoli, fermezza fisica e morale (fortiter, animose, strenue).</catDesc>
+      <catDesc xml:lang="en">Fortitude and courage</catDesc>
+     </category>
+     <category xml:id="an.clementia">
+      <catDesc xml:lang="it">Clemenza e misericordia. Perdono dei vinti e dei colpevoli, mitezza nel punire, compassione (clementer, misericorditer, mansuete).</catDesc>
+      <catDesc xml:lang="en">Clemency and mercy</catDesc>
+     </category>
+     <category xml:id="an.perfidia">
+      <catDesc xml:lang="it">Perfidia e tradimento (vizio). Il contrario della fedeltà: inganno, spergiuro, tradimento.</catDesc>
+      <catDesc xml:lang="en">Perfidy and treason (vice)</catDesc>
+     </category>
+     <category xml:id="an.iracundia">
+      <catDesc xml:lang="it">Ira e furore (vizio). Il contrario della moderazione: ira smodata, furore, collera.</catDesc>
+      <catDesc xml:lang="en">Wrath and fury (vice)</catDesc>
+     </category>
+     <category xml:id="an.virtus">
+      <catDesc xml:lang="it">Virtù e onestà (in generale). La virtù nominata in generale, l’onestà, la probità, la lode delle qualità morali.</catDesc>
+      <catDesc xml:lang="en">Virtue and honesty (in general)</catDesc>
+     </category>
+     <category xml:id="an.superbia">
+      <catDesc xml:lang="it">Superbia e arroganza (vizio). Il contrario della modestia e della magnanimità: superbia, arroganza, insolenza.</catDesc>
+      <catDesc xml:lang="en">Pride and arrogance (vice)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.politica">
+     <desc>Concetti politici — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.pax">
+      <catDesc xml:lang="it">Pace e concordia. Pace, concordia e tranquillità del regno come effetti del buon governo.</catDesc>
+      <catDesc xml:lang="en">Peace and concord</catDesc>
+     </category>
+     <category xml:id="an.gloria">
+      <catDesc xml:lang="it">Gloria e fama. La gloria e la fama come fine e premio dell’azione virtuosa, la memoria presso i posteri.</catDesc>
+      <catDesc xml:lang="en">Glory and fame</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.diretto">
+      <catDesc xml:lang="it">lettura diretta</catDesc>
+      <catDesc xml:lang="en">direct reading</catDesc>
+     </category>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+     <category xml:id="an.rif.giudizio">
+      <catDesc xml:lang="it">lode o biasimo di chi scrive</catDesc>
+      <catDesc xml:lang="en">praise or blame by the writer</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listPerson>
+   <person xml:id="alberto">
+    <persName>Alberto</persName>
+    <note>più personaggi omonimi</note>
+   </person>
+   <person xml:id="alberto-everstein">
+    <persName>Alberto di Everstein</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q55100844</idno>
+    <note>conte</note>
+   </person>
+   <person xml:id="azzo-ii">
+    <persName>Azzo II d’Este</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q706730</idno>
+    <note>marchese</note>
+   </person>
+   <person xml:id="federico-ii" role="sovrano">
+    <persName>Federico II</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q130221</idno>
+    <note>imperatore e re di Sicilia</note>
+   </person>
+   <person xml:id="girardo-buonalbergo">
+    <persName>Girardo di Buonalbergo</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q1581847</idno>
+    <note>conte</note>
+   </person>
+   <person xml:id="saladino" role="sovrano">
+    <persName>Saladino</persName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q8581</idno>
+    <note>sultano d’Egitto e di Siria</note>
+   </person>
+  </listPerson>
+  <listPlace>
+   <place xml:id="alessandria">
+    <placeName>Alessandria d’Egitto</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q87</idno>
+   </place>
+   <place xml:id="aragona">
+    <placeName>Aragona</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q204920</idno>
+   </place>
+   <place xml:id="austria">
+    <placeName>Austria</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q3624335</idno>
+   </place>
+   <place xml:id="genova">
+    <placeName>Genova</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q1449</idno>
+   </place>
+   <place xml:id="germania">
+    <placeName>Germania</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q175211</idno>
+   </place>
+   <place xml:id="gerusalemme">
+    <placeName>Gerusalemme</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q1218</idno>
+   </place>
+   <place xml:id="inghilterra">
+    <placeName>Inghilterra</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q179876</idno>
+   </place>
+   <place xml:id="italia">
+    <placeName>Italia</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q3155864</idno>
+   </place>
+   <place xml:id="laterano">
+    <placeName>Laterano</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q468405</idno>
+   </place>
+   <place xml:id="lombardia">
+    <placeName>Lombardia</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q25617977</idno>
+   </place>
+   <place xml:id="milano">
+    <placeName>Milano</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q490</idno>
+   </place>
+   <place xml:id="monferrato">
+    <placeName>Monferrato</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q10985042</idno>
+   </place>
+   <place xml:id="puglia">
+    <placeName>Puglia</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q1447</idno>
+   </place>
+   <place xml:id="roma">
+    <placeName>Roma</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q220</idno>
+   </place>
+   <place xml:id="sicilia">
+    <placeName>Sicilia</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q4951156</idno>
+   </place>
+   <place xml:id="ungheria">
+    <placeName>Ungheria</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q171150</idno>
+   </place>
+   <place xml:id="venezia">
+    <placeName>Venezia</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q641</idno>
+   </place>
+   <place xml:id="vittoria">
+    <placeName>Vittoria (Parma)</placeName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q142423401</idno>
+   </place>
+  </listPlace>
+  <listOrg>
+   <org xml:id="lombardi">
+    <orgName>Lombardi</orgName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q25617977</idno>
+   </org>
+   <org xml:id="longobardi">
+    <orgName>Longobardi</orgName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q130900</idno>
+   </org>
+   <org xml:id="ospitalieri">
+    <orgName>Ordine degli Ospitalieri</orgName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q187549</idno>
+   </org>
+   <org xml:id="saraceni">
+    <orgName>Saraceni</orgName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q105763</idno>
+   </org>
+   <org xml:id="tedeschi">
+    <orgName>Tedeschi</orgName>
+    <idno type="URI">https://www.wikidata.org/wiki/Q42884</idno>
+   </org>
+  </listOrg>
+  <listBibl>
+   <bibl xml:id="alim">ALIM – Archivio della Latinità Italiana del Medioevo    <ref target="http://alim.unisi.it/"/>
+   </bibl>
+   <bibl xml:id="verona_ed">Anonymus, Annales Sanctae Trinitatis Veronenses, MGH, Scriptorum tomus XVIIII, G. H. Pertz, Hannover, Hahnsche Buchhandlung, 2-6, 1866, MGH, SS, 19</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-c3e2a4db3c7e" ana="#an.omoteleuto">Nota: -runt</seg>
+<seg type="analisi" corresp="#an-0dbde921b259" ana="#an.annominatio">Nota: nomine / Domini</seg>
+<seg type="analisi" corresp="#an-5c68611e49cd" ana="#an.omoteleuto">Nota: -unt ×3</seg>
+<seg type="analisi" corresp="#an-7ec75d83873e" ana="#an.omoteleuto">Nota: -atus</seg>
+<seg type="analisi" corresp="#an-7e16aea630cd" ana="#an.allitterazione">Nota: d- ×4</seg>
+<seg type="analisi" corresp="#an-1d57df7826bf" ana="#an.omoteleuto">Nota: -runt</seg>
+<seg type="analisi" corresp="#an-dd930d18b4c5" ana="#an.omoteleuto">Nota: -auit</seg>
+<seg type="analisi" corresp="#an-62c6c458b6cc" ana="#an.omoteleuto">Nota: -runt</seg>
+<seg type="analisi" corresp="#an-056c782e1aa4" ana="#an.omoteleuto">Nota: -runt</seg>
+<seg type="analisi" corresp="#an-ee80886286ff" ana="#an.annominatio">Nota: Domini / dominico</seg>
+<seg type="analisi" corresp="#an-5dee5e7b7b60" ana="#an.allitterazione">Nota: d- ×3</seg>
+<seg type="analisi" corresp="#an-2ed901224546" ana="#an.allitterazione">Nota: t- ×3</seg>
+<seg type="analisi" corresp="#an-749045f286e5" ana="#an.annominatio">Nota: Theodoricum / Theodorici</seg>
+<seg type="analisi" corresp="#an-a070bb28afd4" ana="#an.poliptoto">Nota: inundacio</seg>
+<seg type="analisi" corresp="#an-ff8c176a8f6f" ana="#an.poliptoto">Nota: quidam</seg>
+<seg type="analisi" corresp="#an-272f34d02317" ana="#an.annominatio">Nota: Imperator / imperio</seg>
+<seg type="analisi" corresp="#an-d09edb115720" ana="#an.poliptoto">Nota: redeo</seg>
+<seg type="analisi" corresp="#an-495940ad069e" ana="#an.omoteleuto">Nota: -uit ×3</seg>
+<seg type="analisi" corresp="#an-d1c4e4e04798" ana="#an.omoteleuto">Nota: -epit</seg>
+<seg type="analisi" corresp="#an-741869391603" ana="#an.annominatio">Nota: filium / filiam</seg>
+<seg type="analisi" corresp="#an-f187245f7a84" ana="#an.poliptoto">Nota: marcius</seg>
+<seg type="analisi" corresp="#an-100041ac9e47" ana="#an.poliptoto">Nota: sancio</seg>
+<seg type="analisi" corresp="#an-720d8c1c7eba" ana="#an.poliptoto">Nota: potestas</seg>
+<seg type="analisi" corresp="#an-92ff7e969bbc" ana="#an.annominatio">Nota: domino / Romano</seg>
+<seg type="analisi" corresp="#an-2f3d32d6f108" ana="#an.poliptoto">Nota: pons</seg>
+<seg type="analisi" corresp="#an-338cdb6e39c6" ana="#an.omoteleuto">Nota: -runt</seg>
+<seg type="analisi" corresp="#an-81b77c4669a6" ana="#an.allitterazione">Nota: c- ×3</seg>
+<seg type="analisi" corresp="#an-4b7ac3bc90c7" ana="#an.annominatio">Nota: defecerunt / defendentibus</seg>
+<seg type="analisi" corresp="#an-a7d44b41cd8f" ana="#an.annominatio">Nota: comitis / Comitum</seg>
+<seg type="analisi" corresp="#an-acf428f62e1a" ana="#an.annominatio">Nota: domino / Romano</seg>
+<seg type="analisi" corresp="#an-f3ecbae3fa87" ana="#an.omoteleuto">Nota: -runt</seg>
+<seg type="analisi" corresp="#an-e88e5d91ee0b" ana="#an.allitterazione">Nota: c- ×4</seg>
+<seg type="analisi" corresp="#an-3d6698089237" ana="#an.allitterazione">Nota: m- ×3</seg>
+<seg type="analisi" corresp="#an-e51cd9fba1ba" ana="#an.allitterazione">Nota: c- ×3</seg>
+<seg type="analisi" corresp="#an-b68ce790d24d" ana="#an.annominatio">Nota: Tarvisii / Tarvisini</seg>
+<seg type="analisi" corresp="#an-c7ef3c9086cb" ana="#an.poliptoto">Nota: sancio</seg>
+<seg type="analisi" corresp="#an-46a54f8eedb1" ana="#an.annominatio">Nota: signum / magnum</seg>
+<seg type="analisi" corresp="#an-0126732f4d3d" ana="#an.omoteleuto">Nota: -ibus</seg>
+<seg type="analisi" corresp="#an-e304467d5c8e" ana="#an.poliptoto">Nota: palacium</seg>
+<seg type="analisi" corresp="#an-892c54dc8e3f" ana="#an.anafora">Nota: «dux» ×2</seg>
+<seg type="analisi" corresp="#an-005109675676" ana="#an.anafora">Nota: «et» ×4</seg>
+<seg type="analisi" corresp="#an-4af877fc7263" ana="#an.allitterazione">Nota: p- ×3</seg>
+<seg type="analisi" corresp="#an-0a579ee5bffe" ana="#an.poliptoto">Nota: imperator</seg>
+<seg type="analisi" corresp="#an-9a5c18218d4a" ana="#an.omoteleuto">Nota: -unt ×3</seg>
+<seg type="analisi" corresp="#an-39817218d35f" ana="#an.annominatio">Nota: vulneravit / vulnerationem</seg>
+<seg type="analisi" corresp="#an-15f73b0b914b" ana="#an.annominatio">Nota: dominio / domini</seg>
+<seg type="analisi" corresp="#an-cb522ca40b7d" ana="#an.epifora">Nota: «obiit» ×2</seg>
+<seg type="analisi" corresp="#an-b69131839e8a" ana="#an.annominatio">Nota: captum / castrum</seg>
+<seg type="analisi" corresp="#an-4e938f9447b7" ana="#an.poliptoto">Nota: unus</seg>
+<seg type="analisi" corresp="#an-5f0d696e955e" ana="#an.poliptoto">Nota: intro</seg>
+<seg type="analisi" corresp="#an-297b24fb508d" ana="#an.poliptoto">Nota: magnus</seg>
+<seg type="analisi" corresp="#an-3be18332161b" ana="#an.poliptoto">Nota: como</seg>
+<seg type="analisi" corresp="#an-902dc7c48cb3" ana="#an.annominatio">Nota: castrum / captum</seg>
+<seg type="analisi" corresp="#an-a9a315206692" ana="#an.poliptoto">Nota: magnus</seg>
+<seg type="analisi" corresp="#an-a5f7f71c1fe9" ana="#an.genealogia">Nota: Notizia genealogica (matrimonio, nascita, discendenza).</seg>
+<seg type="analisi" corresp="#an-548e1c1c6f3d" ana="#an.genealogia">Nota: Notizia genealogica (matrimonio, nascita, discendenza).</seg>
+<seg type="analisi" corresp="#an-1dcd188489aa" ana="#an.genealogia">Nota: Notizia genealogica (matrimonio, nascita, discendenza).</seg>
+<seg type="analisi" corresp="#an-d21952fe9386" ana="#an.genealogia">Nota: Notizia genealogica (matrimonio, nascita, discendenza).</seg>
+<seg type="analisi" corresp="#an-1bc449a2180b" ana="#an.interrogazione">Nota: Domanda nel testo: da verificare se retorica.</seg>
+<seg type="analisi" corresp="#an-f066ef358e5a" ana="#an.fonte-nominata">Nota: Autorità o fonte nominata nel testo.</seg>
+<seg type="analisi" corresp="#an-3dba85f599f1" ana="#an.genealogia">Nota: Notizia genealogica (matrimonio, nascita, discendenza).</seg>
+<seg type="analisi" corresp="#an-f6ad38e7b8a7" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-3d2a6858b042" ana="#an.clementia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-525aefa8e214" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-5bfe62d7a444" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-754d18abb2d7" ana="#an.perfidia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-17300080bcef" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-9270c020e5c3" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-fb0a40f22962" ana="#an.iracundia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-ba293051ac11" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-429d1f6cea2b" ana="#an.superbia"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): vizio, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-4681cc26aacd" ana="#an.perfidia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-425fd2eeaba2" ana="#an.perfidia"><bibl>sovrano</bibl>. Nota: Contesto (giudizio di chi scrive): vizio, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-b8085ce50977" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-dc3345f7d9e2" ana="#an.perfidia">Nota: Contesto (azione narrata): vizio</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-sez-opera"><head>L’opera</head><p>Quattro serie di annali veronesi dei secoli XII-XIII, riunite in un’unica edizione: gli <i>Annales Sanctae Trinitatis</i> (sezioni «SST»), gli <i>Annales antiqui</i> («Ant»), i <i>breves</i> («Br») e i <i>veteres</i> («Vet»). Registrano in forma asciutta guerre, podestà, eventi naturali e vicende ecclesiastiche della città e della Marca, dall’età comunale all’affermazione di Ezzelino da Romano.</p></div><div xml:id="introduzione-sez-cursus-stile"><head>Analisi stilistica e stilometrica</head><p>Le 353 clausole esaminate non si discostano in modo significativo dalla distribuzione casuale. Il quadro non corrisponde al <hi rend="italic">cursus</hi> regolare della tradizione curiale. Fra le sezioni il Delta di Burrows va da 1,11 a 1,33. Le distanze sono omogenee: il testo appare stilisticamente unitario. Metodo e dati sono nella pagina «Cursus e stilometria».</p><p>L’analisi del ritmo della prosa e le misure stilometriche sono state condotte con strumenti di intelligenza artificiale (Claude, Anthropic): i risultati vanno verificati dal gruppo di lavoro.</p></div>
+</body></text>
+</TEI>
+
+<TEI xml:id="pagina-nota-al-testo" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Nota al testo</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="nota-al-testo-sez-fonte"><head>Il testo</head><p>Il testo riproduce l’edizione a stampa: Anonymus, Annales Sanctae Trinitatis Veronenses, MGH, Scriptorum tomus XVIIII, G. H. Pertz, Hannover, Hahnsche Buchhandlung, 2-6, 1866, MGH, SS, 19. È stato codificato in TEI XML per il progetto ALIM (18/06/2002).</p></div><div xml:id="nota-al-testo-sez-criteri"><head>Criteri della conversione</head><p>La struttura dell’edizione a stampa è stata resa in 225 sezioni, numerate con libro e capitolo, e in paragrafi numerati in ogni sezione. Gli a capo sono stati sciolti; i numeri di pagina sono segnalati nel testo; le note dell’edizione a stampa non sono riprodotte. Persone, luoghi e popoli sono stati marcati automaticamente con un dizionario comune alle cronache del Mezzogiorno, con i collegamenti a Wikidata per le identificazioni sicure; i nomi di battesimo comuni (Roberto, Ruggero, Guglielmo, Enrico…) restano da assegnare nella pagina «Entità» dell’area di lavoro.</p></div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="verona">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="SST.1"><head>1</head><p n="1"><seg xml:id="an-744c01944d9a" type="struttura" subtype="datazione" ana="#an.datazione">Anno ab incarnatione</seg> domini nostri Iesu Christi 1117. <seg xml:id="an-feb1bdb06542" type="struttura" subtype="datazione" ana="#an.datazione">indictione</seg> decima, 2. Iduum Ianuarii consecratum est hoc templum in honore sanctae trinitatis et beatae Mariae semper virginis et omnium sanctorum. Hoc anno multe turres et innumerabilia edificia propter terre motum per Longobardiam et alias terras corruerunt.</p></div>
+<div n="SST.2"><head>2</head><p n="1"><seg xml:id="an-c5652b36df14" type="struttura" subtype="datazione" ana="#an.datazione">Anno Domini</seg> 1118. hobiit Pascalis papa.</p></div>
+<div n="SST.3"><head>3</head><p n="1">Anno 1119. hobiit Gelasius papa.</p></div>
+<div n="SST.4"><head>4</head><p n="1">1125. hobiit Calixtus papa et imperator Henricus quartus, atque in regem et imperatorem elevatus est Lotharius.</p></div>
+<div n="SST.5"><head>5</head><p n="1">1127. Padus fluvius sic congelatus est, ut ab una ripa usque ad aliam milites super glaciem in equis transirent.</p></div>
+<div n="SST.6"><head>6</head><p n="1">1128. Fulco marchio hobiit 18. Kal. Ianuarii.</p></div>
+<div n="SST.7"><head>7</head><p n="1">1131. hobiit Honorius papa.</p></div>
+<div n="SST.8"><head>8</head><p n="1">1132. Lotharius rex cum exercitu in Longobardiam venit. Inde ipse ad <placeName ref="#roma">Romam</placeName> ivit, et coronatus est ibi a domno papa Innocentio II. Tunc enim Petri Leonis filius sancti Petri aecclesiam vi optinebat. Eodem vero anno 4. Nonas Augusti sol obscuratus est. Eodemque scilicet anno 17. Kal. Decembris 1135. hobiit Bernardus Veronensis episcopus.</p></div>
+<div n="SST.9"><head>9</head><p n="1">1136. 8. Kalend. Decembris hobiit Redalda.</p></div>
+<div n="SST.10"><head>10</head><p n="1">1137. 4. Idus Novembris hobiit Vivianus, qui hoc monasterium cepit et ad finem simul cum claustra perduxit.</p></div>
+<div n="SST.11"><head>11</head><p n="1">1139. fluvius aquae Athesis inundavit 3. Kal. Septembris.</p></div>
+<div n="SST.12"><head>12</head><p n="1">1141. arx Garde capta est 8. Kal. Martias.</p></div>
+<div n="SST.13"><head>13</head><p n="1">1142.</p></div>
+<div n="SST.14"><head>14</head><p n="1">1143. Innocentius papa II. hobiit.</p></div>
+<div n="SST.15"><head>15</head><p n="1">1144. hobiit Celestinus papa II.</p></div>
+<div n="SST.16"><head>16</head><p n="1">1145. hobiit Lucius papa.</p></div>
+<div n="SST.17"><head>17</head><p n="1">1146. factus est puteus in claustro sanctae Trinitatis. Eodem anno in Kalendis Martii fuit interfectus Henricus Morbius.</p></div>
+<div n="SST.18"><head>18</head><p n="1">1149??.. 17. Kalendas Septembris.</p></div>
+<div n="SST.19"><head>19</head><p n="1">1150.</p></div>
+<div n="SST.20"><head>20</head><p n="1">1151.</p></div>
+<div n="SST.21"><head>21</head><p n="1">1152.</p></div>
+<div n="SST.22"><head>22</head><p n="1">1153. hobiit Eugenius papa III.</p></div>
+<div n="SST.23"><head>23</head><p n="1">1154. <persName ref="#federico-ii">Federicus</persName> rex cum exercitu in Longobardiam venit. Hobiit Anastasius papa IV.</p></div>
+<div n="SST.24"><head>24</head><p n="1">1155.</p></div>
+<div n="SST.25"><head>25</head><p n="1">1156.</p></div>
+<div n="SST.26"><head>26</head><p n="1">1157. Tebaldus Veronensis episcopus hobiit 6. Idus Maias.</p></div>
+<div n="SST.27"><head>27</head><p n="1">1158. iterum <persName ref="#federico-ii">Federicus</persName> imperator cum exercitu in Longobardiam venit, atque <placeName ref="#milano">Mediolanum</placeName> tamdiu obsedit, donec acceptis haud paucis obsidibus ab eis recessit. Porro Mediolanenses eum ex <placeName ref="#italia">Italia</placeName> recedere putantes, <seg xml:id="an-c3e2a4db3c7e" type="figure" subtype="omoteleuto" ana="#an.omoteleuto">Tricium sibi deditum ceperunt, et sic rebelles extiterunt</seg>.</p></div>
+<div n="SST.28"><head>28</head><p n="1">1159. Adrianus papa hobiit. Tunc scisma exortum est de papatu inter Rolandum et Octavianum.</p></div>
+<div n="SST.29"><head>29</head><p n="1">1161. Hic hobiit 4. Idus Iunii meus egregius pater Valerianus. Filius iste fuit magni quondam Guilielmi. Iterum <persName ref="#federico-ii">Federicus</persName> circa <placeName ref="#milano">Mediolanum</placeName> se posuit.</p></div>
+<div n="SST.30"><head>30</head><p n="1">1162.</p></div>
+<div n="SST.31"><head>31</head><p n="1">1163.</p></div>
+<div n="SST.32"><head>32</head><p n="1">1164. rex <persName ref="#federico-ii">Fredericus</persName> cum <pb n="4"/> exercitu magno, et Veronenses cum militibus et populo de tota marchia, per quinque dies in campo steterunt. Et hoc fuit circa festivitatem sancti Iohannis baptiste. Et eodem anno 17. Kal. Octubris interfecti sunt iuxta ecclesiam sancti Marci septem capitanei et quattuor vavasores.</p></div>
+<div n="SST.33"><head>33</head><p n="1">1165.</p></div>
+<div n="SST.34"><head>34</head><p n="1">1166. <hi rend="italic">in die sancti Antonii in <seg xml:id="an-0dbde921b259" type="figure" subtype="annominatio" ana="#an.annominatio">nomine Domini</seg> Christianus noster decanus concorditer et pacifice electus ab omnibus in abbatem et pastorem est huius monasterii.</hi></p></div>
+<div n="SST.35"><head>35</head><p n="1">1170.</p></div>
+<div n="SST.36"><head>36</head><p n="1">1171.</p></div>
+<div n="SST.37"><head>37</head><p n="1">1172. Nonis Iulii de domo cuiusdam ferrarii, qui in clavica habitabat, ignis latenter exibat, qui totam Veronam fere devoravit.</p></div>
+<div n="SST.38"><head>38</head><p n="1">1174. iterum <persName ref="#federico-ii">Federicus</persName> imperator in Longobardiam venit, et circa <placeName ref="#alessandria">Alexandriam</placeName> in medio mense Octubris se collocavit, et circa illam usque ad diem sancte resurrectionis, que fuit 9. Kalendas Aprilis, cum valida manu stetit, nec capere potuit.</p></div>
+<div n="SST.39"><head>39</head><p n="1">1175. <seg xml:id="an-5c68611e49cd" type="figure" subtype="omoteleuto" ana="#an.omoteleuto">omnes <orgName ref="#longobardi">Longobardi</orgName> contra <persName ref="#federico-ii">Fredericum</persName> perrexerunt, eumque ab Alexandria removerunt, atque cum eo favente Deo <seg xml:id="an-3719799d3e28" type="politica" subtype="pax" ana="#an.pax">pacem</seg> fecerunt</seg> 9. Kalendas Aprilis.</p></div>
+<div n="SST.40"><head>40</head><p n="1">1176. <persName ref="#federico-ii">Federicus</persName> imperator cum <orgName ref="#longobardi">Longobardis</orgName> a secunda hora, usque ad nonam pugnavit, nec vincere potuit, set ab eis tristis recessit. 4. Kalendas Iunias fuit hoc.</p></div>
+<div n="SST.41"><head>41</head><p n="1">1177. <persName ref="#federico-ii">Federicus</persName> rex apud <placeName ref="#venezia">Venetiam</placeName> in ecclesia beati Marci cum Alexandro papa inspirante Deo <seg xml:id="an-5c9a7b2a28c1" type="politica" subtype="pax" ana="#an.pax">pacem</seg> firmissimam fecit 9. Kal. Augusti. Comes Conradinus interficitur 10. Kalendas Aprilis.</p></div>
+<div n="SST.42"><head>42</head><p n="1">1178. Hoc anno synodus magna facta est apud <placeName ref="#roma">Romam</placeName>.</p></div>
+<div n="SST.43"><head>43</head><p n="1">1181. Depositi sunt iudices, ut nullus illorum amplius audeat dare sententiam per legem, usque <hi rend="italic">in capite viginti annorum; et hoc</hi> <hi rend="italic">fuit 6. Idus Ianuarii.</hi></p></div>
+<div n="SST.44"><head>44</head><p n="1">1183.</p></div>
+<div n="SST.45"><head>45</head><p n="1">1184. 11. Kal. Augusti Lucius apostolicus ab omni populo civitatis Veronensis est receptus, et in lectica cum gaudio magno in civitatem portatus.</p></div>
+<div n="SST.46"><head>46</head><p n="1">1185. 11. Kal. Novembris hobiit Omnebonum episcopus Veronensis. <seg xml:id="an-7ec75d83873e" type="figure" subtype="omoteleuto" ana="#an.omoteleuto"><hi rend="italic">Septima Kalendarum</hi> Decembrium hobiit Lucius apostolicus qui et in civitate Verona est tumulatus; ipsoque in die Ubertus Mediolanensis archiepiscopus Deo ordinante est elevatus</seg>.</p></div>
+<div n="SST.47"><head>47</head><p n="1">1187. 13. Kal. Novembris hobiit Urbanus papa; alioque <seg xml:id="an-7e16aea630cd" type="figure" subtype="allitterazione" ana="#an.allitterazione">die Deo disponente domnus</seg> <persName ref="#alberto">Albertus</persName> <hi rend="italic">cancellarius est ordinatus.</hi> Hoc anno a Salahadino capta est Iherusalem et omnes civitates fere et universa loca quae a christianis habitabantur, a paganis occupate sunt.</p></div>
+<div n="SST.48"><head>48</head><p n="1">1188. 9. <hi rend="italic">Kalendas Iullii hobiit Arriprandus</hi> <hi rend="italic">episcopus Veronensis.</hi> Feria sexta, 4. Idus Iunii, <seg xml:id="an-1d57df7826bf" type="figure" subtype="omoteleuto" ana="#an.omoteleuto">Veronenses cum Ferrariensibus <seg xml:id="an-f6ad38e7b8a7" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortiter</seg> dimicaverunt, multosque ex eis ceperunt</seg>, et castrum quod Frata. vocatur dissipaverunt.</p></div>
+<div n="SST.49"><head>49</head><p n="1">1189. imperator <persName ref="#federico-ii">Fredericus</persName> instinctu Dei permotus, ad recuperandam christianorum terram ultra mare cum valido exercitu in die sancti Georgii iter arripuit. Et in eodem anno interfectus est comes Saurus 3. Idus Maias. Et in ipso anno hobiit 1190. <persName ref="#federico-ii">Federicus</persName> imperator in terra Arminiorum, sicut Deo placuit; in Salephico flumine dum corpus suum ablueret, vitam presentem finivit 4. Idus Iunias. Et in ipso anno 6. Kal. Iulii hobiit Domnus tercius abbas Vallumbrosae.</p></div>
+<div n="SST.50"><head>50</head><p n="1">1191. <seg xml:id="an-3d2a6858b042" type="virtu" subtype="clementia" ana="#an.clementia #an.rif.azione">Clemens</seg> apostolicus hobiit 2. Nonas Aprilis. Et in secundo die pascae Enricus rex coronatus est a domno Celestino apostolico, hoc est 17. Kal. Maias.</p></div>
+<div n="SST.51"><head>51</head><p n="1">1194. <seg xml:id="an-dd930d18b4c5" type="figure" subtype="omoteleuto" ana="#an.omoteleuto">Heinricus imperator in <placeName ref="#puglia">Appuliam</placeName> intravit, eamque totam sub sua potestate subiugavit</seg>.</p></div>
+<div n="SST.52"><head>52</head><p n="1">1195. Guilielmus Oxa potestas.</p></div>
+<div n="SST.53"><head>53</head><p n="1">1199. die Veneris, qui fuit secundus post festum sancti Iohannis, <seg xml:id="an-62c6c458b6cc" type="figure" subtype="omoteleuto" ana="#an.omoteleuto">Veronenses cum Mantuanis non longe a ponte ipsorum <seg xml:id="an-525aefa8e214" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortiter</seg> pugnaverunt, et ex eis multos occiderunt atque ceperunt</seg>.</p></div>
+<div n="SST.54"><head>54</head><p n="1">1201. 3. Kal. Decembris hobiit domnus Martinus abbas Valumbrosae.</p></div>
+<div n="SST.55"><head>55</head><p n="1">1202. 17. Kal. Decembris hobiit <persName ref="#alberto">Albertus</persName> abbas huius monasterii.</p></div>
+<div n="SST.56"><head>56</head><p n="1">1216. Kal. Augusti hobiit Innocentius papa tercius.</p></div>
+<div n="SST.57"><head>57</head><p n="1">1222. Hoc anno apparuit stella que dicitur cometis cum facula per dies 15 in mense Septembri. Sequenti quoque mense 11. Kal. Novembris cum esset luna 14, apparuit tota sanguinea et obscura per unam fere horam et mediam.</p></div>
+<div n="SST.58"><head>58</head><p n="1">1223. in natali <seg xml:id="an-ee80886286ff" type="figure" subtype="annominatio" ana="#an.annominatio"><seg xml:id="an-5dee5e7b7b60" type="figure" subtype="allitterazione" ana="#an.allitterazione">Domini, die dominico</seg></seg>, <seg xml:id="an-056c782e1aa4" type="figure" subtype="omoteleuto" ana="#an.omoteleuto">ante horam nonam terre motus magni fuerunt, qui <seg xml:id="an-2ed901224546" type="figure" subtype="allitterazione" ana="#an.allitterazione">terram totam tremere</seg> fecerunt</seg>. Maxime vero Brixie urbis turres quam plures, ecclesie domusque hominum non pauci subito ruerunt.</p></div>
+<div n="Ant.1"><head>1.</head><p n="1">[A] Leo primus, aliter maior, imperavit annos .XVII.</p><p n="2">[B] Hic <seg xml:id="an-749045f286e5" type="figure" subtype="annominatio" ana="#an.annominatio">Theodoricum filium Theodorici</seg> Veronensis, de quo mira narrantur, obsidem accepit, cum esset .VIII. annorum. hoc tempore Muromanus, et post eum Severus, invadunt imperium apud Ravennam, quorum uterque anno .IIII°. occiditur. <pb n="29"/></p></div>
+<div n="Ant.2"><head>2.</head><p n="1">[A] Iste Alboinus interfectus fuit in civitate Verone ab uxore sua, causa mortis patris ipsius uxoris, et ibidem, iacet in scala palacii.</p></div>
+<div n="Ant.3"><head>3.</head><p n="1">[A] Huius Pelagii temporibus tanta fuit inundatio aquarum <placeName ref="#roma">Rome</placeName>, ut Tiberis super muros urbis flueret et multas regiones occupavit, et multitudo serpentium cum ingenti dracone in mare per Tiberim descendit, et post maxima pestilentia Romanam urbem invasit, que vocatur inguinaria. <seg xml:id="an-1264ebf10342" type="struttura" subtype="transitio" ana="#an.transitio">eodem tempore</seg> fuit aque <pb n="30"/> diluvium in finibus Veneciarum et Ligurie seu cunctis regionibus Ytalie, quale post Noe tempora creditur non fuisse. facte sunt lavine possessionum seu villarum, hominumque pariter et animantium magnus interitus. destructa sunt itinera et vie dissipate. tunc Athesis fluvius excrevit, ut circa bassilicam Beati Zenonis, que extra Veronensis urbis muros sita est, usque ad superiores fenestras aqua pertingeret, licet, sicut beatus Gregorius post papa scripsit, in eadem basilica minime introivit. urbis quoque eiusdem Verone muri ex parte aliqua eadem sunt <seg xml:id="an-a070bb28afd4" type="figure" subtype="poliptoto" ana="#an.poliptoto">inundatione subrupti. facta est hec inundatio</seg> sextodecimo kalendas novembris. sed tante coruscationis tonitrua fuerunt, quante vix fieri estivo tempore solent. post duos quoque menses eadem (sic) urbis Verone magna pars incendio concremata est.</p></div>
+<div n="Ant.4"><head>4.</head><p n="1">[A] Hoc tempore capta est civitas <placeName ref="#gerusalemme">Ierusalem</placeName> a Paganis.</p></div>
+<div n="Ant.5"><head>5.</head><p n="1">[A] Cometa stella apparuit. his temporibus capta est civitas Antiochia a Christianis. <pb n="31"/> maximus fuit, in quo etiam Magna pars Arene cecidit.</p></div>
+<div n="Ant.6"><head>6.</head><p n="1">[A] Pascalis secundus sedit annos .XVIII., m. .V., d. .VII., et obiit Bonifacius pater comitisse Matilde.</p></div>
+<div n="Ant.7"><head>7.</head><p n="1">[A] Hoc tempore <seg xml:id="an-1f00453ac897" type="politica" subtype="gloria" ana="#an.gloria">famis</seg> valida fuit.</p></div>
+<div n="Ant.8"><head>8.</head><p n="1">[A] Comitissa Matelda obiit.</p></div>
+<div n="Ant.9"><head>9.</head><p n="1">[A] Terremotus <pb n="32"/></p></div>
+<div n="Ant.10"><head>10.</head><p n="1">[A] Comes Malregulatus obiit.</p></div>
+<div n="Ant.11"><head>11.</head><p n="1">[A] Hoc tempore Teotonici amputaverunt nasus <seg xml:id="an-ff8c176a8f6f" type="figure" subtype="poliptoto" ana="#an.poliptoto">quibusdam peditibus Verone et quosdam</seg> suspenderunt, quia coronam et thesaurum volebant aufferre imperatori. <seg xml:id="an-dd223ba787b9" type="struttura" subtype="transitio" ana="#an.transitio">Eodem. tempore</seg>, die dominico .XII. intrante februario, Henricus Morbius interfectus fuit. <pb n="33"/></p></div>
+<div n="Ant.12"><head>12.</head><p n="1">[A] Hoc tempore combusta est Porta Sancti Zenonis.</p></div>
+<div n="Ant.13"><head>13.</head><p n="1">[A] Hoc tempore castrum Sancti Petri combustum est a Crexencionibus. <pb n="34"/></p></div>
+<div n="Ant.14"><head>14.</head><p n="1">[B] Fridericus primus filius <persName ref="#federico-ii">Frederici</persName> ducis Suevorum fratris Conradi regis, progenie Karolorum, apud Francha fuit, ab omnibus eligitur, et imperat annos .XLI. hic ab Adriano papa gloriose coronatur.</p></div>
+<div n="Ant.15"><head>15.</head><p n="1">[A] Castrum Hostilie edifficatum est et data est sententia castri Hostilie.</p></div>
+<div n="Ant.16"><head>16.</head><p n="1">[A] Hoc, die Ascensionis .V. kalendas iunii, excrevit flumen Athesis, ita quod pons secundo cecidit, et ascendit apud altare maioris ecclesie Verone. <pb n="35"/></p></div>
+<div n="Ant.17"><head>17.</head><p n="1">[B] Huius Adriani conscilio idem imperator Fridericus tam Romanos, quam alios effrenatos perdomuit. <placeName ref="#milano">Mediolanum</placeName> destruxit. Lombardos omnes subegit.</p></div>
+<div n="Ant.18"><head>18.</head><p n="1">[A] Hoc, XIII. kalendas madii, Terdona a rege <persName ref="#federico-ii">Federico</persName> capta et destructa est, et die .X. exeunte iunio coronatus fuit <placeName ref="#roma">Rome</placeName>, et suspendit Amaldum. <pb n="36"/></p></div>
+<div n="Ant.19"><head>19.</head><p n="1">[A] Hoc, imperator combussit Montem Aureum.</p></div>
+<div n="Ant.20"><head>20.</head><p n="1">[A] Hoc, episcopus Tebaldus obiit.</p></div>
+<div n="Ant.21"><head>21.</head><p n="1">[A] Hoc, die .VI. exeunte ianuario, Crema ab imperatore capta et destructa est.</p></div>
+<div n="Ant.22"><head>22.</head><p n="1">[A] Hoc, quinto die exeunte marcio, <placeName ref="#milano">Mediolanum</placeName> a <persName ref="#federico-ii">Federico</persName> imperatore captum et in plateis positum. <pb n="37"/></p></div>
+<div n="Ant.23"><head>23.</head><p n="1">[A] Hoc, .XV. die intrante septembris, populus Verone interfecit illos .XIIII. super carceribus, qui dicebantur civitatem Verone imperatori prodituros esse, et nullus eos lugere ausus est. <pb n="38"/></p></div>
+<div n="Ant.24"><head>24.</head><p n="1">[A] Hoc tempore imperator fuit Vocaldo.</p><p n="2">[B] <seg xml:id="an-eb95e707b720" type="struttura" subtype="transitio" ana="#an.transitio">Eodem tempore</seg> ars Rivolarum capta est.</p></div>
+<div n="Ant.25"><head>25.</head><p n="1">[A] Hoc tempore, quinto kalendas madii, reversi sunt Mediolanenses in civitate. <pb n="39"/></p></div>
+<div n="Ant.26"><head>26.</head><p n="1">[A] Hoc, comes Bonifacius Malregulati filius fuit potestas Verone. [B] et in sequenti anno Antiochie obiit.</p></div>
+<div n="Ant.27"><head>27.</head><p n="1">[A] Hoc, die .VII. intrante iulio, tota civitas Verone fere combusta est. <pb n="40"/></p></div>
+<div n="Ant.28"><head>28.</head><p n="1">[A] Hoc, tercio die exeunte madio, fuit prelium inter imperatorem et Logombardos, in quo Brixiensis vexilifer et multi alii Lombardi mortui sunt. victores quoque Lombardi fuere.</p></div>
+<div n="Ant.29"><head>29.</head><p n="1">[A] Hoc, Alexander papa fuit Ferrarie et Veneciis, et Grimerius fuit potestas Verone. <pb n="41"/></p></div>
+<div n="Ant.30"><head>30.</head><p n="1">[A] Hoc, die mercurii .VI. intrante iunio, combusta est Moneta de Foro, et alia loca multa.</p></div>
+<div n="Ant.31"><head>31.</head><p n="1">[A] Hoc, dominus Thomaxinus obiit.</p></div>
+<div n="Ant.32"><head>32.</head><p n="1">[A] Papa Lucius obiit Verone, in maiori ecclesia Verone iacet. <pb n="42"/></p></div>
+<div n="Ant.33"><head>33.</head><p n="1">[A] Hoc, secundo kalendas madii, redifficata est Crema ab eodem F. imperatore.</p></div>
+<div n="Ant.34"><head>34.</head><p n="1">[A] Hoc tempore capta est terra de Ultra Mare a Salandino.</p></div>
+<div n="Ant.35"><head>35.</head><p n="1">[A] Clemens natione Romanus sedit annos .III., menses .II., dies .IX. <pb n="43"/></p><p n="2">[B] Hoc anno, .X. iunio, fuit prelium inter Veronam et Ferrarienses apud Fratam, in quo omnes Ferrarienses fere capti sunt. <seg xml:id="an-8564322afc25" type="struttura" subtype="transitio" ana="#an.transitio">eodem tempore</seg> Turisendus maior obiit.</p></div>
+<div n="Ant.36"><head>36.</head><p n="1">[B] <seg xml:id="an-272f34d02317" type="figure" subtype="annominatio" ana="#an.annominatio"><persName ref="#federico-ii">Imperator</persName> Fridericus, paccato imperio</seg>, cum filio suo Friderico duce Suevorum et magno procerum et aliorum comitatu, Terram Sanctam visitavit, sed cum eadem die lavaretur in flumine, peiit. et dictus filius eius exercitum <seg xml:id="an-5bfe62d7a444" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">strenue</seg> rexit. sed ipse in brevi obiit, et in ecclesia Sancte Marie <orgName ref="#ospitalieri">Hospitalis</orgName> Teotonicorum, quem pater et ipse inchoaverant, sepultus fuit. <pb n="44"/></p></div>
+<div n="Ant.37"><head>37.</head><p n="1">[B] Hoc anno, .VIII°. die madii, comes Saurus interfectus est a Terrisio et ab aliis ante portam castri Sancti Bonifacii.</p></div>
+<div n="Ant.38"><head>38.</head><p n="1">[B] Henricus imperat annos .VII. hunc papa Celestinus secundo die papatus sui coronavit. iste primo anno imperii sui Neapolym obsedit, et tam ipse quam exercitus morbo coacti in Allamaniam <seg xml:id="an-d09edb115720" type="figure" subtype="poliptoto" ana="#an.poliptoto">redierunt. sed .IIII°. anno rediens</seg>, totum regnum <placeName ref="#sicilia">Siciliae</placeName> optinuit, capto Tencredo, qui regnum occupaverat, et Margarito rege pyratarum. huic uxor sua domina Constancia secundum <persName ref="#federico-ii">Federicum</persName> peperit, qui nunc habenas imperii regit. <pb n="45"/></p></div>
+<div n="Ant.39"><head>39.</head><p n="1">[B] <persName ref="#saladino">Saladinus</persName> obiit in .MCLXXXXV.</p><p n="2">[B] Regasta Verone primo ruit die .XV. iullii in .M°C°LXXXXV.</p></div>
+<div n="Ant.40"><head>40.</head><p n="1">[B] Hoc, obiit Henricus imperator, quem et uxor non multo post sequitur, filium impuberem sub Ecclesie tutelam relinquens, in quem insurexerunt viri dolosi queque preciosa ipsius diripientes. Phylipus vero patruus eius, nomine ipsius, Romanorum regnum optinuit, quo a quodam comite <seg xml:id="an-754d18abb2d7" type="virtu" subtype="perfidia" ana="#an.perfidia #an.rif.azione">proditione</seg> .XII. anno perempto. <pb n="46"/></p></div>
+<div n="Ant.41"><head>41.</head><p n="1">[A] Innocentius tertius sedit annos .XVIII. [B] Hic scientia et operibus pollebat. generale concilium <placeName ref="#laterano">Laterani</placeName> celebravit, et Perusius obiit, eodem anno.</p><p n="2">[B] Hoc tempore exercitus Verone ivit contra Paduanos et E. de Romano.</p></div>
+<div n="Ant.42"><head>42.</head><p n="1">[B] Hoc anno, die .VI°. exeunte iunio, prelium fuit inter Veronenses et Mantuanenses apud pontem, civitatis Mantue, cuius prelii Veronenses fuerunt victores. <pb n="47"/></p></div>
+<div n="Ant.43"><head>43.</head><p n="1">[A] Hoc, die .V. intrante iunio, civitas Verone primitus ivit in rupta, et primitus fuit sturmum in mercato et Albericus de Faventia, tunc potestas Verone, expulsus fuit, et ignis fuit. <pb n="51"/></p></div>
+<div n="Ant.44"><head>44.</head><p n="1">[A] Hoc tempore devastata est terra Sancti Bonifacii.</p></div>
+<div n="Ant.45"><head>45.</head><p n="1">[A] Hoc, fuit primitus dominus Aço marchio. Estensis potestas Verone.</p></div>
+<div n="Ant.46"><head>46.</head><p n="1">[A] Hoc, in vigilia sancte Marie de mense septembris, pars Monticulorum cum E. de Romano ascendit castrum Sancti Petri et ibi expulsi fuerunt Monticuli de Verona et ascenderunt in Gardam. <pb n="52"/></p></div>
+<div n="Ant.47"><head>47.</head><p n="1">[B] Phylipo interfecto, Otto Saxo genere eligitur et imperat annos .X. hic ab Innocentio papa coronatus die .IIII°. octubris. <seg xml:id="an-a5f7f71c1fe9" type="struttura" subtype="genealogia" ana="#an.genealogia" cert="medium">iste Otto dum regnum Friderici pupilli invaderet, a papa excomunicatur et predictus Fridericus Romanorum regnum suscepit.</seg> Otto in Saxonia obiit .XII°. anno ipsius. ordines Predicatorum et Minorum oriuntur.</p></div>
+<div n="Ant.48"><head>48.</head><p n="1">[A] Hoc, Aço marchio et comes Bonifacius defuncti sunt mense septembris. <pb n="53"/></p></div>
+<div n="Ant.49"><head>49.</head><p n="1">[A] Hoc, vigilia beati Martini, reversi sunt Monticuli in civitatem Verone.</p></div>
+<div n="Ant.50"><head>50.</head><p n="1">[A] Hoc, die secundo intrante iunio, fuit prelium inter Cremonenses et Mediolanenses apud castrum Leoni.</p></div>
+<div n="Ant.51"><head>51.</head><p n="1">[A] Honorius tercius sedit annos .XI.</p><p n="2">[B] Hic Fridericum coronavit. et in diebus suis <seg xml:id="an-ce9dd048bef7" type="politica" subtype="pax" ana="#an.pax">pacem</seg> fovit. <placeName ref="#roma">Rome</placeName> obiit, in ecclesia Sancte Marie Maioris quiescit. <pb n="54"/></p></div>
+<div n="Ant.52"><head>52.</head><p n="1">[A] Hoc tempore, in mense octubris, regina de <placeName ref="#puglia">Apulia</placeName> venit Veronam.</p></div>
+<div n="Ant.53"><head>53.</head><p n="1">[A] Hoc, die .XV. exeunte madio, palacium Veronense combustum fuit et Açolinus Bononiensis potestas Verone tunc expulsus fuit, et Ruffinus de Capite Pontis ellectus fuit potestas.</p></div>
+<div n="Ant.54"><head>54.</head><p n="1">[A] Hoc tempore, .XIIII°. die exeunte madio, imperator Oto obiit. eodem anno, mense iunio, Christiani in obsidione Damiate convenerunt. <pb n="55"/></p></div>
+<div n="Ant.55"><head>55.</head><p n="1">[B] Fridericus imperator primo die coronationis sue, qui fuit .VIIII°. exeunte novembri, leges optimas condidit, Hospitali Allemanorum. <seg xml:id="an-495940ad069e" type="figure" subtype="omoteleuto" ana="#an.omoteleuto">multa <seg xml:id="an-d80ce9d43fa6" type="struttura" subtype="documento-inserito" ana="#an.documento-inserito">privilegia</seg> optinuit, <orgName ref="#saraceni">Sarracenos</orgName> in <placeName ref="#sicilia">Sicilia</placeName> perdomuit, diviciis, potencia et filiis pre ceteris imperatoribus effloruit</seg>. <seg xml:id="an-548e1c1c6f3d" type="struttura" subtype="genealogia" ana="#an.genealogia" cert="medium">prima eius uxor domina Constantia, filia regis <placeName ref="#aragona">Aragonum</placeName>, fuit, de qua regem Henricum genuit.</seg> <seg xml:id="an-1dcd188489aa" type="struttura" subtype="genealogia" ana="#an.genealogia" cert="medium">qua defuncta, dominam Ysabellam, filiam regis Iohannis, qui regnum <placeName ref="#gerusalemme">Ierosolimitanum</placeName> regebat, <seg xml:id="an-d1c4e4e04798" type="figure" subtype="omoteleuto" ana="#an.omoteleuto">una cum eodem regno accepit, de qua filium Conradum suscepit</seg></seg>; <seg xml:id="an-d21952fe9386" type="struttura" subtype="genealogia" ana="#an.genealogia" cert="medium">qua sublata de medio, alteram dominam Ysabellam, filiam regis <placeName ref="#inghilterra">Anglie</placeName>, accepit, de qua <seg xml:id="an-741869391603" type="figure" subtype="annominatio" ana="#an.annominatio">filium Karolum et filiam</seg> suscepit.</seg> multa et magnifica fecit, ut infra sunt notata, et .XXXI. anno coronationis sue obiit in <placeName ref="#puglia">Apulia</placeName>. <pb n="56"/></p></div>
+<div n="Ant.56"><head>56.</head><p n="1">[A] Hoc, de mense septembris, obiit dominus Lambertus Buvalelli potestas Verone.</p></div>
+<div n="Ant.57"><head>57.</head><p n="1">[A] Hoc, die .X. exeunte aprili, dominus Albericus de Romano uxorem duxit et fuit cum ea in domo comitisse Sofye.</p></div>
+<div n="Ant.58"><head>58.</head><p n="1">[A] Hoc, die .VII. intrante iulio, fuit prelium inter Ferrarienses et Veronenses, silicet inter partem marchionis et comitis et partem Salinguere, in quo quidem prelio dominus Tisolinus de Campo Sancti Petri et Aleardinus de Capite Pontis interfecti fuerunt. <pb n="57"/></p></div>
+<div n="Ant.59"><head>59.</head><p n="1">[A] Hoc, die Nativitatis Domini, fuit maximus terremotus et turres Brixie ceciderunt et pene tota civitas Brixie diruta fuit.</p></div>
+<div n="Ant.60"><head>60.</head><p n="1">[A] Hoc, ultima ebdomada, decembris, pars comitis superata, est a parte Quatuorviginti et Monticulorum. <seg xml:id="an-1bc449a2180b" type="figure" subtype="interrogazione" ana="#an.interrogazione" cert="low">eodem anno, mense iunii (?</seg>), expulsa est pars comitis de Verona, cum Leone potestate. <pb n="58"/></p></div>
+<div n="Ant.61"><head>61.</head><p n="1">[A] Gregorius nonus sedit annos .XIIII., menses .V., dies .XXV.</p><p n="2">[B] vactavit .LXI. dies.</p><p n="3">[A] . . . . electus fuit die veneris .XIII. exeunte [<seg xml:id="an-f187245f7a84" type="figure" subtype="poliptoto" ana="#an.poliptoto">martio] . . . . . . . . . . . . . . . . . . . . .XIIII°. intrante marcio</seg> . . . . . . . [B] Hic fere toto tempore sui papatus cum imperatore <persName ref="#federico-ii">Frederico</persName> discordiam habuit. <seg xml:id="an-100041ac9e47" type="figure" subtype="poliptoto" ana="#an.poliptoto">sanctos Antonium et Dominicum et sanctam</seg> Helisabeth, filiam regis <placeName ref="#ungheria">Ungarie</placeName>, temporibus suis miraculis corruscantes, canonizavit.</p></div>
+<div n="Ant.62"><head>62.</head><p n="1">[A] Hoc in tempore <seg xml:id="an-8c2eb52bd56a" type="politica" subtype="gloria" ana="#an.gloria">famis</seg> valida fuit per universam <placeName ref="#lombardia">Lombardiam</placeName> et valuit minale frumenti in Verona .XXXV. solidos. hoc in tempore, mense iulio, factum. fuit concordium inter partem comitis et partem Quatuorviginti Monticulorum et venit tunc pars comitis in Veronae, iussu potestatis Mediolani et <seg xml:id="an-720d8c1c7eba" type="figure" subtype="poliptoto" ana="#an.poliptoto">potestatum civitatum Societatum, <placeName ref="#lombardia">Lombardie</placeName>, existente potestate</seg> Verone <seg xml:id="an-92ff7e969bbc" type="figure" subtype="annominatio" ana="#an.annominatio">domino E. de Romano</seg>.</p></div>
+<div n="Ant.63"><head>63.</head><p n="1">[A] De mense iunii marchio Bonifacius Estensis obiit. <pb n="59"/></p></div>
+<div n="Ant.64"><head>64.</head><p n="1">[A] Hoc tempore Bolonienses iverunt in obsidionem castri Baçani de Mutina.</p><p n="2">[A] His temporibus imperator <persName ref="#federico-ii">Fredericus</persName> transfecavit mare.</p></div>
+<div n="Ant.65"><head>65.</head><p n="1">[A] Hoc autem anno, temporibus, die sancti Martini, tanta fuit inundatio aquarum in finibus <placeName ref="#lombardia">Lombardie</placeName> et Mantue, quod nunquam recordari potest, et flumen Athesis ita <seg xml:id="an-9270c020e5c3" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortiter</seg> crevit, quod aqua per plateas civitatis ascendit et usque ad Sanctam Mariam Antiquam, et <seg xml:id="an-2f3d32d6f108" type="figure" subtype="poliptoto" ana="#an.poliptoto">pons Navium secundo cecidit. pontes</seg> etiam fossatorum Verone quamplurimos mergere propter <seg xml:id="an-17300080bcef" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortitudinem</seg> aquarum, et multa tonitrua et coruscationes audite fuerunt <seg xml:id="an-81ab652d8386" type="figure" subtype="similitudine" ana="#an.similitudine">tamquam</seg> estivo tempore foret. <pb n="60"/></p></div>
+<div n="Ant.66"><head>66.</head><p n="1">[A] Hoc tempore, die secundo intrante iulio, existente potestate Verone Matheo <seg xml:id="an-f066ef358e5a" type="fonti" subtype="fonte-nominata" ana="#an.fonte-nominata #an.rif.diretto" cert="medium">Iustiniano</seg> de Verona, Phylipus Aleardini de Capite Pontis vulneratus acriter est, cuius vulnerationis <seg xml:id="an-81b77c4669a6" type="figure" subtype="allitterazione" ana="#an.allitterazione">causa Constantinus canonicus</seg>, eius frater, repletus <seg xml:id="an-fb0a40f22962" type="virtu" subtype="iracundia" ana="#an.iracundia #an.rif.azione">furore</seg>, cum armata manu insultum fecit contra partem Monticulorum et Quatuorviginti apud basilicam Sancte Consolatricix, a domo Zagnini de Iacobo, quare tota civitas Verone comota est, et in sequenti die mercurii pars comitis superata fuit apud episcopium Verone et multi capti fuerunt et comes Sancti Bonifacii, cum militibus sue partis, captus fuit, et sic maior pars burgorum civitatis concremati fuerunt et domus destructe sunt. tunc Salinguerra ellectus fuit pro potestate Verone. ipso etiam anno Paduani convenerunt cum carocio in obsidione Ponti et Leniaci, <seg xml:id="an-338cdb6e39c6" type="figure" subtype="omoteleuto" ana="#an.omoteleuto">ipsasque villas destruxerunt et incendio combusserunt, et quamplures milites et pedites ceperunt et in captivitate in Padua tenuerunt</seg>, et in sequenti autem anno, mense augusti, per rectores Societatis <orgName ref="#lombardi">Lombardorum</orgName> <seg xml:id="an-ad58bbb49cd2" type="politica" subtype="pax" ana="#an.pax">pax</seg> firmata fuit et facta. <pb n="61"/></p></div>
+<div n="Ant.67"><head>67.</head><p n="1">[A] Hoc tempore, in mense aprilis, Mediolanenses cum quibusdam civitatibus <placeName ref="#lombardia">Lombardie</placeName>, convenere in obsidione Glavaxi, terre marchionis <placeName ref="#monferrato">Montisferrati</placeName>, sicque obsiderunt eam tam diu quod victualia <seg xml:id="an-4b7ac3bc90c7" type="figure" subtype="annominatio" ana="#an.annominatio">defecerunt defendentibus</seg> eam terram. demum redd[id]erunt se et locum Mediolanensibus.</p></div>
+<div n="Ant.68"><head>68.</head><p n="1">[A] Hoc tempore, mense aprilis, concordium factum est inter imperatorem <persName ref="#federico-ii">Fredericum</persName> et Veronenses et vocatus potestas Verone dominus Guilielmus de Persico.</p><p n="2">[A] In istis temporibus imperator fuit Ravenna et transfetavit et ivit in Aquilegiam ad coloquium cum suo filio Henrico rege, et tunc dominus Thomaxius de Brandiço et Petrus de Vigna nuncii domini imperatoris pro eo venerunt Veronam.</p></div>
+<div n="Ant.69"><head>69.</head><p n="1">[A] Hoc tempore Paduani simulque Vicentini, cum militibus patriarche, convenerunt in teritorio Verone et destruxerunt Bonadicum villam et castrum, et obsiderunt Rivaltam eamque habuerunt sub nomine pacti. Mantuanenses vero, cum quibusdam partis <seg xml:id="an-a7d44b41cd8f" type="figure" subtype="annominatio" ana="#an.annominatio">comitis, combuxerunt Insulam Comitum</seg> et universas villas Zosane, quas voluerunt, <seg xml:id="an-61714b714b7b" type="struttura" subtype="transitio" ana="#an.transitio">interim</seg> conflictum habuerunt cum <seg xml:id="an-acf428f62e1a" type="figure" subtype="annominatio" ana="#an.annominatio">domino E. de Romano</seg> et milicia Veronensi apud Opedanum et, sic plures ipsorum <pb n="62"/> Mantuanensium et partis comitis mortui et capti fuerunt et Iohannes Enganamaioris mortuus est tunc.</p></div>
+<div n="Ant.70"><head>70.</head><p n="1">[A] Hoc tempore, die Veneris Sancti, noctu, adveniente die sabati, secundo intrante aprile, ignis fortuitu <seg xml:id="an-e88e5d91ee0b" type="figure" subtype="allitterazione" ana="#an.allitterazione">casu combuxit castrum Calderii</seg>, <seg xml:id="an-f3ecbae3fa87" type="figure" subtype="omoteleuto" ana="#an.omoteleuto">in quo ducenti inter viros et mulieres et infantes combuxerunt. relicto castro ipso Veronenses ipsum muniri et warniri contra comitem et eius partem fecerunt</seg>, domino Gerardo de Saumis legato imperatoris F. pro eo in Verona existente. <pb n="63"/></p></div>
+<div n="Ant.71"><head>71.</head><p n="1">[A] Hoc, de <seg xml:id="an-3d6698089237" type="figure" subtype="allitterazione" ana="#an.allitterazione">mense madii, Mantuanenses</seg> et Brixienses, cum carociis et totis viribus, cum exercitu congregato, convenerunt in territorio Verone, in loco Paquare, et destruxerunt magnam partem villarum districtus Verone, tunc in Verona existente et domino comite <persName ref="#girardo-buonalbergo">Girardo</persName> nuncio imperatoris, cum multis militibus . . .</p></div>
+<div n="Ant.72"><head>72.</head><p n="1">[A] His temporibus, mense augusto .X. exeunte, fuit prelium inter comitem Tirolensem et comitem Ultimi, cuius prelii comes de Tiralo habuit victoriam et captus fuit comes Ultimi et eius milicia cum eo et multi fuerunt mortui; in pratis Arcolonge prope Bulçanum fuerunt hec. <pb n="64"/></p></div>
+<div n="Ant.73"><head>73.</head><p n="1">[A] Hoc etiam tempore, die secundo exeunte aprili, pars comitis Verone, de mandato episcoporum Tarvisini et Regini, venit Veronam, pactum quoque fecit in Campanea Sancti Michaelis cum parte Monticulorum et Quatuorviginti.</p></div>
+<div n="Ant.74"><head>74.</head><p n="1">[A] Hoc tempore, .XIII. exeunte augusto, <persName ref="#federico-ii">Federicus</persName> imperator secundus cum vehementi <seg xml:id="an-1c23bd2f130e" type="politica" subtype="gloria" ana="#an.gloria">gloria</seg> et decenti militia ingressus est civitatem Veronam, obviam exeuntibus militibus cunctis et populo Veronensi.</p></div>
+<div n="Ant.75"><head>75.</head><p n="1">[A] Die secundo novembris capta est civitas Vicencie a domino imperatore <persName ref="#federico-ii">Federico</persName> per vim et tota civitas concremata est. ibi capitaneo rellicto, properavit Tarvisium et acquisivit Connaglanum et multa alia loca et castella, et sic per Austriam in <placeName ref="#germania">Germaniam</placeName> accessit. <pb n="65"/></p></div>
+<div n="Ant.76"><head>76.</head><p n="1">[A] Hoc, die veneris quarto exeunte novembris, prelium fuit inter imperatorem <persName ref="#federico-ii">Federicum</persName> et Mediolanenses apud Curtem Novam, in quo Mediolanenses fuerunt teriti et sconfiti, et ex ipsis plus duobus milibus interfecti et totidem capti fuerunt. carrocium etiam et potestas Mediolani, qui erat filius ducis Venetiarum, <seg xml:id="an-e51cd9fba1ba" type="figure" subtype="allitterazione" ana="#an.allitterazione">captus et conductus Cremone</seg> fuit.</p></div>
+<div n="Ant.77"><head>77.</head><p n="1">[A] Hoc tempore, die tercio intrante iunio, fuit sol in eclipsi, hora medii diei, et ita obscuratus fuit quod pene cognoscebantur homines in facie.</p><p n="2">His temporibus, .XII. exeunte madio, Albericus de Romano, cum. illis de Camino et aliis suis coequacibus, armata manu cepit civitatem <seg xml:id="an-b68ce790d24d" type="figure" subtype="annominatio" ana="#an.annominatio">Tarvisii et sic Tarvisini</seg> fuerunt rebelles domino imperatori, et Iacobus de Morra, tunc pro imperatore potestas, expulsus est, domino imperatore existente apud Vicenciam. Hoc tempore, mense iunio imperator cum exercitu suo in territorio, Bononiensi convenit et civitatem obsedit. <pb n="66"/></p></div>
+<div n="Ant.78"><head>78.</head><p n="1">[A] Hoc, die quinto intrante octubrio, fuit maxima inundacio aquarum in confinibus <placeName ref="#germania">Germanie</placeName>, ita quod flumen Athesis crevit tantum quod ascendit per plateas civitatis Verone, usque ad angulum palacii. destruxit undique ponctes civitatis et fossatorum, preter pontem Lapidis, diruitque domos et possessiones per contractam Ynsuli et Sancti Vitalis, et etiam domus universas existentes super fossatum civitatis a Sancto Zenone Oratorio usque ad basilicam Beati Francisci. murum quoque civitatis subvertit in duobus locis et cursit largissimo fluctu per contractam Omnium <seg xml:id="an-c7ef3c9086cb" type="figure" subtype="poliptoto" ana="#an.poliptoto">Sanctorum usque Clevum ecclesie Sancte</seg> Lucie.</p></div>
+<div n="Ant.79"><head>79.</head><p n="1">His temporibus, mense predicto, imperator <persName ref="#federico-ii">Fredericus</persName> cum gloriosissimo exercitu suo apud <placeName ref="#milano">Mediolanum</placeName> fuit et wastum frugum et possessionum fieri fecit. <pb n="67"/></p></div>
+<div n="Ant.80"><head>80.</head><p n="1">[A] His temporibus imperator <persName ref="#federico-ii">Federicus</persName> obsedit Favenciam, set tandem inicto pacto cum eo rediderunt civitatem dominio imperatoris.</p></div>
+<div n="Ant.81"><head>81.</head><p n="1">[A] Hoc etiam tempore obsessa fuit Ferraria. demum Salinguera civitatem redidit Açoni secundo marchioni Estensi, sub nomine pacti quod inobservatum fuit ei S. et amicis suis.</p></div>
+<div n="Ant.82"><head>82.</head><p n="1">[A] Hoc, die sabati tercio intrante novembris, conflictum factum fuit inter miliciam Verone et miliciam Mantue apud Treve[n]çolum, cuius conflicti Veronenses fuerunt victores, et ceperunt ex Mantuanensibus .CLX., exceptis scutiferis. mortui quoque fuerunt potestas et iudices comunis Mantue, cum aliis magnatibus, usque .XXX., domino Henrico de Egna potestate Verone existente. <pb n="68"/></p></div>
+<div n="Ant.83"><head>83.</head><p n="1">[A] Celestinus quartus sedit dies .XX. Cessavit episcopatus</p><p n="2">[B] anno .I., mensibus .VIII., quia duo cardinales detinebantur ab imperatore F.</p><p n="3">[A] Hoc, die .VII°. exeunte marcio, combusta est terra Montagnane et cum esset E. de Romano apud terram Archularum, inde discedit cum milicia Verone et Montagnanam accessit, et acquisivit eam. castrum quoque construxit ibidem ad contrarium marchionis Estensis. <pb n="69"/></p></div>
+<div n="Ant.84"><head>84.</head><p n="1">[A] His temporibus, mense marcii ultimo, tonitrua percusserunt in campanile Sancti Zenonis, ita quod capitellum dimidium destruxerunt et ruere fecerunt.</p><p n="2">[A] Eodem anno, mense septembrio, dominus E. de Romano, congregato exercitu Paduano et Vicentino pariter, ex Veronensi introivit in teritorio Exstensi, destruendo vineas, blavas, usque sub Zero et Calaone, burgum ultra flumen combussit, turem. sitam super fossam in teram prostravit et destruxit.</p></div>
+<div n="Ant.85"><head>85.</head><p n="1">[A] Innocentius quartus. sedit annos.</p><p n="2">[A] Hoc, de mense iulii, in mercato civitatis Padue amputatum fuit caput comitis de Paningo, quia dicebatur civitatem Verone proditurum esse Logonbardis.</p></div>
+<div n="Ant.86"><head>86.</head><p n="1">[A] Eodem anno, de mense septembris, castrum Sancti Bonifacii ab Veronensibus captum fuit et destructum. <pb n="70"/></p></div>
+<div n="Ant.87"><head>87.</head><p n="1">[A] Hac tempestate, .VIII°. exeunte ianuario, <seg xml:id="an-46a54f8eedb1" type="figure" subtype="annominatio" ana="#an.annominatio">signum magnum</seg> apparuit in teritorio Verone, videlicet multitudo avium <seg xml:id="an-83fdfcd21c0e" type="figure" subtype="similitudine" ana="#an.similitudine">tamquam</seg> nubes descendencium. de partibus montanis et convenerunt in teram Meçanarum, ita quod arbores et vinee cooperte existebant et capiebantur manibus ab uno quoque volenti capere et plaustra ponderata conducebantur ad vendendum civitatem Verone de his avibus.</p></div>
+<div n="Ant.88"><head>88.</head><p n="1">[A] Hoc, mense augusti, papa Innocencius habita sedicione cum imperatore F., relicta maiori Urbe, <placeName ref="#genova">Ianuam</placeName> proficiscitur, detrimentum imperatoris cum <orgName ref="#longobardi">Lombardis</orgName> operando. [A] Eodem mense obit B. Castri Rupti.</p></div>
+<div n="Ant.89"><head>89.</head><p n="1">[A] Eodem anno, .X. intrante octubrio, combusit palacium Verone et turris campanarum in nocte. <pb n="71"/></p></div>
+<div n="Ant.90"><head>90.</head><p n="1">[<seg xml:id="an-0126732f4d3d" type="figure" subtype="omoteleuto" ana="#an.omoteleuto">A] His temporibus, .XIII°. ianuarii, capta est Hostilia a Mantuanensibus</seg>. [B] et destructum est castrum et turres usque ad solium.</p></div>
+<div n="Ant.91"><head>91.</head><p n="1">[A] Eodem anno <seg xml:id="an-f24a9ee23571" type="politica" subtype="gloria" ana="#an.gloria">famis</seg> valida,, ita quod minale furmenti valuit .III. lib. et plus, nec reperiebatur et de seme lini construebantur panes.</p></div>
+<div n="Ant.92"><head>92.</head><p n="1">[A] Hoc etiam tempore, .VII°. exeunte iullio, obiit Salinguerra de Ferraria. <pb n="72"/></p></div>
+<div n="Ant.93"><head>93.</head><p n="1">[A] Hoc tempore, .XII. exeunte ianuario, capud Regaste secundo cecidit iuxta pontem Petre.</p><p n="2">[A] His temporibus, mense iulio, facta est sinodus in civitate Leoni de prope Renum, in qua sumus pontifex Innocencius excomunicavit imperatorem Fridericum et eum a dignitate imperiali privavit et altegravum de Duroc loco ipsius constituit, qui intra biennium decessit. [B] et alter substitutus eidem quidem comes de Alimania, qui in bello obiit. <pb n="73"/></p></div>
+<div n="Ant.94"><head>94.</head><p n="1">[A] Hoc etiam anno, mense iulio, inventa sunt ossa Alboini regis <orgName ref="#lombardi">Lombardorum</orgName> in cassa una ligni, in muro scale <seg xml:id="an-e304467d5c8e" type="figure" subtype="poliptoto" ana="#an.poliptoto">palacii Iohannis de Palacio</seg> de supra portam, quem eius uxor interficere fecit, ut in Gestis <orgName ref="#lombardi">Lombardorum</orgName> invenitur.</p></div>
+<div n="Ant.95"><head>95.</head><p n="1">[A] Hoc, die octavo intrante ianuario, Bonacursius et Henrigetus fratres de Monteçambano dederunt castrum Maranni in <seg xml:id="an-ba293051ac11" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtute</seg> comunis Verone et domini E. de Romano et <seg xml:id="an-07a54ef074cf" type="politica" subtype="pax" ana="#an.pax">pax</seg> facta est inter homines Marani et comune Verone.</p></div>
+<div n="Ant.96"><head>96.</head><p n="1">[A] His temporibus, die veneris secundo intrante iunio, Fridericus serenissimus imperator Veronam venit et secum duxit elespantem.</p><p n="2">Eodem mense venit Conradus eius filius res Alimannie et venerunt imperator Constantinopolitanus, <seg xml:id="an-892c54dc8e3f" type="figure" subtype="anafora" ana="#an.anafora">dux Marani, dux Carinthie</seg>. Penultimo autem die ipsius mensis venit dux <placeName ref="#austria">Austrie</placeName>, qui <seg xml:id="an-429d1f6cea2b" type="virtu" subtype="superbia" ana="#an.superbia #an.rif.azione">superbus</seg> venit et humiliatus factus. expave recessit propter conflictum etiam habitum inter iniquos <orgName ref="#tedeschi">Teutonicos</orgName> <placeName ref="#austria">Austrie</placeName> et Veronenses. Curia imperatoris remansit et in <placeName ref="#lombardia">Lombardiam</placeName> perrexit directo itinere et congregato exercitu, de mense octubri perrexit in territorio Mediolanensi, destruendo villas et possessiones. <pb n="74"/></p></div>
+<div n="Ant.97"><head>97.</head><p n="1">[A] Eodem anno, mense septembrio, dominus E. de Romano acquisivit castrum Mestrensium et castrum Anuali.</p></div>
+<div n="Ant.98"><head>98.</head><p n="1">[A] Hac tempestate F. augustus Romanum imperium felici sorte regebat. surexerunt contra eum iniqui prodictores Iacobus de Morra, Tebaldus Francigena et alii magnates sue curie, quos ipse <seg xml:id="an-824d774ce7dd" type="figure" subtype="similitudine" ana="#an.similitudine">tamquam</seg> filios tenebat; <seg xml:id="an-3dba85f599f1" type="struttura" subtype="genealogia" ana="#an.genealogia" cert="medium">quorum maior pars capta fuit et variis tormentis mortem suscepit, videlicet quod quidam fuerunt cecati, quidam suspensi et alii scoriati et alii combusti et alii per medium fissi.</seg> <pb n="75"/></p></div>
+<div n="Ant.99"><head>99.</head><p n="1">[A] Hoc anno, in festibus Nativitatis Domini, surexerunt in civitate Verone iniqui, qui capti fuerunt, <seg xml:id="an-005109675676" type="figure" subtype="anafora" ana="#an.anafora">et <seg xml:id="an-4af877fc7263" type="figure" subtype="allitterazione" ana="#an.allitterazione">patibulo positi <seg xml:id="an-4681cc26aacd" type="virtu" subtype="perfidia" ana="#an.perfidia #an.rif.azione">prodicionem</seg></seg> manifestaverunt, et sic plures ipsorum occasione patibuli perierunt morte, et alii in carceribus reservantur, et ex ipsis decapitati fuerunt in platea mercati Verone Bonaventura et Bongarellus de Scalis</seg>, Petrus Gallus et Deodatus fratres de Bençis, Corberarius de Lendenaria et Ubertus Gantisacus, die lune .XV. aprilis. <pb n="76"/></p></div>
+<div n="Ant.100"><head>100.</head><p n="1">[A] Hoc tempore, mense madio, irruit Podium et Regastam a scala pergente ad ripam Atesis usque ad domum maledictionis. Hoc etiam mense castrum domini E. de Romano inceptum fuit, [B] sive palacium iuxta Athesim a Sancto Rustico.</p></div>
+<div n="Ant.101"><head>101.</head><p n="1">[A] Huius tempore facta fuit <seg xml:id="an-425fd2eeaba2" type="virtu" subtype="perfidia" ana="#an.perfidia #an.rif.giudizio">prodicio</seg> Parme et data fuit ipsa civitas nunctio summi pontifficis et Logombardis rebellibus <seg xml:id="an-0a579ee5bffe" type="figure" subtype="poliptoto" ana="#an.poliptoto">imperatoris F. et tum ipse imperator</seg> secundo iulii cum exercitu suo convenit in obsidione Parme et edifficavit <placeName ref="#vittoria">Victoriam</placeName> civitatem,</p><p n="2">[B] et monetam parvam et magnam de Victorinis ibi constituit fieri, et tandem Parmenses cum Gregorio de Montelongo legato inde eum expulerunt et Victoria destructa carocium Cremonensem, <seg xml:id="an-9a5c18218d4a" type="figure" subtype="omoteleuto" ana="#an.omoteleuto">cum omnibus aliis rebus expoliaverunt, et multos occiderunt et ceperunt, et paulo post Cremonenses carrocium Parmensem abstulerunt</seg>. tunc dominus E. de Romano Marchiam Veronensem regebat. <pb n="77"/></p></div>
+<div n="Ant.102"><head>102.</head><p n="1">[A] In isto anno, de mense februarii, obiit altegravus de Doroc, qui positus fuerat per summum pontifficem loco imperatoris <pb n="78"/> F. [B] et quidam comes Alimagne ei substitutus, qui in bello perimitur.</p></div>
+<div n="Ant.103"><head>103.</head><p n="1">[A] Hoc etiam mense obierunt Pecorarius de Mercatonovo et eius uxor, stantes in Montezambano.</p></div>
+<div n="Ant.104"><head>104.</head><p n="1">[A] Huius autem temporibus Iohannes de Scanarola et tres sui socii, quorum duo erant Tarvisi, unus Mantuanus, capti fuerunt, qui necem domini E. de Romano tractabant. fuit, quod dictus Iohannes examinabatur de <seg xml:id="an-dc3345f7d9e2" type="virtu" subtype="perfidia" ana="#an.perfidia #an.rif.azione">proditione</seg> ipsa, coram domino Henrico de Egna potestate Verone, videns idem Iohannes quod non potuebat mortem fugere, cultello devaginato, eum dominum Henricum potestatem percussit et acriter in capite <seg xml:id="an-39817218d35f" type="figure" subtype="annominatio" ana="#an.annominatio">vulneravit, propter quam vulnerationem</seg> idem Iohannes cessus gladio et extra civitatem in fossatis per cesas ad lupos et canes deputatus ad comedendum. vixit idem dominus Henricus paucos dies et obiit de vulneratione ipsa in carneprivio. fuit vir iste omni <seg xml:id="an-b8085ce50977" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">probitate</seg> et scientia laudandus, yllari vultu, facundus in sermone, vixit .XXXI. annis, .IIII°. mensibus, diebus .XV., et sepultus est in maiori ecclesia Verone, in curte ziminterii, in magna archa rubea, cum capitello supra. <pb n="80"/></p></div>
+<div n="Ant.105"><head>105.</head><p n="1">[B] Hoc anno, mense augusto, dominus E. de Romano, regens Marchiam, obsedit Deionum Este terram marchionis <persName ref="#azzo-ii">Azonis</persName>, et ipsum Deionum pluribus hedificiis trabucari fecit per milites et populares de Verona, Padua et Vicencia et eorum districtus, et dirupto palacio et castro toto, excepta turri, qui ipsum castrum defendebant, timentes renderunt ipsum <seg xml:id="an-15f73b0b914b" type="figure" subtype="annominatio" ana="#an.annominatio">dominio ipsius domini</seg> E. de Romano. et in sequenti anno, castra Zerri et Calaoni sibi acquisivit.</p></div>
+<div n="Ant.106"><head>106.</head><p n="1">[B] Hoc anno, mense decembrio, obiit Fridericus imperator in <placeName ref="#puglia">Apulia</placeName>, in civitate Melatii.</p></div>
+<div n="Ant.107"><head>107.</head><p n="1">[B] Hoc tempore, .VI°. intrante octubrio, dominus E. de Romano conduxit Conradum filium Friderici imperatoris de Alimania in Verona ad Sanctum Zenonem et pons factus est ad vadum Beorarie et Ripam Sachy. postea ivit ultra Mencium ad coloquium cum Cremonensibus et reversus Veronam. Post hec, die lune .IIII°. decembris eum securum duxit cum sua curia ad portum Latexane et ibi transfectavit in regnum <placeName ref="#puglia">Apulie</placeName> et infra * * periit veneno, cum patre sepellitur.</p></div>
+<div n="Br.1"><head>1</head><p n="1">In anno 1095. fuit fames valida in universo.</p></div>
+<div n="Br.2"><head>2</head><p n="1">1101. marchio Bonifatius pater comitisse Matilde obiit.</p></div>
+<div n="Br.3"><head>3</head><p n="1">1115. comitissa Matilda obiit.</p></div>
+<div n="Br.4"><head>4</head><p n="1">1117. fuit terre motus magnus.</p></div>
+<div n="Br.5"><head>5</head><p n="1">1135. <seg xml:id="an-cb522ca40b7d" type="figure" subtype="epifora" ana="#an.epifora">episcopus Bernardus de Verona obiit, et marchio <persName ref="#alberto">Albertus</persName> obiit</seg>.</p></div>
+<div n="Br.6"><head>6</head><p n="1">1142. comes Malregulatus obiit.</p></div>
+<div n="Br.7"><head>7</head><p n="1">1146. amputati fuerunt nasi Veronensibus a <orgName ref="#tedeschi">Teutonicis</orgName> supra lapidem batisterie, ut maior esset memoria. Et in ipso anno interfectus fuit Henricus Morbius imperator.</p></div>
+<div n="Br.8"><head>8</head><p n="1">1149. combusta fuit porta sancti Zenonis, et <seg xml:id="an-b69131839e8a" type="figure" subtype="annominatio" ana="#an.annominatio">captum fuit castrum</seg> sancti Petri de Verona.</p></div>
+<div n="Br.9"><head>9</head><p n="1">1151. hedificatum fuit castrum Hostilie a Veronensibus.</p></div>
+<div n="Br.10"><head>10</head><p n="1">1152. lata fuit sententia dicti castri Hostilie contra Mantuanos.</p></div>
+<div n="Br.11"><head>11</head><p n="1">1154. imperator Friderichus Rubeus primo intravit <placeName ref="#italia">Italiam</placeName>.</p></div>
+<div n="Br.12"><head>12</head><p n="1">1156. mons Aureus fuit combustus.</p></div>
+<div n="Br.13"><head>13</head><p n="1">1162. dictus imperator destruxit <placeName ref="#milano">Mediolanum</placeName>.</p></div>
+<div n="Br.14"><head>14</head><p n="1">1164. Pilius cum 10 aliis <pb n="4"/> militibus interfectus fuit supra carcerem.</p></div>
+<div n="Br.15"><head>15</head><p n="1">1165. dictus imperator fuit Vocaldie, et Arfrivola fuit capta.</p></div>
+<div n="Br.16"><head>16</head><p n="1">1170. Bonifacius comes filius comitis Malregulati obiit in Antiochia.</p></div>
+<div n="Br.17"><head>17</head><p n="1">1172. combusta fuit civitas Verone a Vicentinis.</p></div>
+<div n="Br.18"><head>18</head><p n="1">1176. supradictus imperator fuit de Vicentia expulsus a <orgName ref="#longobardi">Lombardis</orgName>, et abiit.</p></div>
+<div n="Br.19"><head>19</head><p n="1">1178. papa Alexander fuit Venetiis Ferraria.</p></div>
+<div n="Vet.1"><head>1</head><p n="1">petro de formaniga qui erat potestas verone, viuario de ardenga de padua, qui erat pro dno Hezelino de romano.</p></div>
+<div n="Vet.1213"><head>1213</head><p n="1">M°CCX[I]IJ [die] dominico in festo pentecoste mediolanenses perdiderunt carocium .... in prelio quod factum [fuit per cre]monenses ad castrum leonem.</p></div>
+<div n="Vet.1245"><head>1245</head><p n="1">M°CCX[LV] [die iouis primo iunii imperator] federicus venit parmam vsque vil [afrancham] et altera die venit veronam et hospitatus fuit ad monasterium, sancti <pb n="155"/> zenonis, et duxit secum vnum Elipantem. XXIIIJ. Camelos, quinque leopardos, Et die VIIJ.° Julij redidit vilafrancham, Et altera die Juit vltra mencium et perexit cremonam, et dux de marano, dux austrie steterunt octo diebus secum.</p></div>
+<div n="Vet.4"><head>4</head><p n="1">M°. suprascripto, de mensse Januarij, februarij, marcij et aprilis fuit tam maxima fames quod mares et femine moriebantur de <seg xml:id="an-8df87fd1237b" type="politica" subtype="gloria" ana="#an.gloria">fame</seg> et non poterant habere bladum cum denarijs in manu. Et datum fuit pro <seg xml:id="an-4e938f9447b7" type="figure" subtype="poliptoto" ana="#an.poliptoto">vna quaque familia ciuitatis verone vnam</seg> quartam bladi vsque ad nouum.</p></div>
+<div n="Vet.1212"><head>1212</head><p n="1">M°CCXIJ federicus ruçerius Jntrauit in alemaniam.</p></div>
+<div n="Vet.6"><head>6</head><p n="1">M°CLXVJ. Jnperator federicus (coronatus fuit) regnauit quinque annis et Jmperauit XV annis.</p></div>
+<div n="Vet.7"><head>7</head><p n="1">M°CCXXXVIIIJ Jnperator federicus redidit Veronam et inde in marchia militauit XV.</p></div>
+<div n="Vet.8"><head>8</head><p n="1">M°CCXXXVIIJ. Jnperator osedit Brixiam.</p></div>
+<div n="Vet.1239"><head>1239</head><p n="1">M°CCXXXVIIIJ die veneris IIJ.° Junij sol plurimum. oscuratus. fuit in hora none Jta quod erat omnino sine luce et erat dies sicut nos.</p></div>
+<div n="Vet.10"><head>10</head><p n="1">M°CLIIIJ Jnperator federicus primum Jntrauit. Jtaliam.</p></div>
+<div n="Vet.11"><head>11</head><p n="1">M°CLXV. Jnperator federicus fuit apud Vaccaldum.</p></div>
+<div n="Vet.12"><head>12</head><p n="1">M°CLXXVJ. Jnperator F. fuit deiectus a Lonbardis.</p></div>
+<div n="Vet.13"><head>13</head><p n="1">M°CLXXXIIJ. Jnperator fecit <seg xml:id="an-38525a138e78" type="politica" subtype="pax" ana="#an.pax">pacem</seg> constaticia de mensse Jullij.</p></div>
+<div n="Vet.1100"><head>1100</head><p n="1">M°IJc XXXIJ. die XXIJ aprilis veronensses Jurarauerunt societatem cum Jnperatore federico.</p></div>
+<div n="Vet.1100-2"><head>1100-2</head><p n="1">M°IJc XXXVJ. die XVIJ <seg xml:id="an-5f0d696e955e" type="figure" subtype="poliptoto" ana="#an.poliptoto">Jntrante augusto Jnperator Jntrauit</seg> veronam et postea die Jouis XJ Jntrante septembr. Juit cremonam <hi rend="italic">(die Jouis (IIIJ) exeunte otubrio</hi> <hi rend="italic">Juperator federicus).</hi></p></div>
+<div n="Vet.1100-3"><head>1100-3</head><p n="1">M°IJc XXXVJ die IIIJ otobrio Jnperator F. venit de Cremona veronam in ocursum castri Riualte, propter quod paduani, vicetini et taruisensses inde recesserunt et dimissis eorum manganis edificijs tendis plaustris et nauibus et tunc Jdem] dominus Jmperator cum militibus et peditibus suis die sabati inuasit et cepit vicentiam, que tunc conbusta fuit et Jn ci[nerem] conuersa. <pb n="157"/> Jnperator F. obsedit castrum montisclari et reditum fuit sibi.</p></div>
+<div n="Vet.1137"><head>1137</head><p n="1">M°IJcXXXVIJ. de mensse nouembr. Jnperator F. deuicit mediolanensses in campo curtis noue et plures quingentis a gladijs peremit et plus M. ducti fuerunt catiui.</p></div>
+<div n="Vet.1152"><head>1152</head><p n="1">M°IJcXXXVIIJ XVJ madij Jmperator r[edidit veron]am.</p></div>
+<div n="Vet.1117"><head>1117</head><p n="1">M°CXVIJ. Fuit <seg xml:id="an-297b24fb508d" type="figure" subtype="poliptoto" ana="#an.poliptoto">magnus teremotus [ita] quod maxima</seg> pars arene cecedit, VIJ Januarij.</p></div>
+<div n="Vet.20"><head>20</head><p n="1">M°CLXIJ Jnperator F. destruxit <placeName ref="#milano">Mediolanum</placeName>.</p></div>
+<div n="Vet.1189"><head>1189</head><p n="1">M°CLXXXVIIIJ. comes (saurus) sancti bonifatij Jnt[erfectus fuit].</p></div>
+<div n="Vet.22"><head>22</head><p n="1">M°IJcJ. Veronensses edificauerunt villafrancham.</p></div>
+<div n="Vet.1199"><head>1199</head><p n="1">M°CLXXXXVIIIJ. veronenses ceperunt mantuanos apud pontem treuençoli.</p></div>
+<div n="Vet.1200"><head>1200</head><p n="1">M°CC veronensses ceperunt castrum arçente die VIIIJ aprilis.</p></div>
+<div n="Vet.1107"><head>1107</head><p n="1">M°IJcVIJ pars monticuli expulsi sunt de ciuitate verone de mense septembr.</p></div>
+<div n="Vet.1113"><head>1113</head><p n="1">M°IJcXIIJ pars monticuli expulsi fuerunt de verona.</p></div>
+<div n="Vet.1122"><head>1122</head><p n="1">M°IJcXXIJ comes s. bonifacij cum parte sua captus fuit ferrariam et Jnsuper aleardus de capite pontis et tisolinus de castroforte Jnterfecti fuerunt.</p></div>
+<div n="Vet.1123"><head>1123</head><p n="1">M°IJcXXIIJ. die natiuitatis domini magnus teramomotus fuit.</p></div>
+<div n="Vet.1130"><head>1130</head><p n="1">M°IJcXXX die <hi rend="italic"> veneris XIIJ. septembr.</hi> die mercurij XIIJ Julij comes s. bonifacij cum magnatibus de parte sua captus fuit et in carceribus et clussus.</p></div>
+<div n="Vet.1135"><head>1135</head><p n="1">M°IJcXXXV dominus tisius taruisenssis vna cum d. nicolao episcopo reginenssi qui misi fuerunt pape redierunt ad partem <seg xml:id="an-3be18332161b" type="figure" subtype="poliptoto" ana="#an.poliptoto">comitis cum comite</seg> verone cum voluntate d. Ezelini et sue partis.</p></div>
+<div n="Vet.1136"><head>1136</head><p n="1">M°IJcXXXVJ pars comitis s. bonifacij conflicta fuit et alij mortui et alij capti fuerunt.</p></div>
+<div n="Vet.1136-2"><head>1136-2</head><p n="1">M°IJcXXXVJ de mense otubris paduani, vicentini et <pb n="159"/> teruixensses venerunt ad obsedendum castrum Riualte et destruxerunt. castrurn Bonadici.</p></div>
+<div n="Vet.1137-2"><head>1137-2</head><p n="1">M°IJcXXXVIJ veronensses obsederunt castrum s. bonifacij et non ceperunt.</p></div>
+<div n="Vet.1139"><head>1139</head><p n="1">M°IJcXXXVIIIJ, atax Jta creuit quod deietauit muros ciuitatis verone in IJ locis et omnes pontes cecidederunt.</p></div>
+<div n="Vet.1140"><head>1140</head><p n="1">M°IJcXL veneti et mantuani obsederunt ferariam que tradita fuit eis, et salinguerra ductus fuit captus venecias.</p></div>
+<div n="Vet.1140-2"><head>1140-2</head><p n="1">M°IJcXL. die sabati IIJ nouembr. Mantuani capti fuerunt in vita treuençoli circha C. milites et potestas eorum occisus, tempore domini Enrici de egna potestatis verone.</p></div>
+<div n="Vet.1143"><head>1143</head><p n="1">M°IJcXLIIJ <seg xml:id="an-902dc7c48cb3" type="figure" subtype="annominatio" ana="#an.annominatio">castrum s. Bonifacij captum</seg> fuit XVJ septembris, postea uero die X exeunte castrum ylaxij traditum fuit domino Ezelino et domino Enrico de Egna potestati verone.</p></div>
+<div n="Vet.1105"><head>1105</head><p n="1">M°IJcV deuastata fuit tota terra sancti bonifacij.</p></div>
+<div n="Vet.1112"><head>1112</head><p n="1">M°IJcXIJ <persName ref="#federico-ii">Federicus</persName> Rucerius Jntrauit veronam in die s. Bartholomei.</p></div>
+<div n="Vet.1117-2"><head>1117-2</head><p n="1">M°CXVIJ die VIJ Januarij fuit <seg xml:id="an-a9a315206692" type="figure" subtype="poliptoto" ana="#an.poliptoto">magnus teramotus Jta quod maior</seg> pars arene cecidit.</p></div>
+<div n="Vet.1123-2"><head>1123-2</head><p n="1">M°IJcXXIIJ die natiuitatis domini yesu christi magnus terremotus fuit.</p></div>
+</body></text>
+</TEI>
+</teiCorpus>
