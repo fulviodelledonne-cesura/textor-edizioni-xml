@@ -6,13 +6,14 @@
   <fileDesc>
    <titleStmt>
     <title>De viris illustribus</title>
-    <author ref="https://www.mirabileweb.it/author/bartholomaeus-facius-n-ante-1410-m-1457-author/22369 https://www.wikidata.org/wiki/Q809500 https://viaf.org/viaf/44430547">Bartolomeo Facio</author>
+    <author ref="https://www.mirabileweb.it/author/bartholomaeus-facius-n-ante-1410-m-1457-author/22369 https://www.wikidata.org/wiki/Q809500 https://viaf.org/viaf/44430547">Bartholomaeus Facius</author>
     <editor>Fulvio Delle Donne</editor>
    </titleStmt>
    <publicationStmt>
     <publisher>CESURA</publisher>
-    <date when="2026-12-20">Generato da Textor 2.0.26 il 2026-12-20</date>
+    <date when="2026-12-22">Generato da Textor 2.0.28 il 2026-12-22</date>
     <idno type="URI">https://www.cesura.info/textor/facio-de-viris-illustribus</idno>
+    <idno type="DOI">10.5281/zenodo.25509678</idno>
     <availability status="free">
      <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
     </availability>
