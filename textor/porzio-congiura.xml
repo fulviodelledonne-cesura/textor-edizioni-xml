@@ -11,7 +11,7 @@
    </titleStmt>
    <publicationStmt>
     <publisher>CESURA</publisher>
-    <date when="2026-12-22">Generato da Textor 2.0.28 il 2026-12-22</date>
+    <date when="2026-12-23">Generato da Textor 2.0.28 il 2026-12-23</date>
     <idno type="URI">https://www.cesura.info/textor/porzio-congiura</idno>
     <idno type="DOI">10.5281/zenodo.24473430</idno>
     <availability status="free">
@@ -82,6 +82,13 @@
      <category xml:id="an.infinito-storico">
       <catDesc xml:lang="it">Infinito storico (celeritas). Serie di almeno tre infiniti con valore di tempo finito, in membri brevi, con o senza congiunzioni: la celeritas della storiografia sallustiana descritta da Pontano nell’Actius («festinare, trepidare… omnia pavere»). Le serie rette da un verbo (coepit, iussit, dixit, posse…) non si propongono.</catDesc>
       <catDesc xml:lang="en">Historical infinitive (celeritas)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.struttura">
+     <desc>Parti, tempo e fasi — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.datazione">
+      <catDesc xml:lang="it">Datazione. Date e anni del racconto: il campo «riferimento» distingue il tempo dell’evento da quello della registrazione; «responsabilità» indica se la data è dell’annalista, di un copista o dell’editore.</catDesc>
+      <catDesc xml:lang="en">Dating</catDesc>
      </category>
     </taxonomy>
     <taxonomy xml:id="an.virtu">
@@ -2025,6 +2032,7 @@
 <seg type="analisi" corresp="#an-ef8a23c0777c" ana="#an.clementia"><bibl>Commines Philippe de, Signore d’Argentone</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di Commines Philippe de, Signore d’Argentone</seg>
 <seg type="analisi" corresp="#an-74f310f486a7" ana="#an.superbia">Nota: Contesto (giudizio di chi scrive): vizio</seg>
 <seg type="analisi" corresp="#an-52beeb949382" ana="#an.sapientia"><bibl>Ferdinando II d’Aragona, detto Il cattolico</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di Ferdinando II d’Aragona, detto Il cattolico</seg>
+<seg type="analisi" corresp="#an-fa50ba59cf81" ana="#an.datazione">Nota: Data in latino (2.0.28): precisione: anno; senza indicazione dell’era</seg>
 </standOff>
 
 <TEI xml:id="pagina-introduzione" n="pagina">
@@ -2274,7 +2282,7 @@
 <head>I. Presa dell’armi de’ Baroni</head>
 <pb n="58"/>
 <p n="1">Si è per lunga esperienza conosciuto, le guerre <seg xml:id="an-c77b3c2529ff" type="figure" subtype="allitterazione" ana="#an.allitterazione">che <pb n="59" cert="low"/>commuovonsi con</seg> le forze di molti capi, arrecare agli assaliti più spavento che danno; conciossiaché la moltitudine, l’egualità e la diversità de’ fini che gl’induce a guerreggiare, possono infra di loro agevolmente produrre differenze. Il che si è confermato ampissimamente dall’esito della presente guerra, indebolita prima da’ dispareri del <persName ref="#coppola-francesco-conte-di-sarno">Conte di Sarno</persName> col <persName ref="#sanseverino-antonello-principe-di-salerno">Principe di Salerno</persName>, e poi rovinata da quelli del <persName ref="#innocenzo-viii-papa">papa</persName> con <persName ref="#sanseverino-roberto-principe-di-salerno">Roberto Sanseverino</persName>.</p>
-<p n="2">Sparsa per tanto la voce della cattura di que’ signori, che fu del mese di giugno, l’anno MCCCCLXXXV, si venne nell’opinione di <seg xml:id="an-f07c1925297b" type="figure" subtype="allitterazione" ana="#an.allitterazione">ciascuno a confermare che</seg> il <persName ref="#alfonso-d-aragona-duca-di-calabria">Duca di Calavria</persName> volea spegnere i Baroni et i loro stati occupare: sicché il <persName ref="#sanseverino-antonello-principe-di-salerno">Principe di Salerno</persName> e gli altri cospirati, mossi dalla paura et invitati dalla presente occasione, con la quale credevano appo il mondo di potersi giustificare, tolsero dagli animi loro qualunque rispetto; e non più celatamente si armarono, ma soldarono genti alla scoperta, e le loro fortezze fornirono.</p>
+<p n="2">Sparsa per tanto la voce della cattura di que’ signori, che fu del mese di giugno, l’<date xml:id="an-fa50ba59cf81" ana="#an.datazione" cert="medium" notBefore="1485-01-01" notAfter="1485-12-31">anno MCCCCLXXXV</date>, si venne nell’opinione di <seg xml:id="an-f07c1925297b" type="figure" subtype="allitterazione" ana="#an.allitterazione">ciascuno a confermare che</seg> il <persName ref="#alfonso-d-aragona-duca-di-calabria">Duca di Calavria</persName> volea spegnere i Baroni et i loro stati occupare: sicché il <persName ref="#sanseverino-antonello-principe-di-salerno">Principe di Salerno</persName> e gli altri cospirati, mossi dalla paura et invitati dalla presente occasione, con la quale credevano appo il mondo di potersi giustificare, tolsero dagli animi loro qualunque rispetto; e non più celatamente si armarono, ma soldarono genti alla scoperta, e le loro fortezze fornirono.</p>
 </div>
 <div n="2">
 <head>II. Turbamento del <orgName ref="#regno-di-napoli">Regno</orgName></head>
