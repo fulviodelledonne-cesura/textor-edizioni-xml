@@ -11,7 +11,7 @@
    </titleStmt>
    <publicationStmt>
     <publisher>CESURA</publisher>
-    <date when="2026-12-22">Generato da Textor 2.0.28 il 2026-12-22</date>
+    <date when="2026-12-23">Generato da Textor 2.0.28 il 2026-12-23</date>
     <idno type="URI">https://www.cesura.info/textor/chronicon-hieronymi</idno>
     <availability status="free">
      <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
@@ -45,6 +45,13 @@
    <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
    <variantEncoding method="parallel-segmentation" location="internal"/>
    <classDecl>
+    <taxonomy xml:id="an.struttura">
+     <desc>Parti, tempo e fasi — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.datazione">
+      <catDesc xml:lang="it">Datazione. Date e anni del racconto: il campo «riferimento» distingue il tempo dell’evento da quello della registrazione; «responsabilità» indica se la data è dell’annalista, di un copista o dell’editore.</catDesc>
+      <catDesc xml:lang="en">Dating</catDesc>
+     </category>
+    </taxonomy>
     <taxonomy xml:id="an.virtu">
      <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
      <category xml:id="an.studium">
@@ -286,6 +293,12 @@
 <seg type="analisi" corresp="#an-b31298760705" ana="#an.avaritia"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): vizio, di un sovrano o un principe</seg>
 <seg type="analisi" corresp="#an-041f3f00444a" ana="#an.fidelitas">Nota: Contesto (probabile): fedeltà (virtù politica); (azione narrata): virtù</seg>
 <seg type="analisi" corresp="#an-5fc26f9638cf" ana="#an.fidelitas">Nota: Contesto (probabile): fedeltà (virtù politica); (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-0adbde1f344b" ana="#an.datazione">Nota: Data in latino (2.0.28): precisione: anno; senza indicazione dell’era</seg>
+<seg type="analisi" corresp="#an-88ecf85b437d" ana="#an.datazione">Nota: Data in latino (2.0.28): precisione: anno; senza indicazione dell’era</seg>
+<seg type="analisi" corresp="#an-3cf3f7c484b0" ana="#an.datazione">Nota: Data in latino (2.0.28): precisione: anno; senza indicazione dell’era</seg>
+<seg type="analisi" corresp="#an-93f34e3150e9" ana="#an.datazione">Nota: Data in latino (2.0.28): precisione: anno; senza indicazione dell’era</seg>
+<seg type="analisi" corresp="#an-cbbf8db56b33" ana="#an.datazione">Nota: Data in latino (2.0.28): precisione: anno; senza indicazione dell’era</seg>
+<seg type="analisi" corresp="#an-21f02d350b0e" ana="#an.datazione">Nota: Data in latino (2.0.28): precisione: anno; senza indicazione dell’era</seg>
 </standOff>
 
 <TEI xml:id="pagina-introduzione" n="pagina">
@@ -1227,7 +1240,7 @@
 <pb n="70s"/>
 <p n="116.1"><milestone unit="annusAbrahae" n="984"/><hi rend="bold red">Solomon templum in Jerosolymis aedificare coepit, consummavitque opus annis VII. </hi></p>
 <p n="116.2"><milestone unit="annusAbrahae" n="984"/><hi rend="bold red">Colligitur autem omne tempus a Moyseo,</hi></p>
-<p n="116a"><milestone unit="annusAbrahae" n="985"/>Secundum tertium librum regnorum a Moyse et egressu Israhelis ex Aegypto usque ad Solomonem et aedificationem templi computantur anni CDLXXX.. A diluvio usque ad Mosem, anni MCDXLVII. Ab Adam usque ad diluvium, anni MMCCXLII. Simul omnes, annis MMMMCLXIX.</p>
+<p n="116a"><milestone unit="annusAbrahae" n="985"/>Secundum tertium librum regnorum a Moyse et egressu Israhelis ex Aegypto usque ad Solomonem et aedificationem templi computantur anni CDLXXX.. A diluvio usque ad Mosem, <date xml:id="an-0adbde1f344b" ana="#an.datazione" cert="medium" notBefore="1447-01-01" notAfter="1447-12-31">anni MCDXLVII</date>. Ab Adam usque ad diluvium, anni MMCCXLII. Simul omnes, annis MMMMCLXIX.</p>
 <p n="116.3"><milestone unit="annusAbrahae" n="990"/><hi rend="bold red">Assyriorum XXXI, LAOSTHENES, annis XLV.</hi></p>
 <p n="116b"><milestone unit="annusAbrahae" n="993"/><hi rend="bold red">Hebraeorum sacerdos Sadoch, VIII ab Aaron, habetur illustris.</hi></p>
 <pb n="70d"/>
@@ -1416,7 +1429,7 @@
 <head>Helm 142/143</head>
 <ab type="head"><hi rend="bold">Medes</hi> · <hi rend="bold">Hebraeorum Juda</hi> · <hi rend="bold">Hebraeorum Israel</hi> · <hi rend="bold">Athe- niensium</hi> · <hi rend="bold">Latinorum</hi> · <hi rend="bold">Lacedaemoniorum</hi> · <hi rend="bold">Primus rex Macedonum</hi> · <hi rend="bold">Corinthiorum</hi> · <hi rend="bold">Aegyptorum</hi></ab>
 <pb n="83s"/>
-<p n="142.1"><milestone unit="annusAbrahae" n="1197"/>Usque ad id tempus fuisse reges Assyriorum, historia refert, et fiunt simul anni MCXCVII. Omnes autem anni regni Assyriorum a primo anno Nini supputantur MCCXL.</p>
+<p n="142.1"><milestone unit="annusAbrahae" n="1197"/>Usque ad id tempus fuisse reges Assyriorum, historia refert, et fiunt simul <date xml:id="an-88ecf85b437d" ana="#an.datazione" cert="medium" notBefore="1197-01-01" notAfter="1197-12-31">anni MCXCVII</date>. Omnes autem anni regni Assyriorum a primo anno Nini supputantur MCCXL.</p>
 <p n="142.2"><milestone unit="annusAbrahae" n="1197"/><hi rend="bold red">Medis regnavit ARBACES, annis XXVIII.</hi></p>
 <p n="142b"><milestone unit="annusAbrahae" n="1198"/>Arbaces Medus, Assyriorum imperio destructo, regnum in Medos transtulit, et interim sine principibus res agebatur usque ad Dejocem regem Medorum. In medio autem tempore Chaldaei prope praevalebant quorum separatae quaedam successiones regum feruntur. Reliquae quoque gentes propriis regibus utebantur.</p>
 <pb n="83d"/>
@@ -2877,8 +2890,8 @@
 <p n="255c"><milestone unit="annusAbrahae" n="2044"/>Herodes Tiberiadem condidit, et Libiadem.</p>
 <p n="255d"><milestone unit="annusAbrahae" n="2044"/>Joannes filius Zachariae in deserto juxta Jordanem fluvium praedicans, Christum filium Dei in medio eorum adesse testatur. Ipse quoque Dominus Jesus Christus hinc in populos salutarem viam annuntiat, signis atque <seg xml:id="an-2642756f858d" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtutibus</seg> vera comprobans esse, quae diceret.</p>
 <p n="255f"><milestone unit="annusAbrahae" n="2044"/>Computantur in praesentem annum, id est XV Tiberii Caesaris, a secundo anno instaurationis Templi, quae facta est sub altero anno Darii regis Persarum, anni <hi rend="red">DXLVIII</hi></p>
-<p n="255.4"><milestone unit="annusAbrahae" n="2044"/>fa Salomone autem et prima aedificatione templi, anni <hi rend="red">MLX</hi></p>
-<p n="255.5"><milestone unit="annusAbrahae" n="2044"/>a Moyse, et egressu Israhelis ex Aegypto, anni <hi rend="red">MDXXXIX </hi></p>
+<p n="255.4"><milestone unit="annusAbrahae" n="2044"/>fa Salomone autem et prima aedificatione templi, <date xml:id="an-3cf3f7c484b0" ana="#an.datazione" cert="medium" notBefore="1060-01-01" notAfter="1060-12-31">anni <hi rend="red">MLX</hi></date></p>
+<p n="255.5"><milestone unit="annusAbrahae" n="2044"/>a Moyse, et egressu Israhelis ex Aegypto, <date xml:id="an-93f34e3150e9" ana="#an.datazione" cert="medium" notBefore="1539-01-01" notAfter="1539-12-31">anni <hi rend="red">MDXXXIX </hi></date></p>
 </div>
 <div type="pagina" n="256-258">
 <head>Helm 256/258</head>
@@ -3042,7 +3055,7 @@
 <p n="269.4"><milestone unit="annusAbrahae" n="2088"/>a quinto decimo Tiberii Caesaris anno, et ab exordio Evangelicae praedicationis, <hi rend="red">XII [Olympiades]. </hi></p>
 <p n="269.5"><milestone unit="annusAbrahae" n="2088"/>a captivitate autem, quam ab Antiocho perpessi sunt, anni <hi rend="red">CCXXXIX </hi></p>
 <p n="269.6"><milestone unit="annusAbrahae" n="2088"/>porro a Darii secundo anno, sub quo rursum Templum aedificatum est, anni, <hi rend="red">DXC </hi></p>
-<p n="269.7"><milestone unit="annusAbrahae" n="2088"/>a prima autem aedificatione Templi sub Salomone usque ad novissimam ejus ruinam, quae sub Vespasiano facta est, anni <hi rend="red">MCII </hi>.</p>
+<p n="269.7"><milestone unit="annusAbrahae" n="2088"/>a prima autem aedificatione Templi sub Salomone usque ad novissimam ejus ruinam, quae sub Vespasiano facta est, <date xml:id="an-cbbf8db56b33" ana="#an.datazione" cert="medium" notBefore="1102-01-01" notAfter="1102-12-31">anni <hi rend="red">MCII </hi></date>.</p>
 </div>
 <div type="pagina" n="270-271">
 <head>Helm 270/271</head>
@@ -3870,7 +3883,7 @@
 <p n="331b"><milestone unit="annusAbrahae" n="2394"/>Valens de Antiochia exire compulsus sera paenitentia nostros de exiliis revocat.</p>
 <p n="331.2"><milestone unit="annusAbrahae" n="2394"/>[15]</p>
 <p n="331c"><milestone unit="annusAbrahae" n="2394"/>Lacrimabile bellum in Thracia, in quo deserente equitum praesidio Romanae legiones a Gothis cinctae usque ad internecionem caesae sunt: ipse imperator Valens, cum sagitta saucius fugeret et ob dolorem nimium saepe equo laberetur, ad cuiusdam villulae casam deportatus est, quo persequentibus barbaris et incensa domo sepultura quoque caruit.</p>
-<p n="331d"><milestone unit="annusAbrahae" n="2394"/>Ab urbe condita usque ad extremum huius operis annum fiunt anni MCXXXI. Hoc modo: sub regibus, anni <hi rend="red">CCXL </hi> sub consulibus, anni <hi rend="red">CDLXIV</hi> sub augustis cesaribus, anni <hi rend="red">CDXXVII </hi></p>
+<p n="331d"><milestone unit="annusAbrahae" n="2394"/>Ab urbe condita usque ad extremum huius operis annum fiunt <date xml:id="an-21f02d350b0e" ana="#an.datazione" cert="medium" notBefore="1131-01-01" notAfter="1131-12-31">anni MCXXXI</date>. Hoc modo: sub regibus, anni <hi rend="red">CCXL </hi> sub consulibus, anni <hi rend="red">CDLXIV</hi> sub augustis cesaribus, anni <hi rend="red">CDXXVII </hi></p>
 </div>
 <div type="pagina" n="332">
 <head>Helm 332</head>
