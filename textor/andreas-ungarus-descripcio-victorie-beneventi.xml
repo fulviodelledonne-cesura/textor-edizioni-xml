@@ -11,7 +11,7 @@
    </titleStmt>
    <publicationStmt>
     <publisher>CESURA</publisher>
-    <date when="2026-12-22">Generato da Textor 2.0.28 il 2026-12-22</date>
+    <date when="2026-12-23">Generato da Textor 2.0.28 il 2026-12-23</date>
     <idno type="URI">https://www.cesura.info/textor/andreas-ungarus-descripcio-victorie-beneventi</idno>
     <idno type="DOI">10.5281/zenodo.25509742</idno>
     <availability status="free">
@@ -38,6 +38,13 @@
    <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
    <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
    <classDecl>
+    <taxonomy xml:id="an.struttura">
+     <desc>Parti, tempo e fasi — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.datazione">
+      <catDesc xml:lang="it">Datazione. Date e anni del racconto: il campo «riferimento» distingue il tempo dell’evento da quello della registrazione; «responsabilità» indica se la data è dell’annalista, di un copista o dell’editore.</catDesc>
+      <catDesc xml:lang="en">Dating</catDesc>
+     </category>
+    </taxonomy>
     <taxonomy xml:id="an.virtu">
      <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
      <category xml:id="an.magnificentia">
@@ -1112,6 +1119,7 @@
 <seg type="analisi" corresp="#an-deab98070136" ana="#an.fides">Nota: Contesto (probabile): fede (virtù teologale); (azione narrata): virtù</seg>
 <seg type="analisi" corresp="#an-4e824ad61ba3" ana="#an.fides">Nota: Contesto (probabile): fede (virtù teologale); (azione narrata): virtù</seg>
 <seg type="analisi" corresp="#an-b7a9f8a85ca9" ana="#an.defensor">Nota: Contesto (probabile): defensor con oggetto politico «Ecclesie»</seg>
+<seg type="analisi" corresp="#an-59abc57ffb97" ana="#an.datazione">Nota: Data in latino (2.0.28): precisione: anno</seg>
 </standOff>
 
 <TEI xml:id="pagina-introduzione" n="pagina">
@@ -1173,7 +1181,7 @@
 <teiHeader><fileDesc><titleStmt><title>Testo critico</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
 <text xml:lang="la" type="testo"><body>
 <div n="0">
-<p n="1">Descripcio victorie quam habuit Ecclesia Romana anno Dominice incarnacionis millesimo ducentesimo sexagesimo sexto, quarto &lt;kal.&gt; marcii, sub sanctissimo patre domino <persName ref="#clemente-iv">Clemente</persName> papa quarto, pontificatus sui anno II, per brachium <seg xml:id="an-39b3b72a0068" type="virtu" subtype="magnificentia" ana="#an.magnificentia #an.rif.azione">magnifici</seg> viri domini <persName ref="#carlo-angio">Karoli</persName> victoriosissimi regis <placeName ref="#regno-sicilia">Sicilie</placeName>, ducatus <placeName ref="#puglia">Apulie</placeName>, principatus <placeName ref="#capua">Capue</placeName>, alme <placeName ref="#roma">Urbis</placeName> senatoris, <placeName ref="#angio">Andegavie</placeName>, <placeName ref="#provenza">Provincie</placeName> et <placeName ref="#forcalquier">Forcalquerii</placeName> comitis<note n="1">La battaglia di Benevento, a cui si fa riferimento, fu combattuta il 26 febbraio 1266. L’intervento integrativo di <hi rend="italic">kal.</hi>, utile a ristabilire la correttezza della data, si basa sul presupposto che ci sia stata una difettosa lettura dell’antigrafo: non è comunque affatto certo che questo titolo risalga allo stesso Andrea. Gli anni di papato di Clemente IV, invece, sono corretti e i titoli attribuiti a Carlo d’Angiò sono quelli effettivamente corrispondenti agli inizi del suo regno.</note></p>
+<p n="1">Descripcio victorie quam habuit Ecclesia Romana <date xml:id="an-59abc57ffb97" ana="#an.datazione" cert="medium" notBefore="1266-01-01" notAfter="1266-12-31">anno Dominice incarnacionis millesimo ducentesimo sexagesimo sexto</date>, quarto &lt;kal.&gt; marcii, sub sanctissimo patre domino <persName ref="#clemente-iv">Clemente</persName> papa quarto, pontificatus sui anno II, per brachium <seg xml:id="an-39b3b72a0068" type="virtu" subtype="magnificentia" ana="#an.magnificentia #an.rif.azione">magnifici</seg> viri domini <persName ref="#carlo-angio">Karoli</persName> victoriosissimi regis <placeName ref="#regno-sicilia">Sicilie</placeName>, ducatus <placeName ref="#puglia">Apulie</placeName>, principatus <placeName ref="#capua">Capue</placeName>, alme <placeName ref="#roma">Urbis</placeName> senatoris, <placeName ref="#angio">Andegavie</placeName>, <placeName ref="#provenza">Provincie</placeName> et <placeName ref="#forcalquier">Forcalquerii</placeName> comitis<note n="1">La battaglia di Benevento, a cui si fa riferimento, fu combattuta il 26 febbraio 1266. L’intervento integrativo di <hi rend="italic">kal.</hi>, utile a ristabilire la correttezza della data, si basa sul presupposto che ci sia stata una difettosa lettura dell’antigrafo: non è comunque affatto certo che questo titolo risalga allo stesso Andrea. Gli anni di papato di Clemente IV, invece, sono corretti e i titoli attribuiti a Carlo d’Angiò sono quelli effettivamente corrispondenti agli inizi del suo regno.</note></p>
 </div>
 <div n="I">
 <head>I. Salutacio<note n="2">Si segnala anche qui, più esplicitamente, che, nel ms. parigino (<hi rend="italic">P</hi>) che tramanda l’opera, l’ordine dei capitoli è questo: III, I, II, IV. Sulla questione si rimanda al par. II.2.2 dell’<hi rend="italic">Introduzione</hi>, pp. XXI ss. Per quanto riguarda specificamente il titolo del capitolo, va segnalato che, tecnicamente, la <hi rend="italic">salutatio</hi> corrisponde solo al par. I.1, mentre il par. I.2 già costituisce l’<hi rend="italic">exordium</hi>. È difficile, tuttavia, stabilire la natura e l’origine dei titoli che si trovano inseriti, con inchiostro rosso, nel manoscritto. Sulla questione si rimanda al par. II.2.1 dell’<hi rend="italic">Introduzione</hi>, pp. XIX ss.</note></head>
