@@ -6,12 +6,12 @@
   <fileDesc>
    <titleStmt>
     <title>Compendium</title>
-    <author ref="https://www.mirabileweb.it/author/paulinus-minorita-n-1270-1278-m-1344-author/21793 https://www.wikidata.org/wiki/Q3893658 https://viaf.org/viaf/167087465">Paulinus Minorita</author>
+    <author ref="https://www.mirabileweb.it/author/paulinus-minorita-n-1270-1278-m-1344-author/21793 https://www.wikidata.org/wiki/Q3893658 https://viaf.org/viaf/167087465 https://portail.biblissima.fr/ark:/43093/pdata65f76f7fe2bc730665ac5321eb4a1f564a64cc72">Paulinus Minorita</author>
     <editor>Teresa Potenza</editor>
    </titleStmt>
    <publicationStmt>
     <publisher>CESURA</publisher>
-    <date when="2026-12-22">Generato da Textor 2.0.28 il 2026-12-22</date>
+    <date when="2026-12-23">Generato da Textor 2.0.28 il 2026-12-23</date>
     <idno type="URI">https://www.cesura.info/textor/paolino-veneto-compendium</idno>
     <availability status="free">
      <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
@@ -38,6 +38,13 @@
    <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
    <variantEncoding method="parallel-segmentation" location="internal"/>
    <classDecl>
+    <taxonomy xml:id="an.struttura">
+     <desc>Parti, tempo e fasi — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.datazione">
+      <catDesc xml:lang="it">Datazione. Date e anni del racconto: il campo «riferimento» distingue il tempo dell’evento da quello della registrazione; «responsabilità» indica se la data è dell’annalista, di un copista o dell’editore.</catDesc>
+      <catDesc xml:lang="en">Dating</catDesc>
+     </category>
+    </taxonomy>
     <taxonomy xml:id="an.virtu">
      <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
      <category xml:id="an.iustitia">
@@ -172,6 +179,7 @@
 <seg type="analisi" corresp="#an-6c074a454e64" ana="#an.fides">Nota: Contesto (probabile): fede (virtù teologale); (azione narrata): virtù</seg>
 <seg type="analisi" corresp="#an-d98778e87e02" ana="#an.clementia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
 <seg type="analisi" corresp="#an-55451e7508f7" ana="#an.pietas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-44bf4cf21264" ana="#an.datazione">Nota: Data in latino (2.0.28): precisione: anno</seg>
 </standOff>
 
 <TEI xml:id="pagina-introduzione" n="pagina">
@@ -2221,7 +2229,7 @@
 <p n="XCIII.5">Lodovicus VIII<lb rend="break"/>Lodovicus IX</p>
 <p n="XCIII.6">Fredericus filius pre <unclear>Yspania</unclear> · Manfredus filius · Conradus filius Frederici · Manfredus iterum</p>
 <p n="XCIII.7"><hi rend="red">S. Helysabeth</hi> · <unclear>MCCXXXVI</unclear> Bela, hic terram Ungarie trifariam divisit <gap/> ad maritima fugit <gap/> bello <gap/> Ungariam <gap/><lb rend="break"/>Stephanus · <hi rend="red">Constancia</hi> · Andreas <gap/> <unclear>Veneta</unclear><note>Cella lunga di V (Bela IV e l’invasione tartara), letta solo in parte.</note><note type="apparato">K: «Hic terram Ungarie trifariam divisit … Tartari … ad maritima fugit … cum Frederico bello imperatori … Ungariam … in Maria Latea (?) … postea Tartaros reiecit …».</note></p>
-<p n="XCIII.8">MCCXIIII<lb rend="break"/>Henricus filius XI a.<lb rend="break"/>MCCXVII<lb rend="break"/>Fernandus nepos ex sorore; hic duxit neptem Frederici imperatoris, <unclear>cepit Ysbiliam</unclear><lb rend="break"/>Era MCCLXXXI · a. domini MCCXLI · a. regni XXVI<lb rend="break"/>Aldefonsus filius<note type="apparato">Era MCCLXXXI … XXVI] Era 1281, anno domini 1241, anno regni 26 <hi rend="italic">K</hi></note><note>Ferdinando III, marito di Beatrice di Svevia, conquistatore di Siviglia (1248). K: «Fernandus nepos ex sorore; hic duxit neptem Frederici imperatoris … Ysloa (?)».</note></p>
+<p n="XCIII.8">MCCXIIII<lb rend="break"/>Henricus filius XI a.<lb rend="break"/>MCCXVII<lb rend="break"/>Fernandus nepos ex sorore; hic duxit neptem Frederici imperatoris, <unclear>cepit Ysbiliam</unclear><lb rend="break"/>Era MCCLXXXI · <date xml:id="an-44bf4cf21264" ana="#an.datazione" cert="medium" notBefore="1241-01-01" notAfter="1241-12-31">a. domini MCCXLI</date> · a. regni XXVI<lb rend="break"/>Aldefonsus filius<note type="apparato">Era MCCLXXXI … XXVI] Era 1281, anno domini 1241, anno regni 26 <hi rend="italic">K</hi></note><note>Ferdinando III, marito di Beatrice di Svevia, conquistatore di Siviglia (1248). K: «Fernandus nepos ex sorore; hic duxit neptem Frederici imperatoris … Ysloa (?)».</note></p>
 <p n="XCIII.9">Fernandus filius Aldefonsi <unclear>ex filia Urrace</unclear><lb rend="break"/>Sancius filius<lb rend="break"/>Aldefonsus filius</p>
 <p n="XCIII.10">Petrus</p>
 <p n="XCIII.11">Henricus filius<lb rend="break"/>Eduardus filius</p>
