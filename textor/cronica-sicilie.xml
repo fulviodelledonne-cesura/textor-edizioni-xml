@@ -11,7 +11,7 @@
    </titleStmt>
    <publicationStmt>
     <publisher>CESURA</publisher>
-    <date when="2026-12-23">Generato da Textor 2.0.28 il 2026-12-23</date>
+    <date when="2026-12-24">Generato da Textor 3.0.0 il 2026-12-24</date>
     <idno type="URI">https://www.cesura.info/textor/cronica-sicilie</idno>
     <idno type="DOI">10.5281/zenodo.25509773</idno>
     <availability status="free">
@@ -457,9 +457,9 @@
     <note>re di Cipro</note>
    </person>
    <person xml:id="enrico-ii-di-svevia-o-carlo-o-carl-ottone">
-    <persName>Enrico II di Svevia (o Carlo o Carl’Ottone</persName>
+    <persName>Enrico II di Svevia (o Carlo o Carl’Ottone)</persName>
     <idno type="URI">https://www.wikidata.org/wiki/Q3725666</idno>
-    <note>figlio di Federico II e Isabella d’Inghilterra)</note>
+    <note>figlio di Federico II e Isabella d’Inghilterra</note>
    </person>
    <person xml:id="enrico-vi-di-svevia">
     <persName>Enrico VI di Svevia</persName>
@@ -737,8 +737,7 @@
     <note>imperatore</note>
    </person>
    <person xml:id="incisa-de-luigi-aloysius">
-    <persName>Luigi (Aloysius de Incisa</persName>
-    <note>Loysius)</note>
+    <persName>Luigi (Aloysius, Loysius) de Incisa</persName>
    </person>
    <person xml:id="luigi-aloysius-d-angio">
     <persName>Luigi (Aloysius) d’Angiò</persName>
