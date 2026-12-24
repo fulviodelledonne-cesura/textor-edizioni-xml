@@ -11,7 +11,7 @@
    </titleStmt>
    <publicationStmt>
     <publisher>CESURA</publisher>
-    <date when="2026-12-23">Generato da Textor 2.0.28 il 2026-12-23</date>
+    <date when="2026-12-24">Generato da Textor 3.0.0 il 2026-12-24</date>
     <idno type="URI">https://www.cesura.info/textor/fuscolillo-croniche</idno>
     <idno type="DOI">10.5281/zenodo.25509781</idno>
     <availability status="free">
@@ -46,16 +46,12 @@
  </teiHeader>
  <standOff>
   <listPerson>
-   <person xml:id="p-ragona-casa-de-r">
-    <persName>’ Ragona (casa de R.)</persName>
-    <note>casa de R.</note>
-   </person>
    <person xml:id="p-nocencio-cau-prothometico">
-    <persName>’Nocencio Cau (prothometico)</persName>
+    <persName>’Nocencio Cau</persName>
     <note>prothometico</note>
    </person>
    <person xml:id="p-nocentio-sacchecta-clerico">
-    <persName>’Nocentio Sacchecta (clerico)</persName>
+    <persName>’Nocentio Sacchecta</persName>
     <note>clerico</note>
    </person>
    <person xml:id="p-abbate-capano">
@@ -68,7 +64,7 @@
     <persName>Accquaviva</persName>
    </person>
    <person xml:id="p-acquaviva-lo-conte-de-casa-de-a">
-    <persName>Acquaviva (lo conte de casa de A.)</persName>
+    <persName>Acquaviva</persName>
     <note>lo conte de casa de A.</note>
    </person>
    <person xml:id="p-adam">
@@ -78,56 +74,56 @@
     <persName>Adscannio Colonna</persName>
    </person>
    <person xml:id="p-aguillara-conte-de-l-a">
-    <persName>Aguillara (conte de l’A.)</persName>
+    <persName>Aguillara</persName>
     <note>conte de l’A.</note>
    </person>
    <person xml:id="p-agustino-cinnilglio-de-maria">
     <persName>Agustino Cinnilglio de Maria</persName>
    </person>
    <person xml:id="p-agustino-de-guadangnabene-missere">
-    <persName>Agustino de Guadangnabene (missere)</persName>
+    <persName>Agustino de Guadangnabene</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-agustino-niffho-de-sessa">
     <persName>Agustino Niffho de Sessa</persName>
    </person>
    <person xml:id="p-agustino-testa-messere">
-    <persName>Agustino Testa (messere)</persName>
+    <persName>Agustino Testa</persName>
     <note>messere</note>
    </person>
    <person xml:id="p-agusto-rosa-de-gaeta-capitano">
-    <persName>Agusto Rosa de Gaeta (capitano)</persName>
+    <persName>Agusto Rosa de Gaeta</persName>
     <note>capitano</note>
    </person>
    <person xml:id="p-albi">
     <persName>Albi</persName>
    </person>
    <person xml:id="p-alexandro-lo-signore-a-frate-del-duca-de-milano">
-    <persName>Alexandro (lo signore A. frate del duca de Milano)</persName>
+    <persName>Alexandro</persName>
     <note>lo signore A. frate del duca de Milano</note>
    </person>
    <person xml:id="p-alferes-signor-a">
-    <persName>Alferes (signor A.)</persName>
+    <persName>Alferes</persName>
     <note>signor A.</note>
    </person>
    <person xml:id="p-alfhonso-sabbucho-alfonso-sabbucho">
-    <persName>Alfhonso Sabbucho (Alfonso Sabbucho)</persName>
+    <persName>Alfhonso Sabbucho</persName>
     <note>Alfonso Sabbucho</note>
    </person>
    <person xml:id="p-alfonso">
     <persName>Alfonso</persName>
    </person>
    <person xml:id="p-alfonso-don">
-    <persName>Alfonso (don)</persName>
+    <persName>Alfonso</persName>
     <note>don</note>
    </person>
    <person xml:id="p-alfonso-re-a-de-ragona-a-v-il-magnanimo">
-    <persName>Alfonso (re A. de ’Ragona (A. V il Magnanimo)</persName>
+    <persName>Alfonso</persName>
     <idno type="URI">https://www.wikidata.org/wiki/Q312304</idno>
     <note>re A. de ’Ragona (A. V il Magnanimo)</note>
    </person>
    <person xml:id="p-alfonso-de-ragona-don">
-    <persName>Alfonso de ’Ragona (don)</persName>
+    <persName>Alfonso de ’Ragona</persName>
     <note>don</note>
    </person>
    <person xml:id="p-alfonso-de-sanseverino">
@@ -138,15 +134,15 @@
     <note>maddamma A. moglie de don Federico…re de Sicilia</note>
    </person>
    <person xml:id="p-alixandro-papa-a">
-    <persName>Alixandro (papa A.)</persName>
+    <persName>Alixandro</persName>
     <note>papa A.</note>
    </person>
    <person xml:id="p-allarchone-lo-signore-a-ispano">
-    <persName>Allarchone (lo signore A. ispano)</persName>
+    <persName>Allarchone</persName>
     <note>lo signore A. ispano</note>
    </person>
    <person xml:id="p-alonso-signore-a">
-    <persName>Alonso (signore A.)</persName>
+    <persName>Alonso</persName>
     <note>signore A.</note>
    </person>
    <person xml:id="p-altamura-il-principe-de-a-de-casa-de-lo-balzo-e-im">
@@ -154,41 +150,41 @@
     <note>il principe de A. de casa de lo Balzo è imprigionato in Cast</note>
    </person>
    <person xml:id="p-ambrosio-de-vagnoli-frate">
-    <persName>Ambrosio de Vagnoli (frate)</persName>
+    <persName>Ambrosio de Vagnoli</persName>
     <note>frate</note>
    </person>
    <person xml:id="p-amelfe-dux">
-    <persName>Amelfe (dux)</persName>
+    <persName>Amelfe</persName>
     <note>dux</note>
    </person>
    <person xml:id="p-anacletus">
     <persName>Anacletus</persName>
    </person>
    <person xml:id="p-anaclito-papa-a">
-    <persName>Anaclito (papa A.)</persName>
+    <persName>Anaclito</persName>
     <note>papa A.</note>
    </person>
    <person xml:id="p-andenago-isach-et-andenago">
-    <persName>Andenago (Isach et Andenago)</persName>
-    <note>Isach et Andenago)</note>
+    <persName>Andenago</persName>
+    <note>Isach et Andenago</note>
    </person>
    <person xml:id="p-andrea-signore-a-de-altissimo">
-    <persName>Andrea (signore A. de Altissimo)</persName>
+    <persName>Andrea</persName>
     <note>signore A. de Altissimo</note>
    </person>
    <person xml:id="p-andrea-de-altavilla-signore">
-    <persName>Andrea de Altavilla (signore)</persName>
+    <persName>Andrea de Altavilla</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-andrea-de-orio-figlio-di-papa-paolo-iii">
-    <persName>Andrea de Orio (figlio di Papa Paolo III)</persName>
+    <persName>Andrea de Orio</persName>
     <note>figlio di Papa Paolo III</note>
    </person>
    <person xml:id="p-andrea-de-spangna">
     <persName>Andrea de Spangna</persName>
    </person>
    <person xml:id="p-andrea-dorio-signore">
-    <persName>Andrea Dorio (signore)</persName>
+    <persName>Andrea Dorio</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-andrea-ungaro-re">
@@ -196,45 +192,45 @@
     <note>re</note>
    </person>
    <person xml:id="p-andreas-domine">
-    <persName>Andreas (domine)</persName>
+    <persName>Andreas</persName>
     <note>domine</note>
    </person>
    <person xml:id="p-angelo-frate-a-generale-de-s-francisco">
-    <persName>Angelo (frate A. generale de S. Francisco)</persName>
+    <persName>Angelo</persName>
     <note>frate A. generale de S. Francisco</note>
    </person>
    <person xml:id="p-angelo-missere-a">
-    <persName>Angelo (missere A.)</persName>
+    <persName>Angelo</persName>
     <note>missere A.</note>
    </person>
    <person xml:id="p-angelo-de-lanno-missere">
-    <persName>Angelo de Lanno (missere)</persName>
+    <persName>Angelo de Lanno</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-antona-de-lavellone">
     <persName>Antona de Lavellone</persName>
    </person>
    <person xml:id="p-antonello-archamone-missere">
-    <persName>Antonello Archamone (missere)</persName>
+    <persName>Antonello Archamone</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-antonello-de-aversa-missere">
-    <persName>Antonello de Aversa (missere)</persName>
+    <persName>Antonello de Aversa</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-antonello-de-sanseverino-nominato-principe-di-sale">
-    <persName>Antonello de Sanseverino (nominato principe di Salerno)</persName>
+    <persName>Antonello de Sanseverino</persName>
     <note>nominato principe di Salerno</note>
    </person>
    <person xml:id="p-antonetto-de-pagetta-cauczolaro">
-    <persName>Antonetto de Pagetta (cauczolaro)</persName>
+    <persName>Antonetto de Pagetta</persName>
     <note>cauczolaro</note>
    </person>
    <person xml:id="p-antoni-de-padua">
     <persName>Antoni de Padua</persName>
    </person>
    <person xml:id="p-antonino-de-pippo-missere">
-    <persName>Antonino de Pippo (missere)</persName>
+    <persName>Antonino de Pippo</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-antonino-de-truccho-de-sessa">
@@ -245,39 +241,39 @@
     <note>acquista la vallia di Sessa l’11 settembre 1558</note>
    </person>
    <person xml:id="p-antonio-conte">
-    <persName>Antonio (conte)</persName>
+    <persName>Antonio</persName>
     <note>conte</note>
    </person>
    <person xml:id="p-antonio-armolupo-mastro">
-    <persName>Antonio Armolupo (mastro)</persName>
+    <persName>Antonio Armolupo</persName>
     <note>mastro</note>
    </person>
    <person xml:id="p-antonio-candora-missere">
-    <persName>Antonio Candora (missere)</persName>
+    <persName>Antonio Candora</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-antonio-caruso-grassiere-di-sessa-il-9-settembre-1">
-    <persName>Antonio Caruso (grassiere di Sessa il 9 settembre 1561)</persName>
+    <persName>Antonio Caruso</persName>
     <note>grassiere di Sessa il 9 settembre 1561</note>
    </person>
    <person xml:id="p-antonio-de-missere">
-    <persName>Antonio de (missere)</persName>
+    <persName>Antonio de</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-antonio-de-fundi-signore">
-    <persName>Antonio de Fundi (signore)</persName>
+    <persName>Antonio de Fundi</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-antonio-de-masellis-don">
-    <persName>Antonio de Masellis (don)</persName>
+    <persName>Antonio de Masellis</persName>
     <note>don</note>
    </person>
    <person xml:id="p-antonio-de-nolis-missere">
-    <persName>Antonio de Nolis (missere)</persName>
+    <persName>Antonio de Nolis</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-antonio-de-pecczuli-missere">
-    <persName>Antonio de Pecczuli (missere)</persName>
+    <persName>Antonio de Pecczuli</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-antonio-de-santa-anna-eletto-come-cittadino-tra-i-">
@@ -285,7 +281,7 @@
     <note>eletto come cittadino tra i tre uomini incaricati di fare la</note>
    </person>
    <person xml:id="p-antonio-de-tholalto-e-grassiere-di-sessa-il-24-ago">
-    <persName>Antonio de Tholalto (è grassiere di Sessa il 24 agosto 1546)</persName>
+    <persName>Antonio de Tholalto</persName>
     <note>è grassiere di Sessa il 24 agosto 1546</note>
    </person>
    <person xml:id="p-antonio-de-vitale">
@@ -298,59 +294,59 @@
     <persName>Antonio Guinaczio</persName>
    </person>
    <person xml:id="p-antonio-todino-cui-era-stata-data-la-signoria-di-s">
-    <persName>Antonio Todino (cui era stata data la signoria di Sessa)</persName>
+    <persName>Antonio Todino</persName>
     <note>cui era stata data la signoria di Sessa</note>
    </person>
    <person xml:id="p-apulie-ducis">
-    <persName>Apulie (ducis)</persName>
+    <persName>Apulie</persName>
     <note>ducis</note>
    </person>
    <person xml:id="p-archone-signore-a">
-    <persName>Archone (signore A.)</persName>
+    <persName>Archone</persName>
     <note>signore A.</note>
    </person>
    <person xml:id="p-armellino-cardinal-a">
-    <persName>Armellino (cardinal A.)</persName>
+    <persName>Armellino</persName>
     <note>cardinal A.</note>
    </person>
    <person xml:id="p-ascanio-maria-figlio-di-bianca">
-    <persName>Ascanio Maria (figlio di Bianca)</persName>
+    <persName>Ascanio Maria</persName>
     <note>figlio di Bianca</note>
    </person>
    <person xml:id="p-bactista-de-andrea-iodece">
-    <persName>Bactista de Andrea (iodece)</persName>
+    <persName>Bactista de Andrea</persName>
     <note>iodece</note>
    </person>
    <person xml:id="p-balderano-signore">
-    <persName>Balderano (signore)</persName>
+    <persName>Balderano</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-bam-primogenito-di-roberto-guiscardo">
-    <persName>Bam (primogenito di Roberto Guiscardo)</persName>
+    <persName>Bam</persName>
     <note>primogenito di Roberto Guiscardo</note>
    </person>
    <person xml:id="p-barbarosso-in-lega-con-il-re-di-francia">
-    <persName>Barbarosso (in lega con il re di Francia)</persName>
+    <persName>Barbarosso</persName>
     <note>in lega con il re di Francia</note>
    </person>
    <person xml:id="p-baro-miraglia-del-regno-maione-di-bari">
-    <persName>Baro (miraglia del regno (Maione di Bari)</persName>
+    <persName>Baro</persName>
     <note>miraglia del regno (Maione di Bari)</note>
    </person>
    <person xml:id="p-baro-prencepe-de-b-2-volte">
-    <persName>Baro (prencepe de B. (2 volte).)</persName>
-    <note>prencepe de B. (2 volte).</note>
+    <persName>Baro</persName>
+    <note>prencepe de B. (2 volte)</note>
    </person>
    <person xml:id="p-bartholomeo-albano-reverendo">
-    <persName>Bartholomeo Albano (reverendo)</persName>
+    <persName>Bartholomeo Albano</persName>
     <note>reverendo</note>
    </person>
    <person xml:id="p-bartholomeo-carczione-missere">
-    <persName>Bartholomeo Carczione (missere)</persName>
+    <persName>Bartholomeo Carczione</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-bartolomeo-de-alviano-missere">
-    <persName>Bartolomeo de Alviano (missere)</persName>
+    <persName>Bartolomeo de Alviano</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-bartolomeo-de-galluczio">
@@ -363,22 +359,22 @@
     <persName>Batista de Unufrio</persName>
    </person>
    <person xml:id="p-beatrice-de-ragona-figlia-di-re-ferrante-primo">
-    <persName>Beatrice de ’Ragona (figlia di re Ferrante primo)</persName>
+    <persName>Beatrice de ’Ragona</persName>
     <note>figlia di re Ferrante primo</note>
    </person>
    <person xml:id="p-belardino-don">
-    <persName>Belardino (don)</persName>
+    <persName>Belardino</persName>
     <note>don</note>
    </person>
    <person xml:id="p-belardino-de-cordua">
     <persName>Belardino de Cordua</persName>
    </person>
    <person xml:id="p-belardino-de-minnocza-don">
-    <persName>Belardino de Minnocza (don)</persName>
+    <persName>Belardino de Minnocza</persName>
     <note>don</note>
    </person>
    <person xml:id="p-belardino-soave-bernardino-suave">
-    <persName>Belardino Soave (Bernardino Suave)</persName>
+    <persName>Belardino Soave</persName>
     <note>Bernardino Suave</note>
    </person>
    <person xml:id="p-belardino-suessano-e-inviato-a-gaeta-per-chiedere-">
@@ -386,11 +382,11 @@
     <note>è inviato a Gaeta per chiedere un prestito nel 1555</note>
    </person>
    <person xml:id="p-beldisarro-de-minarcha-missere">
-    <persName>Beldisarro de Minarcha (missere)</persName>
+    <persName>Beldisarro de Minarcha</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-benardo-de-aquino-conte-de-lorito">
-    <persName>Benardo de Aquino (conte de Lorito)</persName>
+    <persName>Benardo de Aquino</persName>
     <note>conte de Lorito</note>
    </person>
    <person xml:id="p-benardo-logno-giustiziato-per-ordine-della-duchess">
@@ -398,22 +394,22 @@
     <note>giustiziato per ordine della duchessa di Sessa</note>
    </person>
    <person xml:id="p-berardino-bandera-homo-usato-in-campo-per-alfiero">
-    <persName>Berardino Bandera (homo usato in campo per alfiero)</persName>
+    <persName>Berardino Bandera</persName>
     <note>homo usato in campo per alfiero</note>
    </person>
    <person xml:id="p-berardo-castangna">
     <persName>Berardo Castangna</persName>
    </person>
    <person xml:id="p-bergara-signore">
-    <persName>Bergara (signore)</persName>
+    <persName>Bergara</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-bernardino-de-santoseverino-principe-di-bisignano-">
-    <persName>Bernardino de Santoseverino (principe di Bisignano [Basignano)</persName>
-    <note>principe di Bisignano [Basignano</note>
+    <persName>Bernardino de Santoseverino</persName>
+    <note>principe di Bisignano (Basignano)</note>
    </person>
    <person xml:id="p-berteraimo-de-lo-baucio-conte-de-avellino">
-    <persName>Berteraimo de lo Baucio (conte de Avellino)</persName>
+    <persName>Berteraimo de lo Baucio</persName>
     <note>conte de Avellino</note>
    </person>
    <person xml:id="p-biancha-madamma-b-mogliere-de-re-iacobo-de-ragona">
@@ -421,30 +417,30 @@
     <note>madamma B. mogliere de re Iacobo de ’Ragona</note>
    </person>
    <person xml:id="p-biancha-maddamma-biancha-veceduchessa-de-milana">
-    <persName>Biancha (maddamma Biancha veceduchessa de Milana)</persName>
+    <persName>Biancha</persName>
     <note>maddamma Biancha veceduchessa de Milana</note>
    </person>
    <person xml:id="p-biancha-de-aragona-maddamma">
-    <persName>Biancha de Aragona (maddamma)</persName>
+    <persName>Biancha de Aragona</persName>
     <note>maddamma</note>
    </person>
    <person xml:id="p-bisignano-lo-prencepe-de-b">
-    <persName>Bisignano (lo prencepe de B.)</persName>
+    <persName>Bisignano</persName>
     <note>lo prencepe de B.</note>
    </person>
    <person xml:id="p-bisignano-principessa-di-b">
-    <persName>Bisignano (principessa di B.)</persName>
+    <persName>Bisignano</persName>
     <note>principessa di B.</note>
    </person>
    <person xml:id="p-bongy-lo-signore-de-b">
-    <persName>Bongy (lo signore de B.)</persName>
+    <persName>Bongy</persName>
     <note>lo signore de B.</note>
    </person>
    <person xml:id="p-bonifacio">
     <persName>Bonifacio</persName>
    </person>
    <person xml:id="p-bonomo-de-transa-messere">
-    <persName>Bonomo de Transa (messere)</persName>
+    <persName>Bonomo de Transa</persName>
     <note>messere</note>
    </person>
    <person xml:id="p-borbone-zoe-monsignore-de-borbona-figliolo-de-bonp">
@@ -452,27 +448,27 @@
     <note>zoè monsignore de Borbona figliolo de Bonpensiero</note>
    </person>
    <person xml:id="p-braccio-de-montone-bra-n-ci-i-o-reso-principe-di-c">
-    <persName>Braccio de Montone (Bra(n)ci&lt;i&gt;o reso principe di Capua)</persName>
+    <persName>Braccio de Montone</persName>
     <note>Bra(n)ci&lt;i&gt;o reso principe di Capua</note>
    </person>
    <person xml:id="p-busta-capitano-busta">
-    <persName>Busta (capitano Busta)</persName>
+    <persName>Busta</persName>
     <note>capitano Busta</note>
    </person>
    <person xml:id="p-candora-casa-c">
-    <persName>Candora (casa C.)</persName>
+    <persName>Candora</persName>
     <note>casa C.</note>
    </person>
    <person xml:id="p-capua-pricipe-de-capua">
-    <persName>Capua (pricipe de Capua)</persName>
+    <persName>Capua</persName>
     <note>pricipe de Capua</note>
    </person>
    <person xml:id="p-capuanus-prences">
-    <persName>Capuanus (prences)</persName>
+    <persName>Capuanus</persName>
     <note>prences</note>
    </person>
    <person xml:id="p-sermoneta-cardinale-de-s">
-    <persName>cardinale de Sermoneta (cardinale de S.)</persName>
+    <persName>cardinale de Sermoneta</persName>
     <note>cardinale de S.</note>
    </person>
    <person xml:id="p-carlo">
@@ -483,35 +479,35 @@
     <note>accompagna re Federico il 15 gennaio 1499 all’ingresso in Aq</note>
    </person>
    <person xml:id="p-carlo-don">
-    <persName>Carlo (don)</persName>
+    <persName>Carlo</persName>
     <note>don</note>
    </person>
    <person xml:id="p-carlo-duca">
-    <persName>Carlo (duca)</persName>
+    <persName>Carlo</persName>
     <note>duca</note>
    </person>
    <person xml:id="p-carlo-figlio-della-regina-ioanna">
-    <persName>Carlo (figlio della regina Ioanna)</persName>
+    <persName>Carlo</persName>
     <note>figlio della regina Ioanna</note>
    </person>
    <person xml:id="p-carlo-marito-di-madamma-clemencza">
-    <persName>Carlo (marito di madamma Clemencza)</persName>
+    <persName>Carlo</persName>
     <note>marito di madamma Clemencza</note>
    </person>
    <person xml:id="p-carlo-re">
-    <persName>Carlo (re)</persName>
+    <persName>Carlo</persName>
     <note>re</note>
    </person>
    <person xml:id="p-carlo-cerello-de-sessa-doctore">
-    <persName>Carlo Cerello de Sessa (doctore)</persName>
+    <persName>Carlo Cerello de Sessa</persName>
     <note>doctore</note>
    </person>
    <person xml:id="p-carlo-de-aragona-don">
-    <persName>Carlo de Aragona (don)</persName>
+    <persName>Carlo de Aragona</persName>
     <note>don</note>
    </person>
    <person xml:id="p-carlo-de-austria-imperatore">
-    <persName>Carlo de Austria (imperatore)</persName>
+    <persName>Carlo de Austria</persName>
     <idno type="URI">https://www.wikidata.org/wiki/Q32500</idno>
     <note>imperatore</note>
    </person>
@@ -521,7 +517,7 @@
     <note>Napoli gli si arrende il 24 febbraio 1495</note>
    </person>
    <person xml:id="p-carlo-de-la-noya-flamingno-don">
-    <persName>Carlo de la Noya Flamingno (don)</persName>
+    <persName>Carlo de la Noya Flamingno</persName>
     <note>don</note>
    </person>
    <person xml:id="p-carlo-de-sanframundo-e-sconfitto-in-abruzzo-dal-co">
@@ -532,50 +528,50 @@
     <persName>Carlo de Sanguino</persName>
    </person>
    <person xml:id="p-carlo-di-calabria-duca">
-    <persName>Carlo di Calabria (duca)</persName>
+    <persName>Carlo di Calabria</persName>
     <note>duca</note>
    </person>
    <person xml:id="p-carlo-martello-re-d-ungheria">
-    <persName>Carlo Martello (re d’Ungheria)</persName>
+    <persName>Carlo Martello</persName>
     <note>re d’Ungheria</note>
    </person>
    <person xml:id="p-carlo-seripanni-capitanio-de-infantaria">
-    <persName>Carlo Seripanni (capitanio de infantaria)</persName>
+    <persName>Carlo Seripanni</persName>
     <note>capitanio de infantaria</note>
    </person>
    <person xml:id="p-carrafa-carrafha">
-    <persName>Carrafa (Carrafha)</persName>
+    <persName>Carrafa</persName>
     <note>Carrafha</note>
    </person>
    <person xml:id="p-carrafha-cardinale-c">
-    <persName>Carrafha (cardinale C.)</persName>
+    <persName>Carrafha</persName>
     <note>cardinale C.</note>
    </person>
    <person xml:id="p-rogona-casa-de-r">
-    <persName>casa de ’Rogona (casa de R.)</persName>
+    <persName>casa de ’Rogona</persName>
     <note>casa de R.</note>
    </person>
    <person xml:id="p-diano-casa-de-d">
-    <persName>casa de Diano (casa de D.)</persName>
+    <persName>casa de Diano</persName>
     <note>casa de D.</note>
    </person>
    <person xml:id="p-sanseverino-casa-de-s">
-    <persName>casa de Sanseverino (casa de S.)</persName>
+    <persName>casa de Sanseverino</persName>
     <note>casa de S.</note>
    </person>
    <person xml:id="p-santoseverino-casa-de-s">
-    <persName>casa de Santoseverino (casa de S.)</persName>
+    <persName>casa de Santoseverino</persName>
     <note>casa de S.</note>
    </person>
    <person xml:id="p-casertis-commites">
-    <persName>Casertis (commites)</persName>
+    <persName>Casertis</persName>
     <note>commites</note>
    </person>
    <person xml:id="p-cataczano">
     <persName>Cataczano</persName>
    </person>
    <person xml:id="p-celani-comes">
-    <persName>Celani (comes)</persName>
+    <persName>Celani</persName>
     <note>comes</note>
    </person>
    <person xml:id="p-cesaro-cossa">
@@ -589,14 +585,14 @@
     <persName>Cesaro de Iennaro</persName>
    </person>
    <person xml:id="p-cesaro-de-la-marra-messere">
-    <persName>Cesaro de la Marra (messere)</persName>
+    <persName>Cesaro de la Marra</persName>
     <note>messere</note>
    </person>
    <person xml:id="p-cesaro-de-loffreda">
     <persName>Cesaro de Loffreda</persName>
    </person>
    <person xml:id="p-cesaro-falcho-capuano">
-    <persName>Cesaro Falcho (capuano)</persName>
+    <persName>Cesaro Falcho</persName>
     <note>capuano</note>
    </person>
    <person xml:id="p-cesaro-fuscolillo-de-sessa">
@@ -609,11 +605,11 @@
     <persName>Cesaro Mormino</persName>
    </person>
    <person xml:id="p-chagho-de-la-racta-conte-de-caserta">
-    <persName>Chagho de la Racta (conte de Caserta)</persName>
+    <persName>Chagho de la Racta</persName>
     <note>conte de Caserta</note>
    </person>
    <person xml:id="p-chatarina-sanseverino-maddamma-duchessa">
-    <persName>Chatarina Sanseverino (maddamma duchessa)</persName>
+    <persName>Chatarina Sanseverino</persName>
     <note>maddamma duchessa</note>
    </person>
    <person xml:id="p-ciarlo-pagano">
@@ -623,7 +619,7 @@
     <persName>Cirignola</persName>
    </person>
    <person xml:id="p-clemencza-maddamma">
-    <persName>Clemencza (maddamma)</persName>
+    <persName>Clemencza</persName>
     <note>maddamma</note>
    </person>
    <person xml:id="p-clemente-iv">
@@ -637,18 +633,18 @@
     <persName>Clementem</persName>
    </person>
    <person xml:id="p-coforto-de-la-cava-mastro">
-    <persName>Coforto de la Cava (mastro)</persName>
+    <persName>Coforto de la Cava</persName>
     <note>mastro</note>
    </person>
    <person xml:id="p-cola-antonio-de-quattro-tornisi">
     <persName>Cola Antonio de Quattro Tornisi</persName>
    </person>
    <person xml:id="p-cola-antonio-de-transa-grassiere-il-1-settembre-15">
-    <persName>Cola Antonio de Transa (grassiere il 1 settembre 1548)</persName>
+    <persName>Cola Antonio de Transa</persName>
     <note>grassiere il 1 settembre 1548</note>
    </person>
    <person xml:id="p-cola-de-manso-don">
-    <persName>Cola de Manso (don)</persName>
+    <persName>Cola de Manso</persName>
     <note>don</note>
    </person>
    <person xml:id="p-cola-de-marella">
@@ -670,11 +666,11 @@
     <persName>Cola Iacobo Parisi de Sessa</persName>
    </person>
    <person xml:id="p-cola-ioanni-floradasa-grassiere-nel-1552">
-    <persName>Cola Ioanni Floradasa (grassiere nel 1552)</persName>
+    <persName>Cola Ioanni Floradasa</persName>
     <note>grassiere nel 1552</note>
    </person>
    <person xml:id="p-cola-pascali-de-sessa-messere">
-    <persName>Cola Pascali de Sessa (messere)</persName>
+    <persName>Cola Pascali de Sessa</persName>
     <note>messere</note>
    </person>
    <person xml:id="p-colle-de-colle">
@@ -684,16 +680,16 @@
     <persName>Colondisi</persName>
    </person>
    <person xml:id="p-consalvo-don">
-    <persName>Consalvo (don)</persName>
+    <persName>Consalvo</persName>
     <note>don</note>
    </person>
    <person xml:id="p-consalvo-ferrando-gran-capitanio">
-    <persName>Consalvo Ferrando (Gran capitanio)</persName>
+    <persName>Consalvo Ferrando</persName>
     <idno type="URI">https://www.wikidata.org/wiki/Q318699</idno>
     <note>Gran capitanio</note>
    </person>
    <person xml:id="p-constaczella-donna">
-    <persName>Constaczella (donna)</persName>
+    <persName>Constaczella</persName>
     <note>donna</note>
    </person>
    <person xml:id="p-constancza-figlia-di-manfredi-e-moglie-di-re-pietr">
@@ -701,11 +697,11 @@
     <note>figlia di Manfredi e moglie di re Pietro d’Aragona</note>
    </person>
    <person xml:id="p-constancza-regina">
-    <persName>Constancza (regina)</persName>
+    <persName>Constancza</persName>
     <note>regina</note>
    </person>
    <person xml:id="p-constanczia-donna">
-    <persName>Constanczia (donna)</persName>
+    <persName>Constanczia</persName>
     <note>donna</note>
    </person>
    <person xml:id="p-constantino">
@@ -715,111 +711,111 @@
     <persName>Constantino de li Medici</persName>
    </person>
    <person xml:id="p-bruenacza-conte-de-b">
-    <persName>conte de Bruenacza (conte de B.)</persName>
+    <persName>conte de Bruenacza</persName>
     <note>conte de B.</note>
    </person>
    <person xml:id="p-campobascio-conte-de-c">
-    <persName>conte de Campobascio (conte de C.)</persName>
+    <persName>conte de Campobascio</persName>
     <note>conte de C.</note>
    </person>
    <person xml:id="p-capaczia-conte-de-c">
-    <persName>conte de Capaczia (conte de C.)</persName>
+    <persName>conte de Capaczia</persName>
     <note>conte de C.</note>
    </person>
    <person xml:id="p-carinola-conte-de-c">
-    <persName>conte de Carinola (conte de C.)</persName>
+    <persName>conte de Carinola</persName>
     <note>conte de C.</note>
    </person>
    <person xml:id="p-caserta-conte-de-c">
-    <persName>conte de Caserta (conte de C.)</persName>
+    <persName>conte de Caserta</persName>
     <note>conte de C.</note>
    </person>
    <person xml:id="p-cayacza-conte-de-c">
-    <persName>conte de Cayacza (conte de C.)</persName>
+    <persName>conte de Cayacza</persName>
     <note>conte de C.</note>
    </person>
    <person xml:id="p-fundi-conte-de-f">
-    <persName>conte de Fundi (conte de F.)</persName>
+    <persName>conte de Fundi</persName>
     <note>conte de F.</note>
    </person>
    <person xml:id="p-lauria-conte-de-l-de-casa-de-santoseverino">
-    <persName>conte de Lauria (conte de L. de casa de Santoseverino)</persName>
+    <persName>conte de Lauria</persName>
     <note>conte de L. de casa de Santoseverino</note>
    </person>
    <person xml:id="p-lorito-conte-de-l">
-    <persName>conte de Lorito (conte de L.)</persName>
+    <persName>conte de Lorito</persName>
     <note>conte de L.</note>
    </person>
    <person xml:id="p-magdaloni-conte-de-m">
-    <persName>conte de Magdaloni (conte de M.)</persName>
+    <persName>conte de Magdaloni</persName>
     <note>conte de M.</note>
    </person>
    <person xml:id="p-manopello-conte-de-m">
-    <persName>conte de Manopello (conte de M.)</persName>
+    <persName>conte de Manopello</persName>
     <note>conte de M.</note>
    </person>
    <person xml:id="p-mantua-conte-de-m">
-    <persName>conte de Mantua (conte de M.)</persName>
+    <persName>conte de Mantua</persName>
     <note>conte de M.</note>
    </person>
    <person xml:id="p-matera-conte-de-m">
-    <persName>conte de Matera (conte de M.)</persName>
+    <persName>conte de Matera</persName>
     <note>conte de M.</note>
    </person>
    <person xml:id="p-milana-conte-de-m">
-    <persName>conte de Milana (conte de M.)</persName>
+    <persName>conte de Milana</persName>
     <note>conte de M.</note>
    </person>
    <person xml:id="p-molisi-conte-de-m">
-    <persName>conte de Molisi (conte de M.)</persName>
+    <persName>conte de Molisi</persName>
     <note>conte de M.</note>
    </person>
    <person xml:id="p-montescaiuso-conte-de-m">
-    <persName>conte de Montescaiuso (conte de M.)</persName>
+    <persName>conte de Montescaiuso</persName>
     <note>conte de M.</note>
    </person>
    <person xml:id="p-montorio-conte-de-m">
-    <persName>conte de Montorio (conte de M.)</persName>
+    <persName>conte de Montorio</persName>
     <note>conte de M.</note>
    </person>
    <person xml:id="p-pulicastro-conte-de-p">
-    <persName>conte de Pulicastro (conte de P.)</persName>
+    <persName>conte de Pulicastro</persName>
     <note>conte de P.</note>
    </person>
    <person xml:id="p-robino-conte-de-r">
-    <persName>conte de Robino (conte de R.)</persName>
+    <persName>conte de Robino</persName>
     <note>conte de R.</note>
    </person>
    <person xml:id="p-sangro-conte-de-s">
-    <persName>conte de Sangro (conte de S.)</persName>
+    <persName>conte de Sangro</persName>
     <note>conte de S.</note>
    </person>
    <person xml:id="p-sarno-conte-de-s">
-    <persName>conte de Sarno (conte de S.)</persName>
+    <persName>conte de Sarno</persName>
     <note>conte de S.</note>
    </person>
    <person xml:id="p-venafra-conte-de-v">
-    <persName>conte de Venafra (conte de V.)</persName>
+    <persName>conte de Venafra</persName>
     <note>conte de V.</note>
    </person>
    <person xml:id="p-fundi-contessa-de-f">
-    <persName>contessa de Fundi (contessa de F.)</persName>
+    <persName>contessa de Fundi</persName>
     <note>contessa de F.</note>
    </person>
    <person xml:id="p-nola-contessa-de-n">
-    <persName>contessa de Nola (contessa de N.)</persName>
+    <persName>contessa de Nola</persName>
     <note>contessa de N.</note>
    </person>
    <person xml:id="p-coraldus-coraldo">
-    <persName>Coraldus (Coraldo)</persName>
+    <persName>Coraldus</persName>
     <note>Coraldo</note>
    </person>
    <person xml:id="p-corrado-re-di-sicilia">
-    <persName>Corrado (re di Sicilia)</persName>
+    <persName>Corrado</persName>
     <note>re di Sicilia</note>
    </person>
    <person xml:id="p-corrado-d-acquaviva-titolo-conferitogli-da-re-robe">
-    <persName>Corrado d’Acquaviva (titolo conferitogli da re Roberto)</persName>
+    <persName>Corrado d’Acquaviva</persName>
     <note>titolo conferitogli da re Roberto</note>
    </person>
    <person xml:id="p-corrarino-figlio-di-re-corrado-e-nipote-di-manfred">
@@ -830,146 +826,146 @@
     <persName>Cristo</persName>
    </person>
    <person xml:id="p-cristofano-de-dalmatia-fra">
-    <persName>Cristofano de Dalmatia (fra)</persName>
+    <persName>Cristofano de Dalmatia</persName>
     <note>fra</note>
    </person>
    <person xml:id="p-cristofhano-grimaldo-genovese">
-    <persName>Cristofhano Grimaldo (genovese)</persName>
+    <persName>Cristofhano Grimaldo</persName>
     <note>genovese</note>
    </person>
    <person xml:id="p-cuona-cardinale-de-la-c">
-    <persName>Cuona (cardinale de la C.)</persName>
+    <persName>Cuona</persName>
     <note>cardinale de la C.</note>
    </person>
    <person xml:id="p-curcio-sessa-medico">
-    <persName>Curcio Sessa (medico)</persName>
+    <persName>Curcio Sessa</persName>
     <note>medico</note>
    </person>
    <person xml:id="p-czuccha-mastro">
-    <persName>Czuccha (mastro)</persName>
+    <persName>Czuccha</persName>
     <note>mastro</note>
    </person>
    <person xml:id="p-dianora-de-ragona-figlia-di-isabella-e-ferrante-pr">
-    <persName>Dianora de ’Ragona (figlia di Isabella e Ferrante primo)</persName>
+    <persName>Dianora de ’Ragona</persName>
     <note>figlia di Isabella e Ferrante primo</note>
    </person>
    <person xml:id="p-diego-missere">
-    <persName>Diego (missere)</persName>
+    <persName>Diego</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-diofebo-signore">
-    <persName>Diofebo (signore)</persName>
+    <persName>Diofebo</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-diomedes-carrafa-conte-de-magdaloni">
-    <persName>Diomedes Carrafa (conte de Magdaloni)</persName>
+    <persName>Diomedes Carrafa</persName>
     <note>conte de Magdaloni</note>
    </person>
    <person xml:id="p-dionisio-lippo-grassiere-nel-settembre-1561">
-    <persName>Dionisio Lippo (grassiere nel settembre 1561)</persName>
+    <persName>Dionisio Lippo</persName>
     <note>grassiere nel settembre 1561</note>
    </person>
    <person xml:id="p-dommenicho-signore-d">
-    <persName>Dommenicho (signore D.)</persName>
+    <persName>Dommenicho</persName>
     <note>signore D.</note>
    </person>
    <person xml:id="p-dommicio-caracziola-signore">
-    <persName>Dommicio Caracziola (signore)</persName>
+    <persName>Dommicio Caracziola</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-domminicho-dell-isola-de-l-isola">
-    <persName>Domminicho dell’Isola (de l’Isola)</persName>
+    <persName>Domminicho dell’Isola</persName>
     <note>de l’Isola</note>
    </person>
    <person xml:id="p-amelfe-duca-de-a">
-    <persName>duca de Amelfe (duca de A.)</persName>
+    <persName>duca de Amelfe</persName>
     <note>duca de A.</note>
    </person>
    <person xml:id="p-candia-duca-de-c">
-    <persName>duca de Candia (duca de C.)</persName>
+    <persName>duca de Candia</persName>
     <note>duca de C.</note>
    </person>
    <person xml:id="p-gravina-duca-de-g-de-casa-ursina">
-    <persName>duca de Gravina (duca de G. de casa Ursina)</persName>
+    <persName>duca de Gravina</persName>
     <note>duca de G. de casa Ursina</note>
    </person>
    <person xml:id="p-milana-duca-de-m-filippo-maria-visconti">
-    <persName>duca de Milana (duca de M. (Filippo Maria Visconti)</persName>
+    <persName>duca de Milana</persName>
     <note>duca de M. (Filippo Maria Visconti)</note>
    </person>
    <person xml:id="p-milana-duca-de-m-francesco-sforza">
-    <persName>duca de Milana (duca de M. (Francesco Sforza)</persName>
+    <persName>duca de Milana</persName>
     <note>duca de M. (Francesco Sforza)</note>
    </person>
    <person xml:id="p-milana-duca-de-m-gian-galeazzo-maria-sforza">
-    <persName>duca de Milana (duca de M. (Gian Galeazzo Maria Sforza)</persName>
+    <persName>duca de Milana</persName>
     <note>duca de M. (Gian Galeazzo Maria Sforza)</note>
    </person>
    <person xml:id="p-milano-duca-de-m-gian-galeazzo-visconti">
-    <persName>duca de Milano (duca de M. (Gian Galeazzo Visconti)</persName>
+    <persName>duca de Milano</persName>
     <note>duca de M. (Gian Galeazzo Visconti)</note>
    </person>
    <person xml:id="p-montragone-duca-de-m-de-casa-carrafa">
-    <persName>duca de Montragone (duca de M. de casa Carrafa)</persName>
+    <persName>duca de Montragone</persName>
     <note>duca de M. de casa Carrafa</note>
    </person>
    <person xml:id="p-namurs-duca-de-n">
-    <persName>duca de Namurs (duca de N.)</persName>
+    <persName>duca de Namurs</persName>
     <note>duca de N.</note>
    </person>
    <person xml:id="p-sessa-duca-de-s">
-    <persName>duca de Sessa (duca de S.)</persName>
+    <persName>duca de Sessa</persName>
     <note>duca de S.</note>
    </person>
    <person xml:id="p-sora-duca-de-s">
-    <persName>duca de Sora (duca de S.)</persName>
+    <persName>duca de Sora</persName>
     <note>duca de S.</note>
    </person>
    <person xml:id="p-manues-ducha-de-m">
-    <persName>ducha de Manues (ducha de M.)</persName>
+    <persName>ducha de Manues</persName>
     <note>ducha de M.</note>
    </person>
    <person xml:id="p-milana-ducha-de-m-ludovico-il-moro">
-    <persName>ducha de Milana (ducha de M. (Ludovico Il Moro)</persName>
+    <persName>ducha de Milana</persName>
     <note>ducha de M. (Ludovico Il Moro)</note>
    </person>
    <person xml:id="p-sessa-ducha-de-s">
-    <persName>ducha de Sessa (ducha de S.)</persName>
+    <persName>ducha de Sessa</persName>
     <note>ducha de S.</note>
    </person>
    <person xml:id="p-celano-duchessa-de-c">
-    <persName>duchessa de Celano (duchessa de C.)</persName>
+    <persName>duchessa de Celano</persName>
     <note>duchessa de C.</note>
    </person>
    <person xml:id="p-sessa-duchessa-de-s">
-    <persName>duchessa de Sessa (duchessa de S.)</persName>
+    <persName>duchessa de Sessa</persName>
     <note>duchessa de S.</note>
    </person>
    <person xml:id="p-ducho-de-magada-don">
-    <persName>Ducho de Magada (don)</persName>
+    <persName>Ducho de Magada</persName>
     <note>don</note>
    </person>
    <person xml:id="p-adversa-episcopo-de-a">
-    <persName>episcopo de Adversa (episcopo de A.)</persName>
+    <persName>episcopo de Adversa</persName>
     <note>episcopo de A.</note>
    </person>
    <person xml:id="p-thiano-episcopo-de-t">
-    <persName>episcopo de Thiano (episcopo de T.)</persName>
+    <persName>episcopo de Thiano</persName>
     <note>episcopo de T.</note>
    </person>
    <person xml:id="p-ercoles-de-ferrara-ducha">
-    <persName>Ercoles de Ferrara (ducha)</persName>
+    <persName>Ercoles de Ferrara</persName>
     <note>ducha</note>
    </person>
    <person xml:id="p-ermes-signore">
-    <persName>Ermes (signore)</persName>
+    <persName>Ermes</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-errico">
     <persName>Errico</persName>
    </person>
    <person xml:id="p-errico-don">
-    <persName>Errico (don)</persName>
+    <persName>Errico</persName>
     <note>don</note>
    </person>
    <person xml:id="p-eva">
@@ -985,53 +981,53 @@
     <persName>Fabio Testa</persName>
    </person>
    <person xml:id="p-federicho-don">
-    <persName>Federicho (don)</persName>
+    <persName>Federicho</persName>
     <idno type="URI">https://www.wikidata.org/wiki/Q264060</idno>
     <note>don</note>
    </person>
+   <person xml:id="p-federicho-imperatore">
+    <persName>Federicho</persName>
+    <note>imperatore</note>
+   </person>
    <person xml:id="p-federicho-imperatore-federico-ii">
-    <persName>Federicho (imperatore (Federico II)</persName>
+    <persName>Federicho</persName>
     <idno type="URI">https://www.wikidata.org/wiki/Q130221</idno>
     <note>imperatore (Federico II)</note>
    </person>
-   <person xml:id="p-federicho-imperatore">
-    <persName>Federicho (imperatore)</persName>
-    <note>imperatore</note>
-   </person>
    <person xml:id="p-federicho-de-curtis-de-la-cava-iodece-de-la-terra-">
-    <persName>Federicho de Curtis de la Cava (iodece de la terra il 10 settembre 1551)</persName>
+    <persName>Federicho de Curtis de la Cava</persName>
     <note>iodece de la terra il 10 settembre 1551</note>
    </person>
    <person xml:id="p-federico-don">
-    <persName>Federico (don)</persName>
+    <persName>Federico</persName>
     <note>don</note>
    </person>
    <person xml:id="p-federico-de-monforte-signore">
-    <persName>Federico de Monforte (signore)</persName>
+    <persName>Federico de Monforte</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-felippo-don">
-    <persName>Felippo (don)</persName>
+    <persName>Felippo</persName>
     <note>don</note>
    </person>
    <person xml:id="p-felippo-re">
-    <persName>Felippo (re)</persName>
+    <persName>Felippo</persName>
     <note>re</note>
    </person>
    <person xml:id="p-felippo-de-francza-re">
-    <persName>Felippo de Francza (re)</persName>
+    <persName>Felippo de Francza</persName>
     <note>re</note>
    </person>
    <person xml:id="p-felippo-maria-sforcza">
     <persName>Felippo Maria Sforcza</persName>
    </person>
    <person xml:id="p-ferrante-duca">
-    <persName>Ferrante (duca)</persName>
+    <persName>Ferrante</persName>
     <idno type="URI">https://www.wikidata.org/wiki/Q708932</idno>
     <note>duca</note>
    </person>
    <person xml:id="p-ferrante-re-di-spagna">
-    <persName>Ferrante (re di Spagna)</persName>
+    <persName>Ferrante</persName>
     <note>re di Spagna</note>
    </person>
    <person xml:id="p-ferrante-de-consaga">
@@ -1041,39 +1037,39 @@
     <persName>Ferrante de Thiano</persName>
    </person>
    <person xml:id="p-ferrante-i-duca-di-calabria">
-    <persName>Ferrante I (duca di Calabria)</persName>
+    <persName>Ferrante I</persName>
     <idno type="URI">https://www.wikidata.org/wiki/Q437838</idno>
     <note>duca di Calabria</note>
    </person>
    <person xml:id="p-ferrate-carrafha-signore">
-    <persName>Ferrate Carrafha (signore)</persName>
+    <persName>Ferrate Carrafha</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-fiella-fuscolillo-de-sessa-madamma">
-    <persName>Fiella Fuscolillo de Sessa (madamma)</persName>
+    <persName>Fiella Fuscolillo de Sessa</persName>
     <note>madamma</note>
    </person>
    <person xml:id="p-foies-la-germana-de-f">
-    <persName>Foies (la Germana de F.)</persName>
+    <persName>Foies</persName>
     <note>la Germana de F.</note>
    </person>
    <person xml:id="p-fonseca">
     <persName>Fonseca</persName>
    </person>
    <person xml:id="p-frabicio-colonda-capitano-di-re-federico-d-aragona">
-    <persName>Frabicio Colonda (capitano di re Federico d’Aragona)</persName>
+    <persName>Frabicio Colonda</persName>
     <note>capitano di re Federico d’Aragona</note>
    </person>
    <person xml:id="p-frabicio-maramaldo-signore-frabicio-maramaulo-colo">
-    <persName>Frabicio Maramaldo (signore Frabicio Maramaulo colonello)</persName>
+    <persName>Frabicio Maramaldo</persName>
     <note>signore Frabicio Maramaulo colonello</note>
    </person>
    <person xml:id="p-fracischo-don">
-    <persName>Fracischo (don)</persName>
+    <persName>Fracischo</persName>
     <note>don</note>
    </person>
    <person xml:id="p-fracisco-antonio-vilgliano-signore">
-    <persName>Fracisco Antonio Vilgliano (signore)</persName>
+    <persName>Fracisco Antonio Vilgliano</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-fracisco-carrafa-cavaliere-napoletano-inviato-da-r">
@@ -1081,11 +1077,11 @@
     <note>cavaliere napoletano inviato da regina Giovanna II a chieder</note>
    </person>
    <person xml:id="p-fracisco-coppula-missere">
-    <persName>Fracisco Coppula (missere)</persName>
+    <persName>Fracisco Coppula</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-fracisco-cortellaro-mastro">
-    <persName>Fracisco Cortellaro (mastro)</persName>
+    <persName>Fracisco Cortellaro</persName>
     <note>mastro</note>
    </person>
    <person xml:id="p-fracisco-de-aragona">
@@ -1095,162 +1091,161 @@
     <persName>Fracisco de Pari</persName>
    </person>
    <person xml:id="p-fracisco-de-santella-missere">
-    <persName>Fracisco de Santella (missere)</persName>
+    <persName>Fracisco de Santella</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-fracisco-fuscolillo-muore-nel-1556">
-    <persName>Fracisco Fuscolillo (muore nel 1556)</persName>
+    <persName>Fracisco Fuscolillo</persName>
     <note>muore nel 1556</note>
    </person>
    <person xml:id="p-fracisco-galiaczo-maria-figlio-di-bianca">
-    <persName>Fracisco Galiaczo Maria (figlio di Bianca)</persName>
+    <persName>Fracisco Galiaczo Maria</persName>
     <note>figlio di Bianca</note>
    </person>
    <person xml:id="p-fracisco-gattola-de-gaeta-castellano-di-aversa">
-    <persName>Fracisco Gattola de Gaeta (castellano di Aversa)</persName>
+    <persName>Fracisco Gattola de Gaeta</persName>
     <note>castellano di Aversa</note>
    </person>
    <person xml:id="p-fracisco-pagano-iudece-de-sessa">
-    <persName>Fracisco Pagano (iudece de Sessa)</persName>
+    <persName>Fracisco Pagano</persName>
     <note>iudece de Sessa</note>
    </person>
    <person xml:id="p-fracisco-pandone-missere">
-    <persName>Fracisco Pandone (missere)</persName>
+    <persName>Fracisco Pandone</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-francesca-fuscolillo">
     <persName>Francesca Fuscolillo</persName>
    </person>
    <person xml:id="p-francisco-de-ifuni-fra">
-    <persName>Francisco de Ifuni (fra)</persName>
+    <persName>Francisco de Ifuni</persName>
     <note>fra</note>
    </person>
    <person xml:id="p-francisco-de-milana-duca">
-    <persName>Francisco de Milana (duca)</persName>
+    <persName>Francisco de Milana</persName>
     <note>duca</note>
    </person>
    <person xml:id="p-francisco-de-ronda-detto-ronno">
-    <persName>Francisco de Ronda (detto Ronno)</persName>
+    <persName>Francisco de Ronda</persName>
     <note>detto Ronno</note>
    </person>
    <person xml:id="p-francisco-monczeracza-locotenete-ispano-de-la-cita">
-    <persName>Francisco Monczeracza (locotenete ispano de la cità de Sessa)</persName>
+    <persName>Francisco Monczeracza</persName>
     <note>locotenete ispano de la cità de Sessa</note>
    </person>
    <person xml:id="p-francisco-salamone-missere">
-    <persName>Francisco Salamone (missere)</persName>
+    <persName>Francisco Salamone</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-francisco-zurlo">
     <persName>Francisco Zurlo</persName>
    </person>
    <person xml:id="p-fundorum-commites">
-    <persName>Fundorum (commites)</persName>
+    <persName>Fundorum</persName>
     <note>commites</note>
    </person>
    <person xml:id="p-fuscolillus-de-sessa">
     <persName>Fuscolillus de Sessa</persName>
    </person>
    <person xml:id="p-gaffo-de-divisiaco-conte-de-terlicze">
-    <persName>Gaffo de Divisiaco (conte de Terlicze)</persName>
+    <persName>Gaffo de Divisiaco</persName>
     <note>conte de Terlicze</note>
    </person>
    <person xml:id="p-gaimaro-prencepe-de-salerno">
-    <persName>Gaimaro (prencepe de Salerno)</persName>
+    <persName>Gaimaro</persName>
     <note>prencepe de Salerno</note>
    </person>
    <person xml:id="p-galeacio-iaczo-florimonte-o">
     <persName>Galeacio (-iaczo) Florimonte (-o)</persName>
-    <note>-iaczo) Florimonte (-o)</note>
    </person>
    <person xml:id="p-galiaczo-maria-spina-duca-de-milano">
-    <persName>Galiaczo Maria Spina (duca de Milano)</persName>
+    <persName>Galiaczo Maria Spina</persName>
     <note>duca de Milano</note>
    </person>
    <person xml:id="p-gando-de-pisa-conte">
-    <persName>Gando de Pisa (conte)</persName>
+    <persName>Gando de Pisa</persName>
     <note>conte</note>
    </person>
    <person xml:id="p-garzia-don">
-    <persName>Garzia (don)</persName>
+    <persName>Garzia</persName>
     <note>don</note>
    </person>
    <person xml:id="p-gasparro-fuscolillo-donno-gasparro">
-    <persName>Gasparro Fuscolillo (donno Gasparro)</persName>
+    <persName>Gasparro Fuscolillo</persName>
     <note>donno Gasparro</note>
    </person>
    <person xml:id="p-gentile-de-monte-aczano-capitano-de-gente-de-arme">
-    <persName>Gentile de Monte Aczano (capitano de gente de arme)</persName>
+    <persName>Gentile de Monte Aczano</persName>
     <note>capitano de gente de arme</note>
    </person>
    <person xml:id="p-gentile-de-montechiaro">
     <persName>Gentile de Montechiaro</persName>
    </person>
    <person xml:id="p-geronimo-francese-sindaco-nel-1539">
-    <persName>Geronimo Francese (sindaco nel 1539)</persName>
+    <persName>Geronimo Francese</persName>
     <note>sindaco nel 1539</note>
    </person>
    <person xml:id="p-giarlet-madamma">
-    <persName>Giarlet (madamma)</persName>
+    <persName>Giarlet</persName>
     <note>madamma</note>
    </person>
    <person xml:id="p-gionfrancisco-verzuolo-de-la-rocca-de-monfino-scol">
-    <persName>Gionfrancisco Verzuolo de la Rocca de Monfino (scolaro)</persName>
+    <persName>Gionfrancisco Verzuolo de la Rocca de Monfino</persName>
     <note>scolaro</note>
    </person>
    <person xml:id="p-giorgio-de-orio-signor-don">
-    <persName>Giorgio de Orio (signor don)</persName>
+    <persName>Giorgio de Orio</persName>
     <note>signor don</note>
    </person>
    <person xml:id="p-gloctelglia-latro">
-    <persName>Gloctelglia (latro)</persName>
+    <persName>Gloctelglia</persName>
     <note>latro</note>
    </person>
    <person xml:id="p-goffrido-de-marsano-g-de-marczano">
-    <persName>Goffrido de Marsano (G. de Marczano)</persName>
+    <persName>Goffrido de Marsano</persName>
     <note>G. de Marczano</note>
    </person>
    <person xml:id="p-gogliermo-duca-nipote-di-roberto-il-guiscardo">
-    <persName>Gogliermo (duca (nipote di Roberto il Guiscardo)</persName>
+    <persName>Gogliermo</persName>
     <note>duca (nipote di Roberto il Guiscardo)</note>
    </person>
    <person xml:id="p-golglelmo-ruffo-conte-de-ianopoli">
-    <persName>Golglelmo Ruffo (conte de Ianopoli)</persName>
+    <persName>Golglelmo Ruffo</persName>
     <note>conte de Ianopoli</note>
    </person>
    <person xml:id="p-golglielmo-bon-g-guglielmo-ii-il-buono">
-    <persName>Golglielmo (bon G. (Guglielmo II il Buono)</persName>
+    <persName>Golglielmo</persName>
     <note>bon G. (Guglielmo II il Buono)</note>
    </person>
    <person xml:id="p-golgliermo-quisquardo">
     <persName>Golgliermo Quisquardo</persName>
    </person>
    <person xml:id="p-gregorio-papa">
-    <persName>Gregorio (papa)</persName>
+    <persName>Gregorio</persName>
     <note>papa</note>
    </person>
    <person xml:id="p-gringano-de-sabrano-conte-de-ariano">
-    <persName>Gringano de Sabrano (conte de Ariano)</persName>
+    <persName>Gringano de Sabrano</persName>
     <note>conte de Ariano</note>
    </person>
    <person xml:id="p-grofido-gaitano-de-alagno-nipote-di-papa-bonifacio">
-    <persName>Grofido Gaitano de Alagno (nipote di papa Bonifacio)</persName>
+    <persName>Grofido Gaitano de Alagno</persName>
     <note>nipote di papa Bonifacio</note>
    </person>
    <person xml:id="p-guastaferro-de-gaeta-episcopo-di-sessa">
-    <persName>Guastaferro de Gaeta (episcopo di Sessa)</persName>
+    <persName>Guastaferro de Gaeta</persName>
     <note>episcopo di Sessa</note>
    </person>
    <person xml:id="p-guasto-marchese-de-lo-g">
-    <persName>Guasto (marchese de lo G.)</persName>
+    <persName>Guasto</persName>
     <note>marchese de lo G.</note>
    </person>
    <person xml:id="p-guasto-marchese-del-g">
-    <persName>Guasto (marchese del G.)</persName>
+    <persName>Guasto</persName>
     <note>marchese del G.</note>
    </person>
    <person xml:id="p-guilienimo-guilienimus-secundo">
-    <persName>Guilienimo (Guilienimus secundo)</persName>
+    <persName>Guilienimo</persName>
     <note>Guilienimus secundo</note>
    </person>
    <person xml:id="p-gulglelmo-goglielmo-figlio-di-re-rogiero-e-padre-d">
@@ -1258,15 +1253,15 @@
     <note>Goglielmo figlio di re Rogiero e padre di Rugiero</note>
    </person>
    <person xml:id="p-gulienimus-filius-rogeri">
-    <persName>Gulienimus (filius Rogeri)</persName>
+    <persName>Gulienimus</persName>
     <note>filius Rogeri</note>
    </person>
    <person xml:id="p-gullelmo-de-la-ficarra-partecipa-alla-disfida-di-b">
-    <persName>Gullelmo de la Ficarra (partecipa alla disfida di Barletta)</persName>
+    <persName>Gullelmo de la Ficarra</persName>
     <note>partecipa alla disfida di Barletta</note>
    </person>
    <person xml:id="p-hectorre-de-regnonnibus-camerario-del-sacro-regio-">
-    <persName>Hectorre de Regnonnibus (camerario del sacro Regio Consilio)</persName>
+    <persName>Hectorre de Regnonnibus</persName>
     <note>camerario del sacro Regio Consilio</note>
    </person>
    <person xml:id="p-hectorre-ferramoscha">
@@ -1276,11 +1271,11 @@
     <persName>Hectorre Romano</persName>
    </person>
    <person xml:id="p-herricho-di-svevia-imperatore">
-    <persName>Herricho di Svevia (imperatore)</persName>
+    <persName>Herricho di Svevia</persName>
     <note>imperatore</note>
    </person>
    <person xml:id="p-herrico-don">
-    <persName>Herrico (don)</persName>
+    <persName>Herrico</persName>
     <note>don</note>
    </person>
    <person xml:id="p-hieronimo-cerello-procuratore-di-don-petro-de-tole">
@@ -1288,7 +1283,7 @@
     <note>procuratore di don Petro de Toleto nel 1546</note>
    </person>
    <person xml:id="p-hieronimo-cortellaro-coltellinaio-cfr-d-ambra">
-    <persName>Hieronimo Cortellaro (coltellinaio’ cfr. D’AMBRA)</persName>
+    <persName>Hieronimo Cortellaro</persName>
     <note>coltellinaio’ cfr. D’AMBRA</note>
    </person>
    <person xml:id="p-hieronimo-de-transa-sindico-per-gentilomo-il-9-set">
@@ -1296,92 +1291,92 @@
     <note>sindico per gentilomo il 9 settembre 1561</note>
    </person>
    <person xml:id="p-hieronimo-martino-notare">
-    <persName>Hieronimo Martino (notare)</persName>
+    <persName>Hieronimo Martino</persName>
     <note>notare</note>
    </person>
    <person xml:id="p-hyeronimo-de-la-marra-archidiacono-et-vicario-de-s">
-    <persName>Hyeronimo de la Marra (archidiacono et vicario de Sessa)</persName>
+    <persName>Hyeronimo de la Marra</persName>
     <note>archidiacono et vicario de Sessa</note>
    </person>
    <person xml:id="p-iabaruso">
     <persName>Iabaruso</persName>
    </person>
    <person xml:id="p-iabattista-florimonte-messere">
-    <persName>Iabattista Florimonte (messere)</persName>
+    <persName>Iabattista Florimonte</persName>
     <note>messere</note>
    </person>
    <person xml:id="p-iacobello-pappacoda-gintilomo-de-segio-de-porto">
-    <persName>Iacobello Pappacoda (gintilomo de segio de Porto)</persName>
+    <persName>Iacobello Pappacoda</persName>
     <note>gintilomo de segio de Porto</note>
    </person>
    <person xml:id="p-iacobo-conte-de-la-marcha">
-    <persName>Iacobo (conte de la Marcha)</persName>
+    <persName>Iacobo</persName>
     <note>conte de la Marcha</note>
    </person>
    <person xml:id="p-iacobo-antonio-de-sanseverino-figlio-del-conte-di-">
-    <persName>Iacobo Antonio de Sanseverino (figlio del conte di Capaczia)</persName>
+    <persName>Iacobo Antonio de Sanseverino</persName>
     <note>figlio del conte di Capaczia</note>
    </person>
    <person xml:id="p-iacobo-atonio-principe-de-taranto">
-    <persName>Iacobo Atonio (principe de Taranto)</persName>
+    <persName>Iacobo Atonio</persName>
     <note>principe de Taranto</note>
    </person>
    <person xml:id="p-iacobo-candora-missere">
-    <persName>Iacobo Candora (missere)</persName>
+    <persName>Iacobo Candora</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-iacobo-de-ragona-re">
-    <persName>Iacobo de ’Ragona (re)</persName>
+    <persName>Iacobo de ’Ragona</persName>
     <note>re</note>
    </person>
    <person xml:id="p-iacobo-de-marczano-figlio-di-goffrido-de-m">
-    <persName>Iacobo de Marczano (figlio di Goffrido de M.)</persName>
+    <persName>Iacobo de Marczano</persName>
     <note>figlio di Goffrido de M.</note>
    </person>
    <person xml:id="p-iacobo-de-monte-agano">
     <persName>Iacobo de Monte Agano</persName>
    </person>
    <person xml:id="p-iacobo-de-romagna-conte">
-    <persName>Iacobo de Romagna (conte)</persName>
+    <persName>Iacobo de Romagna</persName>
     <note>conte</note>
    </person>
    <person xml:id="p-iacobo-de-urso-de-gaeta-castellano-di-sancto-eramo">
-    <persName>Iacobo de Urso de Gaeta (castellano di Sancto Eramo di Napoli)</persName>
+    <persName>Iacobo de Urso de Gaeta</persName>
     <note>castellano di Sancto Eramo di Napoli</note>
    </person>
    <person xml:id="p-iacobo-galgano-conte-cammerligno">
-    <persName>Iacobo Galgano (conte cammerligno)</persName>
+    <persName>Iacobo Galgano</persName>
     <note>conte cammerligno</note>
    </person>
    <person xml:id="p-iacobo-ioanni-conte">
-    <persName>Iacobo Ioanni (conte)</persName>
+    <persName>Iacobo Ioanni</persName>
     <note>conte</note>
    </person>
    <person xml:id="p-iacobo-neczio">
     <persName>Iacobo Neczio</persName>
    </person>
    <person xml:id="p-iacobo-niffho-capitano-del-mercato-nel-settembre-1">
-    <persName>Iacobo Niffho (capitano del mercato nel settembre 1545)</persName>
+    <persName>Iacobo Niffho</persName>
     <note>capitano del mercato nel settembre 1545</note>
    </person>
    <person xml:id="p-iacovo-de-ledesme-grassiere-nel-settembre-1543">
-    <persName>Iacovo de Ledesme (grassiere nel settembre 1543)</persName>
+    <persName>Iacovo de Ledesme</persName>
     <note>grassiere nel settembre 1543</note>
    </person>
    <person xml:id="p-iambactista-de-transa-grassiere-nel-1545">
-    <persName>Iambactista de Transa (grassiere nel 1545)</persName>
+    <persName>Iambactista de Transa</persName>
     <note>grassiere nel 1545</note>
    </person>
    <person xml:id="p-iambactista-manso-missere">
-    <persName>Iambactista Manso (missere)</persName>
+    <persName>Iambactista Manso</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-iambactista-russo-missere">
-    <persName>Iambactista Russo (missere)</persName>
+    <persName>Iambactista Russo</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-iambelardino-de-riccha-missere">
-    <persName>Iambelardino de Riccha (missere)</persName>
+    <persName>Iambelardino de Riccha</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-iambelardino-de-transa">
@@ -1395,7 +1390,7 @@
     <note>la sua compagnia viene a Sessa il 26 settembre 1556</note>
    </person>
    <person xml:id="p-iannaderno-missere">
-    <persName>Iannaderno (missere)</persName>
+    <persName>Iannaderno</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-ianthomasi-de-citello-sindico-per-citadino-il-1-se">
@@ -1406,7 +1401,7 @@
     <persName>Iesù</persName>
    </person>
    <person xml:id="p-castiglia-infante-de-c">
-    <persName>infante de Castiglia (infante de C.)</persName>
+    <persName>infante de Castiglia</persName>
     <note>infante de C.</note>
    </person>
    <person xml:id="p-innocentio-iv">
@@ -1419,15 +1414,15 @@
     <persName>Ioambacteo Grella de Cascano</persName>
    </person>
    <person xml:id="p-ioambactista-de-benabolo-marito-di-lucrecia-carazi">
-    <persName>Ioambactista de Benabolo (marito di Lucrecia Caraziola)</persName>
+    <persName>Ioambactista de Benabolo</persName>
     <note>marito di Lucrecia Caraziola</note>
    </person>
    <person xml:id="p-ioambactista-de-citello-veneciano-de-sessa">
-    <persName>Ioambactista de Citello (veneciano de Sessa)</persName>
+    <persName>Ioambactista de Citello</persName>
     <note>veneciano de Sessa</note>
    </person>
    <person xml:id="p-ioambactista-de-pino-prothometico">
-    <persName>Ioambactista de Pino (prothometico)</persName>
+    <persName>Ioambactista de Pino</persName>
     <note>prothometico</note>
    </person>
    <person xml:id="p-ioambactista-scandasoce">
@@ -1438,11 +1433,11 @@
     <note>compone un’egloga pastorale recitata il 26 giugno 1549</note>
    </person>
    <person xml:id="p-ioambelardino-dommiciano-clerico">
-    <persName>Ioambelardino Dommiciano (clerico)</persName>
+    <persName>Ioambelardino Dommiciano</persName>
     <note>clerico</note>
    </person>
    <person xml:id="p-ioambernardo-de-richa-grassiere-nel-settembre-1560">
-    <persName>Ioambernardo de Richa (grassiere nel settembre 1560)</persName>
+    <persName>Ioambernardo de Richa</persName>
     <note>grassiere nel settembre 1560</note>
    </person>
    <person xml:id="p-ioan-bracalone-e-tra-i-tredici-italiani-nella-disf">
@@ -1453,19 +1448,19 @@
     <persName>Ioan Colles</persName>
    </person>
    <person xml:id="p-ioan-galiecho-signore">
-    <persName>Ioan Galiecho (signore)</persName>
+    <persName>Ioan Galiecho</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-ioan-ramiero-factore-del-duca-di-sessa">
-    <persName>Ioan Ramiero (factore del duca di Sessa)</persName>
+    <persName>Ioan Ramiero</persName>
     <note>factore del duca di Sessa</note>
    </person>
    <person xml:id="p-ioan-vicencio-de-maris-de-napuli-notare">
-    <persName>Ioan Vicencio de Maris de Napuli (notare)</persName>
+    <persName>Ioan Vicencio de Maris de Napuli</persName>
     <note>notare</note>
    </person>
    <person xml:id="p-ioanfrancisco-de-transa-figlio-di-agustino">
-    <persName>Ioanfrancisco de Transa (figlio di Agustino)</persName>
+    <persName>Ioanfrancisco de Transa</persName>
     <note>figlio di Agustino</note>
    </person>
    <person xml:id="p-ioanfrancisco-martino-de-sessa">
@@ -1476,15 +1471,15 @@
     <note>sindaco per gentilomo nel settembre 1556</note>
    </person>
    <person xml:id="p-ioanfrancisco-russo-medico">
-    <persName>Ioanfrancisco Russo (medico)</persName>
+    <persName>Ioanfrancisco Russo</persName>
     <note>medico</note>
    </person>
    <person xml:id="p-ioanfrancisco-soave-figlio-di-fiella-fuscolillo">
-    <persName>Ioanfrancisco Soave (figlio di Fiella Fuscolillo)</persName>
+    <persName>Ioanfrancisco Soave</persName>
     <note>figlio di Fiella Fuscolillo</note>
    </person>
    <person xml:id="p-ioanlione-de-castello-sindaco-nel-1557">
-    <persName>Ioanlione de Castello (sindaco nel 1557)</persName>
+    <persName>Ioanlione de Castello</persName>
     <note>sindaco nel 1557</note>
    </person>
    <person xml:id="p-ioanloisi-de-cristiano">
@@ -1494,29 +1489,29 @@
     <persName>Ioanloisi Pascali</persName>
    </person>
    <person xml:id="p-ioanmichele-russo-ioanmichele">
-    <persName>Ioanmichele Russo [Ioanmichele</persName>
+    <persName>Ioanmichele Russo</persName>
    </person>
    <person xml:id="p-ioanna-madre-di-carlo-v-imperatore">
-    <persName>Ioanna (madre di Carlo V imperatore)</persName>
+    <persName>Ioanna</persName>
     <note>madre di Carlo V imperatore</note>
    </person>
    <person xml:id="p-ioanna-regina">
-    <persName>Ioanna (regina)</persName>
+    <persName>Ioanna</persName>
     <note>regina</note>
    </person>
    <person xml:id="p-ioanna-maria-de-ragona">
     <persName>Ioanna Maria de ’Ragona</persName>
    </person>
    <person xml:id="p-ioanne-brascio-conte">
-    <persName>Ioanne Brascio (conte)</persName>
+    <persName>Ioanne Brascio</persName>
     <note>conte</note>
    </person>
    <person xml:id="p-ioanni-conte">
-    <persName>Ioanni (conte)</persName>
+    <persName>Ioanni</persName>
     <note>conte</note>
    </person>
    <person xml:id="p-ioanni-don">
-    <persName>Ioanni (don)</persName>
+    <persName>Ioanni</persName>
     <note>don</note>
    </person>
    <person xml:id="p-ioanni-accoreczamuro-gran-cancelliere-de-dicto-reg">
@@ -1524,7 +1519,7 @@
     <note>gran cancelliere de dicto regno; ufficiale al seguito di Car</note>
    </person>
    <person xml:id="p-ioanni-andrea-de-andreamo-messere">
-    <persName>Ioanni Andrea de Andreamo (messere)</persName>
+    <persName>Ioanni Andrea de Andreamo</persName>
     <note>messere</note>
    </person>
    <person xml:id="p-ioanni-andrea-de-pippo">
@@ -1535,55 +1530,55 @@
     <note>duca de Sessa e figlio di Iacobo de Marczano</note>
    </person>
    <person xml:id="p-ioanni-antonio-de-prata-mastro">
-    <persName>Ioanni Antonio de Prata (mastro)</persName>
+    <persName>Ioanni Antonio de Prata</persName>
     <note>mastro</note>
    </person>
    <person xml:id="p-ioanni-antonio-de-stefhaniello-mastro">
-    <persName>Ioanni Antonio de Stefhaniello (mastro)</persName>
+    <persName>Ioanni Antonio de Stefhaniello</persName>
     <note>mastro</note>
    </person>
    <person xml:id="p-ioanni-battista-gaczella-capitano-di-fanteria">
-    <persName>Ioanni Battista Gaczella (capitano di fanteria)</persName>
+    <persName>Ioanni Battista Gaczella</persName>
     <note>capitano di fanteria</note>
    </person>
    <person xml:id="p-ioanni-caracziola-sir">
-    <persName>Ioanni Caracziola (sir)</persName>
+    <persName>Ioanni Caracziola</persName>
     <note>sir</note>
    </person>
    <person xml:id="p-ioanni-carczione-mastro">
-    <persName>Ioanni Carczione (mastro)</persName>
+    <persName>Ioanni Carczione</persName>
     <note>mastro</note>
    </person>
    <person xml:id="p-ioanni-colglio-ispano">
-    <persName>Ioanni Colglio (ispano)</persName>
+    <persName>Ioanni Colglio</persName>
     <note>ispano</note>
    </person>
    <person xml:id="p-ioanni-corpocza">
     <persName>Ioanni Corpocza</persName>
    </person>
    <person xml:id="p-ioanni-de-agioia-duca">
-    <persName>Ioanni de Agioia (duca)</persName>
+    <persName>Ioanni de Agioia</persName>
     <idno type="URI">https://www.wikidata.org/wiki/Q721244</idno>
     <note>duca</note>
    </person>
    <person xml:id="p-ioanni-de-aragona-muore-il-4-ottobre-1496">
-    <persName>Ioanni de Aragona (muore il 4 ottobre 1496)</persName>
+    <persName>Ioanni de Aragona</persName>
     <note>muore il 4 ottobre 1496</note>
    </person>
    <person xml:id="p-ioanni-de-corillano-conte-de-corillano">
-    <persName>Ioanni de Corillano (conte de Corillano)</persName>
+    <persName>Ioanni de Corillano</persName>
     <note>conte de Corillano</note>
    </person>
    <person xml:id="p-ioanni-de-iuliano-canonico">
-    <persName>Ioanni de Iuliano (canonico)</persName>
+    <persName>Ioanni de Iuliano</persName>
     <note>canonico</note>
    </person>
    <person xml:id="p-ioanni-de-medella-canonico">
-    <persName>Ioanni de Medella (canonico)</persName>
+    <persName>Ioanni de Medella</persName>
     <note>canonico</note>
    </person>
    <person xml:id="p-ioanni-de-monforte-conte-de-monforte">
-    <persName>Ioanni de Monforte (conte de Monforte)</persName>
+    <persName>Ioanni de Monforte</persName>
     <note>conte de Monforte</note>
    </person>
    <person xml:id="p-ioanni-de-proceta-capo-della-ribellione-di-sicilia">
@@ -1591,11 +1586,11 @@
     <note>capo della ribellione di Sicilia contro re Carlo</note>
    </person>
    <person xml:id="p-ioanni-de-vintemiglia-signore">
-    <persName>Ioanni de Vintemiglia (signore)</persName>
+    <persName>Ioanni de Vintemiglia</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-ioanni-floradasa-notare">
-    <persName>Ioanni Floradasa (notare)</persName>
+    <persName>Ioanni Floradasa</persName>
     <note>notare</note>
    </person>
    <person xml:id="p-ioanni-fusculillo">
@@ -1608,43 +1603,43 @@
     <persName>Ioanni Malavolta</persName>
    </person>
    <person xml:id="p-ioanni-mandarino-canonico">
-    <persName>Ioanni Mandarino (canonico)</persName>
+    <persName>Ioanni Mandarino</persName>
     <note>canonico</note>
    </person>
    <person xml:id="p-ioanni-pascali-de-sessa">
     <persName>Ioanni Pascali de Sessa</persName>
    </person>
    <person xml:id="p-ioanni-thomasi-bove-notare">
-    <persName>Ioanni Thomasi Bove (notare)</persName>
+    <persName>Ioanni Thomasi Bove</persName>
     <note>notare</note>
    </person>
    <person xml:id="p-ioanni-uvo-de-cardona">
     <persName>Ioanni Uvo de Cardona</persName>
    </person>
    <person xml:id="p-ioannifracisco-donno">
-    <persName>Ioannifracisco (donno)</persName>
+    <persName>Ioannifracisco</persName>
     <note>donno</note>
    </person>
    <person xml:id="p-ioanpaulo-de-asperello-signore">
-    <persName>Ioanpaulo de Asperello (signore)</persName>
+    <persName>Ioanpaulo de Asperello</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-ioanpaulo-de-riccha-de-sessa">
     <persName>Ioanpaulo de Riccha de Sessa</persName>
    </person>
    <person xml:id="p-ioanpaulo-florimonte-dottore-in-legge">
-    <persName>Ioanpaulo Florimonte (dottore in legge)</persName>
+    <persName>Ioanpaulo Florimonte</persName>
     <note>dottore in legge</note>
    </person>
    <person xml:id="p-ioanpaulo-lanczalogna">
     <persName>Ioanpaulo Lanczalogna</persName>
    </person>
    <person xml:id="p-ioanpietri-de-zucchone-floradasa-ioanpetro-florada">
-    <persName>Ioanpietri de Zucchone Floradasa (Ioanpetro Floradasa de Sessa)</persName>
+    <persName>Ioanpietri de Zucchone Floradasa</persName>
     <note>Ioanpetro Floradasa de Sessa</note>
    </person>
    <person xml:id="p-ioanplacito-missere">
-    <persName>Ioanplacito (missere)</persName>
+    <persName>Ioanplacito</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-iohanna-regina-giovanna-ii-fa-ammazzare-il-gran-si">
@@ -1652,18 +1647,18 @@
     <note>regina (Giovanna II) fa ammazzare il gran siniscalco sir Ioa</note>
    </person>
    <person xml:id="p-iohanne-domino">
-    <persName>Iohanne (domino)</persName>
+    <persName>Iohanne</persName>
     <note>domino</note>
    </person>
    <person xml:id="p-iordano-ruffo-conte-de-montealto">
-    <persName>Iordano Ruffo (conte de Montealto)</persName>
+    <persName>Iordano Ruffo</persName>
     <note>conte de Montealto</note>
    </person>
    <person xml:id="p-iosia">
     <persName>Iosia</persName>
    </person>
    <person xml:id="p-iulia-fuscolillo-sposa-m-ioanfrancisco-martino-de-">
-    <persName>Iulia Fuscolillo (sposa m. Ioanfrancisco Martino de Sessa)</persName>
+    <persName>Iulia Fuscolillo</persName>
     <note>sposa m. Ioanfrancisco Martino de Sessa</note>
    </person>
    <person xml:id="p-iuliano-russo">
@@ -1673,7 +1668,7 @@
     <persName>Iulio</persName>
    </person>
    <person xml:id="p-iulio-conte">
-    <persName>Iulio (conte)</persName>
+    <persName>Iulio</persName>
     <note>conte</note>
    </person>
    <person xml:id="p-iulio-cossa">
@@ -1689,15 +1684,15 @@
     <persName>Laurenczo de Medicis</persName>
    </person>
    <person xml:id="p-laurentio-de-pippo-canonico-de-sessa">
-    <persName>Laurentio de Pippo (canonico de Sessa)</persName>
+    <persName>Laurentio de Pippo</persName>
     <note>canonico de Sessa</note>
    </person>
    <person xml:id="p-leonardo-de-pippo-messere">
-    <persName>Leonardo de Pippo (messere)</persName>
+    <persName>Leonardo de Pippo</persName>
     <note>messere</note>
    </person>
    <person xml:id="p-lione-de-lecestre-capitano-del-mercato-nel-settemb">
-    <persName>Lione de Lecestre (capitano del mercato nel settembre 1543)</persName>
+    <persName>Lione de Lecestre</persName>
     <note>capitano del mercato nel settembre 1543</note>
    </person>
    <person xml:id="p-lione-freda-capitano-del-mercato-nel-1-settembre-1">
@@ -1705,27 +1700,27 @@
     <note>capitano del mercato nel 1 settembre 1544</note>
    </person>
    <person xml:id="p-lione-fuscolillo-messere">
-    <persName>Lione Fuscolillo (messere)</persName>
+    <persName>Lione Fuscolillo</persName>
     <note>messere</note>
    </person>
    <person xml:id="p-lione-mercatante-de-sessa-messere">
-    <persName>Lione Mercatante de Sessa (messere)</persName>
+    <persName>Lione Mercatante de Sessa</persName>
     <note>messere</note>
    </person>
    <person xml:id="p-lione-tarracina-mastro-de-la-unciata-nel-1552">
-    <persName>Lione Tarracina (mastro de la Unciata nel 1552)</persName>
+    <persName>Lione Tarracina</persName>
     <note>mastro de la Unciata nel 1552</note>
    </person>
    <person xml:id="p-lisabetta-regina">
-    <persName>Lisabetta (regina)</persName>
+    <persName>Lisabetta</persName>
     <note>regina</note>
    </person>
    <person xml:id="p-lodovicho-re">
-    <persName>Lodovicho (re)</persName>
+    <persName>Lodovicho</persName>
     <note>re</note>
    </person>
    <person xml:id="p-lodovicho-sforcza-figlio-di-bianca-duchessa-di-mil">
-    <persName>Lodovicho Sforcza (figlio di Bianca duchessa di Milano)</persName>
+    <persName>Lodovicho Sforcza</persName>
     <note>figlio di Bianca duchessa di Milano</note>
    </person>
    <person xml:id="p-lodovico-de-abenavole-partecipa-alla-disfida-di-ba">
@@ -1733,33 +1728,33 @@
     <note>partecipa alla disfida di Barletta al seguito di Ettore Fier</note>
    </person>
    <person xml:id="p-loisi-re-l-de-casa-de-angioia">
-    <persName>Loisi (re L. de casa de Angioia)</persName>
+    <persName>Loisi</persName>
     <note>re L. de casa de Angioia</note>
    </person>
    <person xml:id="p-loisi-cossa-messere">
-    <persName>Loisi Cossa (messere)</persName>
+    <persName>Loisi Cossa</persName>
     <note>messere</note>
    </person>
    <person xml:id="p-loisi-de-pari-mastro">
-    <persName>Loisi de Pari (mastro)</persName>
+    <persName>Loisi de Pari</persName>
     <note>mastro</note>
    </person>
    <person xml:id="p-lopes-don">
-    <persName>Lopes (don)</persName>
+    <persName>Lopes</persName>
     <note>don</note>
    </person>
    <person xml:id="p-lorenczo-de-palma-de-lombardia">
     <persName>Lorenczo de Palma de Lombardia</persName>
    </person>
    <person xml:id="p-loyse-monsignore">
-    <persName>Loyse (monsignore)</persName>
+    <persName>Loyse</persName>
     <note>monsignore</note>
    </person>
    <person xml:id="p-luca-ioanni-de-lecestre">
     <persName>Luca Ioanni de Lecestre</persName>
    </person>
    <person xml:id="p-lucie-beate">
-    <persName>Lucie (beate)</persName>
+    <persName>Lucie</persName>
     <note>beate</note>
    </person>
    <person xml:id="p-lucilio-sessa">
@@ -1770,27 +1765,27 @@
     <note>moglie di Ioambactista de Benabolo acquista la balglia di Se</note>
    </person>
    <person xml:id="p-lucrecia-de-alangio-maddamma-l-de-a">
-    <persName>Lucrecia de Alangio (maddamma L. de A.)</persName>
+    <persName>Lucrecia de Alangio</persName>
     <note>maddamma L. de A.</note>
    </person>
    <person xml:id="p-luise-loisi-principe-di-taranto">
-    <persName>Luise (Loisi principe di Taranto)</persName>
+    <persName>Luise</persName>
     <note>Loisi principe di Taranto</note>
    </person>
    <person xml:id="p-luise-santo-luise-re-de-francza-luigi-ix">
-    <persName>Luise (santo Luise re de Francza (Luigi IX)</persName>
+    <persName>Luise</persName>
     <note>santo Luise re de Francza (Luigi IX)</note>
    </person>
    <person xml:id="p-luisi-de-toledo-don">
-    <persName>Luisi de Toledo (don)</persName>
+    <persName>Luisi de Toledo</persName>
     <note>don</note>
    </person>
    <person xml:id="p-macteo-bonella-barone-di-sicilia">
-    <persName>Macteo Bonella (barone di Sicilia)</persName>
+    <persName>Macteo Bonella</persName>
     <note>barone di Sicilia</note>
    </person>
    <person xml:id="p-macteo-cepolle-missere">
-    <persName>Macteo Cepolle (missere)</persName>
+    <persName>Macteo Cepolle</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-macteo-de-capua">
@@ -1801,19 +1796,19 @@
     <note>mastro de la Unciata il 1 settembre 1560</note>
    </person>
    <person xml:id="p-macthio-de-cristiano-idest-pascali-de-pascali">
-    <persName>Macthio de Cristiano (idest Pascali/de Pascali)</persName>
-    <note>idest Pascali/de Pascali</note>
+    <persName>Macthio de Cristiano</persName>
+    <note>idest Pascali / de Pascali</note>
    </person>
    <person xml:id="p-mactia-re-de-ugarie">
-    <persName>Mactia (re de Ugarie)</persName>
+    <persName>Mactia</persName>
     <note>re de Ugarie</note>
    </person>
    <person xml:id="p-mactio-mastro-napolitano">
-    <persName>Mactio (mastro napolitano)</persName>
+    <persName>Mactio</persName>
     <note>mastro napolitano</note>
    </person>
    <person xml:id="p-aragona-maddamma-de-a">
-    <persName>maddamma de Aragona (maddamma de A.)</persName>
+    <persName>maddamma de Aragona</persName>
     <note>maddamma de A.</note>
    </person>
    <person xml:id="p-madonna">
@@ -1825,11 +1820,11 @@
     <note>re</note>
    </person>
    <person xml:id="p-mangonte-inmassatore">
-    <persName>Mangonte (inmassatore)</persName>
+    <persName>Mangonte</persName>
     <note>inmassatore</note>
    </person>
    <person xml:id="p-manuppelli-comes">
-    <persName>Manuppelli (comes)</persName>
+    <persName>Manuppelli</persName>
     <note>comes</note>
    </person>
    <person xml:id="p-maomet-bagaczet-il-gran-turcho-nominato-m-b-muore-">
@@ -1845,79 +1840,79 @@
     <note>reverendo cardinale de Santa Croce de Ierusalem</note>
    </person>
    <person xml:id="p-civitella-marchese-de-c-de-santo-angelo">
-    <persName>marchese de Civitella (marchese de C. de Santo Angelo)</persName>
+    <persName>marchese de Civitella</persName>
     <note>marchese de C. de Santo Angelo</note>
    </person>
    <person xml:id="p-cotrone-marchese-de-c">
-    <persName>marchese de Cotrone (marchese de C.)</persName>
+    <persName>marchese de Cotrone</persName>
     <note>marchese de C.</note>
    </person>
    <person xml:id="p-ferrara-marchese-de-f">
-    <persName>marchese de Ferrara (marchese de F.)</persName>
+    <persName>marchese de Ferrara</persName>
     <note>marchese de F.</note>
    </person>
    <person xml:id="p-laina-marchese-de-l">
-    <persName>marchese de Laina (marchese de L.)</persName>
+    <persName>marchese de Laina</persName>
     <note>marchese de L.</note>
    </person>
    <person xml:id="p-lucito-marchese-de-l">
-    <persName>marchese de Lucito (marchese de L.)</persName>
+    <persName>marchese de Lucito</persName>
     <note>marchese de L.</note>
    </person>
    <person xml:id="p-pulignano-marchese-de-p">
-    <persName>marchese de Pulignano (marchese de P.)</persName>
+    <persName>marchese de Pulignano</persName>
     <note>marchese de P.</note>
    </person>
    <person xml:id="p-villafranca-marchese-de-v">
-    <persName>marchese de Villafranca (marchese de V.)</persName>
+    <persName>marchese de Villafranca</persName>
     <note>marchese de V.</note>
    </person>
    <person xml:id="p-marcho-antonio-cennella-de-sessa-notaro">
-    <persName>Marcho Antonio Cennella de Sessa (notaro)</persName>
+    <persName>Marcho Antonio Cennella de Sessa</persName>
     <note>notaro</note>
    </person>
    <person xml:id="p-marcho-antonio-de-loffreda-signore">
-    <persName>Marcho Antonio de Loffreda (signore)</persName>
+    <persName>Marcho Antonio de Loffreda</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-marcho-antonio-de-paulo-mastro-de-la-nunciata">
-    <persName>Marcho Antonio de Paulo (mastro de la Nunciata)</persName>
+    <persName>Marcho Antonio de Paulo</persName>
     <note>mastro de la Nunciata</note>
    </person>
    <person xml:id="p-marcho-antonio-rosa-mastro-portolano-il-1-settembr">
-    <persName>Marcho Antonio Rosa (mastro portolano il 1 settembre 1542)</persName>
+    <persName>Marcho Antonio Rosa</persName>
     <note>mastro portolano il 1 settembre 1542</note>
    </person>
    <person xml:id="p-marcho-antonnio-colonno-m-antonio">
-    <persName>Marcho Antonnio Colonno (M. Antonio)</persName>
+    <persName>Marcho Antonnio Colonno</persName>
     <note>M. Antonio</note>
    </person>
    <person xml:id="p-marcho-bove-donno">
-    <persName>Marcho Bove (donno)</persName>
+    <persName>Marcho Bove</persName>
     <note>donno</note>
    </person>
    <person xml:id="p-marcho-de-romano-de-sessa-suo-testamento">
-    <persName>Marcho de Romano de Sessa (suo testamento)</persName>
+    <persName>Marcho de Romano de Sessa</persName>
     <note>suo testamento</note>
    </person>
    <person xml:id="p-marcho-inpacio-grassiere-nel-settembre-1560">
-    <persName>Marcho Inpacio (grassiere nel settembre 1560)</persName>
+    <persName>Marcho Inpacio</persName>
     <note>grassiere nel settembre 1560</note>
    </person>
    <person xml:id="p-marcho-pichano-notaro">
-    <persName>Marcho Pichano (notaro)</persName>
+    <persName>Marcho Pichano</persName>
     <note>notaro</note>
    </person>
    <person xml:id="p-marcho-serracino-mastro">
-    <persName>Marcho Serracino (mastro)</persName>
+    <persName>Marcho Serracino</persName>
     <note>mastro</note>
    </person>
    <person xml:id="p-maria-autabella-madamma">
-    <persName>Maria Autabella (madamma)</persName>
+    <persName>Maria Autabella</persName>
     <note>madamma</note>
    </person>
    <person xml:id="p-marie-madalene-beate">
-    <persName>Marie Madalene (beate)</persName>
+    <persName>Marie Madalene</persName>
     <note>beate</note>
    </person>
    <person xml:id="p-marino-de-albenante">
@@ -1927,11 +1922,11 @@
     <persName>Marino dell’Aquila</persName>
    </person>
    <person xml:id="p-marino-pascale-donno">
-    <persName>Marino Pascale (donno)</persName>
+    <persName>Marino Pascale</persName>
     <note>donno</note>
    </person>
    <person xml:id="p-mario-de-lillo-notaio">
-    <persName>Mario de Lillo (notaio)</persName>
+    <persName>Mario de Lillo</persName>
     <note>notaio</note>
    </person>
    <person xml:id="p-mario-de-pissitello-mastro-de-la-unciata-il-1-sett">
@@ -1939,26 +1934,26 @@
     <note>mastro de la Unciata il 1 settembre 1560</note>
    </person>
    <person xml:id="p-martino-papa">
-    <persName>Martino (papa)</persName>
+    <persName>Martino</persName>
     <note>papa</note>
    </person>
    <person xml:id="p-martiranus">
     <persName>Martiranus</persName>
    </person>
    <person xml:id="p-masca-missere-masca">
-    <persName>Masca (missere Masca)</persName>
+    <persName>Masca</persName>
     <note>missere Masca</note>
    </person>
    <person xml:id="p-maumet-prende-costantinopoli-il-17-maggio-1452">
-    <persName>Maumet (prende Costantinopoli il 17 maggio 1452)</persName>
+    <persName>Maumet</persName>
     <note>prende Costantinopoli il 17 maggio 1452</note>
    </person>
    <person xml:id="p-maximiano-imperatore">
-    <persName>Maximiano (imperatore)</persName>
+    <persName>Maximiano</persName>
     <note>imperatore</note>
    </person>
    <person xml:id="p-melchiorre-de-arrera-signore">
-    <persName>Melchiorre de Arrera (signore)</persName>
+    <persName>Melchiorre de Arrera</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-michele-angelo-commissario-generale-de-la-grassa-d">
@@ -1966,46 +1961,46 @@
     <note>commissario generale de la grassa del grano</note>
    </person>
    <person xml:id="p-micio-de-pascali-cristiano-capitano-del-mercato-ne">
-    <persName>Micio de Pascali Cristiano (capitano del mercato nell’agosto 1546)</persName>
+    <persName>Micio de Pascali Cristiano</persName>
     <note>capitano del mercato nell’agosto 1546</note>
    </person>
    <person xml:id="p-micio-de-roccha-sindaco-nel-1551">
-    <persName>Micio de Roccha (sindaco nel 1551)</persName>
+    <persName>Micio de Roccha</persName>
     <note>sindaco nel 1551</note>
    </person>
    <person xml:id="p-midrache">
     <persName>Midrache</persName>
    </person>
    <person xml:id="p-molisi-commitis">
-    <persName>Molisi (commitis)</persName>
+    <persName>Molisi</persName>
     <note>commitis</note>
    </person>
    <person xml:id="p-bongy-monsignor-de-b">
-    <persName>monsignor de Bongy (monsignor de B.)</persName>
+    <persName>monsignor de Bongy</persName>
     <note>monsignor de B.</note>
    </person>
    <person xml:id="p-belcayro-monsignore-de-b">
-    <persName>monsignore de Belcayro (monsignore de B.)</persName>
+    <persName>monsignore de Belcayro</persName>
     <note>monsignore de B.</note>
    </person>
    <person xml:id="p-bonpensieri-monsignore-de-b">
-    <persName>monsignore de Bonpensieri (monsignore de B.)</persName>
+    <persName>monsignore de Bonpensieri</persName>
     <note>monsignore de B.</note>
    </person>
    <person xml:id="p-pesara-monsignore-de-p">
-    <persName>monsignore de Pesara (monsignore de P.)</persName>
+    <persName>monsignore de Pesara</persName>
     <note>monsignore de P.</note>
    </person>
    <person xml:id="p-monte-santo-angelo-lo-signore-de-l-honor-del-m">
-    <persName>Monte Santo Angelo (lo signore de l’honor del M.)</persName>
+    <persName>Monte Santo Angelo</persName>
     <note>lo signore de l’honor del M.</note>
    </person>
    <person xml:id="p-montealto-signore-ducha-de-m">
-    <persName>Montealto (signore ducha de M.)</persName>
+    <persName>Montealto</persName>
     <note>signore ducha de M.</note>
    </person>
    <person xml:id="p-mucio-de-pippo-ferrero-nel-1557">
-    <persName>Mucio de Pippo (ferrero nel 1557)</persName>
+    <persName>Mucio de Pippo</persName>
     <note>ferrero nel 1557</note>
    </person>
    <person xml:id="p-mucio-pascali">
@@ -2015,52 +2010,52 @@
     <persName>Nabucdanasorre</persName>
    </person>
    <person xml:id="p-nardone-signore">
-    <persName>Nardone (signore)</persName>
+    <persName>Nardone</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-nardone-de-urczo-mandese">
-    <persName>Nardone de Urczo (mandese)</persName>
+    <persName>Nardone de Urczo</persName>
     <note>mandese</note>
    </person>
    <person xml:id="p-nicho-de-paulo-e-tra-gli-officiali-di-sessa-nel-15">
-    <persName>Nicho de Paulo (è tra gli officiali di Sessa nel 1559)</persName>
+    <persName>Nicho de Paulo</persName>
     <note>è tra gli officiali di Sessa nel 1559</note>
    </person>
    <person xml:id="p-nichola-de-manso-mastro-de-la-unciata-nel-1556">
-    <persName>Nichola de Manso (mastro de la Unciata nel 1556)</persName>
+    <persName>Nichola de Manso</persName>
     <note>mastro de la Unciata nel 1556</note>
    </person>
    <person xml:id="p-nichola-marino-de-sessa">
     <persName>Nichola Marino de Sessa</persName>
    </person>
    <person xml:id="p-nicola-de-ebolo-de-capua-conte-de-trivento">
-    <persName>Nicola de Ebolo de Capua (conte de Trivento)</persName>
+    <persName>Nicola de Ebolo de Capua</persName>
     <note>conte de Trivento</note>
    </person>
    <person xml:id="p-nicola-pipino">
     <persName>Nicola Pipino</persName>
    </person>
    <person xml:id="p-nicolao-papa">
-    <persName>Nicolao (papa)</persName>
+    <persName>Nicolao</persName>
     <note>papa</note>
    </person>
    <person xml:id="p-nicolao-de-ianvilla-intitolato-conte-de-terranove">
-    <persName>Nicolao de Ianvilla (intitolato conte de Terranove)</persName>
+    <persName>Nicolao de Ianvilla</persName>
     <note>intitolato conte de Terranove</note>
    </person>
    <person xml:id="p-nicolao-v-papa">
-    <persName>Nicolao V (papa)</persName>
+    <persName>Nicolao V</persName>
     <note>papa</note>
    </person>
    <person xml:id="p-nicoletto">
     <persName>Nicoletto</persName>
    </person>
    <person xml:id="p-nicolo-de-paulo-sindaco-nel-1547">
-    <persName>Nicolò de Paulo (sindaco nel 1547)</persName>
+    <persName>Nicolò de Paulo</persName>
     <note>sindaco nel 1547</note>
    </person>
    <person xml:id="p-nicolo-de-piummino-capitano-de-infantaria">
-    <persName>Nicolò de Piummino (capitano de infantaria)</persName>
+    <persName>Nicolò de Piummino</persName>
     <note>capitano de infantaria</note>
    </person>
    <person xml:id="p-octaviano-agusto">
@@ -2070,52 +2065,52 @@
     <persName>Olivero Caracziola</persName>
    </person>
    <person xml:id="p-optavio-signore-ducha">
-    <persName>Optavio (signore ducha)</persName>
+    <persName>Optavio</persName>
     <note>signore ducha</note>
    </person>
    <person xml:id="p-orsara">
     <persName>Orsara</persName>
    </person>
    <person xml:id="p-orsina-casa-o">
-    <persName>Orsina (casa O.)</persName>
+    <persName>Orsina</persName>
     <note>casa O.</note>
    </person>
    <person xml:id="p-orsini">
     <persName>Orsini</persName>
    </person>
    <person xml:id="p-orsino-cavaliero">
-    <persName>Orsino (cavaliero)</persName>
+    <persName>Orsino</persName>
     <note>cavaliero</note>
    </person>
    <person xml:id="p-pagana-casa-p">
-    <persName>Pagana (casa P.)</persName>
+    <persName>Pagana</persName>
     <note>casa P.</note>
    </person>
    <person xml:id="p-palicza-monsignore-de-la-p">
-    <persName>Palicza (monsignore de la P.)</persName>
+    <persName>Palicza</persName>
     <note>monsignore de la P.</note>
    </person>
    <person xml:id="p-pandolfho-pascali-missere">
-    <persName>Pandolfho Pascali (missere)</persName>
+    <persName>Pandolfho Pascali</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-pandonlfo-amante-e-ministro-di-giovanna-ii">
-    <persName>Pandonlfo (amante e ministro di Giovanna II)</persName>
-    <note>amante e ministro di Giovanna II)</note>
+    <persName>Pandonlfo</persName>
+    <note>amante e ministro di Giovanna II</note>
    </person>
    <person xml:id="p-pascale-missere">
-    <persName>Pascale (missere)</persName>
+    <persName>Pascale</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-paulo">
     <persName>Paulo</persName>
    </person>
    <person xml:id="p-paulo-de-dommicio-iodice-notare">
-    <persName>Paulo de Dommicio (iodice notare)</persName>
+    <persName>Paulo de Dommicio</persName>
     <note>iodice notare</note>
    </person>
    <person xml:id="p-paulo-iv-ioanpetro-cardinale-thiatino">
-    <persName>Paulo IV (Ioanpetro cardinale thiatino)</persName>
+    <persName>Paulo IV</persName>
     <idno type="URI">https://www.wikidata.org/wiki/Q101430</idno>
     <note>Ioanpetro cardinale thiatino</note>
    </person>
@@ -2123,95 +2118,95 @@
     <persName>Paulo Orsino</persName>
    </person>
    <person xml:id="p-pedro-pacecco-don">
-    <persName>Pedro Pacecco (don)</persName>
+    <persName>Pedro Pacecco</persName>
     <note>don</note>
    </person>
    <person xml:id="p-perloysi-tramontano-nipote-del-conte-di-matera">
-    <persName>Perloysi Tramontano (nipote del conte di Matera)</persName>
+    <persName>Perloysi Tramontano</persName>
     <note>nipote del conte di Matera</note>
    </person>
    <person xml:id="p-petrano-baractuczio">
     <persName>Petrano Baractuczio</persName>
    </person>
    <person xml:id="p-petri-florimonte-mastro-de-la-unciata-nel-1552">
-    <persName>Petri Florimonte (mastro de la Unciata nel 1552)</persName>
+    <persName>Petri Florimonte</persName>
     <note>mastro de la Unciata nel 1552</note>
    </person>
    <person xml:id="p-petro-don">
-    <persName>Petro (don)</persName>
+    <persName>Petro</persName>
     <note>don</note>
    </person>
    <person xml:id="p-petro-de-midocza-marchese">
-    <persName>Petro de Midocza (marchese)</persName>
+    <persName>Petro de Midocza</persName>
     <note>marchese</note>
    </person>
    <person xml:id="p-petro-de-toleto-vecerre-de-napuli">
-    <persName>Petro de Toleto (vecerré de Napuli)</persName>
+    <persName>Petro de Toleto</persName>
     <note>vecerré de Napuli</note>
    </person>
    <person xml:id="p-petro-florimonte-primicerio">
-    <persName>Petro Florimonte (primicerio)</persName>
+    <persName>Petro Florimonte</persName>
     <note>primicerio</note>
    </person>
    <person xml:id="p-petruccio-zappaglione-sindaco-nel-1564">
-    <persName>Petruccio Zappaglione (sindaco nel 1564)</persName>
+    <persName>Petruccio Zappaglione</persName>
     <note>sindaco nel 1564</note>
    </person>
    <person xml:id="p-petruczio-de-trucco-sindaco-nel-1552">
-    <persName>Petruczio de Trucco (sindaco nel 1552)</persName>
+    <persName>Petruczio de Trucco</persName>
     <note>sindaco nel 1552</note>
    </person>
    <person xml:id="p-philippo-de-sangenito-conte-de-altomonte">
-    <persName>Philippo de Sangenito (conte de Altomonte)</persName>
+    <persName>Philippo de Sangenito</persName>
     <note>conte de Altomonte</note>
    </person>
    <person xml:id="p-pierri-loisi-de-riccha-missere">
-    <persName>Pierri Loisi de Riccha (missere)</persName>
+    <persName>Pierri Loisi de Riccha</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-pierri-loisi-flenese-figlio-di-papa-paulo-iii">
-    <persName>Pierri Loisi Flenese (figlio di papa Paulo III)</persName>
+    <persName>Pierri Loisi Flenese</persName>
     <note>figlio di papa Paulo III</note>
    </person>
    <person xml:id="p-pietri-grella-de-cascano">
     <persName>Pietri Grella de Cascano</persName>
    </person>
    <person xml:id="p-pietri-navarro-capitano-de-fantaria-del-gran-capit">
-    <persName>Pietri Navarro (capitano de fantaria del Gran Capitano)</persName>
+    <persName>Pietri Navarro</persName>
     <note>capitano de fantaria del Gran Capitano</note>
    </person>
    <person xml:id="p-pietri-pepino-conte-de-vico">
-    <persName>Pietri Pepino (conte de Vico)</persName>
+    <persName>Pietri Pepino</persName>
     <note>conte de Vico</note>
    </person>
    <person xml:id="p-pietri-salvacossa-conte-de-bellanti">
-    <persName>Pietri Salvacossa (conte de Bellanti)</persName>
+    <persName>Pietri Salvacossa</persName>
     <note>conte de Bellanti</note>
    </person>
    <person xml:id="p-pietro-re-p-de-aragonia">
-    <persName>Pietro (re P. de Aragonia)</persName>
+    <persName>Pietro</persName>
     <note>re P. de Aragonia</note>
    </person>
    <person xml:id="p-pietro-bocca-p">
     <persName>Pietro Bocca P</persName>
    </person>
    <person xml:id="p-pietro-ruffo-conte-de-cataczano">
-    <persName>Pietro Ruffo (conte de Cataczano)</persName>
+    <persName>Pietro Ruffo</persName>
     <note>conte de Cataczano</note>
    </person>
    <person xml:id="p-pietro-suessano-pietro-s-idem-testa">
-    <persName>Pietro Suessano (Pietro S. idem Testa)</persName>
+    <persName>Pietro Suessano</persName>
     <note>Pietro S. idem Testa</note>
    </person>
    <person xml:id="p-pio">
     <persName>Pio</persName>
    </person>
    <person xml:id="p-pio-de-piccolominibus-diviene-papa">
-    <persName>Pio de Piccolominibus (diviene papa)</persName>
+    <persName>Pio de Piccolominibus</persName>
     <note>diviene papa</note>
    </person>
    <person xml:id="p-pirro-antonio-de-fracisco-missere">
-    <persName>Pirro Antonio de Fracisco (missere)</persName>
+    <persName>Pirro Antonio de Fracisco</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-pirro-ciriello">
@@ -2224,175 +2219,179 @@
     <persName>Pirro Pascali</persName>
    </person>
    <person xml:id="p-piscara-marchese-de">
-    <persName>Piscara (marchese de)</persName>
+    <persName>Piscara</persName>
     <note>marchese de</note>
    </person>
    <person xml:id="p-placito-de-sanguene-signore">
-    <persName>Placito de Sanguene (signore)</persName>
+    <persName>Placito de Sanguene</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-pompeo-colonna-cardinal">
-    <persName>Pompeo Colonna (cardinal)</persName>
+    <persName>Pompeo Colonna</persName>
     <note>cardinal</note>
    </person>
    <person xml:id="p-pop-conte-de-p">
-    <persName>Pop (conte de P.)</persName>
+    <persName>Pop</persName>
     <note>conte de P.</note>
    </person>
    <person xml:id="p-potencza-conte-de-p">
-    <persName>Potencza (conte de P)</persName>
+    <persName>Potencza</persName>
     <note>conte de P</note>
    </person>
    <person xml:id="p-taranto-precepe-de-t-in-terra-de-utranto">
-    <persName>precepe de Taranto (precepe de T. (in terra de Utranto...)</persName>
+    <persName>precepe de Taranto</persName>
     <note>precepe de T. (in terra de Utranto...)</note>
    </person>
    <person xml:id="p-taranto-precipe-de-t">
-    <persName>precipe de Taranto (precipe de T.)</persName>
+    <persName>precipe de Taranto</persName>
     <note>precipe de T.</note>
    </person>
    <person xml:id="p-amelfe-prencepe-de-a">
-    <persName>prencepe de Amelfe (prencepe de A.)</persName>
+    <persName>prencepe de Amelfe</persName>
     <note>prencepe de A.</note>
    </person>
    <person xml:id="p-capua-prencepe-de-c">
-    <persName>prencepe de Capua (prencepe de C.)</persName>
+    <persName>prencepe de Capua</persName>
     <note>prencepe de C.</note>
    </person>
    <person xml:id="p-ispania-prencepe-de-i">
-    <persName>prencepe de Ispania (prencepe de I.)</persName>
+    <persName>prencepe de Ispania</persName>
     <note>prencepe de I.</note>
    </person>
    <person xml:id="p-orances-prencepe-de-o">
-    <persName>prencepe de Orances (prencepe de O.)</persName>
+    <persName>prencepe de Orances</persName>
     <note>prencepe de O.</note>
    </person>
    <person xml:id="p-orio-prencepe-de-o">
-    <persName>prencepe de Orio (prencepe de O.)</persName>
+    <persName>prencepe de Orio</persName>
     <note>prencepe de O.</note>
    </person>
    <person xml:id="p-rossano-prencepe-de-r">
-    <persName>prencepe de Rossano (prencepe de R.)</persName>
+    <persName>prencepe de Rossano</persName>
     <note>prencepe de R.</note>
    </person>
    <person xml:id="p-salerno-prencepe-de-s">
-    <persName>prencepe de Salerno (prencepe de S.)</persName>
+    <persName>prencepe de Salerno</persName>
     <note>prencepe de S.</note>
    </person>
    <person xml:id="p-stilgliano-prencepe-de-s">
-    <persName>prencepe de Stilgliano (prencepe de S.)</persName>
+    <persName>prencepe de Stilgliano</persName>
     <note>prencepe de S.</note>
    </person>
    <person xml:id="p-sulmona-prencepe-de-s">
-    <persName>prencepe de Sulmona (prencepe de S.)</persName>
+    <persName>prencepe de Sulmona</persName>
     <note>prencepe de S.</note>
    </person>
    <person xml:id="p-sulmone-prencepe-de-s">
-    <persName>prencepe de Sulmone (prencepe de S.)</persName>
+    <persName>prencepe de Sulmone</persName>
     <note>prencepe de S.</note>
    </person>
    <person xml:id="p-taranto-prencepe-de-t">
-    <persName>prencepe de Taranto (prencepe de T.)</persName>
+    <persName>prencepe de Taranto</persName>
     <note>prencepe de T.</note>
    </person>
    <person xml:id="p-amalfe-principe-de-a">
-    <persName>principe de Amalfe (principe de A.)</persName>
+    <persName>principe de Amalfe</persName>
     <note>principe de A.</note>
    </person>
    <person xml:id="p-stilgliano-principessa-de-s">
-    <persName>principessa de Stilgliano (principessa de S.)</persName>
+    <persName>principessa de Stilgliano</persName>
     <note>principessa de S.</note>
    </person>
    <person xml:id="p-prospero-colonna">
     <persName>Prospero Colonna</persName>
    </person>
    <person xml:id="p-prospero-de-la-marra-sposo-di-maria-autabella">
-    <persName>Prospero de la Marra (sposo di Maria Autabella)</persName>
+    <persName>Prospero de la Marra</persName>
     <note>sposo di Maria Autabella</note>
    </person>
    <person xml:id="p-qualtieri-conte-de-bregda">
-    <persName>Qualtieri (conte de Bregda)</persName>
+    <persName>Qualtieri</persName>
     <note>conte de Bregda</note>
    </person>
+   <person xml:id="p-ragona-casa-de-r">
+    <persName>Ragona</persName>
+    <note>casa de R.</note>
+   </person>
    <person xml:id="p-raimundo-ursino-conte-de-la-tripalda-et-de-nola">
-    <persName>Raimundo Ursino (conte de la Tripalda et de Nola)</persName>
+    <persName>Raimundo Ursino</persName>
     <note>conte de la Tripalda et de Nola</note>
    </person>
    <person xml:id="p-rainero-re-renato-d-angio">
-    <persName>Rainero (re (Renato d’Angiò)</persName>
+    <persName>Rainero</persName>
     <idno type="URI">https://www.wikidata.org/wiki/Q170353</idno>
     <note>re (Renato d’Angiò)</note>
    </person>
    <person xml:id="p-ramundo-berlegieri-don">
-    <persName>Ramundo Berlegieri (don)</persName>
+    <persName>Ramundo Berlegieri</persName>
     <note>don</note>
    </person>
    <person xml:id="p-ranaulo-gaitano-cauczolaro">
-    <persName>Ranaulo Gaitano (cauczolaro)</persName>
+    <persName>Ranaulo Gaitano</persName>
     <note>cauczolaro</note>
    </person>
    <person xml:id="p-aragona-re-de-a-e-de-spagna-e-de-napoli">
-    <persName>re de Aragona (re de A. e de Spagna e de Napoli)</persName>
+    <persName>re de Aragona</persName>
     <note>re de A. e de Spagna e de Napoli</note>
    </person>
    <person xml:id="p-catalogna-re-de-c">
-    <persName>re de Catalogna (re de C.)</persName>
+    <persName>re de Catalogna</persName>
     <note>re de C.</note>
    </person>
    <person xml:id="p-cipri-re-de-c">
-    <persName>re de Cipri (re de C.)</persName>
+    <persName>re de Cipri</persName>
     <note>re de C.</note>
    </person>
    <person xml:id="p-francza-re-de-f">
-    <persName>re de Francza (re de F.)</persName>
+    <persName>re de Francza</persName>
     <note>re de F.</note>
    </person>
    <person xml:id="p-portagallo-re-de-p">
-    <persName>re de Portagallo (re de P.)</persName>
+    <persName>re de Portagallo</persName>
     <note>re de P.</note>
    </person>
    <person xml:id="p-tundisi-re-de-t">
-    <persName>re de Tundisi (re de T.)</persName>
+    <persName>re de Tundisi</persName>
     <note>re de T.</note>
    </person>
    <person xml:id="p-ungaria-re-de-u-luigi-i">
-    <persName>re de Ungaria (re de U. (Luigi I)</persName>
+    <persName>re de Ungaria</persName>
     <note>re de U. (Luigi I)</note>
    </person>
    <person xml:id="p-ungaria-re-de-u-stefano-v">
-    <persName>re de Ungaria (re de U. (Stefano V)</persName>
+    <persName>re de Ungaria</persName>
     <note>re de U. (Stefano V)</note>
    </person>
    <person xml:id="p-riccardo-san-iacobo-de-gaieta">
     <persName>Riccardo San Iacobo de Gaieta</persName>
    </person>
    <person xml:id="p-riccho-de-conte-de-fundi">
-    <persName>Riccho de (conte de Fundi)</persName>
+    <persName>Riccho de</persName>
     <note>conte de Fundi</note>
    </person>
    <person xml:id="p-riczardo-de-claramonte-conte-de-claramonte">
-    <persName>Riczardo de Claramonte (conte de Claramonte)</persName>
+    <persName>Riczardo de Claramonte</persName>
     <note>conte de Claramonte</note>
    </person>
    <person xml:id="p-roberto-cavaliere-di-re-ferrante-nel-1478">
-    <persName>Roberto (cavaliere di re Ferrante nel 1478)</persName>
+    <persName>Roberto</persName>
     <note>cavaliere di re Ferrante nel 1478</note>
    </person>
    <person xml:id="p-roberto-re">
-    <persName>Roberto (re)</persName>
+    <persName>Roberto</persName>
     <idno type="URI">https://www.wikidata.org/wiki/Q290720</idno>
     <note>re</note>
    </person>
    <person xml:id="p-roberto-signore">
-    <persName>Roberto (signore)</persName>
+    <persName>Roberto</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-roberto-bisconte-conte-de-mirabello">
-    <persName>Roberto Bisconte (conte de Mirabello)</persName>
+    <persName>Roberto Bisconte</persName>
     <note>conte de Mirabello</note>
    </person>
    <person xml:id="p-roberto-de-capua-conte-de-altavilla">
-    <persName>Roberto de Capua (conte de Altavilla)</persName>
+    <persName>Roberto de Capua</persName>
     <note>conte de Altavilla</note>
    </person>
    <person xml:id="p-roberto-de-sanseverino">
@@ -2403,60 +2402,60 @@
     <idno type="URI">https://www.wikidata.org/wiki/Q203792</idno>
    </person>
    <person xml:id="p-rogerius-filius-roberti-viscardi">
-    <persName>Rogerius (filius Roberti Viscardi)</persName>
+    <persName>Rogerius</persName>
     <note>filius Roberti Viscardi</note>
    </person>
    <person xml:id="p-rogieri-duca">
-    <persName>Rogieri (duca)</persName>
+    <persName>Rogieri</persName>
     <note>duca</note>
    </person>
    <person xml:id="p-rogiero-duca-de-puglia">
-    <persName>Rogiero (duca de Puglia)</persName>
+    <persName>Rogiero</persName>
     <note>duca de Puglia</note>
    </person>
    <person xml:id="p-rogiero-fratello-di-golgliermo-quisquardo">
-    <persName>Rogiero (fratello di Golgliermo Quisquardo)</persName>
+    <persName>Rogiero</persName>
     <note>fratello di Golgliermo Quisquardo</note>
    </person>
    <person xml:id="p-rogiero-gaitano-conte-de-funni">
-    <persName>Rogiero Gaitano (conte de Funni)</persName>
+    <persName>Rogiero Gaitano</persName>
     <note>conte de Funni</note>
    </person>
    <person xml:id="p-romano-de-li-orsini">
     <persName>Romano de li Orsini</persName>
    </person>
    <person xml:id="p-rugieri-figlio-del-duca-roberto">
-    <persName>Rugieri (figlio del duca Roberto)</persName>
+    <persName>Rugieri</persName>
     <note>figlio del duca Roberto</note>
    </person>
    <person xml:id="p-rugieri-de-sanseverino-conte-de-marsico">
-    <persName>Rugieri de Sanseverino (conte de Marsico)</persName>
+    <persName>Rugieri de Sanseverino</persName>
     <note>conte de Marsico</note>
    </person>
    <person xml:id="p-rugiero">
     <persName>Rugiero</persName>
    </person>
    <person xml:id="p-rugiero-de-sanseverino-conte-de-milite">
-    <persName>Rugiero de Sanseverino (conte de Milite)</persName>
+    <persName>Rugiero de Sanseverino</persName>
     <note>conte de Milite</note>
    </person>
    <person xml:id="p-sabbastio-messere">
-    <persName>Sabbastio (messere)</persName>
+    <persName>Sabbastio</persName>
     <note>messere</note>
    </person>
    <person xml:id="p-saguni-comes">
-    <persName>Saguni (comes)</persName>
+    <persName>Saguni</persName>
     <note>comes</note>
    </person>
    <person xml:id="p-salamone">
     <persName>Salamone</persName>
    </person>
    <person xml:id="p-salerni-princeps">
-    <persName>Salerni (princeps)</persName>
+    <persName>Salerni</persName>
     <note>princeps</note>
    </person>
    <person xml:id="p-salvatore-de-paulo-grassiere">
-    <persName>Salvatore de Paulo (grassiere)</persName>
+    <persName>Salvatore de Paulo</persName>
     <note>grassiere</note>
    </person>
    <person xml:id="p-salvatore-zurlo">
@@ -2466,7 +2465,7 @@
     <persName>san Iacobo</persName>
    </person>
    <person xml:id="p-san-marco-duca-de-s-m">
-    <persName>San Marco (duca de S. M.)</persName>
+    <persName>San Marco</persName>
     <note>duca de S. M.</note>
    </person>
    <person xml:id="p-san-michele">
@@ -2476,7 +2475,7 @@
     <persName>sancti Mactie</persName>
    </person>
    <person xml:id="p-santa-caterina-chaterina">
-    <persName>santa Caterina (Chaterina)</persName>
+    <persName>santa Caterina</persName>
     <note>Chaterina</note>
    </person>
    <person xml:id="p-santa-lucia">
@@ -2486,7 +2485,7 @@
     <persName>santa Maria Madalena</persName>
    </person>
    <person xml:id="p-santafiore-conte-s">
-    <persName>Santafiore (conte S.)</persName>
+    <persName>Santafiore</persName>
     <note>conte S.</note>
    </person>
    <person xml:id="p-santo-benedicto">
@@ -2502,7 +2501,7 @@
     <persName>santo Iennaro</persName>
    </person>
    <person xml:id="p-santo-ioanni-batista-ioanni-battista">
-    <persName>santo Ioanni Batista (Ioanni Battista)</persName>
+    <persName>santo Ioanni Batista</persName>
     <note>Ioanni Battista</note>
    </person>
    <person xml:id="p-santo-laurentio">
@@ -2524,11 +2523,11 @@
     <persName>Santoparente</persName>
    </person>
    <person xml:id="p-sarra-madre-di-abramo">
-    <persName>Sarra (madre di Abramo)</persName>
+    <persName>Sarra</persName>
     <note>madre di Abramo</note>
    </person>
    <person xml:id="p-sarrapicho-latro">
-    <persName>Sarrapicho (latro)</persName>
+    <persName>Sarrapicho</persName>
     <note>latro</note>
    </person>
    <person xml:id="p-sasapro">
@@ -2544,11 +2543,11 @@
     <persName>Scipione Cossa</persName>
    </person>
    <person xml:id="p-scipione-tarracina-napulitano">
-    <persName>Scipione Tarracina (napulitano)</persName>
+    <persName>Scipione Tarracina</persName>
     <note>napulitano</note>
    </person>
    <person xml:id="p-seriioanni-caraczolo-gran-senescalco">
-    <persName>Seriioanni Caraczolo (gran senescalco)</persName>
+    <persName>Seriioanni Caraczolo</persName>
     <note>gran senescalco</note>
    </person>
    <person xml:id="p-sforcza-de-contignola">
@@ -2556,29 +2555,29 @@
     <idno type="URI">https://www.wikidata.org/wiki/Q932356</idno>
    </person>
    <person xml:id="p-sgesmundo-signore">
-    <persName>Sgesmundo (signore)</persName>
+    <persName>Sgesmundo</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-sigismundo-floradasa-donno">
-    <persName>Sigismundo Floradasa (donno)</persName>
+    <persName>Sigismundo Floradasa</persName>
     <note>donno</note>
    </person>
    <person xml:id="p-silvestro-papa">
-    <persName>Silvestro (papa)</persName>
+    <persName>Silvestro</persName>
     <note>papa</note>
    </person>
    <person xml:id="p-silvestro-macza">
     <persName>Silvestro Macza</persName>
    </person>
    <person xml:id="p-silvestro-tramontano-fratello-del-conte-di-matera">
-    <persName>Silvestro Tramontano (fratello del conte di Matera)</persName>
+    <persName>Silvestro Tramontano</persName>
     <note>fratello del conte di Matera</note>
    </person>
    <person xml:id="p-silvio-de-minarcha">
     <persName>Silvio de Minarcha</persName>
    </person>
    <person xml:id="p-simone-de-altissima-mastro-de-la-unciata-nel-1543">
-    <persName>Simone de Altissima (mastro de la Unciata nel 1543)</persName>
+    <persName>Simone de Altissima</persName>
     <note>mastro de la Unciata nel 1543</note>
    </person>
    <person xml:id="p-simonecta">
@@ -2588,34 +2587,34 @@
     <persName>Soddomo</persName>
    </person>
    <person xml:id="p-sperancza-mastro">
-    <persName>Sperancza (mastro)</persName>
+    <persName>Sperancza</persName>
     <note>mastro</note>
    </person>
    <person xml:id="p-stefani-beati">
-    <persName>Stefani (beati)</persName>
+    <persName>Stefani</persName>
     <note>beati</note>
    </person>
    <person xml:id="p-suavie-ducum">
-    <persName>Suavie (ducum)</persName>
+    <persName>Suavie</persName>
     <note>ducum</note>
    </person>
    <person xml:id="p-tancreda-figlio-bastardo-del-duca-rugiero">
-    <persName>Tancreda (figlio bastardo del duca Rugiero)</persName>
+    <persName>Tancreda</persName>
     <note>figlio bastardo del duca Rugiero</note>
    </person>
    <person xml:id="p-tartalglia-de-ravelli-tartaglia-de-ravello">
-    <persName>Tartalglia de Ravelli (Tartaglia de Ravello)</persName>
+    <persName>Tartalglia de Ravelli</persName>
     <note>Tartaglia de Ravello</note>
    </person>
    <person xml:id="p-termine">
     <persName>Termine</persName>
    </person>
    <person xml:id="p-thiberio-missere">
-    <persName>Thiberio (missere)</persName>
+    <persName>Thiberio</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-thiberio-crispo-episcopo-di-sessa">
-    <persName>Thiberio Crispo (episcopo di Sessa)</persName>
+    <persName>Thiberio Crispo</persName>
     <note>episcopo di Sessa</note>
    </person>
    <person xml:id="p-thiberio-de-iennaro">
@@ -2625,38 +2624,38 @@
     <persName>Thobia</persName>
    </person>
    <person xml:id="p-thomaschino-turco">
-    <persName>Thomaschino (turco)</persName>
+    <persName>Thomaschino</persName>
     <note>turco</note>
    </person>
    <person xml:id="p-thomase-de-li-got">
     <persName>Thomase de li Got</persName>
    </person>
    <person xml:id="p-thomase-speciale-mastro-de-la-unciata-nel-1548">
-    <persName>Thomase Speciale (mastro de la Unciata nel 1548)</persName>
+    <persName>Thomase Speciale</persName>
     <note>mastro de la Unciata nel 1548</note>
    </person>
    <person xml:id="p-thomasi-cossa-sindico-nel-1554">
-    <persName>Thomasi Cossa (sindico nel 1554)</persName>
+    <persName>Thomasi Cossa</persName>
     <note>sindico nel 1554</note>
    </person>
    <person xml:id="p-thomasi-de-arando-capitanio-de-sessa">
-    <persName>Thomasi de Arando (capitanio de Sessa)</persName>
+    <persName>Thomasi de Arando</persName>
     <note>capitanio de Sessa</note>
    </person>
    <person xml:id="p-thomasi-de-fracisco-missere">
-    <persName>Thomasi de Fracisco (missere)</persName>
+    <persName>Thomasi de Fracisco</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-thomasi-de-lecestre-sidico-nel-1546">
-    <persName>Thomasi de Lecestre (sidico nel 1546)</persName>
+    <persName>Thomasi de Lecestre</persName>
     <note>sidico nel 1546</note>
    </person>
    <person xml:id="p-thomasi-de-milano-donno">
-    <persName>Thomasi de Milano (donno)</persName>
+    <persName>Thomasi de Milano</persName>
     <note>donno</note>
    </person>
    <person xml:id="p-thoralvo-capitanio">
-    <persName>Thoralvo (capitanio)</persName>
+    <persName>Thoralvo</persName>
     <note>capitanio</note>
    </person>
    <person xml:id="p-toledo">
@@ -2669,34 +2668,34 @@
     <persName>Tolone</persName>
    </person>
    <person xml:id="p-tomasi-de-marczano-conte-de-squillace">
-    <persName>Tomasi de Marczano (conte de Squillace)</persName>
+    <persName>Tomasi de Marczano</persName>
     <note>conte de Squillace</note>
    </person>
    <person xml:id="p-tomasi-maria-ducha-de-milana">
-    <persName>Tomasi Maria (ducha de Milana)</persName>
+    <persName>Tomasi Maria</persName>
     <note>ducha de Milana</note>
    </person>
    <person xml:id="p-tommasi-de-aquino-titolo-conferito-da-re-roberto">
-    <persName>Tommasi de Aquino (titolo conferito da re Roberto)</persName>
+    <persName>Tommasi de Aquino</persName>
     <note>titolo conferito da re Roberto</note>
    </person>
    <person xml:id="p-treccho-monsignore-de-lu-lo-treccho-lautrec">
-    <persName>Treccho (monsignore de lu/lo Treccho (Lautrec)</persName>
+    <persName>Treccho</persName>
     <note>monsignore de lu/lo Treccho (Lautrec)</note>
    </person>
    <person xml:id="p-tristano-don">
-    <persName>Tristano (don)</persName>
+    <persName>Tristano</persName>
     <note>don</note>
    </person>
    <person xml:id="p-troiano-cavaiolo-mastro">
-    <persName>Troiano Cavaiolo (mastro)</persName>
+    <persName>Troiano Cavaiolo</persName>
     <note>mastro</note>
    </person>
    <person xml:id="p-troiano-mormini">
     <persName>Troiano Mormini</persName>
    </person>
    <person xml:id="p-troyano-caracziola-principe-de-amelfe">
-    <persName>Troyano Caracziola (principe de Amelfe)</persName>
+    <persName>Troyano Caracziola</persName>
     <note>principe de Amelfe</note>
    </person>
    <person xml:id="p-troyano-pappacoda">
@@ -2709,19 +2708,19 @@
     <persName>Ulisxe</persName>
    </person>
    <person xml:id="p-unho-don">
-    <persName>Unho (don)</persName>
+    <persName>Unho</persName>
     <note>don</note>
    </person>
    <person xml:id="p-ursina-casa-u">
-    <persName>Ursina (casa U.)</persName>
+    <persName>Ursina</persName>
     <note>casa U.</note>
    </person>
    <person xml:id="p-urso-conte">
-    <persName>Urso (conte)</persName>
+    <persName>Urso</persName>
     <note>conte</note>
    </person>
    <person xml:id="p-valentino-cardinale-de-valentia">
-    <persName>Valentino (cardinale de Valentia)</persName>
+    <persName>Valentino</persName>
     <note>cardinale de Valentia</note>
    </person>
    <person xml:id="p-vergilia-vellone-de-traiecto-moglie-di-lucilio-ses">
@@ -2732,18 +2731,18 @@
     <persName>Vergilio Orsino</persName>
    </person>
    <person xml:id="p-vespaciano-colonna-signore">
-    <persName>Vespaciano Colonna (signore)</persName>
+    <persName>Vespaciano Colonna</persName>
     <note>signore</note>
    </person>
    <person xml:id="p-vicenczio-de-lillo">
     <persName>Vicenczio de Lillo</persName>
    </person>
    <person xml:id="p-vicenczo-cirello-sindaco-nel-1545">
-    <persName>Vicenczo Cirello (sindaco nel 1545)</persName>
+    <persName>Vicenczo Cirello</persName>
     <note>sindaco nel 1545</note>
    </person>
    <person xml:id="p-vicenczo-de-fracisco-mastro-portolano-nel-1561">
-    <persName>Vicenczo de Fracisco (mastro portolano nel 1561)</persName>
+    <persName>Vicenczo de Fracisco</persName>
     <note>mastro portolano nel 1561</note>
    </person>
    <person xml:id="p-vicenczo-ferlengieri">
@@ -2754,23 +2753,23 @@
     <note>sindico per gentilomo il 1 settembre 1548</note>
    </person>
    <person xml:id="p-vicenczo-laczalogna-grassiere-il-1-settembre-1557">
-    <persName>Vicenczo Laczalogna (grassiere il 1 settembre 1557)</persName>
+    <persName>Vicenczo Laczalogna</persName>
     <note>grassiere il 1 settembre 1557</note>
    </person>
    <person xml:id="p-vicenczo-pascali-missere">
-    <persName>Vicenczo Pascali (missere)</persName>
+    <persName>Vicenczo Pascali</persName>
     <note>missere</note>
    </person>
    <person xml:id="p-vicenczo-varone-de-li-cocamporri-di-santo-crastese">
-    <persName>Vicenczo Varone de li Cocamporri (di Santo Crastese)</persName>
+    <persName>Vicenczo Varone de li Cocamporri</persName>
     <note>di Santo Crastese</note>
    </person>
    <person xml:id="p-vicenczo-villano-mastro">
-    <persName>Vicenczo Villano (mastro)</persName>
+    <persName>Vicenczo Villano</persName>
     <note>mastro</note>
    </person>
    <person xml:id="p-villamarina-capitanio-de-l-armata-de-re-de-spagna">
-    <persName>Villamarina (capitanio de l’armata de re de Spagna)</persName>
+    <persName>Villamarina</persName>
     <note>capitanio de l’armata de re de Spagna</note>
    </person>
    <person xml:id="p-villanus">
@@ -2783,23 +2782,23 @@
     <persName>Ypolita Maria Spina</persName>
    </person>
    <person xml:id="p-ysabella-duchessa-de-calabria">
-    <persName>Ysabella (duchessa de Calabria)</persName>
+    <persName>Ysabella</persName>
     <note>duchessa de Calabria</note>
    </person>
    <person xml:id="p-ysabella-moglie-di-re-ferrante-de-spagnia">
-    <persName>Ysabella (moglie di re Ferrante de Spagnia)</persName>
+    <persName>Ysabella</persName>
     <note>moglie di re Ferrante de Spagnia</note>
    </person>
    <person xml:id="p-ysabella-regina">
-    <persName>Ysabella (regina)</persName>
+    <persName>Ysabella</persName>
     <note>regina</note>
    </person>
    <person xml:id="p-ysabella-de-moglie-di-re-federico">
-    <persName>Ysabella de (moglie di re Federico)</persName>
+    <persName>Ysabella de</persName>
     <note>moglie di re Federico</note>
    </person>
    <person xml:id="p-ysabella-de-aragona-duchessa-de-milana">
-    <persName>Ysabella de Aragona (duchessa de Milana)</persName>
+    <persName>Ysabella de Aragona</persName>
     <note>duchessa de Milana</note>
    </person>
    <person xml:id="p-ysabella-de-arecza">
