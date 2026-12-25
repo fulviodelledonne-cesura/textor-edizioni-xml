@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Oratio Heliogabali ad meretrices</title>
+    <author ref="https://www.mirabileweb.it/author/leonardus-brunus-n-1370-ca-m-9-3-1444-author/22505 https://portail.biblissima.fr/ark:/43093/pdata250c9f7fd4b04785b937ba99a036b75f4cc776d3">Leonardus Brunus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-25">Generato da Textor 3.0.1 il 2026-12-25</date>
+    <idno type="URI">https://www.cesura.info/textor/leonardo-bruni-oratio-heliogabali-ad-meretrices</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.avaritia">
+      <catDesc xml:lang="it">Avidità (vizio). Il contrario della liberalità: avarizia, cupidigia, rapacità.</catDesc>
+      <catDesc xml:lang="en">Greed (vice)</catDesc>
+     </category>
+     <category xml:id="an.luxuria">
+      <catDesc xml:lang="it">Lussuria e intemperanza (vizio). Il contrario della temperanza: lussuria, lusso, libidine, intemperanza.</catDesc>
+      <catDesc xml:lang="en">Lust and intemperance (vice)</catDesc>
+     </category>
+     <category xml:id="an.pietas">
+      <catDesc xml:lang="it">Pietà e religione. Devozione verso Dio e i santi, rispetto dei genitori e della patria, osservanza dei riti (pie, religiose, reverenter).</catDesc>
+      <catDesc xml:lang="en">Piety and religion</catDesc>
+     </category>
+     <category xml:id="an.ignavia">
+      <catDesc xml:lang="it">Viltà e inerzia (vizio). Il contrario della fortezza e della diligenza: viltà, pigrizia, inerzia.</catDesc>
+      <catDesc xml:lang="en">Cowardice and sloth (vice)</catDesc>
+     </category>
+     <category xml:id="an.iustitia">
+      <catDesc xml:lang="it">Giustizia. Rendere a ciascuno il suo, giudicare e punire secondo la legge, rispetto delle leggi e dei patti (iuste). L’equità è una categoria a sé (aequitas).</catDesc>
+      <catDesc xml:lang="en">Justice</catDesc>
+     </category>
+     <category xml:id="an.diligentia">
+      <catDesc xml:lang="it">Diligenza e operosità. Cura, vigilanza, rapidità ed efficacia nell’agire (diligenter, attente, celeriter).</catDesc>
+      <catDesc xml:lang="en">Diligence and industry</catDesc>
+     </category>
+     <category xml:id="an.gravitas">
+      <catDesc xml:lang="it">Gravità e dignità. Serietà e dignità nel parlare e nel comportarsi, autorevolezza (graviter, auctoritas).</catDesc>
+      <catDesc xml:lang="en">Gravity and dignity</catDesc>
+     </category>
+     <category xml:id="an.temperantia">
+      <catDesc xml:lang="it">Temperanza e moderazione. Misura nei desideri, nel cibo, nella vittoria e nella fortuna; modestia, continenza, frugalità (moderate, modeste, continenter, abstinenter, frugaliter).</catDesc>
+      <catDesc xml:lang="en">Temperance and moderation</catDesc>
+     </category>
+     <category xml:id="an.clementia">
+      <catDesc xml:lang="it">Clemenza e misericordia. Perdono dei vinti e dei colpevoli, mitezza nel punire, compassione (clementer, misericorditer, mansuete).</catDesc>
+      <catDesc xml:lang="en">Clemency and mercy</catDesc>
+     </category>
+     <category xml:id="an.fortitudo">
+      <catDesc xml:lang="it">Fortezza e coraggio. Coraggio in battaglia e nei pericoli, fermezza fisica e morale (fortiter, animose, strenue).</catDesc>
+      <catDesc xml:lang="en">Fortitude and courage</catDesc>
+     </category>
+     <category xml:id="an.liberalitas">
+      <catDesc xml:lang="it">Liberalità. Generosità nel donare e nel premiare, secondo il merito e con misura (liberaliter); fra l’avarizia e la prodigalità.</catDesc>
+      <catDesc xml:lang="en">Liberality</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.politica">
+     <desc>Concetti politici — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.gloria">
+      <catDesc xml:lang="it">Gloria e fama. La gloria e la fama come fine e premio dell’azione virtuosa, la memoria presso i posteri.</catDesc>
+      <catDesc xml:lang="en">Glory and fame</catDesc>
+     </category>
+     <category xml:id="an.fortuna">
+      <catDesc xml:lang="it">Fortuna. La fortuna avversa o propizia con cui la virtù del principe si misura.</catDesc>
+      <catDesc xml:lang="en">Fortune</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.giudizio">
+      <catDesc xml:lang="it">lode o biasimo di chi scrive</catDesc>
+      <catDesc xml:lang="en">praise or blame by the writer</catDesc>
+     </category>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="viti1996">Leonardo Bruni, Opere letterarie e politiche, a cura di P. Viti, Torino, UTET, 1996.</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-2f3050aef7fc" ana="#an.avaritia">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-772933b681ec" ana="#an.avaritia">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-0a5305b1dd39" ana="#an.luxuria">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-13201dac547f" ana="#an.luxuria">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-70523e3db026" ana="#an.luxuria">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-f7bc0b6d1925" ana="#an.pietas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-d269603b9d57" ana="#an.ignavia">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-e3f86326e0f0" ana="#an.luxuria">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-12780022ea33" ana="#an.iustitia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-42609e1cc5ed" ana="#an.diligentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-01d4db3116e5" ana="#an.gravitas"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-964f706775f1" ana="#an.temperantia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-c88a0a7b76c5" ana="#an.diligentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-bc83259126f6" ana="#an.avaritia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-280d80f472f6" ana="#an.ignavia">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-89135ce40a00" ana="#an.iustitia"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-a04bdfd2ef65" ana="#an.clementia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-43057751da4d" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-1b6fbee20181" ana="#an.liberalitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-17ad23162c31" ana="#an.diligentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-3b41e9eecf8f" ana="#an.diligentia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-e00c2e2999ac" ana="#an.luxuria">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-f76491dc5dcc" ana="#an.luxuria">Nota: Contesto (azione narrata): vizio</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Opera latina di Leonardo Bruni (Arezzo 1370 ca. – Firenze 1444).</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo latino riproduce quello pubblicato da Paolo Viti nelle <hi rend="italic">Opere letterarie e politiche</hi> di Leonardo Bruni (UTET 1996); non se ne riproducono la traduzione italiana, l’introduzione e le note del curatore.</p>
+<p>Edizione di riferimento: Leonardo Bruni, <hi rend="italic">Opere letterarie e politiche</hi>, a cura di P. Viti, Torino, UTET, 1996.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+<p n="1.1">Incredibilis me <seg xml:id="an-0a5305b1dd39" type="virtu" subtype="luxuria" ana="#an.luxuria #an.rif.azione">libido</seg> habet, commilitones, et vehementem in me ardorem concitari sentio, cum multitudine vestra circumseptum me undique stipatumque conspicio. Quippe qui unam aut alteram vestrum intuens incalere soleam, quas nunc, cum tot <seg xml:id="an-13201dac547f" type="virtu" subtype="luxuria" ana="#an.luxuria #an.rif.giudizio">libidine</seg> flagrantes, ac me in complexum provocantes oculos, tot procaces vultus, tot nuda pectora ac se ultro exhibentes papillas cerno, <seg xml:id="an-2f3050aef7fc" type="virtu" subtype="avaritia" ana="#an.avaritia #an.rif.giudizio">cupiditatis</seg> flammas in me ardere existimatis? Sed continebo ipse me parumper et contra meam consuetudinem frenum <seg xml:id="an-772933b681ec" type="virtu" subtype="avaritia" ana="#an.avaritia #an.rif.giudizio">cupiditati</seg> mee, dum vobis pauca loquor, imponam. Erit autem mea oratio vobis, ut opinor, non ingrata, nec aliena a disciplina vestra.</p>
+<p n="1.2">Atque ante omnia nulli admiratio esse debet, si vos nomine commilitones appello. Nam militat profecto omnis amans, et habet Cupido sua castra, nec equidem captande apud vos gratie causa eo nomine utor. Aliis namque modis, ut plereque vestrum bene experte sunt, vos conciliare mihi soleo. Verum ita res est: non ego in hoc glorioso exercitu imperator sum, sed miles, ac si vera fateri volumus, gregarius miles. Non enim populi romani hic exercitus est, sed Cupidinis. Arma hic video non pila, non gladios, sed arcus et faces, nec vexilla rubra hic cerno, quod Romanis signum pugne proponi consuevit, sed centones candidatos. His armis non populi Romani sed Cupidinis miles uti solet. His ille puer signis castra sua declarat. Ex quo maxime audaciam eius admirari licet, cum in media Roma victrice omnium urbe ipse victor castra metatus est, iuraque <seg xml:id="an-70523e3db026" type="virtu" subtype="luxuria" ana="#an.luxuria #an.rif.azione">lascivie</seg> in medio foro exercet in contemptum auctoritatis senatus et in derisionem censorie note. Cum vero in hac urbe tantum mihi liceat quantum libet, et cum universa nutus meus voluntasque moderetur, statui vobis in unum coactis publice referre que iam pridem singule vestrum a me sepius audivistis.</p>
+<p n="1.3">Iam antea quidem scitis, commilitones, me amplissimis verbis commendationem vestram in edicto meo comprehendisse, et quoniam hanc vestram artem egregiam, preclaram, locupletem, urbanam, utilissimam etiam reipublice et maxime liberis hominibus dignam existimabam, non solum vos hortatus fui ad ipsius cultum atque profectum, verum etiam matronis romanis, et maxime forma insignibus, persuadere institui, ut huic gloriose arti se traderent. Hec me tunc admonentem et non solum impunitatem, verum etiam immunitatem, salariaque insuper ex publico erario statuentem, incassum monuisse videor parumque meis conatibus profecisse. Nam ex tanta multitudine romanarum matronarum nulle ob id magis meretriciam professe sunt, sed quodam fatuo pudore ac degeneri <seg xml:id="an-d269603b9d57" type="virtu" subtype="ignavia" ana="#an.ignavia #an.rif.giudizio">timiditate</seg> adducte, cum re vera omnes meretricentur, clanculum tamen potius quam palam id efficere nituntur; et vos, que, hanc <seg xml:id="an-f7bc0b6d1925" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.giudizio">religionem</seg> professe, nomina vestra in matriculis scribenda publice tradidistis, nescio quomodo tepescere videmini et parum alacrem operam arti vestre prestare. Cum itaque edictis meis parum profecerim, vivis affatibus agendum putavi. Unde vos hodie monere omnes et excitare placuit, et voluntatem meam planissime aperire.</p>
+<p n="1.4">Sed ante quam ad vos et causam vestram accedam, castigemus fatuitatem matronarum nostrarum. Loquor de romanis sociisque latini nominis, que, cum omnes cupiant atque id factitent, profiteri tamen et nomina dare ac prodire in publicum erubescunt. A quibus libenter peterem quid tandem hoc sit, quod tantopere vereantur. An fortasse meretricii nomen eas movet, quod meretricis inest mentio et mercenaria videtur opera. Detractent hoc quantum libet, tamen utcumque faciant, et sive domi sese contineant sive in publico versentur, iam antea meretrices sunt. Nec equidem video quid sordis huic verbo insit. Nam et milites quoque mereri dicimus et emerita stipendia, et honorem et premia mereri et magna merita appellamus. Nec dubitandum est quin omnes, que modo aliquid merentur, meretrices sint nuncupande, siquidem et illas, que aliquid inveniunt, inventrices, et que vicerunt, victrices certe appellamus. In eo dumtaxat differentia est: si non mercede pecuniaria, sed <seg xml:id="an-e3f86326e0f0" type="virtu" subtype="luxuria" ana="#an.luxuria #an.rif.azione">libidine</seg> flammaque allecte, sui copiam faciant. Quod iam antea ne a quaquam fieret edixi, et, velut advocatis fori pretoriani salaria ex publico dari consueverunt, ne a clientibus recipere quicquam possint, nec, quod turpissimum est, alicui propter pecuniam negotium faciant vel non faciant, sic ego omnibus meretriciam artem professis salaria publica identidem constitui, ne pecunia aut mercede aliqua sed gratuito ardore negotium faceretis.</p>
+<p n="1.5">At nomen quidem non timent, sed rem ipsam. Pro dii boni, hoc ne Clodia et Paulina timent, hoc Cesonia et Servilia, hoc Pompeia, vel Quintia, vel Octavia, vel alie innumerabiles huius urbis femine nobiles, ignobiles, vidue, marite. Nam siquis <seg xml:id="an-42609e1cc5ed" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">diligenter</seg> perquirere voluerit, tot ferme lupanaria in hac urbe sunt quot domus. Hoc igitur pavescunt quod iampridem factitant. Quis istarum ineptias iam tolerabit? Quis ista dicentes ferre poterit? Dies me certe deficiet, si pergam adulterorum nomina et stupra cum incestibus vobis narrare, que mihi uni nota sunt. Sed nolo esse in singulis occupatus, nolo huius vel illius matrone amores concubitusque referre; quin etiam mitto cives, mitto advenas, mitto adolescentes, quibus propter prestantiam forme et etatis florem nullum maritale limen est clausum. At quis servus, quis villicus, quis agaso, quis aquarius, quis pistor, per vicos iam transire potest, quem mulieres nostre blandite familiarius non apprehenderint? Quod equidem laudo, nec mihi gratius esse quicquam potest. Sed tamen que ista fecerint, qua ratione ab huiusmodi arte se abhorrere fingunt aut formidare iam possunt? Esset vero, ut mihi quidem videtur, longe tolerabilius si palam et publice hoc agerent. Nam mea quidem sententia inter vos atque illas tanta differentia est, quanta inter milites et grassatores, <seg xml:id="an-12780022ea33" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.giudizio">iustumque</seg> bellum ac latrocinium. Vos palam in aciem proditis, committitis prelium aperte signa preferentes et classica. Illis vero, cum non tantum sit animi ut preliari aperte queant, clanculum sine signis latrocinantur, domique et per vicos insidias tendunt incautosque aggrediuntur. Quasi vero intra limina quidem aut in patriis dumtaxat laribus meretricari liceat, alibi vero non liceat.</p>
+<p n="1.6">At maioris sit <seg xml:id="an-2e05a11a9473" type="politica" subtype="gloria" ana="#an.gloria">glorie</seg> in finibus suis predam capere, quam in alienis. Sed de mulieribus nostris ipse videro aliquando, experiarque profecto, an minus mihi Rome liceat, quam philosopho, nescio cui, in sua quadam civitate, quam ipse sibi finxerat, licuerit. Etenim mihi cordi est, commilitones, quamquam nec ubi antehac meum propositum aperui, et nunc vereor quomodo vos accepture sitis, sed tamen dicam, quoniam hic mihi bellissimus ad hanc rem initiandam videtur locus in tanta vestra frequentia. Est, inquam, mihi cordi legem ferre per quam mulieres omnes fiant communes. Et erit, diis iuvantibus, gloriosa lex et maxime utilis ac fructuosa non solum ad augendam et multiplicandam prolem verum etiam ad lucrum ac iucunditatem. Etenim maius quod lucrum esse ullum potest, quam pro uno dimisso, ac non dimisso quidem sed intermisso centum milia accipere? Aut que voluptas maior quam nullis legibus astringi, sed vagari latissime et similem consentaneumque suis moribus reperire? Iurgia, discordie et lites, que crebra inter coniuges et acerba ex diversitate ac dissimilitudine morum voluntatumque oriri solent, omnino cessabunt <supplied>cum</supplied> pares ac similes, quantum libuerit, sese ultro coniungent disiungentque. O felix civitas, o beata respublica, o fortunati iuvenes, fortunateque puelle, quanto deorum beneficio in mea tempora reservati estis! Quanto preclarius vobiscum agitur, quam cum illis actum fuit qui sub regum consulumque <seg xml:id="an-01d4db3116e5" type="virtu" subtype="gravitas" ana="#an.gravitas #an.rif.azione">severitate</seg> vixerunt. Illi durissimis legibus et omnia, que cupiebant, prohibentibus paruerunt. Vos quicquid placitum fuerit oculis, aut concupierit animus, continuo eius compotes fietis. Sed hec et plura alia dicentur ad populum cum huiusmodi legem promulgabo. Nunc vero non tam propositum meum, quam estus quidem desiderii me traxit ad ista pertingenda.</p>
+<p n="1.7">Sed iam ceteris omissis, ad vos, commilitones, mea omnis convertitur oratio; quam oro atque obsecro, ut, cum pro vestra causa dico, benevole suscipiatis. Errat vehementer, iudicio meo, commilitones, siquis putat id tantum a vobis professionem vestram postulare, ut petentibus noctem aut concubitum non denegetis. Non enim hoc solum ars vestra efflagitat, nec dux ipse, cui militatis, Cupido, hoc contentus est, nec per hunc modum satisfieri sibi putat. Nunc audiatis, non generosi imperatoris est expectare impetum hostium, sed inferre. Vos obviam procedatis oportet. Vos aliene pudicitie castra invadere, ac omni arte omnique apparatu oppugnare debetis. Vos longe vagari a stationibus et predam solicite perquirere; nec tantum compellare viros, sed etiam compellere ac, si opus sit, violentiam afferre. Magne quidem illecebre sunt blandimenta et artes, sed ubi illa non sufficiunt, etiam manus iniciende sunt viris et quasi mancipia trahendi. He sunt partes vestre, hoc militie munus, hec professio ipsa a vobis efflagitat. Nam ut arbitrii et deliberationis nostre ab initio est, an artem vel facultatem quampiam suscipiamus, sic, ubi susceperis, nulla excusatio esse potest, si negligenter aut frigide illam exequaris. Nolle enim non videmur id quod professi sumus et in quo persistimus, sed, quod turpissimum est, nescire et inferioris ingenii ac roboris esse. Unde boni et mali secundum ipsam artem nuncupamur. Malus agricola, qui parum <seg xml:id="an-964f706775f1" type="virtu" subtype="temperantia" ana="#an.temperantia #an.rif.azione">frugaliter</seg> agriculturam exercet. Malus item miles, qui parum alacrem operam rei militari prebet. Bonus gladiator, qui frequenter et prompte in arena decertat. Vos ergo committere vultis ut non solum meretrices, verum etiam male meretrices appellari merito possitis? Absit hoc a <seg xml:id="an-e0656688a9e9" type="politica" subtype="fortuna" ana="#an.fortuna">fortuna</seg> vestra, commilitones, et quemadmodum nunc magnis vocibus promptissime reclamatis, sic etiam rebus ipsis hanc ignominiam a vobis repellatis.</p>
+<p n="1.8">Sed cum multa sint, que meretriciam artem impedire queant et laudi ac nomini vestro officere, duo tamen velut capita et fundamenta malorum omnium a vobis <seg xml:id="an-c88a0a7b76c5" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">diligentissime</seg> fugienda esse censeo et omni ratione providendum ut frigidatem ex cordibus et pudorem ex mentibus vestris penitus exstirpetis. Hec enim duo cum ipsi deo, cuius ductu auspicioque militatis, maxime omnium inimica sunt, tum per se ipsa valde inepta. Quid enim ineptius esse potest quam in mediis flammis algere, aut quid ridiculosius quam, cum pudicitiam non abieceris modo sed bene atque graviter utraque planta calcaveris, pudorem tamen stultissime retinere? Frigidus miles secundum Cupidinis leges capite plecti debet. Verecundus autem ignominie causa remitti: et merito quidem. Alterum Cupido in castris suis exploratorem putavit esse, non militem. Alterum arma, quibus congredi et adversarium superare possit, non habere. Itaque non immerito ignominie penam reportat. Quod non malum est iste impudicus pudor? Aut quid sibi vult ista puellaris verecundia? Omnis pudor nihil aliud est quam <seg xml:id="an-280d80f472f6" type="virtu" subtype="ignavia" ana="#an.ignavia #an.rif.giudizio">timiditas</seg> et sui ipsius diffidentia. Generosi animi est <seg xml:id="an-bc83259126f6" type="virtu" subtype="avaritia" ana="#an.avaritia #an.rif.azione">cupiditatem</seg> suam omnino explere, ac, dum id faciat, opiniones hominum pro nihilo putare.</p>
+<p n="1.9">Delectavit me nuper stantem pro sede Telluris mulier vestri exercitus non etate sed sensu exercitationeque veterana, cum adolescentem per medium forum transeuntem arripiens dissaviata fuit. Dii boni quantum letitie in foro, quantum risus ab omnibus exortum est. Repugnabat stultus adolescens rubore perfusus. At illa audax nihil verita quasi victrix exultans dissaviabatur, mordens etiam nonnumquam. A qua cum peteretur quid ita faceret, nihil aliud respondit, quam se illum amare. Preclara, mehercle, vox, et plusquam <seg xml:id="an-89135ce40a00" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.azione">iustissima</seg> allegatio ac procul dubio vera libertas, que non legibus paret, nec appetitui imperat, sed nature obtemperat eamque ut optimam sequitur ducem. Invidisse mihi videntur legum latores felicitati plebis, cum preclaras voluptates in quibus beatitudo vite consistit, per suas leges prohibuerunt, omnia dura iubentes, omnia dulcia vetantes. Verum hanc duritiem et asperitatem legum mee <seg xml:id="an-a04bdfd2ef65" type="virtu" subtype="clementia" ana="#an.clementia #an.rif.azione">lenitatis</seg> erit emendare.</p>
+<p n="1.10">Vos autem interea hortor ut exempla veteranarum vobis ante oculos preponatis, nec solum impudentie, verum etiam ceterarum rerum, que ad meretriciam pertinent. Nullus ferme earum gestus, siquis <seg xml:id="an-17ad23162c31" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">diligenter</seg> inspiciat, artificio caret. Non vox, non manus, non oculus, non supercilium, non labia, non lingua, non genu, non pes, non tibia iners unquam invenietur. In quarum imitationem vos <seg xml:id="an-3b41e9eecf8f" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.giudizio">diligentissime</seg> tradere debetis, et enixissime conari ut pares ac similes illis efficiamini. Nam si dura et laboriosa essent &lt;ea&gt; ad quorum studium vos cohortor, tamen pro adipiscenda artis vestre laude, esset a vobis omni conatu in illis elaborandum. Cum autem non modo facilia sint, verum etiam dulcia ac voluptaria, quenam vos excusatio tutari potest quominus ad summum gradum eiusdem artis assidua exercitatione contendatis? Accedit quod amplexus et basia, ceteraque perfecte <seg xml:id="an-e00c2e2999ac" type="virtu" subtype="luxuria" ana="#an.luxuria #an.rif.azione">libidinis</seg> opera, que duris legibus antea coercebantur, non solum permissorem habent, verum etiam fautorem atque suasorem, qualem videtis. Ego namque, in hoc dignitatis gradu constitutus, omnia concedo, omnia permitto, omnia vobis licere volo, excipiens nihil, nec locum, nec tempus, nec personam. Quare excitemini, precor, et alacriter ac prompte operi vestro incumbite, nec expectate ut petamini, sed vos ultro offerite ac, postposito omni fatuo atque degeneri pudore, per vicos, per plateas, per fora, per campos, per theatra, per ipsa denique immortalium deorum templa discurrite, capite, rapite, seducite omni tempore omne genus hominum, omnis quidem etatis, sed precipue adolescentes. Quantum ad augustalem <seg xml:id="an-1b6fbee20181" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.azione">munificentiam</seg> attinet, ut in sanguinolenta Martis militia corone murales, vallares, civice rostrateque <seg xml:id="an-43057751da4d" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortibus</seg> viris proposite sunt, sic, ut queque vestrum egregia <seg xml:id="an-f76491dc5dcc" type="virtu" subtype="luxuria" ana="#an.luxuria #an.rif.azione">lascivie</seg> opera ediderit, in hac Cupidinis militia dona magnifica reportabit.</p>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
