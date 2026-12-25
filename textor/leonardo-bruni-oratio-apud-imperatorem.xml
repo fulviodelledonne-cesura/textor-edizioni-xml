@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Oratio apud imperatorem</title>
+    <author ref="https://www.mirabileweb.it/author/leonardus-brunus-n-1370-ca-m-9-3-1444-author/22505 https://portail.biblissima.fr/ark:/43093/pdata250c9f7fd4b04785b937ba99a036b75f4cc776d3">Leonardus Brunus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-25">Generato da Textor 3.0.1 il 2026-12-25</date>
+    <idno type="URI">https://www.cesura.info/textor/leonardo-bruni-oratio-apud-imperatorem</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.autorialita">
+     <desc>Autorialità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.testimonianza">
+      <catDesc xml:lang="it">Testimonianza e accesso ai fatti. Visione diretta, ascolto, relazione di testimoni, prove addotte: il tipo di accesso agli eventi che lo scrivente dichiara.</catDesc>
+      <catDesc xml:lang="en">Testimony and access to the facts</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.iustitia">
+      <catDesc xml:lang="it">Giustizia. Rendere a ciascuno il suo, giudicare e punire secondo la legge, rispetto delle leggi e dei patti (iuste). L’equità è una categoria a sé (aequitas).</catDesc>
+      <catDesc xml:lang="en">Justice</catDesc>
+     </category>
+     <category xml:id="an.fortitudo">
+      <catDesc xml:lang="it">Fortezza e coraggio. Coraggio in battaglia e nei pericoli, fermezza fisica e morale (fortiter, animose, strenue).</catDesc>
+      <catDesc xml:lang="en">Fortitude and courage</catDesc>
+     </category>
+     <category xml:id="an.sapientia">
+      <catDesc xml:lang="it">Sapienza e prudenza. Saggezza nel giudicare, nel consigliare e nel provvedere, accortezza nelle decisioni (nel Panormita: sapienter, prudenter, sagaciter, attente, perite).</catDesc>
+      <catDesc xml:lang="en">Wisdom and prudence</catDesc>
+     </category>
+     <category xml:id="an.clementia">
+      <catDesc xml:lang="it">Clemenza e misericordia. Perdono dei vinti e dei colpevoli, mitezza nel punire, compassione (clementer, misericorditer, mansuete).</catDesc>
+      <catDesc xml:lang="en">Clemency and mercy</catDesc>
+     </category>
+     <category xml:id="an.liberalitas">
+      <catDesc xml:lang="it">Liberalità. Generosità nel donare e nel premiare, secondo il merito e con misura (liberaliter); fra l’avarizia e la prodigalità.</catDesc>
+      <catDesc xml:lang="en">Liberality</catDesc>
+     </category>
+     <category xml:id="an.magnanimitas">
+      <catDesc xml:lang="it">Magnanimità. Grandezza d’animo, disprezzo delle offese e dei pericoli, imprese all’altezza del proprio rango (magnanime).</catDesc>
+      <catDesc xml:lang="en">Magnanimity</catDesc>
+     </category>
+     <category xml:id="an.studium">
+      <catDesc xml:lang="it">Amore delle lettere. Studio, dottrina, eloquenza, favore verso i dotti e i libri (studiose).</catDesc>
+      <catDesc xml:lang="en">Love of letters</catDesc>
+     </category>
+     <category xml:id="an.virtus">
+      <catDesc xml:lang="it">Virtù e onestà (in generale). La virtù nominata in generale, l’onestà, la probità, la lode delle qualità morali.</catDesc>
+      <catDesc xml:lang="en">Virtue and honesty (in general)</catDesc>
+     </category>
+     <category xml:id="an.fidelitas">
+      <catDesc xml:lang="it">Fedeltà e lealtà (virtù politica). Rispetto della parola data, dei patti e della fedeltà verso il signore, il re o gli alleati (fidem servare, fidelitas, fideliter, observanter). La fides come credibilità di una testimonianza (fidem facere, fide dignus) non è una virtù.</catDesc>
+      <catDesc xml:lang="en">Faithfulness and loyalty (political virtue)</catDesc>
+     </category>
+     <category xml:id="an.maiestas">
+      <catDesc xml:lang="it">Maestà (qualità della virtù sovrana). Non una virtù fra le altre, ma la qualità che le virtù assumono nel sovrano: gravitas, constantia e decoro della persona regia, che suscitano reverenza e ammirazione (centrale nel De principe di Pontano).</catDesc>
+      <catDesc xml:lang="en">Majesty (quality of sovereign virtue)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.politica">
+     <desc>Concetti politici — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.pax">
+      <catDesc xml:lang="it">Pace e concordia. Pace, concordia e tranquillità del regno come effetti del buon governo.</catDesc>
+      <catDesc xml:lang="en">Peace and concord</catDesc>
+     </category>
+     <category xml:id="an.gloria">
+      <catDesc xml:lang="it">Gloria e fama. La gloria e la fama come fine e premio dell’azione virtuosa, la memoria presso i posteri.</catDesc>
+      <catDesc xml:lang="en">Glory and fame</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+     <category xml:id="an.rif.giudizio">
+      <catDesc xml:lang="it">lode o biasimo di chi scrive</catDesc>
+      <catDesc xml:lang="en">praise or blame by the writer</catDesc>
+     </category>
+     <category xml:id="an.rif.scrivente">
+      <catDesc xml:lang="it">chi scrive</catDesc>
+      <catDesc xml:lang="en">the writer</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="viti1996">Leonardo Bruni, Opere letterarie e politiche, a cura di P. Viti, Torino, UTET, 1996.</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-ccfccd9a9bf8" ana="#an.iustitia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-cf68e50a3aa5" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-cf7f72fa41bb" ana="#an.sapientia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-e73c76466834" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-95556c4bb235" ana="#an.clementia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-719036968543" ana="#an.liberalitas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-431c7da3c4ed" ana="#an.magnanimitas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-b40095618019" ana="#an.studium">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-ce1827e8d316" ana="#an.testimonianza">Nota: Contesto (probabile): accesso diretto ai fatti o testimoni degni di fede</seg>
+<seg type="analisi" corresp="#an-f16af81ca5f4" ana="#an.sapientia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-861a3d3adf32" ana="#an.sapientia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-51a9601743f2" ana="#an.iustitia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-a9e03e286d0e" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-aac61a7b8730" ana="#an.liberalitas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-ae36633548c1" ana="#an.magnanimitas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-f375f6718ef3" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-6673f31e8558" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-2ae6e047e290" ana="#an.fidelitas">Nota: Contesto (probabile): fedeltà (virtù politica); (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-9cdeff56a35a" ana="#an.maiestas">Nota: Contesto (azione narrata): virtù</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Opera latina di Leonardo Bruni (Arezzo 1370 ca. – Firenze 1444).</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo latino riproduce quello pubblicato da Paolo Viti nelle <hi rend="italic">Opere letterarie e politiche</hi> di Leonardo Bruni (UTET 1996); non se ne riproducono la traduzione italiana, l’introduzione e le note del curatore.</p>
+<p>Edizione di riferimento: Leonardo Bruni, <hi rend="italic">Opere letterarie e politiche</hi>, a cura di P. Viti, Torino, UTET, 1996.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+<p n="1.1">Si laudes tuas, gloriosissime princeps, in hoc brevi collationis spatio commemorare aggrediar, non tempus modo multitudini dicendorum, sed verba quoque magnitudini rerum tuarum defutura conspicio. Nam quis usque adeo lingua exercitata atque veloci possit <seg xml:id="an-ccfccd9a9bf8" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.azione">iustitiam</seg> et <seg xml:id="an-cf68e50a3aa5" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortitudinem</seg> tuam et vel <seg xml:id="an-fb872be92aef" type="politica" subtype="pax" ana="#an.pax">pace</seg> vel bello inclita facta nedum exornare dicendo, sed enarrare numerando; aut cui tam grandia verba sunt et tam plena oratio, ut magnitudinem rerum tuarum adequare possit?</p>
+<p n="1.2">Legimus quosdam reges bello prestantes, eosdem tamen in <seg xml:id="an-dc108bdbcf71" type="politica" subtype="pax" ana="#an.pax">pacis</seg> artibus defecisse. Quosdam rursus ad urbanas conversationes aptos et mites, in belli vero <seg xml:id="an-2cd961423667" type="politica" subtype="gloria" ana="#an.gloria">gloria</seg> succubuisse. Aliis quibusdam acritatem ingenii, aliis <seg xml:id="an-cf7f72fa41bb" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.giudizio">prudentiam</seg>, aliis <seg xml:id="an-b40095618019" type="virtu" subtype="studium" ana="#an.studium #an.rif.giudizio">eloquentiam</seg>, aliis formam, aliis <seg xml:id="an-719036968543" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.giudizio">liberalitatem</seg>, aliis <seg xml:id="an-431c7da3c4ed" type="virtu" subtype="magnanimitas" ana="#an.magnanimitas #an.rif.giudizio">magnanimitatem</seg> defuisse. In te autem uno mirabili felicique concursu cuncta que laudari merentur ita conveniunt ut ipsa inter sese de excellentia certare videantur. Idem <seg xml:id="an-e73c76466834" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortissimus</seg> in bello, idem in <seg xml:id="an-71ef419c4a61" type="politica" subtype="pax" ana="#an.pax">pace</seg> humanissimus, nec facile quis dixerit, utrum ferocior in hostes an in subiectos <seg xml:id="an-95556c4bb235" type="virtu" subtype="clementia" ana="#an.clementia #an.rif.azione">clementior</seg>.</p>
+<p n="1.3">Nam de <seg xml:id="an-aac61a7b8730" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.giudizio">liberalitate</seg> et <seg xml:id="an-ae36633548c1" type="virtu" subtype="magnanimitas" ana="#an.magnanimitas #an.rif.giudizio">magnanimitate</seg> tua ceterisque animi et corporis dotibus tacere omnino melius est, quam pauca referre. Testantur res clarissime et magnificentissime pro salute romani imperii et <seg xml:id="an-246686656dea" type="politica" subtype="pax" ana="#an.pax">pace</seg> Christianorum a te geste. Quis tutos ab infidelium armis nos prestitit, nisi admirabilis <seg xml:id="an-f375f6718ef3" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtus</seg> et <seg xml:id="an-a9e03e286d0e" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortitudo</seg> tua, qui tamquam verus pugil cristiane fidei adversus illorum conatus et arma te semper opposuisti? Quis rursus populum christianum, scissum inter se ac laceratum variisque pontificibus tam quam idolis quibusdam inherentem, ad unitatem <seg xml:id="an-51a9601743f2" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.azione">integritatemque</seg> reduxit, nisi incredibilis <seg xml:id="an-f16af81ca5f4" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">prudentia</seg> et <seg xml:id="an-861a3d3adf32" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">providentia</seg> tua, cuius rei gratia etiam terrarum orbem peragrasse <supplied>te</supplied> <seg xml:id="an-ce1827e8d316" type="autorialita" subtype="testimonianza" ana="#an.testimonianza #an.rif.scrivente" cert="medium">vidimus</seg>, nec tuis laboribus pepercisse, ut aliorum labores auferres?</p>
+<p n="1.4">Hec itaque et alia preclarissima a te vel <seg xml:id="an-39f901554146" type="politica" subtype="pax" ana="#an.pax">pace</seg> vel bello gesta commemorare desisto, victus magnitudine rerum et temporis brevitate. Ceterum quo plura perfertur <seg xml:id="an-6673f31e8558" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtus</seg> tua, eo magis te homines intuentur et omnia adversa et gravia per te emendari posse, confidunt. Debere enim te putant, quoniam imperator es, posse autem te sciunt cum anteriora prospiciunt; nam de voluntate bona nemo ambigit.</p>
+<p n="1.5">Devotissimi vero et <seg xml:id="an-2ae6e047e290" type="virtu" subtype="fidelitas" ana="#an.fidelitas #an.rif.azione">fidelissimi</seg> filii tui, et qui se pedibus serenitatis tue humillime recommendant, nobis iunxerunt quedam pro eorum parte vestre <seg xml:id="an-9cdeff56a35a" type="virtu" subtype="maiestas" ana="#an.maiestas #an.rif.azione">maiestati</seg> explicanda, que cum tempus nobis dabitur reserabimus.</p>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
