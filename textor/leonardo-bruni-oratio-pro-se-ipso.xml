@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Oratio pro se ipso</title>
+    <author ref="https://www.mirabileweb.it/author/leonardus-brunus-n-1370-ca-m-9-3-1444-author/22505 https://portail.biblissima.fr/ark:/43093/pdata250c9f7fd4b04785b937ba99a036b75f4cc776d3">Leonardus Brunus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-25">Generato da Textor 3.0.1 il 2026-12-25</date>
+    <idno type="URI">https://www.cesura.info/textor/leonardo-bruni-oratio-pro-se-ipso</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.virtus">
+      <catDesc xml:lang="it">Virtù e onestà (in generale). La virtù nominata in generale, l’onestà, la probità, la lode delle qualità morali.</catDesc>
+      <catDesc xml:lang="en">Virtue and honesty (in general)</catDesc>
+     </category>
+     <category xml:id="an.spes">
+      <catDesc xml:lang="it">Speranza. Virtù teologale: fiducia in Dio e nell’esito delle imprese giuste.</catDesc>
+      <catDesc xml:lang="en">Hope</catDesc>
+     </category>
+     <category xml:id="an.humanitas">
+      <catDesc xml:lang="it">Umanità e benignità. Benevolenza, cortesia e affabilità verso sudditi, nemici e inferiori (humaniter, benigne, comiter, urbane).</catDesc>
+      <catDesc xml:lang="en">Humanity and kindness</catDesc>
+     </category>
+     <category xml:id="an.iustitia">
+      <catDesc xml:lang="it">Giustizia. Rendere a ciascuno il suo, giudicare e punire secondo la legge, rispetto delle leggi e dei patti (iuste). L’equità è una categoria a sé (aequitas).</catDesc>
+      <catDesc xml:lang="en">Justice</catDesc>
+     </category>
+     <category xml:id="an.constantia">
+      <catDesc xml:lang="it">Costanza e pazienza. Fermezza nei propositi, sopportazione delle avversità e delle offese (constanter, patienter).</catDesc>
+      <catDesc xml:lang="en">Constancy and patience</catDesc>
+     </category>
+     <category xml:id="an.gravitas">
+      <catDesc xml:lang="it">Gravità e dignità. Serietà e dignità nel parlare e nel comportarsi, autorevolezza (graviter, auctoritas).</catDesc>
+      <catDesc xml:lang="en">Gravity and dignity</catDesc>
+     </category>
+     <category xml:id="an.perfidia">
+      <catDesc xml:lang="it">Perfidia e tradimento (vizio). Il contrario della fedeltà: inganno, spergiuro, tradimento.</catDesc>
+      <catDesc xml:lang="en">Perfidy and treason (vice)</catDesc>
+     </category>
+     <category xml:id="an.diligentia">
+      <catDesc xml:lang="it">Diligenza e operosità. Cura, vigilanza, rapidità ed efficacia nell’agire (diligenter, attente, celeriter).</catDesc>
+      <catDesc xml:lang="en">Diligence and industry</catDesc>
+     </category>
+     <category xml:id="an.superbia">
+      <catDesc xml:lang="it">Superbia e arroganza (vizio). Il contrario della modestia e della magnanimità: superbia, arroganza, insolenza.</catDesc>
+      <catDesc xml:lang="en">Pride and arrogance (vice)</catDesc>
+     </category>
+     <category xml:id="an.luxuria">
+      <catDesc xml:lang="it">Lussuria e intemperanza (vizio). Il contrario della temperanza: lussuria, lusso, libidine, intemperanza.</catDesc>
+      <catDesc xml:lang="en">Lust and intemperance (vice)</catDesc>
+     </category>
+     <category xml:id="an.pietas">
+      <catDesc xml:lang="it">Pietà e religione. Devozione verso Dio e i santi, rispetto dei genitori e della patria, osservanza dei riti (pie, religiose, reverenter).</catDesc>
+      <catDesc xml:lang="en">Piety and religion</catDesc>
+     </category>
+     <category xml:id="an.maiestas">
+      <catDesc xml:lang="it">Maestà (qualità della virtù sovrana). Non una virtù fra le altre, ma la qualità che le virtù assumono nel sovrano: gravitas, constantia e decoro della persona regia, che suscitano reverenza e ammirazione (centrale nel De principe di Pontano).</catDesc>
+      <catDesc xml:lang="en">Majesty (quality of sovereign virtue)</catDesc>
+     </category>
+     <category xml:id="an.fidelitas">
+      <catDesc xml:lang="it">Fedeltà e lealtà (virtù politica). Rispetto della parola data, dei patti e della fedeltà verso il signore, il re o gli alleati (fidem servare, fidelitas, fideliter, observanter). La fides come credibilità di una testimonianza (fidem facere, fide dignus) non è una virtù.</catDesc>
+      <catDesc xml:lang="en">Faithfulness and loyalty (political virtue)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.politica">
+     <desc>Concetti politici — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.defensor">
+      <catDesc xml:lang="it">Difensore e custode (defensor, custos, propulsator). Chi difende, custodisce o protegge un bene politico: defensor, custos, propulsator, propugnator di libertas, civitas, patria, res publica, regnum, ecclesia, fides, pax, leges, populus. Si propone solo quando nel passo c’è l’oggetto politico; il custode di una porta, di un carcere o di un gregge non è pertinente.</catDesc>
+      <catDesc xml:lang="en">Defender and guardian (defensor, custos, propulsator)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.giudizio">
+      <catDesc xml:lang="it">lode o biasimo di chi scrive</catDesc>
+      <catDesc xml:lang="en">praise or blame by the writer</catDesc>
+     </category>
+     <category xml:id="an.rif.detto">
+      <catDesc xml:lang="it">detto o discorso di un personaggio</catDesc>
+      <catDesc xml:lang="en">saying or speech of a character</catDesc>
+     </category>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+     <category xml:id="an.rif.precetto">
+      <catDesc xml:lang="it">precetto o sentenza generale</catDesc>
+      <catDesc xml:lang="en">general precept or maxim</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="viti1996">Leonardo Bruni, Opere letterarie e politiche, a cura di P. Viti, Torino, UTET, 1996.</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-1eef22baa092" ana="#an.virtus">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-928ea1279198" ana="#an.spes">Nota: Contesto (detto o discorso di un personaggio): virtù</seg>
+<seg type="analisi" corresp="#an-c15ef5790d06" ana="#an.spes">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-380733e00cdc" ana="#an.spes">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-fd933b910ebc" ana="#an.humanitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-209c01194079" ana="#an.spes">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-c1644dbad585" ana="#an.iustitia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-cc3bd7f493ff" ana="#an.spes">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-d16399e9cac5" ana="#an.constantia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-75e330607cf1" ana="#an.gravitas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-60cd61981613" ana="#an.gravitas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-c2366ae589b8" ana="#an.virtus">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-59dec4170460" ana="#an.perfidia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-a8d40c37407c" ana="#an.spes">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-1f128b8b3327" ana="#an.diligentia">Nota: Contesto (precetto generale): virtù</seg>
+<seg type="analisi" corresp="#an-edec8c8f27bd" ana="#an.superbia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-e8413855ecdc" ana="#an.luxuria">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-63d2ea26745b" ana="#an.luxuria">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-8f3acf49fdac" ana="#an.iustitia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-80577f26482d" ana="#an.iustitia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-302a40e0aeba" ana="#an.pietas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-7f5b886fe6e7" ana="#an.virtus">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-f1de8cf476ac" ana="#an.defensor">Nota: Contesto (probabile): custodes con oggetto politico «iustitieque»</seg>
+<seg type="analisi" corresp="#an-900d9c2050d3" ana="#an.gravitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-70d706653513" ana="#an.maiestas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-3f80583b44de" ana="#an.iustitia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-ba821611ecc2" ana="#an.iustitia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-643ce8938b3a" ana="#an.maiestas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-5e2b98d6da77" ana="#an.fidelitas">Nota: Contesto (probabile): fedeltà (virtù politica); (azione narrata): virtù</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Opera latina di Leonardo Bruni (Arezzo 1370 ca. – Firenze 1444).</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo latino riproduce quello pubblicato da Paolo Viti nelle <hi rend="italic">Opere letterarie e politiche</hi> di Leonardo Bruni (UTET 1996); non se ne riproducono la traduzione italiana, l’introduzione e le note del curatore.</p>
+<p>Edizione di riferimento: Leonardo Bruni, <hi rend="italic">Opere letterarie e politiche</hi>, a cura di P. Viti, Torino, UTET, 1996.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+<p n="1.1">Etsi non fuit necessarium, presides, adversarios meos presertim in tantis reipublice occupationibus vestris has insuper vobis molestias occupationesque afferre, propterea quod si de suo iure confidebant, legitimis ordinariisque iudiciis id persequi poterant; tamen letor equidem horum calumniam in me falso confictam, ad vestrum potissime iudicium esse delatam. Videbitis enim manifeste in tanta vociferatione accusatorum meorum nihil aliud esse, quam ab eo, cui ipsi vim afferre querunt, sibi vim illatam confingere.</p>
+<p n="1.2">Nam quid indignius dici potest, presides, quam cum he petitiones per legem contra violentos et potentes constitute sint, quos videlicet cetera iam cohercere iudicia non valent, me hominem modicum, nullis opibus, nulla potentia, novum etiam in civitate hominem et ob hoc ipsum timidum, hac lege vocari, atque ab iis vocari, qui multum ipsi habent potentie? Neque enim mihi causa est cum Bernardetto isto, cui decem iam menses verbum non feci, sed cum Iuda, homine potente atque gratioso ex vetusta opulentaque familia, qui cum ipse re vera accusator sit, ac totius huius cause institutor et auctor, hunc submittit accusatorem, ut ipse, quod acerbissimum est, accusator simul et testis adversus me esse possit. Cumque lex ipsa petitionum contra vim maxime sit reperta, ceu si quis vendere cogat quo rem auferat, aut emere quo pecuniam extorqueat, hic unus post hominum memoriam ea lege abuti conatur, ad vim mihi inferendam. Quid enim aliud queritur tota ista accusatione, quam ut ego contra voluntatem libertatemque mihi a legibus traditam, emere invitus compellar? Que quo absurdiora sunt, presides, eo magis vereor, ne qua occulta amicitiarum fiducia nitantur. Quamobrem vos rogo obsecroque, presides, ut leges et <seg xml:id="an-1eef22baa092" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">honestatem</seg> pluris facere velitis quam adversarii mei gratiam atque potentiam. Ut autem omne non modo crimen verum etiam culpam a me abesse cognoscatis, rem totam uti gesta est vere breviterque exponam.</p>
+<p n="1.3">Bernardettus hic, presides, filiam habebat grandem natu, quam Talosino coniugavit ei, qui longis temporibus in Gallia diversatus est. Cum esset contracta affinitas, ac multos iam menses apud hunc Talosinus versaretur ut gener, iste mutato repente consilio filiam huic aufert, <seg xml:id="an-5e2b98d6da77" type="virtu" subtype="fidelitas" ana="#an.fidelitas #an.rif.azione">fidem</seg> frangit, domo excludit, hanc ipsam filiam post magnam controversiam alteri tradit. In secundis huius mulieris nuptiis, Petrus eius puelle necessarius, magnam partem dotis expromittit. Cum dies solutionis instaret, Iudas iste, quoniam huius Petri consobrinus est, Bernardettum convenit, carpit quod propinquum suum in ruinam adduxerit, ut provideat edicit. Erat dissolutio perdifficilis propterea quod Bernardettus totum iam patrimonium variis multiplicibusque litigiis exhauserat. Tandem ita convenit inter eos, ut Iudas mandatum ab isto susciperet domum huius venundandi, sed in ea quoque re difficultas erat quoniam ipsa domus ad biennium mihi obligata vendi me invito non poterat. Itaque adit me Iudas, narrat difficultatem propinqui sui, cui periculum sit ne a creditoribus opprimatur, rogat me ut emam, si velim, si nolim ut alteri saltem vendi permittam. Hec ipse sic instanter a me petebat, quasi in hoc uno salus propinqui sui versaretur. Multum denique rogatus, tandem respondi, etsi biennium adhuc supersit obligationis, tamen emptionem non abnuere; verum imprimis scire velle quosnam receptores venditor daret. «Valde, inquit, diffido prestari ab isto receptores posse, nam est, ut scis, exhausto patrimonio: sed tamen hoc ipsum experiri poterit, an quos prestare idoneos queat: ne tamen in cassum hominem fatigemus; de pretio aliquid videamus an <seg xml:id="an-928ea1279198" type="virtu" subtype="spes" ana="#an.spes #an.rif.detto">spes</seg> sit conveniri posse». Ita de pretio agitare cepimus, de quo licet non penitus inter nos conveniret, tamen quia non multum distabat, ita discessimus ut <seg xml:id="an-c15ef5790d06" type="virtu" subtype="spes" ana="#an.spes #an.rif.azione">spes</seg> non deforet conveniendi si receptores idonei reperirentur. Post menses fere duos, nominationes quedam ab eo fiunt receptorum, qui cum idonei non essent et a me reicerentur, dicit mihi aperte Iudas receptores dari alios ab isto non posse. «Si non potest, inquam, totum negotium relinquatur». Atque ita discedimus, quasi nihil foret amplius de ea re futurum. Post hec longo sane intervallo, Iudas ad me redit: narrat se receptores repperisse; ut emam postulat. Respondi quoniam multos iam menses protracta res fuerit, ac postremo ita discesserimus ut totum negotium relinqueretur, me postmodum aliis curis animum iniecisse, nec esse nunc eius propositi, ut emam. Exclusus ergo hac emptionis <seg xml:id="an-380733e00cdc" type="virtu" subtype="spes" ana="#an.spes #an.rif.azione">spe</seg>, quoniam propinquum eius creditoribus lacerandum videbat relinqui, hunc mihi accusatorem subornat, qui emptionem dicat fuisse contractam, se vero ut sequestrem et medium quasi testem reservat. Hec uti gesta sunt, ita exposui, presides.</p>
+<p n="1.4">Quibus in rebus, queso, quid a me factum dici potest dignum ut nomen meum in hanc atrocitatem petitionum deferatur? An ullum meum in his rebus crimen est? An quicquam abstuli? An quicquam extorsi? «Emptio contracta est, inquit, nec ab ea potes recedere». At id ipsum legitimo iudicio persequi debuisti, non ad hanc viam asperitatis recurrere. Tu enim si lege ac iudicio consideres, nunquam ad hanc extraordinariam accusationem de vi tibi illata confugisses; sed quia ius tibi deesse sentis per iniuriam conaris. Veruntamen quia hic iudicium de vi sponte sua vobis remittit et hoc iam solum venit in disceptationem, emptio fuerit contracta necne, et huic aures prebere cepistis, vestrum est, presides, veritatem discutere, et me iura mea defendentem, ut adhuc fecistis, <seg xml:id="an-fd933b910ebc" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.azione">benigne</seg> audire velle.</p>
+<p n="1.5">Primo quidem illud palam est, presides, non omnem de aliqua re emenda vendendaque tractatum agitationemque esse emptionem. Multa enim quotidie tentamus et experimur que emptionem non contrahunt, quin imo illud verissime dixerim, plures agitatas emptiones nequaquam concludi. Percontationes enim et sciscitationes emendis vendendisque rebus libere sunt. Emptio vero certi conclusique contractus est nomen: nempe ut sit emptio quedam non fortuito sed certo iudicio concurrant oportet. Nam, ut alia omittam, consensus certe emendi presens esse debet, et pretium terminatum; nam sine pretio nulla est emptio. Tu igitur, queso, Iuda quemadmodum emptionem ex verbis nostris facis? Ubi neque de pretio certo convenit, sed <seg xml:id="an-209c01194079" type="virtu" subtype="spes" ana="#an.spes #an.rif.azione">spes</seg> tantummodo fuit convenire posse, neque consensus presens, sed in aliud tempus emendi arbitrium, si videlicet receptores placebunt, reservatur. Si contractam fuisse emptionem dicis, ubi est rogatio publica? Ubi traditio nummi illius, qui tanquam rei perfecte atque concluse probatio dare ac recipi solet? Que cum hic non intervenerint nihil conclusum fuisse apparet.</p>
+<p n="1.6">«Consensus, inquit, satis es». Fateor, si determinatum sit pretium et consensus ipse presens existat et hoc ipsum nunc agere volens. Quod si futurum aliquid expectat non nunc emere vult, sed emendi vel non emendi arbitrium sibi reservat. Si contracta quidem fuisset emptio et venditio, non tu de receptoribus dandis in ambiguo reliquisses, sed ultro promisisses receptores idoneos prestare. Cum autem diceres te valde ambigere utrum Bernardettus eos prestare posset, et ad hoc ipsum experiundum tempus sumeretur, quomodo contracta erat emptio, si venditio non erat perfecta, sed in arbitrio eius qui vendere volebat utrum faceret vel non faceret remanebat? An credat quisquam, presides, me in hac etate atque in isto usu rerum ac litterarum sic imperite incauteque versari, ut ipse me obligatum voluerim cum venditor nulla obligatione esset astrictus? Nam sine receptoribus nec ipse volebam emere ab homine onustissimo eris alieni, nec quisquam fere hodie etiam de bono domino emit; receptores vero prestari posse a Bernardetto ipse Iudas valde diffidebat, idque aperte dictitabat. Supererat ergo ut ille non prestaret, si non liberet: igitur ego astrictus, ille solutus esset. Non sum ita hebes neque sic ignarus rerum, presides; sed cum hanc difficultatem animadverterem, semper voluntatem consensumque meum in illud tempus reieci, cum et an posset receptores dare, et qui darentur inspicerem; ut et ego tunc demum statuerem numquid emendum esset. Neque enim disceptare postea cum hoc litigatore et contentioso nimium homine volebam, an receptores idonei essent, neque id alterius iudicii in tanta sua egestate sed mei arbitrii esse volebam; propterea liberum mihi consensum ad extremum usque reservabam.</p>
+<p n="1.7">Verba igitur mea et intentio nullam fuisse emptionem ostendunt. Quid vero natura ipsa contractus? Certe ego non intelligo, presides, quomodo hec emptio secundum naturam esse possit; contractus enim istiusmodi ea natura est, ut reciproca quedam sit obligatio. Itaque iuris peritissimi prodiderunt, quotiens in unius contrahentium voluntatem pretium aut consensus ipse confertur, veluti si dixero me emere quanti venditor volet, vel me emere si venditor volet, non esse emptionem. Non enim alterum contrahentium liberum esse, alterum astrictum, iuris atque <seg xml:id="an-c1644dbad585" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.giudizio">iustitie</seg> ratio patitur. Sed utrinque obligatio extet oportet. Cum igitur nulla obligatio venditoris esset, sed in suo an impleret reliqueretur arbitrio, quomodo emptio potest intelligi? Ex his luce clarius patere potest, nullam emptionem inter nos contractam fuisse, sed solummodo <seg xml:id="an-cc3bd7f493ff" type="virtu" subtype="spes" ana="#an.spes #an.rif.giudizio">spem</seg> aliquam datam in futurum contrahendi, que postea effectum sortita non fuit.</p>
+<p n="1.8">Sed video quid dicturus sit accusator, presides. Inquiet enim: «Hoc saltem mihi presta, quod significasti fore ut emptioni intenderes». Ad hec ego quam rationabiliter respondeam videte. Etsi nulla est obligatio in huiusmodi verbis que non contrahendi sed significandi causa enuntiantur, tamen a bonis viris habendam semper rationem duxi <seg xml:id="an-75e330607cf1" type="virtu" subtype="gravitas" ana="#an.gravitas #an.rif.giudizio">gravitatis</seg> atque <seg xml:id="an-d16399e9cac5" type="virtu" subtype="constantia" ana="#an.constantia #an.rif.giudizio">constantie</seg>. Sed est modus quidam et <seg xml:id="an-c2366ae589b8" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">honestas</seg> in rebus. Neque enim, cum dixi me emere velle, in omne evum id me facturum recepi; sed erat tempus quoddam mei iudicio animi dimensum, quod tunc expirasse sensi, cum, te non posse idoneos prestare receptores dicente, ego rem simul <seg xml:id="an-a8d40c37407c" type="virtu" subtype="spes" ana="#an.spes #an.rif.giudizio">spemque</seg> emendi omisi. Nec vero, si tu postea repperisti receptores, ego propterea intendere debeo; quoniam post illam negationem tuam aliis merito curis animum reieci, ab ista recessi. Satisfeceram enim iam semel, non obligationi que nulla fuerat, sed fidei et <seg xml:id="an-60cd61981613" type="virtu" subtype="gravitas" ana="#an.gravitas #an.rif.giudizio">gravitati</seg> mee. Etenim si in contractibus ipsis, in quibus efficax est obligatio, hoc videmus ut semel soluta non sit amplius astricta voluntas, – veluti si me decem offerente pro venali merce tu neges te dare tuo commodo posse, deinde cras me conveniens iubeas pro quanto obtulissem accipere, licet dicere: nunc emere nolo quoniam tunc re infecta discessi –, cur non hoc idem sit in istis verborum enuntiationibus, que ad nullum contractum ineundum sed ad significandam modo intentionem proferuntur? In quibus si perpetua foret obligatio, homines profecto aut nihil unquam enuntiarent, aut in sempiterna <seg xml:id="an-59dec4170460" type="virtu" subtype="perfidia" ana="#an.perfidia #an.rif.azione">perfidia</seg> versarentur.</p>
+<p n="1.9">Non fert hec Iudas neque rationibus acquiescit: movet eum affectio ac periculum propinqui sui: creditores illius reformidat. Itaque contractam emptionem asserit, testimonium suum inrequisitus offert. Quum testimonium mihi Iudas tantopere comminatur, videndum est <seg xml:id="an-1f128b8b3327" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.precetto">diligenter</seg> a vobis quale hoc testimonium sit et quanta existimatione dignum. Quero igitur ab eo cum quo me contraxisse dicat huiusmodi emptionem, utrum cum Bernardetto, qui est rei dominus, an secum, qui mandatum vendendi habet. Si dicat me cum Bernardetto contraxisse, verum esse non potest cum iam decem amplius mensibus neque de emptione, neque de ulla re cum illo fuerim locutus. Quod si cum Iuda me contraxisse dicat, quomodo testimonium suum mihi Iudas comminatur, cum testis persona quedam tertia esse debeat, non autem sibi ipsi testificari quisquam possit? Qui enim testimonium de aliqua re affert, si sibi credi velit omni penitus suspicione debet carere ut nihil sua intersit, nullum emolumentum suum vel suorum expectet; ut de facto alieno non de suo loquatur. Qui autem hec omnia contra habet ac sibi nihilominus credi vult ac testimonium suum inculcat, nimis <seg xml:id="an-edec8c8f27bd" type="virtu" subtype="superbia" ana="#an.superbia #an.rif.azione">superbe</seg> et arroganter in rebus versatur. Obtempera legibus, Iuda; ac disce pari iure vivere cum civibus tuis. Quamvis enim tibi potentissimus videare ac magna de te sapias, leges tamen non ad tuam <seg xml:id="an-e8413855ecdc" type="virtu" subtype="luxuria" ana="#an.luxuria #an.rif.giudizio">libidinem</seg> loquentur, sed tue <seg xml:id="an-63d2ea26745b" type="virtu" subtype="luxuria" ana="#an.luxuria #an.rif.giudizio">libidini</seg> refragabuntur. Tu de vi me accusare ausus es, qui in libera civitate quasi captivo mihi redemptionem pecuniarum imposuisti. «Sequester, inquit, fui, meo stabitur dicto, contractam emptionem asseram». Honestum hercle negotium, ex composito oppugnare homines, ac metu testimonii ad redemptionem sui compellere! Et quem tibi concessurum putas esse te sequestrem et medium, ac non accusatorem et adversarium? Qui venditionem procuras singulari quodam tuo ac propinqui tui commodo; qui mandatum vendendi sic extorsisti a Bernardetto, ut et pretium et venditio tua in manu poneretur, qui mihi accusatorem submittis, qui aperte contra me rogas; qui omnia accusatoris opera palam exerces. Sed dic ut vis et arbitratu tuo confinge; testimonium fer; emptionem factam assere. Illud tamen remanebit extremum: testimonio tuo in re per te gesta et a te tantopere tui propinqui commodo procurata non esse credendum.</p>
+<p n="1.10">Nunc vero, presides, quoniam causam meam satis superque vobis probatam esse confido, reliquum est vos rogare obtestarique, ne cuiusquam amicitiam vel gratiam pluris facere velitis quam <seg xml:id="an-8f3acf49fdac" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.giudizio">iustitiam</seg> et iuris iurandi <seg xml:id="an-302a40e0aeba" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.giudizio">religionem</seg> et <seg xml:id="an-7f5b886fe6e7" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">honestatem</seg> vestram. Vos enim populus florentinus in hoc celso dignitatis gradu collocavit ut essetis legum <seg xml:id="an-80577f26482d" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.azione">iustitieque</seg> <seg xml:id="an-f1de8cf476ac" type="politica" subtype="defensor" ana="#an.defensor">custodes</seg>; simul ac magistratum in istis privatam deposuisse et publicam assumpsisse personam considerare debetis. Tantum vero unumquemque vobis esse amicum, tantum affinem, quantum iuris et honestatis ad vos defert. Contra autem illos vobis esse inimicos atque infestos, qui vos ad indigna flectere conantur.</p>
+<p n="1.11">Quantum vero ad hoc iudicium pertinet, leges emendi vendendique liberum cunctis arbitrium esse voluerunt; tum si quis per vim cogat aut vendere quo rem auferat, aut emere quo pretium extorqueat, adversus hunc petitiones de vi esse providerunt. Ego unus, credo, post hominum memoriam, contra leges, contra exempla maiorum, versa pene natura rerum, ab eo qui mihi violentiam infert, in iudicium vocor. Si me contemnit mihi subvenite; sin vos ab recto honestoque dimovere posse existimat, digna <seg xml:id="an-900d9c2050d3" type="virtu" subtype="gravitas" ana="#an.gravitas #an.rif.azione">severitate</seg> illius petulantie occurrite. Est enim optimorum presidium <seg xml:id="an-70d706653513" type="virtu" subtype="maiestas" ana="#an.maiestas #an.rif.giudizio">maiestatis</seg> dignitatisque sue curam habere.</p>
+<p n="1.12">Itaque legibus provisum est, ut si quis falso accusaverit, talione puniatur. Nam si in privata vita his qui male de nobis extimant ac minus integros putant, <seg xml:id="an-ba821611ecc2" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.azione">iuste</seg> irascimur, quanto magis id facere debemus in fide rei publice nobis commissa? Postulare vero de vi apud vos eum cui vim ipse afferat, quid est aliud, presides, quam <seg xml:id="an-643ce8938b3a" type="virtu" subtype="maiestas" ana="#an.maiestas #an.rif.azione">maiestatem</seg> existimationemque vestram ludibrio habere? Quare vos quidem, presides, quemadmodum debetis, vestre, queso, dignitati gravitatique prospicite. Ego vero quantum ad me attinet superbiam petulantiamque accusatoris mei vobis ostendi, improbitatem redargui, <seg xml:id="an-3f80583b44de" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.azione">iustitiam</seg> innocentiamque meam luce clarius palam feci, ut dubitatio nulla protinus apud rectos iudices in causa mea superesse possit. Que cum ita sint, presides, vestrum iam reliquum est, mihi libertatique et legibus ac simul honestati vestre existimationique consulere.</p>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
