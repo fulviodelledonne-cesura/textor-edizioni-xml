@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Proemium in statuta Partis Guelfe</title>
+    <author ref="https://www.mirabileweb.it/author/leonardus-brunus-n-1370-ca-m-9-3-1444-author/22505 https://portail.biblissima.fr/ark:/43093/pdata250c9f7fd4b04785b937ba99a036b75f4cc776d3">Leonardus Brunus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-25">Generato da Textor 3.0.1 il 2026-12-25</date>
+    <idno type="URI">https://www.cesura.info/textor/leonardo-bruni-proemium-in-statuta-partis-guelfe</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.pietas">
+      <catDesc xml:lang="it">Pietà e religione. Devozione verso Dio e i santi, rispetto dei genitori e della patria, osservanza dei riti (pie, religiose, reverenter).</catDesc>
+      <catDesc xml:lang="en">Piety and religion</catDesc>
+     </category>
+     <category xml:id="an.sapientia">
+      <catDesc xml:lang="it">Sapienza e prudenza. Saggezza nel giudicare, nel consigliare e nel provvedere, accortezza nelle decisioni (nel Panormita: sapienter, prudenter, sagaciter, attente, perite).</catDesc>
+      <catDesc xml:lang="en">Wisdom and prudence</catDesc>
+     </category>
+     <category xml:id="an.diligentia">
+      <catDesc xml:lang="it">Diligenza e operosità. Cura, vigilanza, rapidità ed efficacia nell’agire (diligenter, attente, celeriter).</catDesc>
+      <catDesc xml:lang="en">Diligence and industry</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.politica">
+     <desc>Concetti politici — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.tyrannis">
+      <catDesc xml:lang="it">Tirannide (vizio). Il potere esercitato contro la giustizia e il bene comune, la figura del tiranno.</catDesc>
+      <catDesc xml:lang="en">Tyranny (vice)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="viti1996">Leonardo Bruni, Opere letterarie e politiche, a cura di P. Viti, Torino, UTET, 1996.</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-551c869f6000" ana="#an.pietas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-21039ef7e9d9" ana="#an.sapientia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-b5841c925910" ana="#an.diligentia">Nota: Contesto (azione narrata): virtù</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Opera latina di Leonardo Bruni (Arezzo 1370 ca. – Firenze 1444).</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo latino riproduce quello pubblicato da Paolo Viti nelle <hi rend="italic">Opere letterarie e politiche</hi> di Leonardo Bruni (UTET 1996); non se ne riproducono la traduzione italiana, l’introduzione e le note del curatore.</p>
+<p>Edizione di riferimento: Leonardo Bruni, <hi rend="italic">Opere letterarie e politiche</hi>, a cura di P. Viti, Torino, UTET, 1996.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1"><head>I PROEMIO AGLI STATUTI DELLA PARTE GUELFA</head>
+<p n="1.1">Gloriosissimam Universitatem Guelforum, si ad divinum respicias, cum Romana Ecclesia, si ad humanum, cum libertate coniunctam reperies. Est igitur et fide catholica, quod veram sequens <seg xml:id="an-551c869f6000" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.azione">religionem</seg> ab Ecclesia non aberrat, et civili proposito laudabilis, quod libertatem amplectitur, sine qua nec res publica constare ulla potest nec sapientissimi viri existimarunt vivendum.</p>
+<p n="1.2">Diversa autem et huic emula Gebellinorum factio, et Romane Ecclesie hostis est, et proposito servilis, quod libertatem negligens <seg xml:id="an-e695af34555c" type="politica" subtype="tyrannis" ana="#an.tyrannis">tyrannis</seg> semper ac barbaris sese ac Italiam curavit summittere. Itaque ut par fuit, ac eius demerita exegerunt, hec Gebellinorum factio nostra etate per omnem Italiam perculsa ac prostrata iacet; Guelforum autem Pars, Dei auxilio freta, triumphat et regnat.</p>
+<p n="1.3">Cum vero in hac inclita civitate, ex quo rectores et collegia huius gloriosissime Partis esse ceperunt, multe circa eius gubernationem sint iam inde ab initio constitutiones edite, multe etiam postea variis temporibus addite, multitudine earum nonnunquam varietatem et ambiguitatem pariente, ad purgandas enucleandasque huiusmodi constitutiones <seg xml:id="an-21039ef7e9d9" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">prudentes</seg> viri electi, quanta valuerunt <seg xml:id="an-b5841c925910" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">diligentia</seg>, eas omnes in tres libros digesserunt; quorum primus offitia potestatesque eorum, secundus creandorum magistratuum modum, tertius varias circa res agendas et bona eius Partis constitutiones amplectitur: ita ut, omnibus in hos tres redactis, nihil iam in antiquis voluminibus lectione dignum aut utile relinquatur.</p>
+<p n="1.4">Nomina vero civium, qui ex commissione per eamdem Universitatem sibi facta circa hec purganda enucleandaque et utilia quedam addenda vigilarunt sunt ista, videlicet: Paulus Francisci de Bilioctis, Tribaldus Guerrerii de Rossis, Iohannes domini Foresis de Salviatis, Marsilius Vannis de Vecchiectis, Raynaldus domini Masii de Albizis, Bancus Sandri Filippi coltriciarius, freti, in hiis conficiendis, opere et auxilio Leonardi Aretini ad hoc ipsum per eos delecti.</p>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
