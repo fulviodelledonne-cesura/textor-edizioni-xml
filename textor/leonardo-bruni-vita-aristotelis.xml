@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Vita Aristotelis</title>
+    <author ref="https://www.mirabileweb.it/author/leonardus-brunus-n-1370-ca-m-9-3-1444-author/22505 https://portail.biblissima.fr/ark:/43093/pdata250c9f7fd4b04785b937ba99a036b75f4cc776d3">Leonardus Brunus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-25">Generato da Textor 3.0.1 il 2026-12-25</date>
+    <idno type="URI">https://www.cesura.info/textor/leonardo-bruni-vita-aristotelis</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.autorialita">
+     <desc>Autorialità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.designazione-scrivente">
+      <catDesc xml:lang="it">Designazione di chi scrive. Termini per chi scrive, compila o viene citato come autore (auctor, scriptor, compilator, stilographus, rhetor, historicus). Il campo «riferimento» indica se designano lo scrivente, una fonte o la persona cui un copista attribuisce l’opera.</catDesc>
+      <catDesc xml:lang="en">Designation of the writer</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.virtus">
+      <catDesc xml:lang="it">Virtù e onestà (in generale). La virtù nominata in generale, l’onestà, la probità, la lode delle qualità morali.</catDesc>
+      <catDesc xml:lang="en">Virtue and honesty (in general)</catDesc>
+     </category>
+     <category xml:id="an.diligentia">
+      <catDesc xml:lang="it">Diligenza e operosità. Cura, vigilanza, rapidità ed efficacia nell’agire (diligenter, attente, celeriter).</catDesc>
+      <catDesc xml:lang="en">Diligence and industry</catDesc>
+     </category>
+     <category xml:id="an.avaritia">
+      <catDesc xml:lang="it">Avidità (vizio). Il contrario della liberalità: avarizia, cupidigia, rapacità.</catDesc>
+      <catDesc xml:lang="en">Greed (vice)</catDesc>
+     </category>
+     <category xml:id="an.ignavia">
+      <catDesc xml:lang="it">Viltà e inerzia (vizio). Il contrario della fortezza e della diligenza: viltà, pigrizia, inerzia.</catDesc>
+      <catDesc xml:lang="en">Cowardice and sloth (vice)</catDesc>
+     </category>
+     <category xml:id="an.spes">
+      <catDesc xml:lang="it">Speranza. Virtù teologale: fiducia in Dio e nell’esito delle imprese giuste.</catDesc>
+      <catDesc xml:lang="en">Hope</catDesc>
+     </category>
+     <category xml:id="an.sapientia">
+      <catDesc xml:lang="it">Sapienza e prudenza. Saggezza nel giudicare, nel consigliare e nel provvedere, accortezza nelle decisioni (nel Panormita: sapienter, prudenter, sagaciter, attente, perite).</catDesc>
+      <catDesc xml:lang="en">Wisdom and prudence</catDesc>
+     </category>
+     <category xml:id="an.temperantia">
+      <catDesc xml:lang="it">Temperanza e moderazione. Misura nei desideri, nel cibo, nella vittoria e nella fortuna; modestia, continenza, frugalità (moderate, modeste, continenter, abstinenter, frugaliter).</catDesc>
+      <catDesc xml:lang="en">Temperance and moderation</catDesc>
+     </category>
+     <category xml:id="an.humanitas">
+      <catDesc xml:lang="it">Umanità e benignità. Benevolenza, cortesia e affabilità verso sudditi, nemici e inferiori (humaniter, benigne, comiter, urbane).</catDesc>
+      <catDesc xml:lang="en">Humanity and kindness</catDesc>
+     </category>
+     <category xml:id="an.liberalitas">
+      <catDesc xml:lang="it">Liberalità. Generosità nel donare e nel premiare, secondo il merito e con misura (liberaliter); fra l’avarizia e la prodigalità.</catDesc>
+      <catDesc xml:lang="en">Liberality</catDesc>
+     </category>
+     <category xml:id="an.caritas">
+      <catDesc xml:lang="it">Carità. Virtù teologale: amore di Dio e del prossimo, opere di misericordia.</catDesc>
+      <catDesc xml:lang="en">Charity</catDesc>
+     </category>
+     <category xml:id="an.studium">
+      <catDesc xml:lang="it">Amore delle lettere. Studio, dottrina, eloquenza, favore verso i dotti e i libri (studiose).</catDesc>
+      <catDesc xml:lang="en">Love of letters</catDesc>
+     </category>
+     <category xml:id="an.iustitia">
+      <catDesc xml:lang="it">Giustizia. Rendere a ciascuno il suo, giudicare e punire secondo la legge, rispetto delle leggi e dei patti (iuste). L’equità è una categoria a sé (aequitas).</catDesc>
+      <catDesc xml:lang="en">Justice</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.politica">
+     <desc>Concetti politici — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.tyrannis">
+      <catDesc xml:lang="it">Tirannide (vizio). Il potere esercitato contro la giustizia e il bene comune, la figura del tiranno.</catDesc>
+      <catDesc xml:lang="en">Tyranny (vice)</catDesc>
+     </category>
+     <category xml:id="an.gloria">
+      <catDesc xml:lang="it">Gloria e fama. La gloria e la fama come fine e premio dell’azione virtuosa, la memoria presso i posteri.</catDesc>
+      <catDesc xml:lang="en">Glory and fame</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+     <category xml:id="an.rif.giudizio">
+      <catDesc xml:lang="it">lode o biasimo di chi scrive</catDesc>
+      <catDesc xml:lang="en">praise or blame by the writer</catDesc>
+     </category>
+     <category xml:id="an.rif.precetto">
+      <catDesc xml:lang="it">precetto o sentenza generale</catDesc>
+      <catDesc xml:lang="en">general precept or maxim</catDesc>
+     </category>
+     <category xml:id="an.rif.fonte">
+      <catDesc xml:lang="it">una fonte</catDesc>
+      <catDesc xml:lang="en">a source</catDesc>
+     </category>
+     <category xml:id="an.rif.detto">
+      <catDesc xml:lang="it">detto o discorso di un personaggio</catDesc>
+      <catDesc xml:lang="en">saying or speech of a character</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="viti1996">Leonardo Bruni, Opere letterarie e politiche, a cura di P. Viti, Torino, UTET, 1996.</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-43bb488be0ac" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-52a3db444e4b" ana="#an.diligentia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-d6cfb6a96e03" ana="#an.diligentia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-bac6787ed665" ana="#an.avaritia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-24b00b33bf64" ana="#an.ignavia">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-5e658cfe73c3" ana="#an.spes"><bibl>sovrano</bibl>. Nota: Contesto (giudizio di chi scrive): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-d20691797af4" ana="#an.sapientia"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-1ad6a1b45285" ana="#an.temperantia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-0678b8ade163" ana="#an.temperantia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-e013a8b98405" ana="#an.humanitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-8584c4ec100e" ana="#an.humanitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-32d5b33f3595" ana="#an.liberalitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-373fb5b397d3" ana="#an.diligentia"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-28d15bca0fbb" ana="#an.caritas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-ebd6bc9d8307" ana="#an.caritas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-48113c55db83" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-142935778d38" ana="#an.diligentia">Nota: Contesto (precetto generale): virtù</seg>
+<seg type="analisi" corresp="#an-d4ad7f7b7047" ana="#an.virtus">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-1ad9c9340ce1" ana="#an.studium">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-c6121d0408d6" ana="#an.studium">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-638703130efc" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-3a2820233c50" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-893ae349ef60" ana="#an.diligentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-68c84c28b551" ana="#an.diligentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-56895cae687b" ana="#an.designazione-scrivente">Nota: Contesto (probabile): autore citato o designato come scrittore</seg>
+<seg type="analisi" corresp="#an-fa84acd84c58" ana="#an.sapientia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-d6588be2dfd8" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-2fc1debd4eff" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-cc8b41df3405" ana="#an.studium">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-95b3044a0424" ana="#an.studium">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-c95ee7a1dc19" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-d6b66dd191aa" ana="#an.diligentia">Nota: Contesto (detto o discorso di un personaggio): virtù</seg>
+<seg type="analisi" corresp="#an-b870e6846462" ana="#an.studium">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-a642237c5c09" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-65388d659833" ana="#an.diligentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-92058e8d7b42" ana="#an.diligentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-7c7098c76d23" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-4c4b1dcea24a" ana="#an.studium">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-bae54cd7e5fc" ana="#an.studium">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-63931fdae363" ana="#an.iustitia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-88e5a229ecc6" ana="#an.diligentia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-b6b59725168b" ana="#an.virtus">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Opera latina di Leonardo Bruni (Arezzo 1370 ca. – Firenze 1444).</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo latino riproduce quello pubblicato da Paolo Viti nelle <hi rend="italic">Opere letterarie e politiche</hi> di Leonardo Bruni (UTET 1996); non se ne riproducono la traduzione italiana, l’introduzione e le note del curatore.</p>
+<p>Edizione di riferimento: Leonardo Bruni, <hi rend="italic">Opere letterarie e politiche</hi>, a cura di P. Viti, Torino, UTET, 1996.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1"><head><hi rend="italic">Ad reverendissimum patrem dominum Nicolaum cardinalem Sancte Crucis</hi></head>
+<p n="1.1">Quanta nobis Aristoteles philosophus atque adeo generi humano beneficia contulerit, et ad disciplinarum omnium lucem et ad <seg xml:id="an-43bb488be0ac" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtutum</seg> morumque laudabilissimam comparationem, omnes intelligunt. Quis vero ipse fuerit et quibus maioribus ortus et per quos studiorum gradus curricula vite traduxerit et ubinam gentium vixerit obieritque, nemo fere cognovit. Ex quo fit ut ingrati quodammodo reperiamur, beneficia quidem prompte suscipientes, auctores vero beneficiorum non curantes agnoscere. Ego igitur hanc partem summi viri, ignoratam prius a nostris atque obscuram, in lucem prodere constitui. Itaque vitam eius ac mores et cetera, que ad hanc spectant partem, hoc in libro conieci, colligens undique atque connectens que ad cognitionem eiusmodi rerum pertinere videbantur. Ad te vero potissimum hunc librum misi, quod iam pridem compertum habebam te inter maximas occupationes tuas lectione cognitioneque summorum virorum plurimum delectari. Notitia quippe rerum earum non dubito fore ut apud te et alios prestantes ingenio viros et auctoritas huius philosophi et amor augescat.</p>
+<p n="1.2">Aristoteles philosohus ex oppido fuit nomine Stagira, obscuro quidem per se nisi quod huius viri claritate refulsit. Patrem vero habuit Nicomachum medicine professorem artis. Genus paternum in Machaonem Esculapii filium continuata certissimaque successione referebatur. Ipse vero Nicomachus apud Amyntam, Macedonie regem, Philippi patrem, medici et amici locum obtinens, multum et gratia et opibus in regno potuerat. Ex hoc Aristotiles natus est anno primo, ut quidam tradunt, nonagesime none olympiadis. Matrem quoque habuit non obscuri generis nomine Phestiada.</p>
+<p n="1.3">Aristoteles autem prima etate in Macedonia educatus, ubi adolescere cepit, Athenas studiorum gratia missus cum ceteris operam disciplinis haud segnem dedisset, tandem Platoni per id tempus Academiam mira discipulorum celebritate incolenti in philosophia adhesit. Decimoseptimo etatis anno fuisse perhibent cum Platonem audire primul incepit. Eius discipline viginti annis perseveravit auditor, nihil omittens ex his artibus que ad summum futurum philosophum pertinere videbantur. Erat in eo acritas ingenii summa nec sane minor aut <seg xml:id="an-52a3db444e4b" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.giudizio">vigilantia</seg> aut <seg xml:id="an-d6cfb6a96e03" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.giudizio">sedulitas</seg>. <seg xml:id="an-bac6787ed665" type="virtu" subtype="avaritia" ana="#an.avaritia #an.rif.azione">Cupiditate</seg> vero discendi ita flagrabat ut nullum disciplinarum genus sibi incognitum pateretur. Itaque non in utraque modo philosophia prestitit, sed in dialecticis et mathematicis longe primus habebatur. Nec in his tantum sed et rhetorice et poeseos perfectam quandam cognitionem adiunxerat, historie vero ita curiosus ut neque celo neque terra neque mari quicquam relinquere vellet incognitum; indole preterea mirabili ut ad singula natum precipue dicas, ut et carmina ab eo pulcherrime scripta et solute orationis copia ornatusque ostendit.</p>
+<p n="1.4">Mortuo Platone ad Hermiam Atarnei <seg xml:id="an-584601f54960" type="politica" subtype="tyrannis" ana="#an.tyrannis">tyrannum</seg> profectus triennio fere apud illum desedit. Hanc eius moram nonnulli obtrectatores vehementer carpsere quasi parum philosopho congruentem, laceraturque hoc in loco maxime pro ancille cuiusdam amoribus pene insanis, quorum gratia illum desedisse apud Hermiam quidam scripsere. Exstatque in eum epigramma nobile Theocriti Chii amarissimis sane verbis obscenitatem et <seg xml:id="an-24b00b33bf64" type="virtu" subtype="ignavia" ana="#an.ignavia #an.rif.giudizio">desidiam</seg> illi exprobantis. Sed hec omnia ut falsa et ab obtrectatoribus ficta existimem, facit quod mox inde protinus in Macedoniam evocatus a Philippo et aliis rebus auctus honestatusque est, et Alexandro filio in disciplinam tradito maximam auctoritatem in regno promeruit. Nam illuc quidem adduci non possum ut existimem hominem minus integra <seg xml:id="an-cb39350176c3" type="politica" subtype="gloria" ana="#an.gloria">fama</seg> in eo ipso tempore a prestantissimo rege aut tantopere appetitum evocatumque aut unicum tante <seg xml:id="an-5e658cfe73c3" type="virtu" subtype="spes" ana="#an.spes #an.rif.giudizio">spei</seg> filium huic potissime creditum. Et simul a Demetrio Magnesio scriptum reperio, necessitudinem quandam Aristoteli cum Hermia fuisse quod eius neptem in matrimonio haberet eoque veluti officio retentum penes illum fuisse.</p>
+<p n="1.5">Sed postquam in Macedoniam rediit, honore ac dignitate longe primus habebatur, ut admiraretur eius <seg xml:id="an-d20691797af4" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">sapientiam</seg> rex et quasi decus ingens regni ac felicitatem suorum temporum existimaret. Apparet id in epistola Philippi quam ad Aristotelem de Alexandro scripsit. «Diis, inquit, gratias habeo non tam proinde quia natus est quam pro eo quod eum nasci contigit temporibus vite tue. Spero enim fore ut educatus eruditusque a te dignus existat et nobis et istarum rerum susceptione». Decem ferme annos circa Alexandrum fuisse videtur, nec tamen in eo solum occupatus. Sed et per id tempus multa per se ipsum, multa etiam per regis potentiam inquirens occultissima nature indagabat.</p>
+<p n="1.6">Alexandro deinde in Asiam cum exercitu profecto ipse Athenas rediit ac sui copiam in Lyceo exhibere incepit, Xenocrate per id tempus Academiam obtinente. Docebat vero plerumque inambulans auditorum turba circumfusus, ex quo ipse sectatoresque eius Peripatetici philosophi nuncupati sunt. Sunt tamen qui tradant partem illam gymnasii in qua docebat Peripatum, id est deambulatorium, fuisse. Itaque ut Academici Stoicique a loco dicti sunt, sic etiam Peripateticos de loco ipso cognomentum suscepisse. Tredecim annis in Lyceo florentissime docuit compluresque sua disciplina clarissimos viros effecit. Tandem vero communi illa philosophorum invidia quod non recta de diis sentiret accusatus, metuens ne ut quondam Socrati sic etiam sibi in iudicio pereundum foret, Antipatri quoque amicitia, qui tunc Atheniensibus odiosus erat, ne sibi noceret formidans, deserta sui defensione Chalcidem abiit, ibique de cetero fuit quoad e vita decessit.</p>
+<p n="1.7">Nunc vero quidem cursu quodam celerrimo pretervecti spatium illius vite conspeximus. Flectenda iterum ratis est ad mores eius viri et domesticos usus, quasi figuram disciplinamque et librorum ab eo scriptorum multitudinem intuendum.</p>
+<p n="1.8">Forma quidem fuit haudquaquam conspicua; duobus tamen precipue dehonestabatur, gracilitate crurum et pusillitate oculorum. Itaque quo dignitatem quandam redimeret adversus corporis vitia, et vestitu paulo insigniori utebatur et anulis digitos honestabat, et tonsuram ceterumque corporis cultum de industria adhibebat, cum tamen reliqua in vita <seg xml:id="an-1ad6a1b45285" type="virtu" subtype="temperantia" ana="#an.temperantia #an.rif.azione">modestissimus</seg> esset. Mores autem in eo graves et ab obscenitate ridiculoque alieni fuere, ceterum mites et qui <seg xml:id="an-8584c4ec100e" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.azione">benignitatem</seg> potius haberent quam pre se ferrent. Exstat eius <seg xml:id="an-e013a8b98405" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.azione">humanitas</seg> atque dilectio in patriam, in suos, in familiam, in discipulos, in omne denique genus hominum quam paulo post singulatim prosequemur. Patrimonium fuit illi satis amplum, cum ex hereditate paterna tum ex regum largitione. Nam et predia in Stagiris habuit et reditus, ex quibus <seg xml:id="an-0678b8ade163" type="virtu" subtype="temperantia" ana="#an.temperantia #an.rif.azione">modeste</seg> simul liberaliterque vitam duxit cum uxore et filiis et amicis. Plenam illius domum servis fuisse, nec maribus modo verum etiam feminis, testamento eius apparet. Memorat enim permultos utriusque generis, deinde mandat neminem venumdari eorum qui sibi servierint, sed liberos dimitti, quibusdam tamen in servitio filiorum uxorisque nominatim relictis.</p>
+<p n="1.9">Uxores vero habuit duas, Pythaida scilicet et Herpilidem, quarum Pythaida alii filiam, alii neptem Hermie Atarnei, de quo supra diximus, Herpilidem vero plerique ancillam eius fuisse tradidere, mortuaque uxore prima consuetudine ab eo receptam mox, procreatis filiis, pro uxore habitam. Ex hac Herpilide Nicomachus filius illi natus est, ad quem sunt <hi rend="italic">Ethicorum</hi> libri, et filia Nicanori desponsata.</p>
+<p n="1.10">Stagira urbs a Philippo eversa ut restitueretur ab rege obtinuit legesque et formam reipublice ipse descripsit qua postmodum ea civitas usa est, habuitque licet absens <seg xml:id="an-373fb5b397d3" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">diligentissimam</seg> patrie curam. Cives autem ob hec merita tanto in honore illum habuere, ut festos dies et ludos quotannis etiam eo vivente faciendos illi publice dedicarent. Festa ipsa celebritas Aristotelia nuncupata. Et in patriam quidem hec illius <seg xml:id="an-32d5b33f3595" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.azione">beneficentia</seg> exstat. In suos vero ac necessarios tanta <seg xml:id="an-28d15bca0fbb" type="virtu" subtype="caritas" ana="#an.caritas #an.rif.giudizio">caritate</seg> benevolentiaque fuit, ut pene superflua atque nimia illius observantia videatur. Nicanore genero egrotante pro eo vota fecit: si incolumitatem reciperet statuas se duas, alteram Iovi servatori, alteram Iunoni sospite, dedicaturum.</p>
+<p n="1.11">Discipulis vero multum detulit, amavitque unice presertim eos qui excellere visi sunt. Exstant eius in Theophrastum permulta <seg xml:id="an-ebd6bc9d8307" type="virtu" subtype="caritas" ana="#an.caritas #an.rif.azione">caritatis</seg> amorisque indicia, et illud in primis quod ipsum, licet imparem genere, tamen generum sibi testamento designat, si quid Nicanori contigerit, propter quod alteri filia tradenda foret. Curam vero omnem filiorum ac rerum suarum arbitrio fideique propinquorum discipulorumque commisit, Antipatro dumtaxat ob honorem adiecto. Callisthenem vero usque adeo amavit ut adversus Alexandrum regem gravissimas inimicitias pro eo suscipere non dubitarit. Fuit autem Callisthenes Aristotelis discipulus necessitudine etiam quadam materna stirpe sibi coniunctus excellentissima disciplina iuvenis. Hic ad regem ab Aristotele missus, cum in Asiam illum prosequeretur, quasi Hermolai coniurationis auctor ab Alexandro interfectus est. Atqui constat falso obiectum illi coniurationis crimen. Ceterum odiosum faciebat regi nimia in disputando libertas et contentionum pertinacia. Quam ob causam interfectus ab illo putatur. Tulit igitur huius necem perindigne Aristoteles nec verbis querelisque liberioribus pepercit. Hinc et regis infensio secuta est non latens neque obscura. Itaque ad Antipatrum scribens Alexander, cum huius coniurationis mentionem fecisset, sese exacturum penas minitatur non a Callisthene modo verum etiam ab his qui illum ad se misissent, de Aristotele non dubie sentiens. Missaque per idem tempus ab Alexandro dona Xenocrati amplissima fuerunt, non tam ut illum honoraret quam ut Aristotelem quasi a se preteritum despectumque offenderet. Et Aristoteles posthac celatim favisse Antipatro quo regnum Macedonie retineret existimatus est.</p>
+<p n="1.12">Tempora quibus Athenis fuit inquieta porro difficiliaque fuere, primo ob timorem Alexandri post Thebas eversas civesque expostulatos, mox ob Antipatri suspitiones atque certamina. Quo quidem tempore principes illi oratores Demosthenes, Hyperides, Demades, Eschines, diversa in republica sectantes crebris turbulentisque contionibus omnia commiscebant. Tutus tamen inter has procellas Aristoteles fuit usque ad Antipatri tempora. Qui Alexandro defuncto Macedonie potitus est regno. Tunc ab Eurymedonte die sibi dicta, cum in iudicium vocaretur, defensionem primo aggressus est orationemque pro se quam diceret iudicialem perscripsit. Mox veritus iudicum imperitiam et accusatoris gratiam deserere iudicium ante diem constituit. Ita Chalcidem fugiens ibi posthac fuit non solum uxore et liberis verum etiam auditoribus plerisque eo se transferentibus.</p>
+<p n="1.13">Discipulos vero habuit complures quorum precipui Theophrastus et Menedemus et Aristoxenus qui postea Musicus cognominatus est. Nam Callisthenem omnibus precellentem violentia regis abstulerat. Theophrastus et Menedemus principes relicti et quidem ex ipsius sententia iudicioque supremo. Fertur enim, cum ad extremum vite spatium egrotaret ac iam desperata salus esset, convenisse ad eum discipulos atque rogasse, quando quidem ipse in periculo vite foret et humana fragilia atque incerta, iam inde sibi in <seg xml:id="an-48113c55db83" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">doctrina</seg> preficeret quem ipse maxime omnium probasset. Tum Aristoteles, cum ante obitum id se facturum polliceretur, haud multo post vinum se cupere inquit aut Lesbium aut Rhodium iussitque utriusque poculum sibi afferri. Cumque illa vicissim delibasset, «Lesbium, inquit, hoc perquam suave est et amoenum, Rhodium etiam hoc probandum et bonum». Quo quidem facto nemini dubium fuit quin Theophrastum et Menedemum suo iudicio anteferret, quando alter Lesbius erat origine, alter Rhodius. Hoc eius iudicium persapiens erat, et cautum pro evitanda ceterorum discipulorum invidia fuit. Dixit enim quodammodo et non dixit. Nec tamen ea cautela vitare potuit quin aliqui perinde quasi non recte spreti ab eo atque posthabiti offenderentur, quorum unus Aristoxenus fuisse creditur, ut postea scriptis eius deprehensum est. Hic Aristoxenus genere fuit Italus, patria Tarentinus, et propter excellentiam eius artis Musicus est cognominatus.</p>
+<p n="1.14">Migravit autem e vita Aristoteles anno etatis sue sexagesimo tertio, post Roman vero conditam quadringentesimo trigesimo secundo. Eodemque ipso anno Demosthenes orator Athenis profugus in Italia et Aristoteles etiam Athenis profugus in Euboia diem obiere. Nec defuit ab Aristotelis obitu veneni suspicio, sed et <seg xml:id="an-03f1a26ea67e" type="politica" subtype="gloria" ana="#an.gloria">fama</seg> fuit et mandarunt quidam litteris potato illum aconito voluntarie interiisse; quod falsum est. Quid enim opus fuit solum vertere et Athenis fugere, si voluntarie erat obiturus? An non ut in Euboia sic etiam Athenis potare aconitum et finire vitam licebat? Arguit preterea testamenti series in Euboia conditi que aliena protinus a voluntaria morte conspicitur. Sic enim incipit: «Erunt omnia recte: si tamen quid contingat, Aristoteles testamentum suum in hunc modum fecit». Hoc autem principium quis non videt non desperantis esse hominis sed vitam affectantis? Cum etiam omen vitet moriendi, et recta fore cuncta dicat, si vita supersit. Cum illis igitur sentio qui morbo interiisse illum tradidere, qui et plures sunt et certiores auctores.</p>
+<p n="1.15">Hec de moribus eius usuque domestico retulisse sat esto. Non enim hec tam <seg xml:id="an-142935778d38" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.precetto">diligenter</seg> in philosophis spectanda sunt quam studia eorum preclaramque disciplinam intuendum; de quibus iam dicere ordiemur.</p>
+<p n="1.16">Vivo adhuc Platone in multis ab eo distare inceperat, nec deerant plane iam qui Aristotelem sectarentur. Nec tamen in summa rerum inter eos quidem philosophos contrarietas esse putatur aut dissensio. Eadem enim videntur sectari Academici veteres ac Peripatetici, a Socratis Platonisque disciplina ambo fluentes, eamdemque de <seg xml:id="an-d4ad7f7b7047" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">virtutibus</seg> et moribus, de bonis et malis, de natura rerum, de <seg xml:id="an-4e3f3877a5db" type="politica" subtype="gloria" ana="#an.gloria">immortalitate</seg> animorum opinionem habentes. Itaque in genere quidem ipso ac summa rerum nequaquam inter illos discrepantia est, in particulis vero et mediis quandoque distare illos adversarique apparet.</p>
+<p n="1.17">Fuit enim Plato vir singularis quidem ac precellens multarum ac variarum rerum scientia preditus: <seg xml:id="an-c6121d0408d6" type="virtu" subtype="studium" ana="#an.studium #an.rif.giudizio">eloquentia</seg> vero tanta ut supra hominem sese attollere illius eloquium videatur. Ceterum traditiones eius interdum tales sunt ut assensu potius bone mentis quam probationis necessitate nitantur. Nam de natura animi ipsiusque transmigratione discessioneque in corpora permulta traduntur ab illo prolata magis hominibus quam probata. Et in optimo civitatis statu constituendo ea nonnumquam sentit que ab hoc nostro usu consuetudineque vivendi plurimum abhorrent. Mulieres enim communes omnium esse censet, quo nihil inexplicabilius cogitari potest: filios vero ita incertos ut nemo neque suos neque alienos queat agnoscere. Patrimoniorum autem iura sustulit atque omnia omnium communia esse voluit. Contra hec igitur et huiusmodi renitens Aristoteles cum probabilem adversandi materiam nactus esset, etiam vivo Platone sectatores reperiebat. Preterea <seg xml:id="an-1ad9c9340ce1" type="virtu" subtype="studium" ana="#an.studium #an.rif.giudizio">doctrina</seg> Platonis varia est et incerta. Socrates enim ubique inductus nullo disciplinarum ordine quasi a carcere ad calcem discurrit; sed modo hoc modo illud pro arbitrio agit et in disputando non tam que ipse sentiat dicere videtur quam aliorum sententias dictaque refellere.</p>
+<p n="1.18">Aristoteles vero et cautior in tradendo fuit, nihil enim aggreditur quod probare non possit, et moderatior in opinando, ut hec que in usu vitaque communi versantur adiuvare, non aliena et abhorrentia et nunquam profutura meditari illum appareat. Ad hec ipsis in rebus explicatio seriosa atque perdiligens, ut sive logice sive physice sive ethice tradat, continuata ubique <seg xml:id="an-638703130efc" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">doctrina</seg> sit et ab ipsis primordiis rerum ad finem usque perducta scientia, tamquam pater <seg xml:id="an-68c84c28b551" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">diligens</seg> qui non solum genuisse<supplied>t</supplied> filios sed per pueritiam adulescentiamque educatos non prius deserat quam continuato <seg xml:id="an-893ae349ef60" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">diligentie</seg> studio in viros traduxerit. Hec autem continuatio diligentiaque <seg xml:id="an-3a2820233c50" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">doctrine</seg> in Platone non fuit, sive ille non putaverit oportere sive noluerit sive parva minutaque et quasi disciplinarum elementa contempserit. Itaque illius libri perfectis iam robustisque disciplina hominibus aptiores sunt, teneros vero instituere non satis possunt.</p>
+<p n="1.19">Aristoteli vero permultum debet humanum genus, quod disciplinas ante se varie dispersas in unum quasi corpus singulas redigere nobisque eas tradere dignatus est. Itaque discere qui volunt, hunc amplectantur oportet, cuius libri ita scripti sunt ut et parvulos instituere et mediocres alere et robustos exercere ac perficere voluisse illum appareat ac omnis etatis nostre curam cogitationemque suscepisse. Nec philosophie solum, quamquam in illa eminet, sed aliarum quoque sive artium sive facultatum curiosissimus fuit. Nam et rhetoricam artem pluribus voluminibus omnemque illius vim, naturam ornatumque explicuit. Et de poetica multa perscripsit et utriusque harum studiosissimus fuit. Exercuisse vero in <seg xml:id="an-d6588be2dfd8" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">eloquentia</seg> iuvenes ac postmeridiano tempore precepta dicendi tradere ac <seg xml:id="an-fa84acd84c58" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">sapientiam</seg> cum <seg xml:id="an-2fc1debd4eff" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">eloquentia</seg> miscere instituisse constat. Idque fecisse tradunt Isocratis <seg xml:id="an-56895cae687b" type="autorialita" subtype="designazione-scrivente" ana="#an.designazione-scrivente #an.rif.fonte" cert="medium">rhetoris</seg> <seg xml:id="an-ff6c3db530a3" type="politica" subtype="gloria" ana="#an.gloria">gloria</seg> permotum; qui cum longe impar scientia foret discipulis tamen abundaret <seg xml:id="an-686493e24962" type="politica" subtype="gloria" ana="#an.gloria">famaque</seg> de illo magna circumferretur, dixisse Aristotelem ferunt perabsurdum esse tacere se cum Isocrates loquatur; atque ita docere <seg xml:id="an-cc8b41df3405" type="virtu" subtype="studium" ana="#an.studium #an.rif.giudizio">eloquentiam</seg> auditores suos cepisse.</p>
+<p n="1.20">Ipse certe que scripsit omnibus dicendi ornamentis figurisque refersit, quod in libris eius manifeste apparet. Expertus sum apud quosdam doctos viros, grecarum tamen litterarum ignaros, fidem non fieri assertione mea dum Aristotelis <seg xml:id="an-95b3044a0424" type="virtu" subtype="studium" ana="#an.studium #an.rif.giudizio">eloquentiam</seg> commendo. Quippe adulterinas huius philosophi translationes lectitare soliti, intricatum quendam et obscurum et inconcinnum arbitrantur. Sed non sunt illi Aristotelis libri nec si vivat ipse suos dici velit, sed mere translatorum ineptie. Ille enim politissimus scriptor esse voluit, et quod voluit curavit et quod curavit assecutus est. Verum quia verba fidem non faciunt mea, Marci Tullii Ciceronis accedat auctoritas. Cui enim hi de <seg xml:id="an-c95ee7a1dc19" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">eloquentia</seg> iudicanti credent, si Marci Tullii iudicio non credent? Liber est <hi rend="italic">Topicorum</hi> Marci Tullii ad Trebatium. In eius libri prohemio ita scriptum est: «Sed eo magis reprehendendi sunt quod non solum rebus his que ab Aristotele dicte et invente sunt allici debuerunt ad eum perdiscendum, sed etiam dicendi incredibili suavitate et copia». In libro autem primo <hi rend="italic">De finibus bonorum et malorum</hi> inquit: «Credo te minus delectari ab Epicuro, quia hec Aristotelis et Theophrasti ornamenta dicendi contempsit». In primo igitur incredibilem suavitatem et copiam, in secundo autem ornamenta dicendi Aristoteli tribuit. In epistolis autem ad Lentulum, «Scripsi, inquit, <hi rend="italic">De oratore</hi> libros tres quos Lentulo nostro puto fore non inutiles. Abhorrent enim a communibus preceptis atque omnem veterum aristoteleiam et isocrateiam rationem oratoriam comnatura, plexi sunt». In epistolis vero ad Pomponium ita scribit: «Meus autem liber totum Isocratis myrothecium atque omnes discipulorum eius arculas ac nonnihil etiam Aristotelia pigmenta consumpsit». In <hi rend="italic">Rhetoricorum</hi> autem secundo ita scribit: «Ac veteres quidem scriptores huius artis usque a principe illo et inventore Chtesia repetitos unum in locum conclusit Aristoteles et nominatim cuiusque precepta magna conquisita cura perspicue adscripsit atque enodata <seg xml:id="an-d6b66dd191aa" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.detto">diligenter</seg> exposuit, ac tantum inventoribus ipsis suavitate et brevitate prestitit, ut nemo illorum precepta ex ipsorum libris cognoscat, sed omnes qui quod illi precipiunt velint intelligere ad hunc quasi ad quemdam multo commodiorem explicatorem convertantur». In primo quoque <hi rend="italic">ad Herennium</hi> libro de arte rhetorica loquens sic inquit: «Aristoteles autem, qui huic arti plurima adiumenta atque ornamenta subministravit».</p>
+<p n="1.21">Permulta eiuscemodi doctissimorum hominum testimonia de Aristotelis <seg xml:id="an-b870e6846462" type="virtu" subtype="studium" ana="#an.studium #an.rif.giudizio">eloquentia</seg> reperiuntur, que referre nunc prolixum sane negotium esset. Desinant igitur isti ex infantia sua Aristotelis facundiam metiri. Nam qui eorum qui etate nostra philosophos haberi se volunt primas litteras tenent? Rapti de grammaticis immaturi et rudes et pleni adhuc puerilium tenebrarum ad ea properant audienda, quorum nec verba nec significata intelligunt, ac rerum ipsarum vix umbram quamdam intuentur.</p>
+<p n="1.22">In Aristotele vero perfecta sunt omnia. Nam et in litteris quantum nemo alter elaboraverat, et poetas cunctos <seg xml:id="an-92058e8d7b42" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">diligentissime</seg> noverat, et totus interdum scaturit versibus, et oratorum neminem eorum qui ante se fuerant preterivit, et precepta dicendi quam exacte tenuerit libri eius rhetorici declarant. <seg xml:id="an-65388d659833" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">Diligentiam</seg> vero scribendi eius illa minutissima probant quod pedes ac numeros non in versu modo, verum etiam soluta in oratione observandos censuit. Itaque dactylum et tribrachum reiecit quasi nimium elatos pedes et altius exaggeratam orationem reddentes, rursusque iambos et trocheos quasi nimium depressos. Probavit autem peana maxime qui est duplex aut enim ex longa quam tres breves subsequuntur, aut ex tribus brevibus et longa postrema; quorum alterum principiis alterum clausulis assignavit. Extant eius libri rhetorici complures, in quibus non modo ipsum studuisse <seg xml:id="an-a642237c5c09" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">eloquentie</seg> verum etiam alios docere voluisse apparet; in quibus, dii boni, quanta observatio est, quam trita ac perdiligens preceptorum traditio, quam accurata rerum ad eam artem pertinentium evolutio!</p>
+<p n="1.23">Atque ego libenter quererem ab his qui Aristotelem non credunt eloquentem fuisse, utrum non curavisse illum dicant ut eloquens esset, an non fuisse licet curaverit <seg xml:id="an-7c7098c76d23" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">eloquentiam</seg> consecutum. Primo, non curavisse qui dici potest, cum tanta volumina de ea arte perscripserit? Assecutum vero tanto studio <seg xml:id="an-4c4b1dcea24a" type="virtu" subtype="studium" ana="#an.studium #an.rif.giudizio">eloquentiam</seg> non fuisse tam excellens ingenium nimis stulti et insipidi est existimare. Et adsunt testimonia eloquentissimorum virorum illius facundiam miris laudibus extollentium. Equidem nisi prolixitatem nimiam vererer infinita pene ex illius libris recitarem, in quibus et artificium dicendi summum et cuncta verborum sententiarumque ornamenta inesse ostenderem. Sed hec satis; ad reliqua transeamus.</p>
+<p n="1.24">Libros autem usque adeo multos scripsit ut non solum legendo verum etiam enumerando fatigare auditorem possint. Non enim ea tantummodo scripsit que nunc inter manus versantur, sed longe plura que deperdita sunt. Scripta vero eius licet multiplicia variaque fuerint, tamen ad genera quattuor reduci possunt. Eorum una pars <seg xml:id="an-bae54cd7e5fc" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">eloquentie</seg> suasionisque rationem complectitur, altera ad civilem moralemque pertinet disciplinam, tertia disserendi precepta continet, quarta vero secreta nature ac rerum occultissimarum cause rationesque explicantur.</p>
+<p n="1.25">Atque in illo quidem genere quod primum a nobis positum est artes eius rhetorice nominantur, pluribus libris ac diversis voluminibus explicate. In eodem genere collocanda sunt illa que <hi rend="italic">de Homericis quaestionibus</hi> sex libris explicuit et que <hi rend="italic">de arte poetica</hi> libris duobus et que <hi rend="italic">de elocutione poetarum</hi> libro uno et que <hi rend="italic">de poetis</hi> libris tribus et que <hi rend="italic">de tragediis</hi> libro uno. Addo etiam huic generi cohortationes atque epistolas quas ad Philippum, quas ad Alexandrum, quas ad Olympiadem, quas ad Hephestiona, quas ad Antipatrum misit. Addo versus ab eo factos et orationem iudiciariam pro se scriptam.</p>
+<p n="1.26">Morales vero atque civiles permulti ab eo scripti sunt libri. Nam et <hi rend="italic">ad Eudemum</hi> libri <hi rend="italic">de moribus</hi> octo qui etiam nunc extant et <hi rend="italic">Magnorum moralium</hi> libri duo et <hi rend="italic">ad Nicomachum</hi> libri decem in quibus perfectio eius discipline inesse putatur. Preterea <hi rend="italic">Economicorum</hi> libri duo, <hi rend="italic">Politicorum</hi> libri octo. His addantur hi libri in quibus sunt ab eo mores et instituta centum quinquaginta octo civitatum multa cura magnaque <seg xml:id="an-88e5a229ecc6" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.giudizio">diligentia</seg> perscripti. Preterea <hi rend="italic">de <seg xml:id="an-63931fdae363" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.giudizio">iustitia</seg></hi> libri quattuor, <hi rend="italic">de gubernatione reipublice</hi> duo, <hi rend="italic">de voluptate</hi> liber unus, <hi rend="italic">de summo bono</hi> libri tres, <hi rend="italic">de regia gubernatione</hi> liber unus, provocativi <hi rend="italic">ad <seg xml:id="an-b6b59725168b" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">virtutem</seg></hi> libri duo, <hi rend="italic">ad leges</hi> Platonis libri tres, <hi rend="italic">ad rempublicam</hi> Platonis libri duo, <hi rend="italic">de legibus</hi> libri quattuor, <hi rend="italic">de divitiis et opulentia</hi> liber unus, <hi rend="italic">de nobilitate</hi> liber unus, <hi rend="italic">de precatione et voto</hi> liber unus.</p>
+<p n="1.27">Iam vero in duobus reliquis generibus, quorum alterum in disserendi iudicandique ratione positum diximus, alterum in secretorum nature pervestigatione, quam multi eius libri adhuc extent omnes scimus; quam multi vero amissi atque deperditi sint in utroque illorum generum operosum sane negotium esset in presentia referre atque connumerare velle. Traditur quippe libros supra trecentos ab se scriptos reliquisse; horum pro multitudine pauci extant, sed credo optimi atque probatissimi.</p>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
