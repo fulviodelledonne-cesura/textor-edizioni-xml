@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Breviatio pedum</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-25">Generato da Textor 3.0.1 il 2026-12-25</date>
+    <idno type="URI">https://www.cesura.info/textor/anonymus-breviatio-pedum</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.politica">
+     <desc>Concetti politici — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.nobilitas">
+      <catDesc xml:lang="it">Nobiltà. Nobiltà di sangue e nobiltà d’animo: la virtù che nobilita (nobilitas ex virtute).</catDesc>
+      <catDesc xml:lang="en">Nobility</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000037">Caesii Bassi De metris et Atilii Fortunatiani De metris Horatianis, a c. di G. Morelli, Hildesheim 2011-2012 (Collectanea Grammatica Latina 11), vol.1, pp. 107-111.</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Breviatio pedum: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-604, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); transcodifica di base da rtf a xml-tei: Piero Colombo - Step srl; Testo: Marinone, CD-GL, adeguato su edizione Morelli; Adeguamento testo su nuova edizione: Alice Borgna; Controllo marcatura XML-TEI: Alice Borgna. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: Caesii Bassi De metris et Atilii Fortunatiani De metris Horatianis, a c. di G. Morelli, Hildesheim 2011-2012 (Collectanea Grammatica Latina 11), vol.1, pp. 107-111.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+   <head>De pedibus</head>
+   <p n="1.1">
+    <milestone unit="row" n="riga 2 vol. VI Keil"/> pedes disyllabi sunt numero quattuor. <lb/>
+    pyrrichius ex duabus breuibus temporum duum, ut deus; sed hunc alii
+    <supplied>h</supplied>egemona appellauerunt, alii dibrachyn, alii pariambum.<lb/> spondeus ex
+    duabus longis temporum quattuor, ut heros. <lb/> iambus ex breui et longa temporum trium, ut
+    dies. <lb/> trochaeus ex longa et breui temporum trium, ut Roma; sed hunc alii chorium
+    appellauerunt, alii c<supplied>h</supplied>ordacem. </p>
+   <p n="1.2"> pedes trisyllabi numero sunt octo. <lb/> tribrachys ex tribus breuibus temporum trium, ut
+    Helena; sed hunc alii trochicum appellauerunt, alii pygnoma, alii brachysyllabon: Cicero eundem
+     <supplied>in</supplied> Oratore etiam trochaeum appellauit. <lb/> molossus ex tribus longis
+    temporum sex, ut Aeneas; hunc alii hippion<del>a</del> appellauerunt. <lb/> bacchius ex breui et
+    duabus longis temporum quinque, ut Athenae. <lb/> palimbacchius ex duabus longis et breui
+    temporum quinque, ut natura. <lb/> anapaestus ex duabus breuibus et longa temporum quattuor, ut
+    nebulae. <lb/> dactylus ex longa et duabus breuibus temporum quattuor, ut Romulus. <lb/>
+    amphibrachys ex breui, longa et breui temporum quattuor, ut dicaris; et hunc alii mesiten, alii
+     scol<supplied>i</supplied>um appellauerunt. </p>
+   <p n="1.3"> creticus ex longa, breui et longa temporum quinque, ut sanitas; et hunc alii amphimacrum
+    appellant. </p>
+   <p n="1.4"> pedes tetrasyllabi <supplied>sunt</supplied> numero sedecim. <lb/> proceleumaticus, qui fit
+    ex duobus pyrrichiis, id est ex quattuor breuibus syllabis, et est temporum quattuor, ut
+    habilior. <lb/> dispondeus, qui fit ex duobus spondeis, id est ex <milestone unit="page" n="p. 308 vol. VI Keil"/> quattuor longis syllabis, temporum octo, ut Maecenates. <lb/> ionicus
+    minor, qui fit ex pyrrichio et spondeo, id est ex duabus breuibus syllabis et duabus longis,
+    temporum sex, ut Diomedes. <lb/> ionicus maior, qui fit ex spondeo et pyrrichio, id est ex
+    duabus longis syllabis et duabus breuibus, temporum sex, ut Iunonius. <lb/> antispastus, qui fit
+    ex iambo et trochaeo, id est ex breui, duabus longis <supplied>syllabis</supplied> et breui,
+    temporum sex, ut Clyt<supplied>a</supplied>emnestra. </p>
+   <p n="1.5"> choriambus, qui fit ex trochaeo sive chorio et iambo, id est ex longa, duabus breuibus
+    syllabis et longa, temporum sex, ut <seg xml:id="an-8ff14b37e992" type="politica" subtype="nobilitas" ana="#an.nobilitas">nobilitas</seg>. <lb/> di<del>s</del>iambus, qui fit ex duobus
+    iambis, id est ex breui et longa et item breui et longa syllabis, temporum sex, ut propinquitas.
+    <lb/> ditrochaeus, qui et dichorius, qui fit ex duobus trochaeis siue choriis, id est ex longa
+     <supplied>et</supplied> breui et item longa et breui syllabis, temporum sex, ut dimicare. <lb/>
+    epitritus primus, qui fit ex iambo et spondeo, id est <supplied>ex</supplied> breui et tribus
+    longis syllabis, temporum septem, ut uenenati. <lb/> epitritus secundus, qui fit ex trochaeo et
+    spondeo, id est ex longa et breui et duabus longis syllabis, temporum septem, ut Nicomedes.
+    <lb/> epitritus tertius, qui fit ex spondeo et iambo, id est ex duabus longis
+     <supplied>et</supplied> breui et longa syllabis, temporum septem, ut heroici. <lb/> epitritus
+    quartus, qui fit ex spondeo et trochaeo, id est ex tribus longis et breui syllabis, temporum
+    septem, ut nutritura. <lb/> paeon primus, qui fit ex trochaeo et pyrrichio, id est ex longa et
+    tribus breuibus syllabis, temporum quinque, ut Demodocus. <lb/> paeon secundus, qui fit ex iambo
+    et pyrrichio, id est ex breui <supplied>et</supplied> longa et duabus breuibus syllabis,
+    temporum quinque, ut idoneus. <lb/> paeon tertius, qui fit ex pyrrichio et trochaeo, id est ex
+    duabus breuibus <supplied>et</supplied> longa et breui <supplied>syllabis</supplied>, temporum
+    quinque, ut Menedemus. <lb/> paeon quartus, qui fit ex pyrrichio et iambo, id est ex tribus
+    breuibus et longa syllabis, temporum quinque, ut celeritas. <lb/> his adiciunt multi unum
+    pentasyllabum, quem Cicero dochmium uocat, qui constat ex breui <supplied>et</supplied> duabus
+    longis <supplied>et</supplied> breui et longa syllabis, ut est senatoriae et, ut idem Cicero
+    posuit, <quote type="prose">amicos tenes</quote>. </p>
+  </div>
+</body></text>
+</TEI>
+</teiCorpus>
