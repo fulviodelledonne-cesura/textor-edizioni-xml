@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Oratio coram Alfonso rege Aragonum</title>
+    <author ref="https://www.mirabileweb.it/author/leonardus-brunus-n-1370-ca-m-9-3-1444-author/22505 https://portail.biblissima.fr/ark:/43093/pdata250c9f7fd4b04785b937ba99a036b75f4cc776d3">Leonardus Brunus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-25">Generato da Textor 3.0.1 il 2026-12-25</date>
+    <idno type="URI">https://www.cesura.info/textor/leonardo-bruni-oratio-coram-alfonso-rege-aragonum</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.iustitia">
+      <catDesc xml:lang="it">Giustizia. Rendere a ciascuno il suo, giudicare e punire secondo la legge, rispetto delle leggi e dei patti (iuste). L’equità è una categoria a sé (aequitas).</catDesc>
+      <catDesc xml:lang="en">Justice</catDesc>
+     </category>
+     <category xml:id="an.liberalitas">
+      <catDesc xml:lang="it">Liberalità. Generosità nel donare e nel premiare, secondo il merito e con misura (liberaliter); fra l’avarizia e la prodigalità.</catDesc>
+      <catDesc xml:lang="en">Liberality</catDesc>
+     </category>
+     <category xml:id="an.pietas">
+      <catDesc xml:lang="it">Pietà e religione. Devozione verso Dio e i santi, rispetto dei genitori e della patria, osservanza dei riti (pie, religiose, reverenter).</catDesc>
+      <catDesc xml:lang="en">Piety and religion</catDesc>
+     </category>
+     <category xml:id="an.humanitas">
+      <catDesc xml:lang="it">Umanità e benignità. Benevolenza, cortesia e affabilità verso sudditi, nemici e inferiori (humaniter, benigne, comiter, urbane).</catDesc>
+      <catDesc xml:lang="en">Humanity and kindness</catDesc>
+     </category>
+     <category xml:id="an.sapientia">
+      <catDesc xml:lang="it">Sapienza e prudenza. Saggezza nel giudicare, nel consigliare e nel provvedere, accortezza nelle decisioni (nel Panormita: sapienter, prudenter, sagaciter, attente, perite).</catDesc>
+      <catDesc xml:lang="en">Wisdom and prudence</catDesc>
+     </category>
+     <category xml:id="an.virtus">
+      <catDesc xml:lang="it">Virtù e onestà (in generale). La virtù nominata in generale, l’onestà, la probità, la lode delle qualità morali.</catDesc>
+      <catDesc xml:lang="en">Virtue and honesty (in general)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.politica">
+     <desc>Concetti politici — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.exemplar">
+      <catDesc xml:lang="it">Esemplarità del principe (exemplar mundi). Il principe come modello e specchio per i sudditi e per il mondo: exemplar, speculum, norma.</catDesc>
+      <catDesc xml:lang="en">Exemplarity of the prince (exemplar mundi)</catDesc>
+     </category>
+     <category xml:id="an.pax">
+      <catDesc xml:lang="it">Pace e concordia. Pace, concordia e tranquillità del regno come effetti del buon governo.</catDesc>
+      <catDesc xml:lang="en">Peace and concord</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+     <category xml:id="an.rif.giudizio">
+      <catDesc xml:lang="it">lode o biasimo di chi scrive</catDesc>
+      <catDesc xml:lang="en">praise or blame by the writer</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="viti1996">Leonardo Bruni, Opere letterarie e politiche, a cura di P. Viti, Torino, UTET, 1996.</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-956e1d47ed91" ana="#an.iustitia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-1bc0603d5440" ana="#an.liberalitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-d2e5afebc05b" ana="#an.pietas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-dd83fc2cfa71" ana="#an.humanitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-e14ec6067836" ana="#an.sapientia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-0817f5c2efa7" ana="#an.pietas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-6ecc13f75ece" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Opera latina di Leonardo Bruni (Arezzo 1370 ca. – Firenze 1444).</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo latino riproduce quello pubblicato da Paolo Viti nelle <hi rend="italic">Opere letterarie e politiche</hi> di Leonardo Bruni (UTET 1996); non se ne riproducono la traduzione italiana, l’introduzione e le note del curatore.</p>
+<p>Edizione di riferimento: Leonardo Bruni, <hi rend="italic">Opere letterarie e politiche</hi>, a cura di P. Viti, Torino, UTET, 1996.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1"><head><hi rend="italic">Oratio per dominum Iulianum de Avanzatis</hi></head>
+<p n="1.1">Si ad alium principem veniremus, gloriosissime rex, essent forsitan nobis in sermonibus nostris antiquorum illustrium virorum exempla conquirenda. Ad te autem venientes nullis veterum exemplis indigemus; in te enim, gloriosissime princeps, omnia sunt rerum maximarum laudatissimarumque exempla; quamobrem quid vetera quis conquirat, cum superabundet novis?</p>
+<p n="1.2">Sive enim res bello geste querantur, tua excellentissima et gloriosissima facta per effectum operum intuemur; sive <seg xml:id="an-956e1d47ed91" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.azione">iustitia</seg>, in nullo maiorem quam in te est reperire quisquam valeret. Quid dicam de <seg xml:id="an-dd83fc2cfa71" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.azione">humanitate</seg> ac <seg xml:id="an-1bc0603d5440" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.azione">beneficentia</seg>, que in te uno incomparabilis existit? Quid de fide ac <seg xml:id="an-d2e5afebc05b" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.giudizio">religione</seg> in quibus es unum bene vivendi <seg xml:id="an-19643369eb1f" type="politica" subtype="exemplar" ana="#an.exemplar">exemplar</seg>? Itaque te unum respicimus: in te unum oculi figuntur nostri, te dum intuemur omnia que dici possunt prestantissima intuemur.</p>
+<p n="1.3">Florentinus igitur populus universus eiusque magistratus et gubernatores tue celsitudinis devotissimi ex corde et animo tecum gratulantur et gaudent pro maximis victoriis tuis ac pro nova ista ac felici acquisitione regni. Ut vero gaudeant et exultent, due res precipue faciunt: una singularis <seg xml:id="an-0817f5c2efa7" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.azione">devotio</seg> quam erga regiam sublimitatem tuam merito gerunt ob multa ac maxima beneficia que commemorare valemus a te suscepta; altera causa est, quia sperant non solum regnum hoc diuturno bello afflictum per tuam laudabilissimam gubernationem de cetero quieturum, verum etiam ceteras Italie partes que propinque sunt eidem regno, per tuam <seg xml:id="an-6ecc13f75ece" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtutem</seg> ac <seg xml:id="an-e14ec6067836" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">sapientiam</seg> <seg xml:id="an-246686656dea" type="politica" subtype="pax" ana="#an.pax">pace</seg> et <seg xml:id="an-298f67e55c25" type="politica" subtype="pax" ana="#an.pax">tranquillitate</seg> potiri debere. Quod tibi concedat Altissimus. Amen.</p>
+<p n="1.4">Ceterum, serenissime princeps, alia quedam particularia habemus tue serenitati seorsum referre, que alias cum tempus locusque dabitur referemus.</p>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
