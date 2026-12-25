@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Oratio in funere Othonis adulescentuli</title>
+    <author ref="https://www.mirabileweb.it/author/leonardus-brunus-n-1370-ca-m-9-3-1444-author/22505 https://portail.biblissima.fr/ark:/43093/pdata250c9f7fd4b04785b937ba99a036b75f4cc776d3">Leonardus Brunus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-25">Generato da Textor 3.0.1 il 2026-12-25</date>
+    <idno type="URI">https://www.cesura.info/textor/leonardo-bruni-oratio-in-funere-othonis-adulescentuli</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.autorialita">
+     <desc>Autorialità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.denominazione-opera">
+      <catDesc xml:lang="it">Denominazione dell’opera. Parole con cui il testo, una rubrica o un titolo designano l’opera (historia, chronica, annales, diurnalia, gesta, opus). Il campo «dove» distingue il testo, la rubrica di un testimone e il titolo dato dall’editore: le denominazioni possono risalire agli autori, ai copisti o agli editori.</catDesc>
+      <catDesc xml:lang="en">Name of the work</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.virtus">
+      <catDesc xml:lang="it">Virtù e onestà (in generale). La virtù nominata in generale, l’onestà, la probità, la lode delle qualità morali.</catDesc>
+      <catDesc xml:lang="en">Virtue and honesty (in general)</catDesc>
+     </category>
+     <category xml:id="an.spes">
+      <catDesc xml:lang="it">Speranza. Virtù teologale: fiducia in Dio e nell’esito delle imprese giuste.</catDesc>
+      <catDesc xml:lang="en">Hope</catDesc>
+     </category>
+     <category xml:id="an.sapientia">
+      <catDesc xml:lang="it">Sapienza e prudenza. Saggezza nel giudicare, nel consigliare e nel provvedere, accortezza nelle decisioni (nel Panormita: sapienter, prudenter, sagaciter, attente, perite).</catDesc>
+      <catDesc xml:lang="en">Wisdom and prudence</catDesc>
+     </category>
+     <category xml:id="an.iustitia">
+      <catDesc xml:lang="it">Giustizia. Rendere a ciascuno il suo, giudicare e punire secondo la legge, rispetto delle leggi e dei patti (iuste). L’equità è una categoria a sé (aequitas).</catDesc>
+      <catDesc xml:lang="en">Justice</catDesc>
+     </category>
+     <category xml:id="an.temperantia">
+      <catDesc xml:lang="it">Temperanza e moderazione. Misura nei desideri, nel cibo, nella vittoria e nella fortuna; modestia, continenza, frugalità (moderate, modeste, continenter, abstinenter, frugaliter).</catDesc>
+      <catDesc xml:lang="en">Temperance and moderation</catDesc>
+     </category>
+     <category xml:id="an.constantia">
+      <catDesc xml:lang="it">Costanza e pazienza. Fermezza nei propositi, sopportazione delle avversità e delle offese (constanter, patienter).</catDesc>
+      <catDesc xml:lang="en">Constancy and patience</catDesc>
+     </category>
+     <category xml:id="an.diligentia">
+      <catDesc xml:lang="it">Diligenza e operosità. Cura, vigilanza, rapidità ed efficacia nell’agire (diligenter, attente, celeriter).</catDesc>
+      <catDesc xml:lang="en">Diligence and industry</catDesc>
+     </category>
+     <category xml:id="an.crudelitas">
+      <catDesc xml:lang="it">Crudeltà (vizio). Il contrario della clemenza e dell’umanità: ferocia, efferatezza, punizioni smodate.</catDesc>
+      <catDesc xml:lang="en">Cruelty (vice)</catDesc>
+     </category>
+     <category xml:id="an.liberalitas">
+      <catDesc xml:lang="it">Liberalità. Generosità nel donare e nel premiare, secondo il merito e con misura (liberaliter); fra l’avarizia e la prodigalità.</catDesc>
+      <catDesc xml:lang="en">Liberality</catDesc>
+     </category>
+     <category xml:id="an.magnificentia">
+      <catDesc xml:lang="it">Magnificenza e splendore. La spesa pubblica e grande del principe: edifici, feste, cerimonie, apparati, doni regali (magnifice; nei trattati di Pontano anche splendor).</catDesc>
+      <catDesc xml:lang="en">Magnificence and splendour</catDesc>
+     </category>
+     <category xml:id="an.magnanimitas">
+      <catDesc xml:lang="it">Magnanimità. Grandezza d’animo, disprezzo delle offese e dei pericoli, imprese all’altezza del proprio rango (magnanime).</catDesc>
+      <catDesc xml:lang="en">Magnanimity</catDesc>
+     </category>
+     <category xml:id="an.pietas">
+      <catDesc xml:lang="it">Pietà e religione. Devozione verso Dio e i santi, rispetto dei genitori e della patria, osservanza dei riti (pie, religiose, reverenter).</catDesc>
+      <catDesc xml:lang="en">Piety and religion</catDesc>
+     </category>
+     <category xml:id="an.humanitas">
+      <catDesc xml:lang="it">Umanità e benignità. Benevolenza, cortesia e affabilità verso sudditi, nemici e inferiori (humaniter, benigne, comiter, urbane).</catDesc>
+      <catDesc xml:lang="en">Humanity and kindness</catDesc>
+     </category>
+     <category xml:id="an.facetia">
+      <catDesc xml:lang="it">Arguzia e urbanità. Motti arguti, battute pronte, scherzo garbato (facete, urbane, iocose).</catDesc>
+      <catDesc xml:lang="en">Wit and urbanity</catDesc>
+     </category>
+     <category xml:id="an.iracundia">
+      <catDesc xml:lang="it">Ira e furore (vizio). Il contrario della moderazione: ira smodata, furore, collera.</catDesc>
+      <catDesc xml:lang="en">Wrath and fury (vice)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.politica">
+     <desc>Concetti politici — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.gloria">
+      <catDesc xml:lang="it">Gloria e fama. La gloria e la fama come fine e premio dell’azione virtuosa, la memoria presso i posteri.</catDesc>
+      <catDesc xml:lang="en">Glory and fame</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+     <category xml:id="an.rif.giudizio">
+      <catDesc xml:lang="it">lode o biasimo di chi scrive</catDesc>
+      <catDesc xml:lang="en">praise or blame by the writer</catDesc>
+     </category>
+     <category xml:id="an.rif.questa-opera">
+      <catDesc xml:lang="it">quest’opera</catDesc>
+      <catDesc xml:lang="en">this work</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="viti1996">Leonardo Bruni, Opere letterarie e politiche, a cura di P. Viti, Torino, UTET, 1996.</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-56f5b21075c7" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-cccdd5bd212e" ana="#an.virtus">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-46564107314f" ana="#an.spes">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-e0328516f0ef" ana="#an.sapientia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-9850aa7450cd" ana="#an.iustitia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-2afdd35853be" ana="#an.temperantia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-6726a6f584af" ana="#an.constantia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-5ef2f46b00c8" ana="#an.diligentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-8dd67c2171ec" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-1e8226a6c676" ana="#an.spes">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-95a04721f703" ana="#an.diligentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-bcfdcc44c0b9" ana="#an.crudelitas">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-928ea1279198" ana="#an.spes">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-380733e00cdc" ana="#an.spes">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-3da26135cae2" ana="#an.liberalitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-47665abba3fa" ana="#an.liberalitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-3855c1062085" ana="#an.liberalitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-207e8358cfc0" ana="#an.magnificentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-ee912466d935" ana="#an.magnificentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-55f3ab4e2884" ana="#an.magnificentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-39c35e5fbff6" ana="#an.diligentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-a03d8f4a60a8" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-f9365e0042cd" ana="#an.iustitia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-b5426c98e1a6" ana="#an.temperantia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-74f720b9b30b" ana="#an.magnanimitas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-8ec82b04f93a" ana="#an.pietas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-32127e47dca0" ana="#an.humanitas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-c381cdcc2b65" ana="#an.constantia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-079e7ebb7ea6" ana="#an.facetia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-8405ed8bf253" ana="#an.diligentia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-9d3217b99a66" ana="#an.iracundia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-420dd983fcfd" ana="#an.denominazione-opera">Nota: Contesto (probabile): l’opera è indicata come questa (dimostrativo o possessivo)</seg>
+<seg type="analisi" corresp="#an-1532c7d04d84" ana="#an.temperantia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-0b46327d2f33" ana="#an.pietas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-14cb2407a8b6" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Opera latina di Leonardo Bruni (Arezzo 1370 ca. – Firenze 1444).</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo latino riproduce quello pubblicato da Paolo Viti nelle <hi rend="italic">Opere letterarie e politiche</hi> di Leonardo Bruni (UTET 1996); non se ne riproducono la traduzione italiana, l’introduzione e le note del curatore.</p>
+<p>Edizione di riferimento: Leonardo Bruni, <hi rend="italic">Opere letterarie e politiche</hi>, a cura di P. Viti, Torino, UTET, 1996.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+<p n="1.1">Plenam lacrimarum atque meroris hodiernam diem nobis dedit acerbissima mors Othonis nostri, prestantissimi et impigerrimi iuvenis, qui diuturno ac pertinaci morbo vexatus, cum <seg xml:id="an-56f5b21075c7" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtus</seg> eius tutari sese diutius non posset, quasi candela quedam paulatim absumpta est, pauloque fumi per aerem edito, ad extremum interiit. Cuius quidem mors tanto gravior ac luctuosior nobis fuit, quanto uberiorem <seg xml:id="an-46564107314f" type="virtu" subtype="spes" ana="#an.spes #an.rif.giudizio">spem</seg> ex magnis <seg xml:id="an-cccdd5bd212e" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">virtutibus</seg> eius conceperamus.</p>
+<p n="1.2">Fuerunt enim in ipso, ut non solum familiares eius verum, ut universi omnino fatebantur, eximie animi corporisque dotes, que magnam in <seg xml:id="an-1e8226a6c676" type="virtu" subtype="spes" ana="#an.spes #an.rif.azione">spem</seg> cunctos adduxerant future amplitudinis ac dignitatis sue. Primo quidem summa <seg xml:id="an-6726a6f584af" type="virtu" subtype="constantia" ana="#an.constantia #an.rif.giudizio">constantia</seg>, singularis <seg xml:id="an-2afdd35853be" type="virtu" subtype="temperantia" ana="#an.temperantia #an.rif.giudizio">modestia</seg>, magna <seg xml:id="an-9850aa7450cd" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.giudizio">integritas</seg> et, quod rarissimum est in iuvene, senilis <seg xml:id="an-e0328516f0ef" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.giudizio">prudentia</seg>. Accedebat ad hec gratissima facies, membrorum agilitas, roburque sufficiens ad omnia mandata animi per labores exequendum. Que ipse mecum omnia reputans atque omnem eius prestantiam in unum colligens, sepe in medio dolore cogitavi, si hic mundus, quemadmodum credi oportet, ratione gubernatur, que tandem causa esse possit cur hic tam prestantisimus iuvenis tanta <seg xml:id="an-8dd67c2171ec" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtute</seg>, tanta <seg xml:id="an-5ef2f46b00c8" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">industria</seg> preditus in tempestivo funere sit e medio sublatus, cum ii relinquantur in vita qui nec sibi ipsis nec aliis usui sint ullo tempore futuri.</p>
+<p n="1.3">De qua quidem re aperire non audeo quid interdum sentire atque existimare cogar, usque adeo me diversum trahunt exempla ab ipsa ratione manifestissime discrepantia. Sed tantum sanius putandum est quantum nostro intuitu queamus discernere, presertim in mestitia atque egritudine, quibus obducta mens nostra quasi quibusdam tenebris prepeditur. Illud certe et discernimus et manifestissime intelligimus: nihil mali Othoni accidisse quod mortuus sit, sed omne hoc detrimentum ad suos, qui in vita remanserunt, pertinere. Spoliati sunt enim maximo presidio, et ingenti solatio destituti, amiserunt socium qui et adversas res sua <seg xml:id="an-95a04721f703" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">industria</seg> levare poterat, et prosperas presentia atque comitate letiores efficere. Itaque minime mirandum cuique videri debet si merent amici, afflictantur familiares, squallent domestici, si misera atque orbata mater, tam inopinato malo perculsa, deos atque astra <seg xml:id="an-bcfdcc44c0b9" type="virtu" subtype="crudelitas" ana="#an.crudelitas #an.rif.azione">crudelia</seg> appellat: maximum enim incommodum, maximumque detrimentum ex huius morte susceperunt, maximumque desiderium sui apud suos reliquit, quo eos angi et vehementer commoveri necesse est. O inanes cogitationes nostras, o <seg xml:id="an-928ea1279198" type="virtu" subtype="spes" ana="#an.spes #an.rif.giudizio">spes</seg> hominum fallaces! Erat nunc Otho in flore etatis, atque in ipsa viriditate iuvente constitutus, et cum maxime fructus ex eius vita expectabantur eo ipso tempore, vita amissa, non solum <seg xml:id="an-380733e00cdc" type="virtu" subtype="spes" ana="#an.spes #an.rif.azione">spe</seg> fructus aut auxilii suos privavit, verum etiam dulcissima consuetudine, gratissimaque presentia et pro ingenti letitia lachrimas, suspirationes et dolores reliquit.</p>
+<p n="1.4">Universi tamen, quos presens tangit meror, sese illo sollatio consolari debent, quod ipse Otho in hoc brevissimo tempore, quo fuit in vita, omnia ea adeptus est que plerique ad senectutem usque provecti nequiverunt adipisci, ut tanto propensior Dei <seg xml:id="an-3da26135cae2" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.azione">munificentia</seg> in hoc conspiciatur, quanto ipse celerius ea que optantur, queque expetuntur in vita, est consecutus. De quibus quam brevissime potero pauca referam, ne ingrati erga Deum immortalem, neve parum intelligere beneficia eius in amicum nostrum collocata, videamur.</p>
+<p n="1.5">Natus est enim ex veteri familia multis equestribus imaginibus multisque insignibus viris clara et tam domi quam militie summe auctoritatis. Itaque valde nobilis illa gens est in sua civitate et quasi patritia nominari potest, nec in eiusmodi civitate hec familia floruit, que ipsa civitas in <seg xml:id="an-989d68b5fcdc" type="politica" subtype="gloria" ana="#an.gloria">gloria</seg> sit, sed que ante ceteras omnes opibus et <seg xml:id="an-207e8358cfc0" type="virtu" subtype="magnificentia" ana="#an.magnificentia #an.rif.azione">magnificentia</seg> plurimum floret. Quare si genus atque patria attendenda sunt, sine cuius <seg xml:id="an-55f3ab4e2884" type="virtu" subtype="magnificentia" ana="#an.magnificentia #an.rif.azione">splendore</seg> nec Themistocles quidem ille atheniensis, summe <seg xml:id="an-a03d8f4a60a8" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtutis</seg> et <seg xml:id="an-39c35e5fbff6" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">industrie</seg> vir, claritatem se unquam adepturum putavit, quis negare potest non parvum munus a Deo immortali huic nostro impensum, qui et nobilissimam patriam sortitus est et in illa non infimo nec obscuro sed sublimi atque claro loco sit natus? Opes vero quantum in libera civitate licet amplissimas ex patrimonio nactus, multos amicos multasque clientelas, uberrimas possessiones, latissimos agros, domos ac villas <seg xml:id="an-ee912466d935" type="virtu" subtype="magnificentia" ana="#an.magnificentia #an.rif.azione">magnifice</seg> edificatas, nihil unquam ad ingenue ac <seg xml:id="an-3855c1062085" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.azione">liberaliter</seg> vivendum desiderare potuit. Itaque splendidissimo victu, magnifico vestitu, equos alere, cetus equalium in comitatu suo habere; omnem denique <seg xml:id="an-47665abba3fa" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.azione">liberalitatem</seg> exercere statim ab adolescentia licuit. Valetudine vero fuit prospera ut nullius omnino membri detrimentum aut maculam pateretur; venusta facie, validis brachiis, firmissimo pectore, pernicibus plantis, corpore quidem non admodum procero sed tamen pulchro atque robusto.</p>
+<p n="1.6">Si igitur illud carmen veram habet sententiam, quod Platonem philosophum legimus solitum fuisse in conviviis Grecorum cantare, tres esse res optimas et in hac vita maxime optabiles – primam bene valere, secundam formosum esse, tertiam habere divitias non fraudulenter quesitas –, fateri nos oportet nihil de summis bonis in hac vita Othoni defuisse, cui et valitudo prospera et forma liberalis et divitie ex hereditate paterna honestissime fuerunt.</p>
+<p n="1.7">Mihi vero cum hec que modo enumeravimus permagna videntur, tum illa multo magis attendenda que preterea Deus immortalis Othoni prestiterat: magnitudinem ingenii mentisque sanitatem, quorum inter epulas vinumque oblitus auctor greci carminis pro nihilo putavit. Fuit igitur in hoc iuvene ratio, <seg xml:id="an-8405ed8bf253" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.giudizio">diligentia</seg>, <seg xml:id="an-74f720b9b30b" type="virtu" subtype="magnanimitas" ana="#an.magnanimitas #an.rif.giudizio">magnitudo animi</seg>, <seg xml:id="an-f9365e0042cd" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.giudizio">integritas</seg>, <seg xml:id="an-b5426c98e1a6" type="virtu" subtype="temperantia" ana="#an.temperantia #an.rif.giudizio">moderatio</seg>: nihil temere, nihil <seg xml:id="an-9d3217b99a66" type="virtu" subtype="iracundia" ana="#an.iracundia #an.rif.azione">iracunde</seg> ab eo factum quisquam conspexit. Res agendas magna cum maturitate aggrediebatur. Ubi vero inceperat incredibilem <seg xml:id="an-c381cdcc2b65" type="virtu" subtype="constantia" ana="#an.constantia #an.rif.azione">perseverantiam</seg> adhibebat sine fastidio tamen et importunitate. Non loquax, non maledicus, non alienorum vitiorum predicator, non suarum rerum laudator. Nec tamen cum tempus efflagitabat maturus sermo aut <seg xml:id="an-079e7ebb7ea6" type="virtu" subtype="facetia" ana="#an.facetia #an.rif.azione">facetie</seg> deerant; officiosus in amicos, <seg xml:id="an-32127e47dca0" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.giudizio">comis</seg> familiaribus, humanus erga omnes. Nam quid ego de <seg xml:id="an-8ec82b04f93a" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.azione">pietate</seg> erga suos loquar, qua in re nemini penitus cuiusquam excessum locum relinquebat? Gratie vero quantum in ipso fuerit hodierna die declaratum est, cum universam curiam eius interitum lugentem aspeximus. Ex quo facile iudicare possumus quid in propria civitate, atque inter eos cum quibus vixit diutius sit futurum, cum pauci menses apud curiam acti tantos luctus excitarint.</p>
+<p n="1.8">Hic ob eximiam in avunculum suum, optimum atque sapientissimum virum, <seg xml:id="an-0b46327d2f33" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.giudizio">pietatem</seg> in Pannoniam secutus est, cum ipse Sacrosante Ecclesie legatus ad eas partes mitteretur. Quo in loco quanto consilio, quantaque tollerantia hic iuvenis fuerit, <seg xml:id="an-420dd983fcfd" type="autorialita" subtype="denominazione-opera" ana="#an.denominazione-opera #an.rif.questa-opera" cert="medium">opere</seg> pretium est audire ab his qui una affuerunt. In Italiam inde reversus, cum Romam primo cum avunculo deinde ipse cum sociis Florentiam rediisset, fuit domi aliquot menses summa cum <seg xml:id="an-1532c7d04d84" type="virtu" subtype="temperantia" ana="#an.temperantia #an.rif.azione">modestia</seg> atque <seg xml:id="an-14cb2407a8b6" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">probitate</seg>. Deinde audita morte Bonifatii pape noni, cum varii tumultus in urbe exorti nuntiarentur, confestim iter ingressus non sine discrimine viarum Romam se contulit, ut in nullo casu avunculo deesset. Ibi, cum tumultus male sopiti quotidie suscitarentur tandemque summus pontifex consilium relinquende urbis cepisset et Viterbum cum universa curia transmigraret, una simul fuimus, una totum illud iter confecimus. Que in tempore cum sepe de gravissimo illo casu ac de periculo nostro loqueremur, ita mihi animatus visus est, ut semper recte quidem facta laudaret, sollicitudinem autem non de sua vita sed de aliorum salute susciperet. Postquam autem Viterbum ventum est paucis intermissis diebus egrotare cepit, atque ita circiter nonaginta dies febri agitatus sana atque integra mente in complexu dulcissime matris tranquillissime expiravit.</p>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
