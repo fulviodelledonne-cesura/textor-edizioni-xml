@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Cento nuptialis: epistula praef.</title>
+    <author>Ausonius</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-25">Generato da Textor 3.0.1 il 2026-12-25</date>
+    <idno type="URI">https://www.cesura.info/textor/ausonius-cento-nuptialis-epistula-praef</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.autorialita">
+     <desc>Autorialità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.denominazione-opera">
+      <catDesc xml:lang="it">Denominazione dell’opera. Parole con cui il testo, una rubrica o un titolo designano l’opera (historia, chronica, annales, diurnalia, gesta, opus). Il campo «dove» distingue il testo, la rubrica di un testimone e il titolo dato dall’editore: le denominazioni possono risalire agli autori, ai copisti o agli editori.</catDesc>
+      <catDesc xml:lang="en">Name of the work</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.gravitas">
+      <catDesc xml:lang="it">Gravità e dignità. Serietà e dignità nel parlare e nel comportarsi, autorevolezza (graviter, auctoritas).</catDesc>
+      <catDesc xml:lang="en">Gravity and dignity</catDesc>
+     </category>
+     <category xml:id="an.studium">
+      <catDesc xml:lang="it">Amore delle lettere. Studio, dottrina, eloquenza, favore verso i dotti e i libri (studiose).</catDesc>
+      <catDesc xml:lang="en">Love of letters</catDesc>
+     </category>
+     <category xml:id="an.superbia">
+      <catDesc xml:lang="it">Superbia e arroganza (vizio). Il contrario della modestia e della magnanimità: superbia, arroganza, insolenza.</catDesc>
+      <catDesc xml:lang="en">Pride and arrogance (vice)</catDesc>
+     </category>
+     <category xml:id="an.adulatio">
+      <catDesc xml:lang="it">Adulazione (vizio). Il vizio di corte che corrompe il giudizio del principe; il principe virtuoso la rifiuta.</catDesc>
+      <catDesc xml:lang="en">Flattery (vice)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.questa-opera">
+      <catDesc xml:lang="it">quest’opera</catDesc>
+      <catDesc xml:lang="en">this work</catDesc>
+     </category>
+     <category xml:id="an.rif.giudizio">
+      <catDesc xml:lang="it">lode o biasimo di chi scrive</catDesc>
+      <catDesc xml:lang="en">praise or blame by the writer</catDesc>
+     </category>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000034">The Works of Ausonius, edited with Introduction and Commentary by R.P.H Green, Oxford 1991.</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-302e9ed1cf57" ana="#an.denominazione-opera">Nota: Contesto (probabile): l’opera è indicata come questa (dimostrativo o possessivo)</seg>
+<seg type="analisi" corresp="#an-a9d0ff7e7455" ana="#an.gravitas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-6e76f80dbeb2" ana="#an.studium"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-bb40b2270b21" ana="#an.superbia">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-9a91478d7116" ana="#an.adulatio">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-5bdda29b0a4e" ana="#an.denominazione-opera">Nota: Contesto (probabile): l’opera è indicata come questa (dimostrativo o possessivo)</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Cento nuptialis: epistula praef.: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-602, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Simona Musso; Codifica XML: Simona Musso. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: The Works of Ausonius, edited with Introduction and Commentary by R.P.H Green, Oxford 1991.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="pr" n="pr"><salute>AVSONIVS PAVLO SAL.</salute><lb/>
+            <p n="pr.1"> Perlege hoc etiam, si <seg xml:id="an-302e9ed1cf57" type="autorialita" subtype="denominazione-opera" ana="#an.denominazione-opera #an.rif.questa-opera" cert="medium">operae</seg> est, frivolum et nullius pretii opusculum, quod nec
+                labor excudit nec cura limavit, sine ingenii acumine et morae maturitate. Centonem
+                vocant qui primi hac concinnatione luserunt. Solae memoriae negotium sparsa
+                colligere et integrare lacerata, quod ridere magis quam laudare possis. Pro quo, si
+                per Sigillaria in auctione veniret, neque Afranius naucum daret neque ciccum suum
+                Plautus offerret. Piget equidem Vergiliani carminis dignitatem tam ioculari
+                dehonestasse materia. Sed quid facerem? Iussum erat, quodque est potentissimum
+                imperandi genus, rogabat qui iubere poterat. Imperator Valentinianus, vir meo
+                iudicio <seg xml:id="an-6e76f80dbeb2" type="virtu" subtype="studium" ana="#an.studium #an.rif.azione">eruditus</seg>, nuptias quondam eiusmodi ludo descripserat, aptis equidem versibus
+                et compositione festiva. Experiri deinde volens quantum nostra contentione
+                praecelleret, simile nos de eodem concinnare praecepit. Quam scrupulosum hoc mihi
+                fuerit intellege. Neque anteferri volebam neque posthaberi, cum aliorum quoque
+                iudicio detegenda esset <seg xml:id="an-9a91478d7116" type="virtu" subtype="adulatio" ana="#an.adulatio #an.rif.giudizio">adulatio</seg> inepta, si cederem, <seg xml:id="an-bb40b2270b21" type="virtu" subtype="superbia" ana="#an.superbia #an.rif.giudizio">insolentia</seg>, si ut aemulus
+                eminerem. Suscepi igitur similis recusanti feliciterque et obnoxius gratiam tenui
+                nec victor offendi. Hoc tum die uno et addita lucubratione properatum modo inter
+                liturarios meos cum repperissem, tanta mihi candoris tui et amoris fiducia est ut
+                <seg xml:id="an-a9d0ff7e7455" type="virtu" subtype="gravitas" ana="#an.gravitas #an.rif.giudizio">severitati</seg> tuae nec ridenda subtraherem. Accipe igitur opusculum de inconexis
+                continuum, de diversis unum, de seriis ludicrum, de alieno nostrum, ne in sacris et
+                fabulis aut Thyonianum mireris aut Virbium, illum de Dionyso, hunc de Hippolyto
+                reformatum.</p>
+            <p n="pr.2"> Et si pateris ut doceam docendus ipse, cento quid sit absolvam. Variis de locis
+                sensibusque diversis quaedam carminis structura solidatur, in unum versum ut coeant
+                aut caesi duo aut unus <supplied>et unus</supplied> sequenti cum medio. Nam duos
+                iunctim locare ineptum est et tres una serie merae nugae. Diffinduntur autem per
+                caesuras omnes, quas recipit versus heroicus, convenire ut possit aut penthemimeres
+                cum reliquo anapaestico aut trochaice cum posteriore segmento aut septem semipedes
+                cum anapaestico chorico aut <supplied><gap/></supplied> post dactylum atque
+                semipedem quicquid restat hexametro, simile ut dicas ludicro, quod Graeci 
+                <foreign xml:lang="grc">στομάχιον</foreign> vocavere. Ossicula ea sunt: ad summam
+                quattuordecim figuras geometricas habent. Sunt enim quadrilatera vel triquetra
+                extentis lineis aut <supplied>eiusdem</supplied> frontis, <supplied>vel aequicruria
+                vel aequilatera, vel rectis</supplied> angulis vel obliquis: isoscele ipsi vel
+                isopleura vocant, orthogonia quoque et scalena. Harum verticularum variis coagmentis
+                simulantur species mille formarum: elephantus belua aut aper bestia, anser volans et
+                mirmillo in armis, subsidens venator et latrans canis, quin et turris et cantharus
+                et alia eiusmodi innumerabilium figurarum, quae alius alio scientius variegant. Sed
+                peritorum concinnatio miraculum est, imperitorum iunctura ridiculum. Quo praedicto
+                scies quod ego posteriorem imitatus sum. Hoc ergo centonis <seg xml:id="an-5bdda29b0a4e" type="autorialita" subtype="denominazione-opera" ana="#an.denominazione-opera #an.rif.questa-opera" cert="medium">opusculum</seg> ut ille ludus
+                tractatur, pari modo sensus diversi ut congruant, adoptiva quae sunt ut cognata
+                videantur, aliena ne interluceant, arcessita ne vim redarguant, densa ne supra modum
+                protuberent, hiulca ne pateant. Quae si omnia ita tibi videbuntur ut praeceptum est,
+                dices me composuisse centonem et, quia sub imperatore tum merui, procedere mihi
+                inter frequentes stipendium iubebis; sin aliter, aere dirutum facies, ut cumulo
+                carminis in fiscum suum redacto redeant versus unde venerunt. Vale.</p>
+            </div>
+</body></text>
+</TEI>
+</teiCorpus>
