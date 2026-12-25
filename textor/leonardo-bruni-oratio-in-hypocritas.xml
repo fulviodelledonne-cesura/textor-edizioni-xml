@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Oratio in hypocritas</title>
+    <author ref="https://www.mirabileweb.it/author/leonardus-brunus-n-1370-ca-m-9-3-1444-author/22505 https://portail.biblissima.fr/ark:/43093/pdata250c9f7fd4b04785b937ba99a036b75f4cc776d3">Leonardus Brunus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-25">Generato da Textor 3.0.1 il 2026-12-25</date>
+    <idno type="URI">https://www.cesura.info/textor/leonardo-bruni-oratio-in-hypocritas</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.astutia">
+      <catDesc xml:lang="it">Astuzia e frode (vizio). Il rovescio della prudenza: inganno e calcolo senza onestà.</catDesc>
+      <catDesc xml:lang="en">Cunning and fraud (vice)</catDesc>
+     </category>
+     <category xml:id="an.clementia">
+      <catDesc xml:lang="it">Clemenza e misericordia. Perdono dei vinti e dei colpevoli, mitezza nel punire, compassione (clementer, misericorditer, mansuete).</catDesc>
+      <catDesc xml:lang="en">Clemency and mercy</catDesc>
+     </category>
+     <category xml:id="an.humanitas">
+      <catDesc xml:lang="it">Umanità e benignità. Benevolenza, cortesia e affabilità verso sudditi, nemici e inferiori (humaniter, benigne, comiter, urbane).</catDesc>
+      <catDesc xml:lang="en">Humanity and kindness</catDesc>
+     </category>
+     <category xml:id="an.virtus">
+      <catDesc xml:lang="it">Virtù e onestà (in generale). La virtù nominata in generale, l’onestà, la probità, la lode delle qualità morali.</catDesc>
+      <catDesc xml:lang="en">Virtue and honesty (in general)</catDesc>
+     </category>
+     <category xml:id="an.iustitia">
+      <catDesc xml:lang="it">Giustizia. Rendere a ciascuno il suo, giudicare e punire secondo la legge, rispetto delle leggi e dei patti (iuste). L’equità è una categoria a sé (aequitas).</catDesc>
+      <catDesc xml:lang="en">Justice</catDesc>
+     </category>
+     <category xml:id="an.facetia">
+      <catDesc xml:lang="it">Arguzia e urbanità. Motti arguti, battute pronte, scherzo garbato (facete, urbane, iocose).</catDesc>
+      <catDesc xml:lang="en">Wit and urbanity</catDesc>
+     </category>
+     <category xml:id="an.perfidia">
+      <catDesc xml:lang="it">Perfidia e tradimento (vizio). Il contrario della fedeltà: inganno, spergiuro, tradimento.</catDesc>
+      <catDesc xml:lang="en">Perfidy and treason (vice)</catDesc>
+     </category>
+     <category xml:id="an.avaritia">
+      <catDesc xml:lang="it">Avidità (vizio). Il contrario della liberalità: avarizia, cupidigia, rapacità.</catDesc>
+      <catDesc xml:lang="en">Greed (vice)</catDesc>
+     </category>
+     <category xml:id="an.superbia">
+      <catDesc xml:lang="it">Superbia e arroganza (vizio). Il contrario della modestia e della magnanimità: superbia, arroganza, insolenza.</catDesc>
+      <catDesc xml:lang="en">Pride and arrogance (vice)</catDesc>
+     </category>
+     <category xml:id="an.ambitio">
+      <catDesc xml:lang="it">Ambizione (vizio). Ricerca smodata di onori e cariche, contraria al merito.</catDesc>
+      <catDesc xml:lang="en">Ambition (vice)</catDesc>
+     </category>
+     <category xml:id="an.temperantia">
+      <catDesc xml:lang="it">Temperanza e moderazione. Misura nei desideri, nel cibo, nella vittoria e nella fortuna; modestia, continenza, frugalità (moderate, modeste, continenter, abstinenter, frugaliter).</catDesc>
+      <catDesc xml:lang="en">Temperance and moderation</catDesc>
+     </category>
+     <category xml:id="an.pietas">
+      <catDesc xml:lang="it">Pietà e religione. Devozione verso Dio e i santi, rispetto dei genitori e della patria, osservanza dei riti (pie, religiose, reverenter).</catDesc>
+      <catDesc xml:lang="en">Piety and religion</catDesc>
+     </category>
+     <category xml:id="an.crudelitas">
+      <catDesc xml:lang="it">Crudeltà (vizio). Il contrario della clemenza e dell’umanità: ferocia, efferatezza, punizioni smodate.</catDesc>
+      <catDesc xml:lang="en">Cruelty (vice)</catDesc>
+     </category>
+     <category xml:id="an.iracundia">
+      <catDesc xml:lang="it">Ira e furore (vizio). Il contrario della moderazione: ira smodata, furore, collera.</catDesc>
+      <catDesc xml:lang="en">Wrath and fury (vice)</catDesc>
+     </category>
+     <category xml:id="an.aequitas">
+      <catDesc xml:lang="it">Equità (virtù della sovranità). Il giudizio «ex aequo et bono» con cui chi detiene il potere tempera il rigore della legge e la adatta al caso: non la giustizia cardinale che rende a ciascuno il suo secondo la legge, ma la virtù del sovrano come giudice supremo (epieikeia aristotelica, aequitas dei giuristi).</catDesc>
+      <catDesc xml:lang="en">Equity (virtue of sovereignty)</catDesc>
+     </category>
+     <category xml:id="an.sapientia">
+      <catDesc xml:lang="it">Sapienza e prudenza. Saggezza nel giudicare, nel consigliare e nel provvedere, accortezza nelle decisioni (nel Panormita: sapienter, prudenter, sagaciter, attente, perite).</catDesc>
+      <catDesc xml:lang="en">Wisdom and prudence</catDesc>
+     </category>
+     <category xml:id="an.gravitas">
+      <catDesc xml:lang="it">Gravità e dignità. Serietà e dignità nel parlare e nel comportarsi, autorevolezza (graviter, auctoritas).</catDesc>
+      <catDesc xml:lang="en">Gravity and dignity</catDesc>
+     </category>
+     <category xml:id="an.studium">
+      <catDesc xml:lang="it">Amore delle lettere. Studio, dottrina, eloquenza, favore verso i dotti e i libri (studiose).</catDesc>
+      <catDesc xml:lang="en">Love of letters</catDesc>
+     </category>
+     <category xml:id="an.spes">
+      <catDesc xml:lang="it">Speranza. Virtù teologale: fiducia in Dio e nell’esito delle imprese giuste.</catDesc>
+      <catDesc xml:lang="en">Hope</catDesc>
+     </category>
+     <category xml:id="an.fidelitas">
+      <catDesc xml:lang="it">Fedeltà e lealtà (virtù politica). Rispetto della parola data, dei patti e della fedeltà verso il signore, il re o gli alleati (fidem servare, fidelitas, fideliter, observanter). La fides come credibilità di una testimonianza (fidem facere, fide dignus) non è una virtù.</catDesc>
+      <catDesc xml:lang="en">Faithfulness and loyalty (political virtue)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.politica">
+     <desc>Concetti politici — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.gloria">
+      <catDesc xml:lang="it">Gloria e fama. La gloria e la fama come fine e premio dell’azione virtuosa, la memoria presso i posteri.</catDesc>
+      <catDesc xml:lang="en">Glory and fame</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+     <category xml:id="an.rif.giudizio">
+      <catDesc xml:lang="it">lode o biasimo di chi scrive</catDesc>
+      <catDesc xml:lang="en">praise or blame by the writer</catDesc>
+     </category>
+     <category xml:id="an.rif.detto">
+      <catDesc xml:lang="it">detto o discorso di un personaggio</catDesc>
+      <catDesc xml:lang="en">saying or speech of a character</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="viti1996">Leonardo Bruni, Opere letterarie e politiche, a cura di P. Viti, Torino, UTET, 1996.</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-c25dfdd50edd" ana="#an.astutia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-aaf48a40eab2" ana="#an.clementia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-c30c5ec43241" ana="#an.humanitas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-c4d00bc942d6" ana="#an.humanitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-b6ae244d0cab" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-446047c205eb" ana="#an.virtus">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-318b062dda7d" ana="#an.iustitia">Nota: Contesto (detto o discorso di un personaggio): virtù</seg>
+<seg type="analisi" corresp="#an-ea1b1d016fc6" ana="#an.facetia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-af51c5c62b92" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-418ac6e4a065" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-1c312d85aeac" ana="#an.perfidia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-d5cb59d48fe9" ana="#an.perfidia">Nota: Contesto (detto o discorso di un personaggio): vizio</seg>
+<seg type="analisi" corresp="#an-2fe88c6c7444" ana="#an.avaritia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-312e6d0477a4" ana="#an.avaritia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-e55a1dd199e9" ana="#an.avaritia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-fb56ff428295" ana="#an.superbia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-aa2faef4bd10" ana="#an.superbia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-b2e7ecfcda84" ana="#an.ambitio">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-c71a3272173a" ana="#an.ambitio">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-c39b99481159" ana="#an.iustitia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-5529e2f47b88" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-0d6c8a8ae764" ana="#an.avaritia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-6e7fa5d84494" ana="#an.avaritia">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-06e5dbb4f72c" ana="#an.iustitia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-67a7427edeb1" ana="#an.iustitia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-05d21aa62d47" ana="#an.iustitia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-2f02aa67d423" ana="#an.temperantia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-efe0e126d819" ana="#an.pietas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-d3436f039026" ana="#an.crudelitas">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-b5a07172db40" ana="#an.avaritia">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-7cf67aedd22e" ana="#an.superbia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-5085a0d38f79" ana="#an.superbia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-f2dee66f5200" ana="#an.superbia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-a68386753f98" ana="#an.superbia">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-2a424650905f" ana="#an.superbia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-6df84b5c0db9" ana="#an.iracundia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-09d4642aa877" ana="#an.aequitas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-d3782eea6453" ana="#an.sapientia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-864312533a82" ana="#an.iustitia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-eae39383de70" ana="#an.iustitia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-7cb76d45d307" ana="#an.temperantia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-b06d1bda6342" ana="#an.pietas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-e2dda4ea767a" ana="#an.iustitia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-1b52500da265" ana="#an.perfidia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-defbaee17d03" ana="#an.iustitia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-8ad4a5b544c4" ana="#an.temperantia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-389c5665b919" ana="#an.gravitas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-92e5b019bb01" ana="#an.humanitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-7d7f4c066eac" ana="#an.facetia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-bc9002c20587" ana="#an.studium">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-923d432e3560" ana="#an.spes">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-140405d194d3" ana="#an.virtus">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-10895001bd67" ana="#an.fidelitas">Nota: Contesto (probabile): fedeltà (virtù politica); (giudizio di chi scrive): virtù</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Opera latina di Leonardo Bruni (Arezzo 1370 ca. – Firenze 1444).</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo latino riproduce quello pubblicato da Paolo Viti nelle <hi rend="italic">Opere letterarie e politiche</hi> di Leonardo Bruni (UTET 1996); non se ne riproducono la traduzione italiana, l’introduzione e le note del curatore.</p>
+<p>Edizione di riferimento: Leonardo Bruni, <hi rend="italic">Opere letterarie e politiche</hi>, a cura di P. Viti, Torino, UTET, 1996.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+<p n="1.1">Ex omni genere hominum, quos variis damnabilibusque vitiis ingeniosa et ad malum prona coinquinavit improbitas, nullum neque perniciosius, neque odibilius esse reor, nec severiori censura animadversioneque plectendum, quam eos, qui cum perverse mentis animique malignantis sint, tamen fingendo id <seg xml:id="an-c25dfdd50edd" type="virtu" subtype="astutia" ana="#an.astutia #an.rif.azione">callide</seg> conantur et agunt ut sancti et integerrimi homines omnique carentes vitio habeantur. His namque, cum sint totius humani generis infestissimi hostes, et in capita ceterorum hominum ad perniciem fraudemque coniurati, dignum est a cunctis, tanquam adversus aliquam publicam luem, inexpiabile bellum indici. Cum vero ex huiusmodi detestabili abominandaque sentina duo, quos minime gentium opinatus unquam forem, me olim credentem fidentemque deceperint, et alius item quidam ex eadem palestra, proximis diebus mirabili quodam artificio adversus me idem facere tentarit – ac nisi per superiora damna edoctus, mihi caute prospexissem, rursus procul dubio capiebar –, non est consilii mei ultra silere; sed clamabo quam maxima potero voce, admoneboque omnes eiuscemodi circulatores, publiceque protestabor ne in me amplius suas fraudulentes prestigias intentent. Nec tamen eorum nomina, que certe vix contineo, hic expresserim. Dabo hoc pudori meo, concedam verecundie: satis denique penarum accepisse putabo, quod ista legentes audientesque de se dicta haud dubie recognoscent.</p>
+<p n="1.2">Quid vobis adversus me rei est, perversissimi homines? Quid in me tam crebro venenata flagitiorum vestrorum tela iactatis? An ego visus adeo dignus sum qui seduci, idoneus qui falli, simplex qui circumveniri a vobis possim? Frons, credo, placida et <seg xml:id="an-c4d00bc942d6" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.azione">benignitas</seg> vultus, nescia denegare quicquam facilitas, hanc vobis adversus me fiduciam prestant. Videte, queso, ne fallendi aviditate fallamini. Fuit enim in me ista quondam <seg xml:id="an-c30c5ec43241" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.giudizio">humanitas</seg>: sed vos plane vestris eam versutiis in contrarium convertistis. Nullius autem vini species vehementius acescit, quam que ab initio dulcedinem habuit. Frustra iam, mihi credite, me aggredimini; frustra adversus me retia tenditis vestra. Qui semel fallitur, dignus est <seg xml:id="an-aaf48a40eab2" type="virtu" subtype="clementia" ana="#an.clementia #an.rif.giudizio">venia</seg>: qui rursus, castigatione: qui tertium, nullo modo ferendus est. Non committam igitur, ut tertii deceptorum ordinis ipse sim.</p>
+<p n="1.3">Non composita facies, non deiecti in terram oculi, non ora artificiosa exterminatione pallentia, non denique per omnes gestus exquisitissime ficta <seg xml:id="an-b6ae244d0cab" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">probitas</seg>, non sermo ille rarus, et crebro in vestri capitis damnationem admiscens Deum, me iam ultra seducere, aut movere, aut quicquam proficere apud me possunt. Abunde doctus sum, et, quod minime velim, meis quidem damnis incommodisque edoctus, calleo fascinationes vestras, et occultos meatus, quibus quasi cuniculis ad ruinam hominum subitis, omnes agnosco. Recte nimium vos hypocritas appellavit qui huius significationem verbi a theatrali histrionum turba ad vestrum genus consortiumque traduxit, quippe nihil aliud quam histriones estis, et, alienas induti personas, Deum simul hominesque deluditis. Histrio enim dum fabulas agit, sepe ex aulea prodiens, regem se aut heroa profitetur exterius, cum intus neque rex, neque heros sit: sed vilis quidam ex infima plebe homuncio, et interdum etiam servus. Itaque eos Greci quidem hypocritas, quasi actores et simulatores alienarum personarum, nostri autem histriones, id est ludiones, etrusca lingua vocitarunt.</p>
+<p n="1.4">Annon recte vobis huiusmodi nomen inditum est? Annon peius etiam quam ludiones estis? Illi ad delectationem spectantium alienas pre se ferunt personas: vos ad eversionem spectantium fictam induitis <seg xml:id="an-446047c205eb" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">probitatem</seg>. Illi scenarum prophanissimum locum, vos templorum sanctuaria incestatis. O miserum ac detestabile genus hominum, qui etiam illa que ceteris sancta et intemerata sunt, vestris flagitiis prophanare non dubitatis! Si non hominum formido vos absterret, quoniam clam illis hec perficere posse confiditis, annon divine ultionis, quam merito formidare ac expavescere debetis, quoniam cuncta discernit, pena vos territat? Sed nondum fortasse iugulum vestrum ita mortifere invadendi tempus. Ut enim quorundam pene delictorum sic a legibus constitute sunt, ut antequam supplicium de reis sumatur, spoliationem ac verberationem premittant: sic vos priusquam confodiamini, nudandi ac flagris orationis mee verberandi estis. Non decet hypocritam vestitum necari: ante nudandus est, ut appareat, verberandus, ut doleat.</p>
+<p n="1.5">Quare divina ista, que vestram <seg xml:id="an-1c312d85aeac" type="virtu" subtype="perfidia" ana="#an.perfidia #an.rif.azione">perfidiam</seg> disperdant, in aliam partem reservemus, ac, ut ceptum erat, de histrionibus agamus. Illi reges aut heroas simulant, vos faciem induitis boni viri, a quo tamen longe magis distatis, quam illi ab heroibus et regibus. Non utor excessu verborum, dum ita dico, sed re vera sic est. Plus abest hypocritarum perversitas a <seg xml:id="an-af51c5c62b92" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">probitate</seg>, quam serio fingunt, quam mimorum infimitas a culmine regio, quod per <seg xml:id="an-ea1b1d016fc6" type="virtu" subtype="facetia" ana="#an.facetia #an.rif.azione">iocum</seg> imitantur; siquidem illi fingendo se reges, nihil alieniores fiunt: vos autem quanto magis fingitis, tanto a bono viro disceditis longius. Et certe, si quid sit bonus vir considerare velitis, pudeat vos nimium professionis vestre: quanquam non est professio hypocritarum ut boni sint, sed ut boni videantur. Illud autem stultitie nostre, quod per ea bonitatem estimamus que ad faciendum bonum virum nihil pertinent. Non enim vestis hispida, et talos adusque profluxa toga; non pregrande capitis tegmen, non tristis et severa alienis peccatis castigandis, suis ignoscendi, curiositas; non importuna frequentatio templorum, non admiratio, admurmuratio confricatioque picturarum bonum virum efficiunt. Vera sinceritas animi istud prestet, oportet: non improba et captiosa ostentaio sui. Sed vester hic unus labor est, ut boni videamini: ut vero sitis, nihil omnino laboratis. Itaque sinceritate illa animi, que bonum virum efficere potest, spreta atque neglecta, et tanquam inimica vestris rationibus conculcata, ad curam earum rerum confugitis que <seg xml:id="an-418ac6e4a065" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">probitatem</seg> non efficiunt, sed ostentationem; illud tantummodo vobis deposcentes: «Da mihi fallere, da <seg xml:id="an-318b062dda7d" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.detto">iustum</seg> sanctumque videri. Noctem peccatis, et <seg xml:id="an-d5cb59d48fe9" type="virtu" subtype="perfidia" ana="#an.perfidia #an.rif.detto">fraudibus</seg> obice nubem» Que, naturam vestram intelligens, docte simul ac festive Poeta descripsit. Cum vero omnis vestra, ut ita dixerim, bonitas, vestitu, vultu et affatu terminetur, nec ultra se extendat, de illis pauca dicenda sunt: ne fortasse blandiamini vobis hanc vestram admirabilem, stupendamque sanctimoniam, qualis et quanta sit, a nobis ignorari. In quibus profecto vos ipsi, si vera fateri volueritis, nobis ut verissima dicentibus assentiemini. A vestitu igitur incipiamus.</p>
+<p n="1.6">Vitia maxima atque deformissima vobis insunt: inter que <seg xml:id="an-fb56ff428295" type="virtu" subtype="superbia" ana="#an.superbia #an.rif.azione">superbia</seg>, <seg xml:id="an-2fe88c6c7444" type="virtu" subtype="avaritia" ana="#an.avaritia #an.rif.azione">avaritia</seg>, <seg xml:id="an-b2e7ecfcda84" type="virtu" subtype="ambitio" ana="#an.ambitio #an.rif.azione">ambitio</seg> obtinent principatum. Ea ut celetis, longe ille chlamydes quesite, magna illa capitis tegmina adinventa. Qua enim alia de causa, illa vestris corporibus circundatis, nisi ut sub humili habitu <seg xml:id="an-aa2faef4bd10" type="virtu" subtype="superbia" ana="#an.superbia #an.rif.azione">superbia</seg>, sub contemptu <seg xml:id="an-312e6d0477a4" type="virtu" subtype="avaritia" ana="#an.avaritia #an.rif.azione">avaritia</seg> et <seg xml:id="an-c71a3272173a" type="virtu" subtype="ambitio" ana="#an.ambitio #an.rif.azione">ambitio</seg> delitescat? Non igitur sunt he vestes corporis tegumenta adversus intemperiem frigoris, aut caloris; sed vitiis latibula adversus oculos hominum comparata. Atqui si boni quemadmodum videri cupitis, ita esse velletis, ista quidem vitia ex animo eicienda erant, non togarum velamine occultanda. Hispidior vestis est, et penula osse succincta, manice laxius negligentiusque effuse? Quid ergo? Tene ob hec sanctum, ut tu vis, sic etiam a me putari credis? Ego iis ostentationibus et figmentis <seg xml:id="an-10895001bd67" type="virtu" subtype="fidelitas" ana="#an.fidelitas #an.rif.giudizio">fidem</seg> non presto, nec tibi, hypocrita, credo. Sub illorum enim pannorum involucro, velut sub Canthara suffarcinata, latere aliquid suspicor, et certe latet, modo aperiri et introspici liceat. Apparebit turpium vitiorum sentina, et lupi <seg xml:id="an-e55a1dd199e9" type="virtu" subtype="avaritia" ana="#an.avaritia #an.rif.azione">rapacitas</seg> sub agnina pelle abscondita. Ut enim esca hamum ad piscium deceptionem, sic panni vestras ad deceptionem hominum obtegunt pravitates. Hec vos spectacula quasi escam in populum demittitis, ut per huiusmodi speciei illecebram alliciantur homines, et a vobis capiantur.</p>
+<p n="1.7">Et vestium quidem genera ad hypocrisim multa sunt: in cunctis tamen una est regula, ut sub humilitatis specie, mentes intuentium ad false bonitatis opinionem credulitatemque erigantur. Magis vero ac minus a communi vestimentorum usu disceditur, ut quisque plus minusve in huius detestande pestis voraginem se permisit. Quamobrem qui paulo meliores quam sint videri affectant, submissiore paulo toga calceamentoque abutuntur; qui autem hoc cupidius flagrant, a communi usu discedunt longius; qui vero tota mente hypocrisim ardent, ac iam spreto hominum consortio, inter celestes numerari volunt, et in sanctorum catalogo vivi adhuc fetentesque adscribi, hi iam non levibus certaminibus, sed toto, ut ita dixerim, agmine hypocrisim invadunt. Hi sunt quos videmus, non tam vestitos pannis, quam involutos vestibus; quorum sunt illa pregrandia et pendentia capitum tegmina, monstra hominum et portenta, tunicis tanquam culeis insuti. Quibus si esset aliquid sinceritatis, nusquam tantopere studerent hanc eorum pannariam sanctitudinem oculis nostris obicere, sed <seg xml:id="an-c39b99481159" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.azione">integritatem</seg> animi sub communi et usitato habitu latere paterentur; studerentque potius ut homines nescirent eorum bona quam ut scirent quod isti minime faciunt; sed inculcant ea oculis nostris et propalam ostendunt, per que sanctos et integerrimos cupiunt estimari, sepulchra utique dealbata, que cum extra speciosa sint, intus, si aperias, putida reperiuntur. Bonus enim vir et hypocrita, quanquam in nullo conveniant, in hoc tamen maxime differunt, quod ille bonus esse vult, videri autem non laborat: hic esse quidem non laborat, videri autem vult. Itaque omnia que interne sunt <seg xml:id="an-5529e2f47b88" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">virtutis</seg> negligens, ad ea tantummodo que supereminent et subiacent oculis, confucanda et in propatulo componenda, intendit. Ad hec, vanitas et <seg xml:id="an-0d6c8a8ae764" type="virtu" subtype="avaritia" ana="#an.avaritia #an.rif.azione">cupiditas</seg> vos impellit. Vanitas, ut <seg xml:id="an-eb9caf3f9e76" type="politica" subtype="gloria" ana="#an.gloria">gloriam</seg> aliquam per huiusmodi habitum, <seg xml:id="an-6e7fa5d84494" type="virtu" subtype="avaritia" ana="#an.avaritia #an.rif.giudizio">cupiditas</seg>, ut faciliorem viam ad decipiendum habeatis.</p>
+<p n="1.8">Huic sordide deformationi habitus, tristitia vultus et deiectio frontis adiungitur, que et ipsa ostentandi et decipiendi instrumenta sunt maxima, ut etiam cognomen vestrum exinde sit tractum, hypocrite tristes. Motus oculorum gravis, obtorta cervix, sputus frequens, non tam ab <seg xml:id="an-2f02aa67d423" type="virtu" subtype="temperantia" ana="#an.temperantia #an.rif.giudizio">abstinentia</seg> ciborum, quam ab helluatione proveniens. Nam hoc habet hypocritarum studium: faciem exterminat, corpus impinguat; que sub veste latent, ad opera voluptatis, que supereminent, ad fictionem sanctitatis exercet. Quid tu hypocrita usque adeo tristis es? Quid sibi vult ista obtorta cervix? Quid illa oculorum deiectio? Quid illa <seg xml:id="an-67a7427edeb1" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.giudizio">integritatis</seg> et innocentie ficta sinceritas? An potest quisquam vestrum, quoties alium eiusdem artis professionisque aspexerit, risum tenere? Quas fraudes, quas circulationes vobis conscitis! Quantum inter faciem vestram animumque interest! Quantum effectus vestrorum operum differunt ab aspectu! An nescimus, quantum sub ista ficta humilitate lateat <seg xml:id="an-7cf67aedd22e" type="virtu" subtype="superbia" ana="#an.superbia #an.rif.azione">superbie</seg>, quantum <seg xml:id="an-6df84b5c0db9" type="virtu" subtype="iracundia" ana="#an.iracundia #an.rif.azione">iracundie</seg>? Nonne si vel parva in re quenquam vestrum quis offenderit, tanti estus irarum indignationumque exundant, sicque continuo effervescit spiritus, ut non humilem ac deiectum hypocritam, fecem ac sterquilinium vulgi ac postreme sortis hominem, sed Agamemnonem dicas, aut Achillem, aut si quis fuerit heroum <seg xml:id="an-2a424650905f" type="virtu" subtype="superbia" ana="#an.superbia #an.rif.azione">superbior</seg>? Nec vero gens est ulla ad <seg xml:id="an-d3436f039026" type="virtu" subtype="crudelitas" ana="#an.crudelitas #an.rif.giudizio">crudelitatem</seg> pronior, si ulciscendi licentiam nanciscantur. Qua in re abundarem exemplis, nisi ab initio proposuissem neminem vestrum nominare. Sed quemadmodum sub illa ficta et simulata hypocritarum humilitate, <seg xml:id="an-5085a0d38f79" type="virtu" subtype="superbia" ana="#an.superbia #an.rif.azione">superbia</seg> quedam immanis et estuans acerbitas reperitur, sic etiam sub <seg xml:id="an-05d21aa62d47" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.azione">integritate</seg> quam fingunt, detestanda improbitas ac malignitas subest. Et quemadmodum si quis eos paulo irritaverit, <seg xml:id="an-f2dee66f5200" type="virtu" subtype="superbia" ana="#an.superbia #an.rif.azione">superbia</seg> que sub humilitatis specie latitabat, erumpit, ita si quis fidei eorum quicquam commiserit, repente improbitas, que dissimulabatur, apparet. Nec magis pro humilitate <seg xml:id="an-a68386753f98" type="virtu" subtype="superbia" ana="#an.superbia #an.rif.giudizio">superbia</seg>, quam pro <seg xml:id="an-06e5dbb4f72c" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.giudizio">iustitia</seg> <seg xml:id="an-b5a07172db40" type="virtu" subtype="avaritia" ana="#an.avaritia #an.rif.giudizio">rapacitas</seg>, pro <seg xml:id="an-09d4642aa877" type="virtu" subtype="aequitas" ana="#an.aequitas #an.rif.giudizio">equitate</seg> iniquitas, pro <seg xml:id="an-efe0e126d819" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.giudizio">pietate</seg> impietas, si periculum facias, deprehendetur.</p>
+<p n="1.9">Nam ego quid de verbis eorum loquar, in quibus nihil est simplex, nil verum, nil sincerum, et, quod indignissimum est, peccata in aliis acerbissime castigant, quibus ipsi precipue obnoxii sunt? Quam multus eis sermo de conscientia, quam multus de <seg xml:id="an-eae39383de70" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.giudizio">integritate</seg>, de <seg xml:id="an-864312533a82" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.giudizio">iustitia</seg>, de <seg xml:id="an-7cb76d45d307" type="virtu" subtype="temperantia" ana="#an.temperantia #an.rif.giudizio">continentia</seg>, de charitate, de humilitate? Hinc adversus improbos invehuntur, vociferantur, insaniunt. Sed iidem ipsi ubi omissis verbis ad res pervenerint, quasi alii quidam homines, ac propriorum preceptorum obliti, per fas et nefas cuncta facere properant, que prius in aliis detestabantur, ut cum eorum vita mirum in modum pugnet oratio. Opere pretium est audire hypocritam inter mulierculas, aut inter viros sic stultos, ut non multum a mulierculis differant, concionantem. Somnia fingit: celestia domicilia, que nunquam aspexit, quasi inde prolapsus, enarrat. Ficta pro factis, invisa pro visis, turpissima impudentia asseverare non dubitat. Huiusmodi verbis infatuate domum redeunt, sanctum ac deo amicum predicant, munera mittunt, cum maiore cetu revertuntur. Bacchanalia per hunc modum fiunt. Ille interea nares inflat. Somnia item que referre possit, quasi poeta quidam excogitat. Magistrum et archimandritam se vocari gaudet. Ut uberem ridendi materiam de ineptiis ac levitatibus suis, gravibus et <seg xml:id="an-d3782eea6453" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">prudentibus</seg> viris huiusmodi homines crebro exhibeant. Atque utinam hic ludus sisteret, sed procedit longius. Nam tam horum, quam ceterorum qui paulo urbaniores sunt, una est regula, unum denique institutum, ut verba quidem eorum optima sint, facta autem pessima.</p>
+<p n="1.10">Nec ego solum de <seg xml:id="an-b06d1bda6342" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.giudizio">religiosis</seg>, verum etiam de secularibus loquor. Nam in utroque genere hec infanda reperitur pestis. Equidem ex cunctis hominibus, quos versari in vita perspexi, nullos neque acerbiores, neque perversiores adhuc inveni, quam istos qui bonam conscientiam profitentur, qui picturas attrectant, qui plorant inter sacra: apud hos cave, queso, pecuniam deponas, cave quidquam credas, cave tutelam liberorum committas, cave ad pudicitiam filiorum filiarumve tuarum aspirare permittas. Persuade tibi (nam persuadere tuto potes) hoc esse nocentissimum genus hominum et cunctis flagitiis sceleribusque coopertum, calamitatem perversionemque propinquorum: spoliatores viduarum pupillorumque, omnium denique qui aliqua in re fidei illorum se permiserint, eversores. O quot singulis diebus occurrimus, quibuscum vix morari paulo plus minimo licet, quin de ieiuniis, de sacris, de conscientia, ut se bonos ostendant, multa loquantur: homines composita facie, tristi ac severo iudicio, vestitu et calceamento vel ad superfluam honestatis normam excogitatis. Hos fuge, crede mihi, hos vita, cum iis nihil rei unquam tibi sit, si quietem amas. Etenim nescio quo pacto alienarum quidem rerum semper illis scrupulosa et arguta conscientia est nimis: suarum autem nulla, aut supina et crassior. Itaque si quid cum illis explicandum sit, tot cavillationes, subterfugia, tergiversationes superinducunt, ut nec suum quisquam ab illis consequi, nec se explicare aut liberare ullo modo queat. Iniusti, impii, versuti, mendaces, inexorabiles, inhumani, qui nunquam ex bono et equo quicquam estiment, sed cuncta per rigorem iniquitatis sue prosequantur.</p>
+<p n="1.11">Meminerimus ergo cum isti nobis occurunt, qui pannis, qui vultu, qui gestu, qui incessu, qui motu oculorum et corporis, qui verbis et oratione fictam humilitatem et exquisitissimam bonitatem pre se ferunt, ac se nostris oculis non presentant modo, sed inculcant, non esse eos sanctos, non innocentes, non humiles spiritu, sed perversos, sed inflatos, sed <seg xml:id="an-1b52500da265" type="virtu" subtype="perfidia" ana="#an.perfidia #an.rif.azione">perfidos</seg>, sed circulatores et deceptores hominum. Nihil est enim, quod hypocritis tuto credi possit, cum omnia eorum opera simulata sint atque conficta: nisi forte quis dicat in contrarium que ostensa sunt accipi oportere, ut ea subesse procul dubio credamus, quorum ab illis contraria ostentantur. Et ita pannos, ita vultum, ita verba, ita ceteram eorum sanctimoniam esse perpendendam. Nec ego salutares monitiones ac exhortationes divinarum rerum reprehendo, sed fictiones detestor: et ab his qui sanctitatem et castimoniam profitentur, consentaneam sue professioni vitam requiro. Vultum autem et gestum, et incessum, et verba ad speciem <seg xml:id="an-e2dda4ea767a" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.giudizio">integritatis</seg> sanctitatisque formare, intus vero turpissima vitia retinere, aliena peccata severe discutere, sua faciliter ignoscere, et bonus videri velle, cum non sis, idque ad deceptionem hominum facere, tetrum ac flagitiosum, et detestandum duco. Hoc est quod in te, hypocrita, reprehendo, hoc est quod carpo atque detestor.</p>
+<p n="1.12">Nam divina quidem illa veneror et adoro, et si quis rite illis intendit, eum beatum puto. Sed hic bonus et integer vir omnia contra facere reperietur, quam tu facis. Et recte quidem. Diversis enim propositis, diversa sequuntur. Tibi quidem propositum est ut bonus videaris, illi ut sit bonus. Itaque tu te ostentas, ille se contegit. Tu faciem exterminas, ut appareas hominibus ieiunans; ille lavat et ungit, ne ieiunare appareat. Tu vestes induis, que oculos hominum in admirationem humilitatis et honestatis tue convertant: ille ne convertantur in admirationem oculi, communi vestitu calceamentoque utitur. Tu templa infestas, ille <seg xml:id="an-8ad4a5b544c4" type="virtu" subtype="temperantia" ana="#an.temperantia #an.rif.azione">modeste</seg> adit. Tu figuras attrectas, et picturis murmura admisces: ille secum tacitus Deum orat. Tu ploras inter sacra: ille letatur. Tu tristitiam vultus prefers: ille hilaritatem. Quid ad hec respondebis hypocrita? Nonne bonus et sincerus vir hec faciet omnia, quorum tu contraria facis? Quid igitur, miser, hanc sanctitatem tuam nostris oculis inculcas? Quid verba iactas? Quid te ostentas? Quid intumescis? Quid in alio reprehendis, te bonum falso simulans? Non horres <seg xml:id="an-defbaee17d03" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.giudizio">integritatem</seg> et <seg xml:id="an-389c5665b919" type="virtu" subtype="gravitas" ana="#an.gravitas #an.rif.giudizio">severitatem</seg>, seu sinceritatem fingere, cum ipse sis conscius iniuriarum tuarum? Atqui leges adversus eum qui falsa nummis signa incuserit ignis supplicio penam decernunt. Quid ergo tibi fieri expectas, qui non es aut argentum, sed faciem hominis vitamque falsificas?</p>
+<p n="1.13">Equidem vos et vestra interdum considerans, in eam nonnunquam opinionem adduci soleo, ut putem lachrymas illas, et consternationem inter sacra, ex conscientia malefactorum vobis provenire. Nam bonus quidem vir letus et alacris est ex recte factorum conscientia, et ex bona <seg xml:id="an-923d432e3560" type="virtu" subtype="spes" ana="#an.spes #an.rif.azione">spe</seg>, quam nulla penarum formido conturbat. Hypocritas autem sua urunt facinora, et quasi furie ante oculos obversantur. Necesse est enim illos, quamvis sunt improbi, interdum de se et de suis erratis cogitare. Est enim unusquisque recte ac perperam factorum iudex sibi ipsi constitutus. Hoc est certissimum profecto ac verax iudicium, quod neque falli, neque seduci, neque circumveniri ullo modo potest. Non enim testibus creditur, non tabulis arguitur reus, non a patrono per gratiam vel <seg xml:id="an-bc9002c20587" type="virtu" subtype="studium" ana="#an.studium #an.rif.giudizio">eloquentiam</seg> defenditur; omnia scit iudex, omnibus interfuit: non semel tantum quis, sed sepe frequenterque iudicatur. Huius interni iudicis condemnatio lachrymas illas tibi excutit, et inter sacra plorare compellit. Sed crede mihi, mihi vero? Immo divinis affatibus, hic ludus et <seg xml:id="an-7d7f4c066eac" type="virtu" subtype="facetia" ana="#an.facetia #an.rif.giudizio">iocus</seg> est. Id sempiternum est ineffabileque iudicium, quod te post mortem expectat. O diem illam tibi acerbissimam futuram, cum ante tribunal illud deposita facie ista et pannis quibus nunc te fallendi gratia contegis, sempiterno illi iudici vitia et scelera tua apparebunt, cum te deceptorem hominum, falsarium <seg xml:id="an-92e5b019bb01" type="virtu" subtype="humanitas" ana="#an.humanitas #an.rif.azione">humane</seg> faciei, adulteratorem divine imaginis, indeficibili igne te audies condemnari. Et quid est, quod Deus in sermonibus suis acrius detestatus sit, quam hypocritarum perversitatem? Quid quod tam crebrius repetatur, cui vehementius ac terribilius comminetur, quod maiori odio magister ille supremus esse sibi ostendat?</p>
+<p n="1.14">Hec formida igitur, o hypocrita, dum tempus est, et ante iudicium cum illo comminatore, quem fallere non licet, redi in gratiam. Omitte has fictiones, quibus fallendi gratia hactenus studuisti. Veris magis <seg xml:id="an-140405d194d3" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">virtutibus</seg>, quam simulatis inhereas, et communi vultu et vestitu utare. Nec tibi tanta cura sit ut homines de tuis bonis sciant, quam ut nesciant. In vitia autem aliena non curiosus sis, sed in tua.</p>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
