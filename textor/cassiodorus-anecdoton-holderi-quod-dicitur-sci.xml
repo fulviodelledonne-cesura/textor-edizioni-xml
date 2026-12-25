@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Anecdoton Holderi quod dicitur, scilicet excerpta ex Cassiodori libello de ordine generis Cassiodororum</title>
+    <author>Cassiodorus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-25">Generato da Textor 3.0.1 il 2026-12-25</date>
+    <idno type="URI">https://www.cesura.info/textor/cassiodorus-anecdoton-holderi-quod-dicitur-sci</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.autorialita">
+     <desc>Autorialità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.denominazione-opera">
+      <catDesc xml:lang="it">Denominazione dell’opera. Parole con cui il testo, una rubrica o un titolo designano l’opera (historia, chronica, annales, diurnalia, gesta, opus). Il campo «dove» distingue il testo, la rubrica di un testimone e il titolo dato dall’editore: le denominazioni possono risalire agli autori, ai copisti o agli editori.</catDesc>
+      <catDesc xml:lang="en">Name of the work</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.pietas">
+      <catDesc xml:lang="it">Pietà e religione. Devozione verso Dio e i santi, rispetto dei genitori e della patria, osservanza dei riti (pie, religiose, reverenter).</catDesc>
+      <catDesc xml:lang="en">Piety and religion</catDesc>
+     </category>
+     <category xml:id="an.virtus">
+      <catDesc xml:lang="it">Virtù e onestà (in generale). La virtù nominata in generale, l’onestà, la probità, la lode delle qualità morali.</catDesc>
+      <catDesc xml:lang="en">Virtue and honesty (in general)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.politica">
+     <desc>Concetti politici — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.consilium">
+      <catDesc xml:lang="it">Consiglio e consiglieri. Il principe che si avvale di consiglieri saggi o che decide contro il loro parere.</catDesc>
+      <catDesc xml:lang="en">Counsel and counsellors</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.altra-opera">
+      <catDesc xml:lang="it">un’altra opera</catDesc>
+      <catDesc xml:lang="en">another work</catDesc>
+     </category>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000075">Magni Aurelii Cassiodori, Variarum Libri XII, cura et studio Å.J. Frigh, Turnholti 1973 (Corpus Christianorum. Series Latina XCVI).</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-5d14e635c5ee" ana="#an.denominazione-opera">Nota: Contesto (probabile): altra opera citata o letta</seg>
+<seg type="analisi" corresp="#an-d2e5afebc05b" ana="#an.pietas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-d540a6d55c75" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-545eab096fd6" ana="#an.denominazione-opera">Nota: Contesto (probabile): altra opera citata o letta</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Anecdoton Holderi quod dicitur, scilicet excerpta ex Cassiodori libello de ordine generis Cassiodororum: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-627, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Raffaella Tabacco; Codifica XML: Simona Musso. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: Magni Aurelii Cassiodori, Variarum Libri XII, cura et studio Å.J. Frigh, Turnholti 1973 (Corpus Christianorum. Series Latina XCVI).</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="opus" n="1"><head>Anecdoton Holderi quod dicitur, scilicet excerpta ex Cassiodori libello de ordine generis Cassiodororum</head>
+                <p n="1.1">Excerpta ex libello Cassiodori Senatoris monachi serui dei ex patricio et consule
+                    ordinario, quaestore et magistro officiorum, quem scripsit ad Rufinum Petronium
+                    Nicomachum ex consule ordinario patricium et magistrum officiorum. </p>
+                <p n="1.2"> Ordo generis Cassiodororum: qui scriptores extiterint ex eorum genere uel ex
+                    quibus eruditis. Symmachus patricius et consul ordinarius, uir philosophus, qui
+                    antiqui Catonis fuit nouellus imitator, sed <seg xml:id="an-d540a6d55c75" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtutes</seg> ueterum sanctissima
+                    <seg xml:id="an-d2e5afebc05b" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.azione">religione</seg> transcendit. Dixit sententiam pro allecticiis in senatu parentesque
+                    suos imitatus <seg xml:id="an-5d14e635c5ee" type="autorialita" subtype="denominazione-opera" ana="#an.denominazione-opera #an.rif.altra-opera" cert="medium">historiam</seg> quoque Romanam septem libris edidit. </p>
+                <p n="1.3"> Boethius dignitatibus summis excelluit, utraque lingua peritissimus orator fuit.
+                    Qui regem Theodericum in senatu pro consulatu filiorum luculenta oratione
+                    laudauit. Scripsit librum de sancta trinitate et capita quaedam dogmatica et
+                    librum contra Nestorium. Condidit et carmen bucolicum. Sed in opere artis
+                    logicae, id est dialecticae, transferendo ac mathematicis disciplinis talis
+                    fuit, ut antiquos auctores aut aequiperaret aut uinceret. </p>
+                <p n="1.4"> Cassiodorus Senator uir eruditissimus et multis dignitatibus pollens iuuenis
+                    adeo, dum patris Cassiodori patricii et praefecti praetorii <seg xml:id="an-dab86824976b" type="politica" subtype="consilium" ana="#an.consilium">consiliarius</seg> fieret
+                    et laudes Theoderici regis Gothorum facundissime recitasset, ab eo quaestor est
+                    factus, patricius et consul ordinarius postmodum, dehinc magister officiorum et
+                    praefectus praetorio. Composuit et formulas dictionum, quas in duodecim libris
+                    ordinauit et Variarum titulum superposuit. Scripsit praecipiente Theoderico rege
+                    <seg xml:id="an-545eab096fd6" type="autorialita" subtype="denominazione-opera" ana="#an.denominazione-opera #an.rif.altra-opera" cert="medium">historiam</seg> Gothicam, originem eorum et loca mores XII libris enuntians. </p>
+            </div>
+</body></text>
+</TEI>
+</teiCorpus>
