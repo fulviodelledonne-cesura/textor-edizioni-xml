@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Oratio ad summum pontificem Martinum V</title>
+    <author ref="https://www.mirabileweb.it/author/leonardus-brunus-n-1370-ca-m-9-3-1444-author/22505 https://portail.biblissima.fr/ark:/43093/pdata250c9f7fd4b04785b937ba99a036b75f4cc776d3">Leonardus Brunus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-25">Generato da Textor 3.0.1 il 2026-12-25</date>
+    <idno type="URI">https://www.cesura.info/textor/leonardo-bruni-oratio-ad-martinum-v</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.diligentia">
+      <catDesc xml:lang="it">Diligenza e operosità. Cura, vigilanza, rapidità ed efficacia nell’agire (diligenter, attente, celeriter).</catDesc>
+      <catDesc xml:lang="en">Diligence and industry</catDesc>
+     </category>
+     <category xml:id="an.maiestas">
+      <catDesc xml:lang="it">Maestà (qualità della virtù sovrana). Non una virtù fra le altre, ma la qualità che le virtù assumono nel sovrano: gravitas, constantia e decoro della persona regia, che suscitano reverenza e ammirazione (centrale nel De principe di Pontano).</catDesc>
+      <catDesc xml:lang="en">Majesty (quality of sovereign virtue)</catDesc>
+     </category>
+     <category xml:id="an.sapientia">
+      <catDesc xml:lang="it">Sapienza e prudenza. Saggezza nel giudicare, nel consigliare e nel provvedere, accortezza nelle decisioni (nel Panormita: sapienter, prudenter, sagaciter, attente, perite).</catDesc>
+      <catDesc xml:lang="en">Wisdom and prudence</catDesc>
+     </category>
+     <category xml:id="an.liberalitas">
+      <catDesc xml:lang="it">Liberalità. Generosità nel donare e nel premiare, secondo il merito e con misura (liberaliter); fra l’avarizia e la prodigalità.</catDesc>
+      <catDesc xml:lang="en">Liberality</catDesc>
+     </category>
+     <category xml:id="an.pietas">
+      <catDesc xml:lang="it">Pietà e religione. Devozione verso Dio e i santi, rispetto dei genitori e della patria, osservanza dei riti (pie, religiose, reverenter).</catDesc>
+      <catDesc xml:lang="en">Piety and religion</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.politica">
+     <desc>Concetti politici — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.pax">
+      <catDesc xml:lang="it">Pace e concordia. Pace, concordia e tranquillità del regno come effetti del buon governo.</catDesc>
+      <catDesc xml:lang="en">Peace and concord</catDesc>
+     </category>
+     <category xml:id="an.gloria">
+      <catDesc xml:lang="it">Gloria e fama. La gloria e la fama come fine e premio dell’azione virtuosa, la memoria presso i posteri.</catDesc>
+      <catDesc xml:lang="en">Glory and fame</catDesc>
+     </category>
+     <category xml:id="an.obedientia">
+      <catDesc xml:lang="it">Obbedienza. L’obbedienza dei sudditi come obbligazione reciproca verso il principe giusto.</catDesc>
+      <catDesc xml:lang="en">Obedience</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.giudizio">
+      <catDesc xml:lang="it">lode o biasimo di chi scrive</catDesc>
+      <catDesc xml:lang="en">praise or blame by the writer</catDesc>
+     </category>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="viti1996">Leonardo Bruni, Opere letterarie e politiche, a cura di P. Viti, Torino, UTET, 1996.</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-7484d1f4d64f" ana="#an.diligentia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-abebf2b0f90d" ana="#an.maiestas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-d73c4ccf81e0" ana="#an.sapientia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-e14ec6067836" ana="#an.sapientia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-861a3d3adf32" ana="#an.sapientia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-5ab347622f4d" ana="#an.liberalitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-68b4512bf7a3" ana="#an.liberalitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-31bbeb81cc00" ana="#an.pietas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-4f6441448c8d" ana="#an.diligentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-cb413b4ddfdc" ana="#an.liberalitas"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Opera latina di Leonardo Bruni (Arezzo 1370 ca. – Firenze 1444).</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo latino riproduce quello pubblicato da Paolo Viti nelle <hi rend="italic">Opere letterarie e politiche</hi> di Leonardo Bruni (UTET 1996); non se ne riproducono la traduzione italiana, l’introduzione e le note del curatore.</p>
+<p>Edizione di riferimento: Leonardo Bruni, <hi rend="italic">Opere letterarie e politiche</hi>, a cura di P. Viti, Torino, UTET, 1996.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+<p n="1.1">Consueverunt, Beatissime Pater, qui legationis officio fungentes sedem apostolicam et sanctissimam adeunt, quantum ipsi verbis oreque adniti possunt, exquisitissimis eam laudibus conari extollere. Quos tamen cum sepe presens <seg xml:id="an-7484d1f4d64f" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.giudizio">diligenter</seg> accurateque audiverim, atque una ex parte verba illorum, alia vero ex parte amplitudinem <seg xml:id="an-abebf2b0f90d" type="virtu" subtype="maiestas" ana="#an.maiestas #an.rif.giudizio">maiestatemque</seg> sedis huius pensitarem, usque adeo deficere verba animadverti, ut laudatores ipsi eorum conatus omnes ridiculi viderentur. Neque sane id immerito evenire constat. Quis enim mentis compos humanis verbis digne huius laudes referre se posse credat, cuius auctoritas atque potestas non contenta terris neque maris ambitu celos insuper penetrat et transcendit angustisque sententiis amplitudinem huius sedis equare se posse existimet?</p>
+<p n="1.2">Mea quidem sententia qui se hoc facturum sperat, imbecillitatem suam non cognoscit. Qui vero attentare ausus est, temerarius reperitur. Ut recte a philosophis dictum sit, bonorum alia esse laudis, alia venerationis; laudis ea esse que in commendationem cadunt humanam; venerationis autem, illa que diviniora maioraque exsistunt, quam ad ea laudationes nostre queant accedere. Quo in genere sedis apostolice dignitatem non immerito reponemus. Qui igitur sedem hanc non admirabilem modo verum etiam stupendam adveniunt, si <seg xml:id="an-d73c4ccf81e0" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">sapienter</seg> facere voluerint, ora claudent, corda aperient, vocem compescent, affectum diffundent, nec tam facundi eam alloquentur quam venerabundi et taciti adorabunt. Mens enim tacita atque erecta, eo venerationem suam admirationemque traducet, quo lingua atque vox aspirare non possunt. Et de sedis huius sublimissima excellentissimaque prestantia hec mihi in presentia dicta sint.</p>
+<p n="1.3">De te autem, Beatissime Pater, moderatore augurio atque consensu protinus admirabili nationum omnium in ea sede constituto, quamquam prestaret silere quam pauca dixisse, multitudo nempe commendationum tuarum prolixitatem orationis, angustia vero ista temporis compendium flagitat; tamen ceteris obmissis duo vel tria preterire non possum que iam pridem aures nostre et oculi percepere. Tuas porro laudes, Beatissime Pater, non solum lingue gentium ac populorum sed vepres et saltus, qua huc proficiscentes iter fecimus, omnibus predicare celebrareque videbantur. Per que enim loca nunquam nisi extremo vite periculo et summa formidine vadebatur, per eadem nunc tanta <seg xml:id="an-303e2c18b4ab" type="politica" subtype="pax" ana="#an.pax">pax</seg> est, adeo secura <seg xml:id="an-364955e62eb9" type="politica" subtype="pax" ana="#an.pax">tranquillitas</seg>, ut mutata rerum conditio et in contrario plane versa appareat. Quid enim infestius fuit latrociniis hactenus quam romanus age? Contra vero quid nunc pacatius? Quid ab omnibus insidiis violentiisque remotius? Itaque valles ipse et nemora, que prius metum exanimem viatoribus afferebant, tua summa <seg xml:id="an-861a3d3adf32" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">providentia</seg> factum est, ut nunc letitiam iucunditatemque diffundant, <seg xml:id="an-e14ec6067836" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">sapientiam</seg> bonitatemque auctoris sui non modo vocibus nuntiantes: huic eximie <seg xml:id="an-5ab347622f4d" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.azione">beneficentie</seg> tue extra urbem conspecte alia intra urbem ipsam addita oculis occurrunt.</p>
+<p n="1.4">Reparatio basilicarum atque templorum principis apostolorum vigenti erogatione refecta, porticus et parietes instaurate cum iam prolaberentur, et Laterani puro marmore pavimenta eademque picturis insignita pulcherrimis, ceteraque huius generis a te edita dignissimas laudes tuas <seg xml:id="an-69b423baed20" type="politica" subtype="gloria" ana="#an.gloria">gloriamque</seg> perpetuam attestantur. Pontium quoque refectionem instaurationemque, nomen a quibus inditum creditur pontificali dignitati, quis reticere aspiciens queat? Tiberino quidem impetu disrupti arcus tua nunc <seg xml:id="an-4f6441448c8d" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">diligentia</seg> et impensa refecti, te vero pontificem non falso denuntiant. Quid dicam de cerimoniarum cultu, observantia et castimonia? Quid de incorrupta ecclesiarum provisione, in quibus nunc curia tua tanto abest a sordibus quanto dudum aberat a puritate? Te igitur et divina caste et <seg xml:id="an-31bbeb81cc00" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.azione">religiosa</seg> <seg xml:id="an-68b4512bf7a3" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.azione">munifice</seg> et humana circumspecte benivoleque tractantem non immerito deus secundavit, ut tandem aliquando longa post tempora verum antistitem bona romane ecclesie vera <seg xml:id="an-13c0158b3274" type="politica" subtype="obedientia" ana="#an.obedientia">obedientia</seg> possidentem videamus.</p>
+<p n="1.5">Ceterum, Beatissime Pater, cum tu eadem <seg xml:id="an-cb413b4ddfdc" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.azione">beneficentia</seg> tua bonitateque commotus per solemnes nuntios tuos florentinum populum ad <seg xml:id="an-bc0b7ef74eeb" type="politica" subtype="pax" ana="#an.pax">pacem</seg> et <seg xml:id="an-7b8c6cf45247" type="politica" subtype="pax" ana="#an.pax">concordiam</seg> hortatus sis, atque ut legatos Romam mitterent magnopere flagitaris, etsi contra nostram rem publicam multa ac gravia a duce Mediolanensium perpetrata fuerint, tamen <seg xml:id="an-dfcb756ba4ef" type="politica" subtype="pax" ana="#an.pax">tranquillitatis</seg> avida civitas et beatitudini tue obtemperandi cupida nos pro tractanda et, Deo auctore, debitis modis concludenda <seg xml:id="an-442879f2c63a" type="politica" subtype="pax" ana="#an.pax">pace</seg> legatos ad tuam presentiam misit. Paratos igitur nos offerimus sive in cospectu tue sanctitatis sive alibi a te statutum fuerit, cum adversarii oratoribus convenire pro his agendis atque tractandis.</p>
+<p n="1.6">Sunt alia quedam a nobis seorsum tue beatitudini exemplificanda, que cum tempus dabitur exponemus.</p>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
