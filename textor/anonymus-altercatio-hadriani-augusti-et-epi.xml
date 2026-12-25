@@ -1,0 +1,733 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Altercatio Hadriani Augusti et Epicteti Philosophi</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-25">Generato da Textor 3.0.1 il 2026-12-25</date>
+    <idno type="URI">https://www.cesura.info/textor/anonymus-altercatio-hadriani-augusti-et-epi</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.spes">
+      <catDesc xml:lang="it">Speranza. Virtù teologale: fiducia in Dio e nell’esito delle imprese giuste.</catDesc>
+      <catDesc xml:lang="en">Hope</catDesc>
+     </category>
+     <category xml:id="an.avaritia">
+      <catDesc xml:lang="it">Avidità (vizio). Il contrario della liberalità: avarizia, cupidigia, rapacità.</catDesc>
+      <catDesc xml:lang="en">Greed (vice)</catDesc>
+     </category>
+     <category xml:id="an.sapientia">
+      <catDesc xml:lang="it">Sapienza e prudenza. Saggezza nel giudicare, nel consigliare e nel provvedere, accortezza nelle decisioni (nel Panormita: sapienter, prudenter, sagaciter, attente, perite).</catDesc>
+      <catDesc xml:lang="en">Wisdom and prudence</catDesc>
+     </category>
+     <category xml:id="an.magnificentia">
+      <catDesc xml:lang="it">Magnificenza e splendore. La spesa pubblica e grande del principe: edifici, feste, cerimonie, apparati, doni regali (magnifice; nei trattati di Pontano anche splendor).</catDesc>
+      <catDesc xml:lang="en">Magnificence and splendour</catDesc>
+     </category>
+     <category xml:id="an.pietas">
+      <catDesc xml:lang="it">Pietà e religione. Devozione verso Dio e i santi, rispetto dei genitori e della patria, osservanza dei riti (pie, religiose, reverenter).</catDesc>
+      <catDesc xml:lang="en">Piety and religion</catDesc>
+     </category>
+     <category xml:id="an.iracundia">
+      <catDesc xml:lang="it">Ira e furore (vizio). Il contrario della moderazione: ira smodata, furore, collera.</catDesc>
+      <catDesc xml:lang="en">Wrath and fury (vice)</catDesc>
+     </category>
+     <category xml:id="an.liberalitas">
+      <catDesc xml:lang="it">Liberalità. Generosità nel donare e nel premiare, secondo il merito e con misura (liberaliter); fra l’avarizia e la prodigalità.</catDesc>
+      <catDesc xml:lang="en">Liberality</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.politica">
+     <desc>Concetti politici — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.pax">
+      <catDesc xml:lang="it">Pace e concordia. Pace, concordia e tranquillità del regno come effetti del buon governo.</catDesc>
+      <catDesc xml:lang="en">Peace and concord</catDesc>
+     </category>
+     <category xml:id="an.fortuna">
+      <catDesc xml:lang="it">Fortuna. La fortuna avversa o propizia con cui la virtù del principe si misura.</catDesc>
+      <catDesc xml:lang="en">Fortune</catDesc>
+     </category>
+     <category xml:id="an.defensor">
+      <catDesc xml:lang="it">Difensore e custode (defensor, custos, propulsator). Chi difende, custodisce o protegge un bene politico: defensor, custos, propulsator, propugnator di libertas, civitas, patria, res publica, regnum, ecclesia, fides, pax, leges, populus. Si propone solo quando nel passo c’è l’oggetto politico; il custode di una porta, di un carcere o di un gregge non è pertinente.</catDesc>
+      <catDesc xml:lang="en">Defender and guardian (defensor, custos, propulsator)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.giudizio">
+      <catDesc xml:lang="it">lode o biasimo di chi scrive</catDesc>
+      <catDesc xml:lang="en">praise or blame by the writer</catDesc>
+     </category>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000005">Altercatio Hadriani Augusti et Epicteti Philosophi, by Lloyd William Daly and Walther Suchier, Collezione &quot;Illinois studies in language and literature&quot;, vol. 24, Vrbana (Illinois), Vniversity of Illinois press, 1939..</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-15e01dbd94c0" ana="#an.spes">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-1bcc4f385a00" ana="#an.spes">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-c4c2a6d51cc4" ana="#an.avaritia">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-d2362eddd04a" ana="#an.sapientia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-9a867cdbb4cc" ana="#an.magnificentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-3ca172470e03" ana="#an.pietas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-c0ea7e1eb312" ana="#an.magnificentia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-475d92f7a8c9" ana="#an.iracundia">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-1ec2085122ad" ana="#an.magnificentia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-6c6c239d4df7" ana="#an.defensor">Nota: Contesto (probabile): defensor con oggetto politico «patrie»</seg>
+<seg type="analisi" corresp="#an-49f4b280cd89" ana="#an.liberalitas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Altercatio Hadriani Augusti et Epicteti Philosophi: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-582, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Laura Mosca; Codifica XML: Laura Mosca. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: Altercatio Hadriani Augusti et Epicteti Philosophi, by Lloyd William Daly and Walther Suchier, Collezione "Illinois studies in language and literature", vol. 24, Vrbana (Illinois), Vniversity of Illinois press, 1939..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+            <label>1</label> <p n="1.1">
+                <label>Had.</label>
+                <seg>Quid erit nobis, si cinctum solvas, neque nudaberis ipse? Respice corpus, quod et
+                    doceri possis.</seg>
+            </p>
+            <p n="1.2">
+                <label>Epic.</label>
+                <seg>Epistola est.</seg>
+            </p>
+            <label>2</label> <p n="1.3">
+                <label>H.</label>
+                <seg>Quid est epistola?</seg>
+            </p>
+            <p n="1.4">
+                <label>E.</label>
+                <seg>Tacitus nuncius.</seg>
+            </p>
+            <label>3</label> <p n="1.5">
+                <label>H. </label>
+                <seg>Quid est pictura?</seg>
+            </p>
+            <p n="1.6">
+                <label>E. </label>
+                <seg>Veritas falsa.</seg>
+            </p>
+            <label>4</label> <p n="1.7">
+                <label>H. </label>
+                <seg>Quare hoc dixisti?</seg>
+            </p>
+            <p n="1.8">
+                <label>E. </label>
+                <seg>Videmus enim poma picta, flores, animalia, aurum, argentum, et non est verum.</seg>
+            </p>
+            <label>5</label> <p n="1.9">
+                <label>H. </label>
+                <seg>Quid est aurum?</seg>
+            </p>
+            <p n="1.10">
+                <label>E. </label>
+                <seg>Mancipium mortis.</seg>
+            </p>
+            <label>6</label> <p n="1.11">
+                <label>H. </label>
+                <seg>Quid est argentum?</seg>
+            </p>
+            <p n="1.12">
+                <label>E. </label>
+                <seg>Invidie locus.</seg>
+            </p>
+            <label>7</label> <p n="1.13">
+                <label>H. </label>
+                <seg>Quid est ferrum?</seg>
+            </p>
+            <p n="1.14">
+                <label>E. </label>
+                <seg>Omnis artis instrumentum.</seg>
+            </p>
+            <label>8</label> <p n="1.15">
+                <label>H. </label>
+                <seg>Quid est gladius?</seg>
+            </p>
+            <p n="1.16">
+                <label>E. </label>
+                <seg>Regimen castrorum.</seg>
+            </p>
+            <label>9</label> <p n="1.17">
+                <label>H. </label>
+                <seg>Quid est gladiator?</seg>
+            </p>
+            <p n="1.18">
+                <label>E. </label>
+                <seg>Sine crimine homicida.</seg>
+            </p>
+            <label>10</label> <p n="1.19">
+                <label>H. </label>
+                <seg>Qui sunt qui sani egrotant?</seg>
+            </p>
+            <p n="1.20">
+                <label>E. </label>
+                <seg>Qui aliena negocia curant.</seg>
+            </p>
+            <label>11</label> <p n="1.21">
+                <label>H. </label>
+                <seg>Qua ratione homo lassus non fit?</seg>
+            </p>
+            <p n="1.22">
+                <label>E. </label>
+                <seg>Lucrum faciendo.</seg>
+            </p>
+            <label>12</label> <p n="1.23">
+                <label>H. </label>
+                <seg>Quid est amicitia?</seg>
+            </p>
+            <p n="1.24">
+                <label>E. </label>
+                <seg><seg xml:id="an-5282d93cac9c" type="politica" subtype="pax" ana="#an.pax">Concordia</seg>.</seg>
+            </p>
+            <label>13</label> <p n="1.25">
+                <label>H. </label>
+                <seg>Quid est longissimum?</seg>
+            </p>
+            <p n="1.26">
+                <label>E. </label>
+                <seg><seg xml:id="an-15e01dbd94c0" type="virtu" subtype="spes" ana="#an.spes #an.rif.giudizio">Spes</seg>.</seg>
+            </p>
+            <label>14</label> <p n="1.27">
+                <label>H. </label>
+                <seg>Quid est <seg xml:id="an-1bcc4f385a00" type="virtu" subtype="spes" ana="#an.spes #an.rif.giudizio">spes</seg>?</seg>
+            </p>
+            <p n="1.28">
+                <label>E. </label>
+                <seg>Vigilanti somnus, spectanti dubius eventus.</seg>
+            </p>
+            <label>15</label> <p n="1.29">
+                <label>H. </label>
+                <seg>Quid est quod homo videre non potest?</seg>
+            </p>
+            <p n="1.30">
+                <label>E. </label>
+                <seg>Alterius animum.</seg>
+            </p>
+            <label>16</label> <p n="1.31">
+                <label>H. </label>
+                <seg>Qua re peccant homines?</seg>
+            </p>
+            <p n="1.32">
+                <label>E. </label>
+                <seg><seg xml:id="an-c4c2a6d51cc4" type="virtu" subtype="avaritia" ana="#an.avaritia #an.rif.giudizio">Cupiditate</seg>.</seg>
+            </p>
+            <label>17</label> <p n="1.33">
+                <label>H. </label>
+                <seg>Quid est libertas?</seg>
+            </p>
+            <p n="1.34">
+                <label>E. </label>
+                <seg>Innocentia.</seg>
+            </p>
+            <label>18</label> <p n="1.35">
+                <label>H. </label>
+                <seg>Quid regi et misero commune est?</seg>
+            </p>
+            <p n="1.36">
+                <label>E. </label>
+                <seg>Nasci et mori.</seg>
+            </p>
+            <label>19</label> <p n="1.37">
+                <label>H. </label>
+                <seg>Quid est optimum ac pessimum?</seg>
+            </p>
+            <p n="1.38">
+                <label>E. </label>
+                <seg>Verbum.</seg>
+            </p>
+            <label>20</label> <p n="1.39">
+                <label>H. </label>
+                <seg>Quid est quod alii placet et alii displicet?</seg>
+            </p>
+            <p n="1.40">
+                <label>E. </label>
+                <seg>Vita.</seg>
+            </p>
+            <label>21</label> <p n="1.41">
+                <label>H. </label>
+                <seg>Quid est optima vita?</seg>
+            </p>
+            <p n="1.42">
+                <label>E. </label>
+                <seg>Brevissima.</seg>
+            </p>
+            <label>22</label> <p n="1.43">
+                <label>H. </label>
+                <seg>Quid est certissimum?</seg>
+            </p>
+            <p n="1.44">
+                <label>E. </label>
+                <seg>Mors.</seg>
+            </p>
+            <label>23</label> <p n="1.45">
+                <label>H. </label>
+                <seg>Quid est mors?</seg>
+            </p>
+            <p n="1.46">
+                <label>E. </label>
+                <seg>Perpetua securitas.</seg>
+            </p>
+            <label>24</label> <p n="1.47">
+                <label>H. </label>
+                <seg>Quid est mors?</seg>
+            </p>
+            <p n="1.48">
+                <label>E. </label>
+                <seg>Timenda nonnullis, si <seg xml:id="an-d2362eddd04a" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.giudizio">sapiens</seg> legas, inimica vite, nomen animantium, metus
+                    parentum, liberorum preda, testamenti gratia, post obitum sermo, supreme
+                    lacrime, post memoriam oblivio, fax rogi, onus sepulti, titulus monumenti; mors
+                    omnium malorum finis est.</seg>
+            </p>
+            <label>25</label> <p n="1.49">
+                <label>H. </label>
+                <seg>Quare mortuus coronatur?</seg>
+            </p>
+            <p n="1.50">
+                <label>E. </label>
+                <seg>Agonem se vite transegisse testatur.</seg>
+            </p>
+            <label>26</label> <p n="1.51">
+                <label>H. </label>
+                <seg>Quare mortuo pollices ligantur?</seg>
+            </p>
+            <p n="1.52">
+                <label>E. </label>
+                <seg>Vt parem post obitum esse se nesciat.</seg>
+            </p>
+            <label>27</label> <p n="1.53">
+                <label>H. </label>
+                <seg>Quid est vispillo?</seg>
+            </p>
+            <p n="1.54">
+                <label>E. </label>
+                <seg>Quem multi devitant et nemo effugit.</seg>
+            </p>
+            <label>28</label> <p n="1.55">
+                <label>H. </label>
+                <seg>Quid est rogus?</seg>
+            </p>
+            <p n="1.56">
+                <label>E. </label>
+                <seg>Contentio crediti, persolutio debiti.</seg>
+            </p>
+            <label>29</label> <p n="1.57">
+                <label>H. </label>
+                <seg>Quid est tuba?</seg>
+            </p>
+            <p n="1.58">
+                <label>E. </label>
+                <seg>Belli incitamen, castri signum, arena admonitio, scene commissio, funeris
+                    deploratio.</seg>
+            </p>
+            <label>30</label> <p n="1.59">
+                <label>H. </label>
+                <seg>Quid est monimentum?</seg>
+            </p>
+            <p n="1.60">
+                <label>E. </label>
+                <seg>Saxa isticmosa, otiosi viatoris spectatio.</seg>
+            </p>
+            <label>31</label> <p n="1.61">
+                <label>H. </label>
+                <seg>Quid est homo pauper?</seg>
+            </p>
+            <p n="1.62">
+                <label>E. </label>
+                <seg>Vt puteum desertum omnes aspiciunt et loco illum relinquunt.</seg>
+            </p>
+            <label>32</label> <p n="1.63">
+                <label>H. </label>
+                <seg>Quid est homo?</seg>
+            </p>
+            <p n="1.64">
+                <label>E. </label>
+                <seg>Balneo similis: prima cella tepidaria unctaria, infans natus perungetur; secunda
+                    cella sudatoria pueritia est; tertia cella assa perferentia iuventus; quarta
+                    cella appropiat senectus frigidaria, omnibus equat sententiam.</seg>
+            </p>
+            <label>33</label> <p n="1.65">
+                <label>H. </label>
+                <seg>Quid est homo?</seg>
+            </p>
+            <p n="1.66">
+                <label>E. </label>
+                <seg>Pomo similis: Poma ut in arboribus pendent, sic sunt et corpora nostra:</seg>
+                <l>ut matura cadunt, aut si cito acerba ruunt.</l>
+            </p>
+            <label>34</label> <p n="1.67">
+                <label>H. </label>
+                <seg>Quid est homo?</seg>
+            </p>
+            <p n="1.68">
+                <label>E. </label>
+                <seg>Sicut lucerna in vento posita.</seg>
+            </p>
+            <label>35</label> <p n="1.69">
+                <label>H. </label>
+                <seg>Quid est homo?</seg>
+            </p>
+            <p n="1.70">
+                <label>E. </label>
+                <seg>Loci hospes, legis imago, calamitatis fabula, mancipium mortis, vite mora; quo
+                    <seg xml:id="an-6c4d66ac8d8f" type="politica" subtype="fortuna" ana="#an.fortuna">fortuna</seg> sepe suos ludos faciet.</seg>
+            </p>
+            <label>36</label> <p n="1.71">
+                <label>H. </label>
+                <seg>Quid est <seg xml:id="an-17de6f562988" type="politica" subtype="fortuna" ana="#an.fortuna">fortuna</seg>?</seg>
+            </p>
+            <p n="1.72">
+                <label>E. </label>
+                <seg>Vt matrona nobilis in servos se inpingit.</seg>
+            </p>
+            <label>37</label> <p n="1.73">
+                <label>H. </label>
+                <seg>Quid est <seg xml:id="an-20825aba1a65" type="politica" subtype="fortuna" ana="#an.fortuna">fortuna</seg>?</seg>
+            </p>
+            <p n="1.74">
+                <label>E. </label>
+                <seg>Sine iudicio, proxima meta, alienorum bonorum casus; ad quem venit, <seg xml:id="an-9a867cdbb4cc" type="virtu" subtype="magnificentia" ana="#an.magnificentia #an.rif.azione">splendorem</seg>
+                    ostendit, a quo recedit, umbram faciet.</seg>
+            </p>
+            <label>38</label> <p n="1.75">
+                <label>H. </label>
+                <seg>Quot sunt autem <seg xml:id="an-5b7d81801eb2" type="politica" subtype="fortuna" ana="#an.fortuna">fortune</seg>?</seg>
+            </p>
+            <p n="1.76">
+                <label>E. </label>
+                <seg>Tres: una ceca, que ubilibet se impingit; et alia insana, que concedit, cito
+                    aufert; tertia surda, que miserorum preces non exaudit.</seg>
+            </p>
+            <label>39</label> <p n="1.77">
+                <label>H. </label>
+                <seg>Quid sunt dii?</seg>
+            </p>
+            <p n="1.78">
+                <label>E. </label>
+                <seg>Oculorum signa, mentis numina; si metuis, timor est; si contines, <seg xml:id="an-3ca172470e03" type="virtu" subtype="pietas" ana="#an.pietas #an.rif.giudizio">religio</seg>
+                    est.</seg>
+            </p>
+            <label>40</label> <p n="1.79">
+                <label>H. </label>
+                <seg>Quid est sol?</seg>
+            </p>
+            <p n="1.80">
+                <label>E. </label>
+                <seg><seg xml:id="an-c0ea7e1eb312" type="virtu" subtype="magnificentia" ana="#an.magnificentia #an.rif.giudizio">Splendor</seg> orbis; qui tollit et ponit diem; per quem scire nobis cursum horarum
+                    datur.</seg>
+            </p>
+            <label>41</label> <p n="1.81">
+                <label>H. </label>
+                <seg>Quid est luna?</seg>
+            </p>
+            <p n="1.82">
+                <label>E. </label>
+                <seg>Dies adultor, noctis oculus, fax tenebrarum.</seg>
+            </p>
+            <label>42</label> <p n="1.83">
+                <label>H. </label>
+                <seg>Quid est celum?</seg>
+            </p>
+            <p n="1.84">
+                <label>E. </label>
+                <seg>Culmen immensum.</seg>
+            </p>
+            <label>43</label> <p n="1.85">
+                <label>H. </label>
+                <seg>Quid est celum?</seg>
+            </p>
+            <p n="1.86">
+                <label>E. </label>
+                <seg>Aër mundus.</seg>
+            </p>
+            <label>44</label> <p n="1.87">
+                <label>H. </label>
+                <seg>Quid sunt stelle?</seg>
+            </p>
+            <p n="1.88">
+                <label>E. </label>
+                <seg>Fata hominum.</seg>
+            </p>
+            <label>45</label> <p n="1.89">
+                <label>H. </label>
+                <seg>Quid sunt stelle?</seg>
+            </p>
+            <p n="1.90">
+                <label>E. </label>
+                <seg>Litora gubernatorum.</seg>
+            </p>
+            <label>46</label> <p n="1.91">
+                <label>H. </label>
+                <seg>Quid. est terra?</seg>
+            </p>
+            <p n="1.92">
+                <label>E. </label>
+                <seg>Horreum Cereris.</seg>
+            </p>
+            <label>47</label> <p n="1.93">
+                <label>H. </label>
+                <seg>Quid est terra?</seg>
+            </p>
+            <p n="1.94">
+                <label>E. </label>
+                <seg>Cellarium vite.</seg>
+            </p>
+            <label>48</label> <p n="1.95">
+                <label>H. </label>
+                <seg>Quid est mare?</seg>
+            </p>
+            <p n="1.96">
+                <label>E. </label>
+                <seg>Iter incertum.</seg>
+            </p>
+            <label>49</label> <p n="1.97">
+                <label>H. </label>
+                <seg>Quid est navis?</seg>
+            </p>
+            <p n="1.98">
+                <label>E. </label>
+                <seg>Domus erratica.</seg>
+            </p>
+            <label>50</label> <p n="1.99">
+                <label>H. </label>
+                <seg>Quid est navis?</seg>
+            </p>
+            <p n="1.100">
+                <label>E. </label>
+                <seg>Vbilibet hospicium.</seg>
+            </p>
+            <label>51</label> <p n="1.101">
+                <label>H. </label>
+                <seg>Quid est navis?</seg>
+            </p>
+            <p n="1.102">
+                <label>E. </label>
+                <seg>Numina Neptuni, anni cursuum tabellarium.</seg>
+            </p>
+            <label>52</label> <p n="1.103">
+                <label>H. </label>
+                <seg>Quid est nauta?</seg>
+            </p>
+            <p n="1.104">
+                <label>E. </label>
+                <seg>Amator pelagi, firmi desertor, contemptor vite mortisque, unde cliens.</seg>
+            </p>
+            <label>53</label> <p n="1.105">
+                <label>H. </label>
+                <seg>Quid est somnus?</seg>
+            </p>
+            <p n="1.106">
+                <label>E. </label>
+                <seg>Mortis imago.</seg>
+            </p>
+            <label>54</label> <p n="1.107">
+                <label>H. </label>
+                <seg>Quid est nox?</seg>
+            </p>
+            <p n="1.108">
+                <label>E. </label>
+                <seg>Laboranti requies, crassanti lucrum.</seg>
+            </p>
+            <label>55</label> <p n="1.109">
+                <label>H. </label>
+                <seg>Quid est culcita?</seg>
+            </p>
+            <p n="1.110">
+                <label>E. </label>
+                <seg>Insomnis volutatorium.</seg>
+            </p>
+            <label>56</label> <p n="1.111">
+                <label>H. </label>
+                <seg>Quare Venus nuda pingitur?</seg>
+            </p>
+            <p n="1.112">
+                <label>E. </label>
+                <l>Nuda Venus picta, nudi pinguntur Amores;</l>
+                <l>quibus nuda placet, nudos dimittat oportet.</l>
+            </p>
+            <label>57</label> <p n="1.113">
+                <label>H. </label>
+                <seg>Quare Venus Vulcano nupta est?</seg>
+            </p>
+            <p n="1.114">
+                <label>E. </label>
+                <seg>Ostendit amorem ardore incendi.</seg>
+            </p>
+            <label>58</label> <p n="1.115">
+                <label>H. </label>
+                <seg>Quare Venus straba est?</seg>
+            </p>
+            <p n="1.116">
+                <label>E. </label>
+                <seg>Quia pravus est amor.</seg>
+            </p>
+            <label>59</label> <p n="1.117">
+                <label>H. </label>
+                <seg>Quid est amor?</seg>
+            </p>
+            <p n="1.118">
+                <label>E. </label>
+                <seg>Otiosi pectoris molestia, in puero pudor, in virgine rubor, in femina <seg xml:id="an-475d92f7a8c9" type="virtu" subtype="iracundia" ana="#an.iracundia #an.rif.giudizio">furor</seg>, in
+                    iuvene ardor, in sene risus, in derisore delicti nequities est.</seg>
+            </p>
+            <label>60</label> <p n="1.119">
+                <label>H. </label>
+                <seg>Quid est deus?</seg>
+            </p>
+            <p n="1.120">
+                <label>E. </label>
+                <seg>Qui omnia tenet.</seg>
+            </p>
+            <label>61</label> <p n="1.121">
+                <label>H. </label>
+                <seg>Quid est sacrificium?</seg>
+            </p>
+            <p n="1.122">
+                <label>E. </label>
+                <seg>Delibatio.</seg>
+            </p>
+            <label>62</label> <p n="1.123">
+                <label>H. </label>
+                <seg>Quid est sine societate?</seg>
+            </p>
+            <p n="1.124">
+                <label>E. </label>
+                <seg>Regnum.</seg>
+            </p>
+            <label>63</label> <p n="1.125">
+                <label>H. </label>
+                <seg>Quid est regnum?</seg>
+            </p>
+            <p n="1.126">
+                <label>E. </label>
+                <seg>Pars deorum.</seg>
+            </p>
+            <label>64</label> <p n="1.127">
+                <label>H. </label>
+                <seg>Quid est Cesar?</seg>
+            </p>
+            <p n="1.128">
+                <label>E. </label>
+                <seg>Publice lucis caput.</seg>
+            </p>
+            <label>65</label> <p n="1.129">
+                <label>H. </label>
+                <seg>Quid est senatus?</seg>
+            </p>
+            <p n="1.130">
+                <label>E. </label>
+                <seg>Ornamentum <seg xml:id="an-1ec2085122ad" type="virtu" subtype="magnificentia" ana="#an.magnificentia #an.rif.giudizio">splendor</seg> urbis civium.</seg>
+            </p>
+            <label>66</label> <p n="1.131">
+                <label>H. </label>
+                <seg>Quid est miles?</seg>
+            </p>
+            <p n="1.132">
+                <label>E. </label>
+                <seg>Murus imperii, <seg xml:id="an-6c6c239d4df7" type="politica" subtype="defensor" ana="#an.defensor">defensor</seg> patrie, gloriosa servitus, potestatis indicium.</seg>
+            </p>
+            <label>67</label> <p n="1.133">
+                <label>H. </label>
+                <seg>Quid est Roma?</seg>
+            </p>
+            <p n="1.134">
+                <label>E. </label>
+                <seg>Fons imperii orbis terrarum, mater gentium, rei possessor, Romanorum
+                    contubernium, <seg xml:id="an-a89385955a7c" type="politica" subtype="pax" ana="#an.pax">pacis</seg> eterne consecratio.</seg>
+            </p>
+            <label>68</label> <p n="1.135">
+                <label>H. </label>
+                <seg>Quid est victoria?</seg>
+            </p>
+            <p n="1.136">
+                <label>E. </label>
+                <seg>Belli discordia, <seg xml:id="an-b08dd3030003" type="politica" subtype="pax" ana="#an.pax">pacis</seg> amor.</seg>
+            </p>
+            <label>69</label> <p n="1.137">
+                <label>H. </label>
+                <seg>Quid est <seg xml:id="an-883820c1120e" type="politica" subtype="pax" ana="#an.pax">pax</seg>?</seg>
+            </p>
+            <p n="1.138">
+                <label>E. </label>
+                <seg>Tranquilla <seg xml:id="an-49f4b280cd89" type="virtu" subtype="liberalitas" ana="#an.liberalitas #an.rif.giudizio">liberalitas</seg>.</seg>
+            </p>
+            <label>70</label> <p n="1.139">
+                <label>H. </label>
+                <seg>Quid est forum?</seg>
+            </p>
+            <p n="1.140">
+                <label>E. </label>
+                <seg>Templum libertatis, arena litigantium.</seg>
+            </p>
+            <label>71</label> <p n="1.141">
+                <label>H. </label>
+                <seg>Quid sunt amici?</seg>
+            </p>
+            <p n="1.142">
+                <label>E. </label>
+                <seg>Statute aree sunt.</seg>
+            </p>
+            <label>72</label> <p n="1.143">
+                <label>H. </label>
+                <seg>Quid est amicus?</seg>
+            </p>
+            <p n="1.144">
+                <label>E. </label>
+                <seg>Vt pomo citreo similis: a foras beatus, nam intra pectus accidum occultat
+                    malo.</seg>
+            </p>
+            <label>73</label> <p n="1.145">
+                <label>H. </label>
+                <seg>Quid sunt parasiti?</seg>
+            </p>
+            <p n="1.146">
+                <label>E. </label>
+                <seg>Qui tanquam pisces adescantur.</seg>
+            </p>
+        </div>
+</body></text>
+</TEI>
+</teiCorpus>
