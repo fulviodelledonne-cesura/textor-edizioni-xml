@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Fragmenta de Gynaeciis Sorani</title>
+    <author ref="https://www.mirabileweb.it/author/caelius-aurelianus-author/42799 https://www.wikidata.org/wiki/Q2514828 https://viaf.org/viaf/102322199 https://portail.biblissima.fr/ark:/43093/pdatae613a4403e616c5c9d3ea751519c52c308e39d8a">Caelius Aurelianus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-25">Generato da Textor 3.0.1 il 2026-12-25</date>
+    <idno type="URI">https://www.cesura.info/textor/caelius-aurelianus-fragmenta-de-gynaeciis-sorani</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.avaritia">
+      <catDesc xml:lang="it">Avidità (vizio). Il contrario della liberalità: avarizia, cupidigia, rapacità.</catDesc>
+      <catDesc xml:lang="en">Greed (vice)</catDesc>
+     </category>
+     <category xml:id="an.diligentia">
+      <catDesc xml:lang="it">Diligenza e operosità. Cura, vigilanza, rapidità ed efficacia nell’agire (diligenter, attente, celeriter).</catDesc>
+      <catDesc xml:lang="en">Diligence and industry</catDesc>
+     </category>
+     <category xml:id="an.temperantia">
+      <catDesc xml:lang="it">Temperanza e moderazione. Misura nei desideri, nel cibo, nella vittoria e nella fortuna; modestia, continenza, frugalità (moderate, modeste, continenter, abstinenter, frugaliter).</catDesc>
+      <catDesc xml:lang="en">Temperance and moderation</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+     <category xml:id="an.rif.giudizio">
+      <catDesc xml:lang="it">lode o biasimo di chi scrive</catDesc>
+      <catDesc xml:lang="en">praise or blame by the writer</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000067">Sorani Gynaeciorum uetus translatio Latina nunc primum edita, cum additis Graeci textus reliquiis a Dietzio repertis atque ad ipsum codicem Parisiensem nunc recognitis a V. Rose, Lipsiae, 1882, pp. 141-148 (Bibliotheca Scriptorum Graecorum et Romanorum Teubneriana).</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-736029d4518a" ana="#an.avaritia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-63e9e3c8e4ff" ana="#an.diligentia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-2eec67e6b52e" ana="#an.temperantia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-3d98af27a823" ana="#an.diligentia">Nota: Contesto (azione narrata): virtù</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Fragmenta de Gynaeciis Sorani: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-622, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Beatrice Strona; Codifica XML: Nadia Rosso. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: Sorani Gynaeciorum uetus translatio Latina nunc primum edita, cum additis Graeci textus reliquiis a Dietzio repertis atque ad ipsum codicem Parisiensem nunc recognitis a V. Rose, Lipsiae, 1882, pp. 141-148 (Bibliotheca Scriptorum Graecorum et Romanorum Teubneriana).</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="lib" n="I">
+    
+    <div type="cap" n="10">
+     <p n="I.10.1">Solum igitur aptum tempus conceptionis est menstruali purgatione declinante. Relevata enim matrix fervorem retinet moderatum et humectationem modicam. Rursum semen non potest adhaerere nisi asperitate matricis effecta, materiae lapsu fundo lacessito. Vt enim in aegrotis dimissionis tempore cibus tenetur acceptus, inminente autem accessione, vel in ipsa, commoto vomitu effusus excluditur, non aliter semen firmiter teneri perspicitur purgationis fluore vergente. Addimus praeterea appetentiam quoque veneream adesse veneri. Sicut enim superceptus cibus non digeritur, sic semen invita matrice exceptum minime tenetur vel connaturatur, nisi feminae sitientes venerem sumpserint. Licet enim quaedam violentia oppressae conceperint, illis tamen delectatio affuit animi celata iudicio. Tempus ergo aptissimum conceptioni probatur quo veneris appetentia suis fuerit stimulis agitata, sed neque corpore gravato neque sucis solitis destituto. Non est enim sufficiens sola <seg xml:id="an-736029d4518a" type="virtu" subtype="avaritia" ana="#an.avaritia #an.rif.azione">cupiditas</seg> neque effectus veneris obtinetur, nisi corporis quoque aptissima fuerit habitudo.</p></div>
+    
+    <div type="cap" n="12">
+     <p n="I.12.1">Quare conceptus dicitur? Ab eo quod captum teneat semen, veluti concaptio nuncupata.</p></div>
+    
+    <div type="cap" n="18">
+     <p n="I.18.1">Discussuris praegnantibus aquatus humor vel tabidus aut sanguinolentus et veluti loturae carnis per matricem fertur, tunc inminenti casu sanguis purus, in ultimo etiam gelatus, nam Graeci thrombos appellant, vel carnis quidquam informe aut pro parte formatum iuxta temporis modum. Plerisque autem gravedo <supplied>lumborum</supplied> atque ossuum dolor quae Graeci ischia vocant, tunc clunum atque sub umbilico pubetenus et capitis et oculorum et articulorum omnium, stomachi adtestante dolore pungenti, tunc corporis totius frigidus torpor, defectio animi, aliquando cum horroribus febris aut singultus et spasmus et vocis amputatio. Is autem quae nullo inpulsu voluntario discutiuntur antecedit, ut Hippocrates ait, mammarum tabidus mareor ut deposita inflatione residere videantur sine ulla manifesta ratione, ut autem Diocles memorat, etiam femorum frigidus torpor atque gravedo insidens clunum, cum perfectus inminet partus.</p></div>
+    
+    <div type="cap" n="23">
+     <p n="I.23.1">Post partum quae est <seg xml:id="an-63e9e3c8e4ff" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.giudizio">diligentia</seg> adhibenda?</p>
+     <p n="I.23.2">Mox ut peperit, oportet spongiis aqua tepida expressis loca detergere. Tunc iubenda est e cathedra celerius surgere ne frigore concepto matrix vexetur, aqua item <supplied>tepida expressa</supplied> mollis spongia sive lana aut latus pannus fibris sunt inponenda, ut lapsi fluores excipiantur. Tunc clunum et pubetenus usque ad umbilicum lana munda loca sunt contegenda. At si forte aliqua fuerit secuta de partu quassatio, erunt oleo dulci calido lanae tingendae et sic locis dolentibus inponendae. Quod si oleum non sit, axungia . . . pelles exsolatae sunt inponendae. Locus vero in quo iaceat mediocriter calidus est eligendus. Quam oportet iacere non iunctis femoribus, ut materia fluens . . . nec eius exitus arceatur. Sed nec satis distantibus, ne frigore partes facile penetrentur. Atque ita obstetrix iugiter demutatis pannis pudendorum foveat loca, adhibita requie et <seg xml:id="an-2eec67e6b52e" type="virtu" subtype="temperantia" ana="#an.temperantia #an.rif.azione">abstinentia</seg> cibi, ut in ceteris causis. Et ut vires egerint est resumenda, tertia quoque die sessiones ex aqua tepida aut ex oleo et aqua fiant, et totum corpus oleo est perunguendum atque ita cibus digestibilis dandus. Die vero quinta ad balneum convenit ire, et sic vini dare potionem et varios ac digestibiles cibos ministrare. </p></div>
+    
+    <div type="cap" n="24">
+     <p n="I.24.1">. . . nunc quoniam plerumque ventris tegmina, quod Graeci epigastrion vocant, uteri distentione rumpuntur, non est alienum transactis primis diebus cerotaria ventri adponere ex oleo roseo confecta, admixta cerussa et spuma argenti et alumine rotundo, tunc mediocriter inpressis fasciolarum cingulis adligare. </p></div>
+    
+    <div type="cap" n="25">
+     <p n="I.25.1">Si mammae post partum ingesto lacte inturgescant, quod Graeci spargisin vocant?</p>
+     <p n="I.25.2">Novo pondere lactis gravatae mammae primo turgescunt, deinde dolore accedente atque fervore tenduntur.</p></div>
+    
+    <div type="cap" n="43">
+     <p n="I.43.1">Ad tumorem faucium infantibus utimur mulsa instillantes in ore et ptisanae suco, a foris cnm lanis involvimus. </p></div>
+    
+    <div type="cap" n="45">
+     <p n="I.45.1">Siriasin qui patitur tumet <supplied>anterior</supplied> pars cerebri quam Graeci bregma vocant. Fit cavitas oculorum cum pallore corporis et siccitate, adtestante fastidio. </p></div>
+    
+    <div type="cap" n="47">
+     <p n="I.47.1"><del>Ad fragosum rugitum faucium, quod Graeci rogmon appellant, ex fluore vel congestione flegmatis venientem rugitum dantis, in faucibus infantum ex humoribus tenacibus consistentis, hoc modo succurrendum est</del>. Convenit ergo aqua mulsa humorum crassitudinem tenuare destillatione frequenti. Quod si forte infans fluentem humorem transvoraverit, quod necdum spuere valeat, erit eius lingua nostro digito deprimenda, ut commoto vomitu facile tranavorata reiciat.</p>
+     <p n="I.47.2">Item <hi rend="expanded">Suranus</hi> auctor infantibus tussientibus ex nucleis pineis et amygdalis usque ad nidorem levi pruna tostis et lini semine ac suco glycyrizae et tragacanto cum melle confecto velut electuario usus est. </p></div>
+    
+   </div>
+    
+    
+    <div type="lib" n="II">
+     
+     <div type="cap" n="1">
+      <p n="II.1.1">Quibus menstrua non proveniunt vel morbo inpeditae matricis vel residui corporis, purgationis solito desertae videantur officio, necesse est eae patiantur clunum gravedinem aut tensionem vel dolorem pubetenus atque inguinum, sed et stomachi eversio fit per nausiam, tunc aurium tinnitus cum obtunsione visus et capitis gravedine vel dolore <del>simul et oculorum radices dolent</del>, sed et fervor per ora insinuans ita ut igne perfundi se sentiant in vultu, cum venarum inflatione in occipitio atque radicum oculorum dolore, temptatis occurrente saepius <supplied>et</supplied> causa naturali ex qua purgatio negari videtur . . .</p>
+      <p n="II.1.2">Nunc quoniam communiter matrix afficitur, aliquando menstruali officio omnino negato, aliquotiens difficultate meatus inpedito, nam Graeci strangin catharsin vocant, dolore etiam comitante intestinorum tormenta concurrent et inguinum atque pubetenus cum pectine tensio cum umbilici parte, tunc etiam capitis atque cervicis cum maioribus nervis quos Graeci tenontas vocant, et oculorum et vertebrorum et femorum, cum mammarum inflatione, adtestante fastidio et ignito fervore cum siccitate muliebrium verendorum. Quae omnia illo tempore corpus adficiunt quando feminae purgari solent. </p></div>
+     
+     <div type="cap" n="2">
+      <p n="II.2.1">Inflammatio vel fervor cum tumore et rubore consistens quem Graeci flegmonen vocant, si in matrice fuerit ortus, ex plurimis et variis causis consurgit. Fit enim ex frequenti perfrictione, fit ex diversis laboribus, fit ex aborsu . . . solent inflammationes ex his consurgere et nullas inter se varias vel diversas postulant curationes, sed una est omnibus <seg xml:id="an-3d98af27a823" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">diligentia</seg> adhibenda.</p>
+      <p n="II.2.2">Cum ergo in tumore fuerit matrix, aliqua communia patitur signa, aliqua propria per quae partes singulae produntur quae patiuntur. Aliquando <supplied>enim</supplied> tota tumescit matrix, aliquotiens pars eius probatur esse in tumore. Communia igitur signa sunt inflammationis saltus, inflatio, duritia, fervor ignitus, siccitas, tensio, gravedo vertebromm, clunum, iliorum, sub umbilico pubetenus, inguinum, femorum, tunc etiam cum rigore febres acutae, iactatio doloris . . . atque genuum stupor frigidus, tunc et roscidus sudor, pulsus parvus creber, tunc consensus stomachi cum defectu ac solutione membrorum et crescente passione singultus et cervicis dolor atque conligationis buccarum quas Greci siagonas vocant, tunc medii capitis quod bregma dicunt, et oculorum magis radicum, urinae inpedimentum et ventris egerendi difficultas aut utriusque. In peius vero incidente passione et tumor ventris accedit et cum febre mentis alienatio et inlisio dentium et contractio nervorum quod Graeci spasmon vocant. </p></div>
+     
+     <div type="cap" n="8">
+      <p n="II.8.1">Scleria autem dicitur durus quidam tumor resistens tactui cum insensibilitate. Quamvis enim vehementer inprimatur, non facile tamen sentitur, sed torporem facit et sicut in ischiadica passione gradientibus vel sese inclinantibus dolorem movet clunum atque inguinum et sub umbilico pubetenus, cum pondere quodam ad inferiora tendente. Nam si in eius collo vel osculo duritia fuerit, ilia non inflantur nec sub umbilico pubetenus tenduntur, sed inmissis digitis resistens invenitur duritia. </p></div>
+     
+     <div type="cap" n="11">
+      <p n="II.11.1">Profluvium sanguinis mulierum reumatismus est matricis per longitudinem temporum multos deducens humores. Differentiae autem humorum sunt duo, <supplied>nam</supplied> aut rubeus aut aquosus et albus est. Signum autem profluvii eo quod frequenter humecta sint loca differentibus in colore humoribus, color vero aegrotantis est pallidus et marcidus nutrimento cessante, adtestante fastidio, et cum gradiuntur anelant, spisso tumore pedibus subinflatis. Sed intentius adhibita consideratione a se differre passio cognoscitur, siquidem nunc sine dolore nunc etiam eum dolore fluores ferri videantur et nunc sine ulceratione nunc etiam ipsa coniuncta aut cum tumore aut sordida aut limpida.</p>
+      <p n="II.11.2">Quando autem sine ulcere aut dolore fertur, omnibus uteris medicaminibus quae ad sanguinis fluxum expediunt. At si forte quisquam potionibus mederi voluerit, non sint nimium medicamentosae potiones. Dabis ergo bibere loti arboris aut ipsius scobis decoctionem singularem aut Samiae terrae obolis duobus admixtis in apozima tribus cyatis, et si tempus permiserit etiam cum vino austero. Aut cum suprascripto liquore leporis coagulum similiter aut cervinum aut aedinum aut agninum aut vitulinum datur aut trita myrta aut omfacium siccum. Quando autem cum dolore fluit sanguis, alicis sucus iniciendus est aut ptisanae aut alicae aut oryzae sucus. Quando autem cum ulceratione et inflammatione, eis ipsis uteris quibus doloribus coniunctis utendum diximus. At si sordida fuerint ulcera quae faeculentos faciant ferri liquores, non aliter quam dysenteriam curamus id est eis quae ulcera purgent, aut si limpida fuerint, similiter ut dysentericis ad cicatricanda ulcera adhibemus. In declinatione autem recorporativis medicaminibus utimur, id est vectatione diversa et deambulatione, vociferatione, inunctione, cucurbita, dropace, fricatione, psilotro, smegmate, sinapismo, vomitu ex rafanis, balneo et vario cibo. </p></div>
+     
+     <div type="cap" n="15">
+      <p n="II.15.1">Vncationi digitorum similiter os matricis affectum sive collum inversiones atque inclinationes sustinet et nunc in obliqua nunc in anteriora ac superiora vel posteriora <supplied>et inferiora</supplied>, aut refuga ad interiora sustollitur. Quae singula produntur inmissione digitorum. Tactu enim probata sentitur in quam partem fuerit eversa, adtestantibus ceteris signis. Etenim in obliquum facta inclinatione, femoris tensio cum dolore vel torpore sequitur et aliquando nutrimento cessante, tunc etiam frigido adtestante torpore cum inpedimento gressus atque statione. Ac si in anteriorem hoc est superiorem partem facta inclinatio, urinae inpedimenta secuntur, tunc tensio pubetenus, et quibusdam copia negatur standi. Ad posteriora vero hoc est inferiora, officium ventris inpeditur atque egestio ventositatis per podicem, tunc etiam sedendi difficultas accedit, et magis si inclinatio ad verticulum podicis fuerit facta, hoc est ad initium longaonis.</p>
+      <p n="II.15.2">Adhibenda est his curatio in accessionibus quae ad inflammationes matricis scripta est, in declinationibus vero quae malaxare possunt. Prolongata autem aegritudine recorporativis adiutoriis serviendum est. </p></div>
+   </div>
+</body></text>
+</TEI>
+</teiCorpus>
