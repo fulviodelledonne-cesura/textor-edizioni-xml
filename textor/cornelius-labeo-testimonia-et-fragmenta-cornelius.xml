@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Testimonia et fragmenta (Cornelius Labeo)</title>
+    <author>Cornelius Labeo</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/cornelius-labeo-testimonia-et-fragmenta-cornelius</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000322">P. Mastandrea, Un neoplatonico latino: Cornelio Labeone, E. J. Brill, Leiden, 1979..</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Testimonia et fragmenta (Cornelius Labeo): testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-758, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Elisa Rugnone; Codifica XML: Nadia Rosso. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: P. Mastandrea, Un neoplatonico latino: Cornelio Labeone, E. J. Brill, Leiden, 1979..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="ptext" n="ptext">
+    <head>EX 'FASTORVM LIBRIS'</head>
+
+    <div type="cap" n="1" xml:lang="grc">
+     <p> Cornelius <supplied><gap/></supplied> Labeo primo <hi rend="italic">Fastorum</hi> libro
+      nundinas ferias esse pronuntiat. </p>
+    </div>
+
+    <div type="cap" n="2" xml:lang="grc">
+     <p> Ὁ Λαβεὼν οὖν φησιν αὐτὸν καλεῖσθαι Ἰανὸν Κονσίβιον τουτέστι βουλαῖον, Ἰανὸν Κήνουλον καὶ
+      Κιβούλλιον <supplied><gap/></supplied> οἷον εὐωχιαστικόν, Πατρίκιον ὡσεὶ αὐτόχθονα, Κλουσίβιον
+      ἀντὶ τοῦ ὁδαῖον, Ἰουνώνιον τουτέστι ἀέριον, Κυρῖνον ὡσανεὶ πρόμαχον, Πατούλκιον καὶ Κλούσιον
+      οἱονεὶ θυραῖον, Κουριάτιον οἱονεὶ ἔφορον εὐγενῶν. </p>
+    </div>
+
+    <div type="cap" n="3" xml:lang="grc">
+     <p> Ὁ δὲ Λαβεὼν ἀπὸ τοῦ πένθους λέγει κληθῆναι τὸν Φεβρουάριον <supplied><gap/></supplied>·
+      κατ’ αὐτὸν δὲ τοὺς κατοιχομένους ἐτίμων. </p>
+    </div>
+
+    <div type="cap" n="4" xml:lang="grc">
+     <p> Ὅτι τριακοσίοις ἐγγὺς ὀνόμασιν εὑρίσκομεν καλουμένην τὴν Ἀφροδίτην, κεῖται δὲ παρὰ Λαβεῶνι
+      τὰ ὀνόματα. </p>
+    </div>
+
+    <div type="cap" n="5">
+     <p> Adfirmant quidam, quibus Cornelius Labeo consentit, hanc Maiam cui mense Maio res diuina
+      celebratur Terram esse, hoc adeptam nomen a magnitudine, sicut et Mater Magna in sacris
+      uocatur: adsertionemque aestimationis suae etiam hinc colligunt quod sus praegnans ei
+      mactatur, quae hostia propria est Terrae. Et Mercurium ideo illi in sacris adiungi dicunt quia
+      uox nascenti homini terrae contactu datur, scimus autem Mercurium uocis et sermonis potentem.
+      Auctor est Cornelius Labeo huic Maiae <del>id est terrae</del> aedem kalendis Maiis dedicatam
+      sub nomine Bonae Deae et eandem esse Bonam Deam et Terram ex ipso ritu occultiore sacrorum
+      doceri posse confirmat. Hanc eandem Bonam Faunamque, Opem et Fatuam pontificum libris
+      indigitari: Bonam quod omnium nobis ad uictum bonorum causa est, Faunam quod omni usui
+      animantium fauet, Opem quod ipsius auxilio uita constat, Fatuam a fando quod – ut supra
+      diximus – infantes partu editi non prius uocem edunt quam attigerint terram. </p>
+    </div>
+
+    <div type="cap" n="6" xml:lang="grc">
+     <p> Ὁ Λαβεών φησι τὸν Ἰανουάριον καὶ Φεβρουάριον, Ἀπρὶλλιόν τε καὶ Ἰούνιον, Σεξτίλιον
+      Σεπτέμβριον <supplied>Νοέμβριον καὶ Δεκέμβριον</supplied> ἀπὸ ἐννέα καὶ εἴκοσιν ἡμερῶν τὸ
+      πάλαι λαχεῖν, Μάρτιον δὲ καὶ Mάïον, Kυντίλλιόν τε καὶ Ὀκτώβριον ἀπὸ μιᾶς καὶ τριάκοντα, ὅθεν
+      τοὺς ἀπὸ ἐννέα καὶ εἴκοσιν ἡμερῶν ἕλκοντας πεμπταίας ἔχειν τὰς Nώνας ὡς σεληνιακούς, τοὺς δὲ
+      ἀπὸ μιᾶς καὶ τριάκοντα ἑβδομαίας ὡς ἡλιακούς· τὸν δὲ Φεβρουάριον ἐπίτηδες τοὺς Θούσκους
+      ἐλαττῶσαι, ἐπειδὴ ταῖς τῶν καταχθονίων ἑορταῖς φαίνεται πρὸς τοῦ ἱερέως Nουμᾶ παραχωρηθεὶς καὶ
+      οὐ θεμιτὸν ἦν ἴσα τοῖς οὐρανίοις αὐτὸν τιμᾶσθαι, μειωθῆναι δὲ μᾶλλον τὸν τοῖς
+       <supplied>τὸ</supplied>δε τὸ πᾶν ἐλαττοῦσι χθονίοις ἀφωρισμένον, ὅθεν καὶ πάντων τῶν μηνῶν
+      τὸν περιττὸν ἀριθμὸν ἑλκόντων μόνος ὁ Φεβρουάριος τὸν ἄνισον φαίνεται λαχών. </p>
+    </div>
+
+    <div type="cap" n="7" xml:lang="grc">
+     <p> Βaβυλώνιοι <supplied><gap/></supplied> ἀπὸ ἀνατολῶν ἡλίου μέχρι δυσμῶν τὴν ἡμέραν
+      λαμβάνουσιν, νυκτὸς οὐδ’ ὅλως μνείαν ποιούμενοι, οἷα μὴ καθ’ ὑπόστασιν οὔσης, ἀλλὰ κατὰ
+      συμβεβηκὸς γινομένης. Aἰγύπτιοι δὲ ἀπὸ ἑσπέρας τὴν ἐπιφοιτῶσαν ἀριθμοῦσιν ἡμέραν ἕως αὖθις
+      ἑσπέρας διὰ τὸ πρὸ τῆς τοῦδε τοῦ παντὸς διακοσμήσεως σκότος ὐποτίθεσθαι τοὺς Kοσμογράφους
+       <supplied><gap/></supplied> καὶ διὰ τὸ νύκτα δὲ πάντων μητέρα ὀνομάζειν· ὅθεν οἱ Mυθικοὶ ἀπὸ
+      Λητοῦς τεχθῆναι Ἄρτεμίν φασιν, εἶτ’ Ἀπόλλωνα. Τουτέστιν ἀπὸ νυκτός· αὕτη δ’ ἂν εἴη Λητώ, καὶ
+      γὰρ λήθη κατ’ αὐτὴν καὶ ὕπνος ἐγίνετο. Πρώτην τὴν οἱονεὶ ἀερότεμιν τεχθῆναι Σελήνην, μεθ’ ἣν
+      καὶ ὁ Ἀποόλλων <supplied>ἐτέχθη</supplied>, τουτέστιν ὁ ἀπὸ ὅλων ὣν Ἥλιος, ἵνα μὴ καταιθαλώσῃ
+      τὸ πᾶν. Ὄμβροι δέ, ἔθνος Ὶταλικόν, ἀπὸ μεσεμβρίας εἰς μεσημβρίαν τὴν ἡμέραν εἶναί φασιν· οὐδὲ
+      γὰρ ἐπὶ πάντων τῶν κλιμάτων ἴσον δρόμον διασῴζει ἡ ἡμέρα, ἀμέλει τοι περὶ τὰ βόρεια πελάγη καὶ
+      τὴν Θούλην βραχυτάτη ἡ νύξ· ὅτε γὰρ ἐκεῖ πρὸς δύσιν ὁ ἥλιος γένηται, ὀλίγον τῆς αὐγῆς μειοῦται
+      καὶ εὐθὺς κατὰ ἀνατολὰς αὖθις ὑποφαίνεται. Ἀθηναῖοι δὲ καὶ Ῥωμαῖοι ἀπὸ ἀνατολῶν μέχρι δυσμῶν
+      τὴν ἡμέραν ὀρίζονται, ὡς ὁ Kάτων φησὶν καὶ ὁ Λαβεών. </p>
+    </div>
+
+   </div>
+
+   <div type="ptext" n="ptext-2">
+    <head>EX LIBRIS ETRVSCAE DISCIPLINAE</head>
+
+    <div type="cap" n="8" xml:lang="grc">
+     <p> ΚΑΘΟΛΙΚΗ ΕΠΙΤΗΡΗΣΙΣ ΠΡΟΣ ΣΕΛΗΝΗΝ ΑΠΟ ΤΗΣ ΘΕΡΙΝΗΣ ΤΡΟΠΗΣ ΕΚ ΤΩΝ ΛΑΒΕΩΝΟΣ ΚΑΘ’ ΕΡΜΗΝΕΙΑΝ ΠΡΟΣ
+      ΛΕΞΙΝ</p>
+     <p>Εἰ κατὰ τὴν ἑνδεκάτην τοῦ καρκίνου μοῖραν σελήνη εἴη ἐν κριῷ, ἔσονται ἀχλύες καὶ βρονταὶ καὶ
+      χάλαζαι, ταραχαὶ δὲ τοῖς δένδροις ἐκ βιαιοτέρων πνευμάτων, καὶ ζάλη ἀερία, τίμιοί τε οἱ καρποὶ
+      διὰ τὴν σπάνιν καὶ αὐχμηρὸν τὸ περιέχον ἐκ λοιμικῆς θερμασίας. </p>
+     <p>Eἰ δ’ ἐν ταύρῳ, ἔνδεια μὲν ἔσται τῶν ἐπιτηδείων, ἐλαίου δὲ διαφερόντως, τὰ μέντοι σταθμῷ
+      ἀποδιδόμενα εὐτελῆ ἔσται. </p>
+     <p>Ἐν διδύμοις γε μὴν οὔσης τῆς σελήνης ἐπὶ τῆς θερινῆς τροπῆς, ἀμφίβολος ἔσται ὁ ἐνιαυτός·
+      ἡγήσεται μὲν γὰρ ὑγρότης, ἕψεται δὲ ξεπότης, καὶ ὁ μὲν σῖτος ἐλάσσων, κρείττων δὲ ὁ οἶνος, καὶ
+      οὐχ ἥκιστα τὸ ἔλαιον ἀφθονώτατα διαρκέσει. </p>
+     <p>Ἐν καρκίνῳ δὲ οὔσης σελήνης ἐπὶ τῆς θερινῆς τροπῆς, εὔφορος ὁ ἐνιαυτὸς ἔσται περὶ πάντας
+      τοὺς καρπούς, ξερούς τε καὶ ὑγρούς. <del>Eἰκότως οὖν εὐθηνίαν προσδοκητέον.</del></p>
+     <p>Eἰ δὲ ἐπὶ τοῦ λέοντος σελήνης οὔσης ἡ θερινὴ συνέλθοι τροπή, βροντώδη καὶ θυελλώδη ἄν τις
+      ἐκδέξαιτο τὸν ἀέρα· νεφώδης γὰρ ἔσται καὶ ἀχλυώδης, ὡς περιττευούσης τῆς ἐξ ὑπερῴων ὑγρασίας
+      τοὺς μὲν ξεροὺς καρποὺς ἐλαττωθῆναι, τοὺς δὲ ὑγροὺς ἐπιδοῦναι. </p>
+     <p>Ὅταν δὲ ἐπὶ τῆς θερινῆς τροπῆς σελήνη τὴν παρθένον ἔχῃ, στεῖρος μὲν καὶ ἐγγὺς ἄκαρπος ὁ
+      ἐνιαυτός, ἐκ δὲ ἀδοκήτου περί τε τοὺς ξεροὺς καρποὺς καὶ ὑγροὺς ἔσται τις παραψυχή. </p>
+     <p>Ἐν ζυγῷ δ’ oὖσα σελήνη εἰ τὴν θερινὴν καταλάβοι τροπήν, εὔφορος μὲν καὶ αὐτάρκης ἔσται ὁ
+      ἐνιαυτὸς περὶ τοὺς ξεροὺς καρπούς, ὑγρὸς δὲ ὅμως καὶ ἔπομβρος· καὶ τὰ σταθμῷ διδόμενα τίμια
+      ἔσται, τὸ δὲ ἔλαιον σὺν καὶ τῷ οἴνῳ τιμιώτατον. </p>
+     <p>Ἐν σκορπίῳ σελήνης ἐπὶ τῆς μὲν θερινῆς τροπῆς τυγχανούσης, ξερὸς καὶ ὄψιμος ὁ ἐνιαυτὸς ἐπὶ
+      τοῖς καρποῖς ἔσται, χαλαζώδης δὲ οὐχ ἥκιστα καὶ ταρακτικός· ὅ γε μὴν σπόρος, καὶ εἴ τι ὑπὸ
+      γῆν, ἔξω ἐλπίδος· λιμὸς οὖν ἔσται πάντως καὶ φθορὰ τῶν ἀνθρώπων. </p>
+     <p>Tοξότην ἐχούσης σελήνης ἐπὶ τῆς τοῦ θερινοῦ κέντρου τροπῆς, πλημμύρα ἔσται ὑδάτων ἀτμοί τε
+      καὶ χαλαζώδεις ὄμβροι, καὶ φθορά τῶν πτηνῶν, καὶ ναυάγια οὐ μικρά, καὶ ἐλάττωσις μὲν τῶν ὑγρῶν
+      καρπῶν, ἀφθονία δὲ τῶν ξηρῶν. </p>
+     <p>Ὅταν γε μὴν τὸν αἰγόκερων ἔχῃ σελήνη ἐπὶ τῆς ἐν θέρει τροπῆς, οὕτως ἐπομβρήσει ὁ ἀὴρ ὡς
+      ἐμποδὼν γενέσθαι τῇ συναγωγῇ τῶν καρπῶν καὶ μεταμέλειαν ἔσεσθαι τοῖς γεωργοῖς τῆς ἐπὶ τῷ σπόρῳ
+      σπουδῆς· ἐκ παραδόξου δὲ οἱονεὶ τῆς προνοίας οἴνου μὲν καί ἐλαίου ἀφθονία, ἥκιστα δὲ λοιμῶδες
+      τὸ τοῦ ἀέρος κατάστημα. </p>
+     <p>Tῷ δ’ ὑδροχόῳ ἢ τοῖς ἰχθύσιν ἐνδιατριβούσης σελήνης, τὰ αὐτὰ μὲν ἔσται σχεδὸν περὶ τὴν τῶν
+      καρπῶν ἐκδοχήν, ἐλάττους δὲ ἔσονται οἱ ἰχθύες πρὸς αὐτοῖς καὶ διαφερόντως οἱ ποταμίοι, καὶ
+      ὅσοι τῶν θαλασσίων τοῖς ποταμίοις ἐξομοιοῦνται. </p>
+    </div>
+
+    <div type="cap" n="9">
+     <p> Labeo qui disciplinas Etruscas Tagetis et Battiadis quindecim uoluminibus explanauit, ita
+      ait : ʻFibrae iecoris sandaracei coloris dum fuerint, manales tunc uerrere opus est petrasʼ,
+      id est quas solebant antiqui in modum cylindrorum per limites trahere pro pluuiae commutandam
+      inopiam. </p>
+    </div>
+
+   </div>
+
+   <div type="ptext" n="ptext-3">
+    <head>EX LIBRIS ʻDE DIIS ANIMALIBVSʼ</head>
+
+    <div type="cap" n="10">
+     <p>
+      <supplied><gap/></supplied> ritum <supplied><gap/></supplied> de quo dicit Labeo in libris qui
+      appellantur <hi rend="italic">De diis animalibus</hi>: in quibus ait esse quaedam sacra quibus
+      animae humanae uertantur in deos, qui appellantur animales quod de animis fiant. Hi autem sunt
+      dii Penates et Viales. </p>
+    </div>
+
+    <div type="cap" n="11">
+     <p> Labeo <supplied><gap/></supplied> duos dicit uno die fuisse defunctos et occurrisse inuicem
+      in quodam compito, deinde ad corpora sua iussos fuisse remeare, et constituisse inter se
+      amicos se esse uicturos; atque ita esse factum, donec postea morerentur. </p>
+    </div>
+
+    <div type="cap" n="12a">
+     <p>
+      <supplied><gap/></supplied> Alii, ut Nigidius et Labeo, deos Penates Aeneae Neptunum et
+      Apollinem tradunt, quorum mentio fit ʻtaurum Neptuno, taurum tibi, pulcher Apolloʼ.</p>
+    </div>
+
+    <div type="cap" n="12b">
+     <p> Nigidius <supplied><gap/></supplied> requirit num di Penates sint Troianorum Apollo et
+      Neptunus, qui muros eis fecisse dicuntur, et num eos in Italiam Aeneas aduexerit. Cornelius
+      quoque Labeo de dis Penatibus eadem existimat. </p>
+    </div>
+
+    <div type="cap" n="13">
+     <p> Nonnulli istorum, ut ita dixerim, daemonicolarum, in quibus et Labeo est, eosdem perhibent
+      ab aliis angelos dici quos ipsi daemones nuncupant; iam mihi de bonis angelis aliquid uideo
+      disserendum, quos isti esse non negant, sed eos bonos daemones uocare quam angelos malunt.
+     </p>
+    </div>
+
+    <div type="cap" n="14">
+     <p> Platonem Labeo inter semideos commemorandum putauit, sicut Herculem, sicut Romulum.
+      Semideos autem heroibus anteponit, sed utrosque inter numina conlocat. </p>
+    </div>
+
+    <div type="cap" n="15">
+     <p>
+      <supplied><gap/></supplied> Cum praesertim Labeo, quem huiusce modi rerum peritissimum
+      praedicant, numina bona a numinibus malis ista etiam cultus diuersitate distinguat, ut malos
+      deos propitiari caedibus et tristibus supplicationibus adserat, bonos autem obsequiis laetis
+      atque iucundis, qualia sunt, ut ipse ait, ludi conuiuia lectisternia. </p>
+    </div>
+
+    <div type="cap" n="16">
+     <p> Labeo numina mala uictimis cruentis atque huius modi supplicationibus placari existimat,
+      bona uero ludis et talibus quasi ad laetitiam pertinentibus rebus. Quid est ergo quod semideus
+      Plato non semideis, sed deis, et hoc bonis, illa oblectamenta, quia iudicat turpia, tam
+      constanter audet auferre? Qui sane di refellunt sententiam Labeonis. </p>
+    </div>
+
+    <div type="cap" n="17">
+     <p>
+      <supplied><gap/></supplied> Αn ulla ratio redditur, cur Concordia dea sit et Discordia dea non
+      sit, ut secundum Labeonis distinctionem bona sit ista, illa uero mala? Nec ipse aliud secutus
+      uidetur quam quod aduertit Romae etiam Febri, sicut Saluti, templum constitutum. </p>
+    </div>
+
+   </div>
+
+   <div type="ptext" n="ptext-4">
+    <head>EX LIBRO ʻDE ORACVLO APOLLINIS CLARIIʼ</head>
+
+    <div type="cap" n="18">
+     <p> Consultus Apollo Clarius quis deorum habendus sit qui uocatur Ἰαώ ita effatus est:</p>
+     <p>
+      <foreign xml:lang="grc">ὄργια μὲν δεδαῶτας ἐχρῆν νηπευθέα κεύθειν, εἰ δ’ ἄρα τοι παύρη σύνεσις
+       καὶ νοῦς ἀλαπαδνός, φράζεο τὸν πάντων ὕπατον θεὸν ἔμμεν Ἰαώ, χείματι μέν τ’ Ἀίδην, Δία δ'
+       εἴαρος ἀρχομένοιο, Ἠέλιον δὲ θέρευς, μετοπώρου δ' ἀβρὸν Ἴαγκoν.</foreign>
+     </p>
+     <p>Huius oraculi uim, numinis nominisque interpretationem, qua Liber pater et Sol Ἰαώ
+      signifιcatur, exsecutus est Cornelius Labeo in libro cui titulus est <hi rend="italic">De
+       oraculo Apollinis Clarii</hi>. </p>
+    </div>
+
+   </div>
+</body></text>
+</TEI>
+</teiCorpus>
