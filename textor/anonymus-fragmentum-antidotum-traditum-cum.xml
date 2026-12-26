@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Fragmentum (antidotum) traditum cum pseudo-Apuleio</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/anonymus-fragmentum-antidotum-traditum-cum</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.fortitudo">
+      <catDesc xml:lang="it">Fortezza e coraggio. Coraggio in battaglia e nei pericoli, fermezza fisica e morale (fortiter, animose, strenue).</catDesc>
+      <catDesc xml:lang="en">Fortitude and courage</catDesc>
+     </category>
+     <category xml:id="an.diligentia">
+      <catDesc xml:lang="it">Diligenza e operosità. Cura, vigilanza, rapidità ed efficacia nell’agire (diligenter, attente, celeriter).</catDesc>
+      <catDesc xml:lang="en">Diligence and industry</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.giudizio">
+      <catDesc xml:lang="it">lode o biasimo di chi scrive</catDesc>
+      <catDesc xml:lang="en">praise or blame by the writer</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000194">Antonii Musae De herba uettonica liber, Pseudoapulei Herbarius, Anonymi De taxone liber, Sexti Placiti Liber medicinae ex animalibus etc., edd. E. Howald, H. E. Sigerist, Leipzig-Berlin, 1927, pp. 220-221 (Corpus medicorum latinorum, 4)..</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-cf68e50a3aa5" ana="#an.fortitudo">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-7484d1f4d64f" ana="#an.diligentia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Fragmentum (antidotum) traditum cum pseudo-Apuleio: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-689, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Beatrice Strona; Codifica XML: Nadia Rosso. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: Antonii Musae De herba uettonica liber, Pseudoapulei Herbarius, Anonymi De taxone liber, Sexti Placiti Liber medicinae ex animalibus etc., edd. E. Howald, H. E. Sigerist, Leipzig-Berlin, 1927, pp. 220-221 (Corpus medicorum latinorum, 4)..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+    <head>Praesidium pastillorum, auxilium sanitatis, quod utebatur imperator Augustus.</head>
+    <lb/>
+    <p n="1.1">Quae potio dat <seg xml:id="an-cf68e50a3aa5" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.giudizio">fortitudinem</seg> omni corpori. Quo aliud firmius nihil est, nec stomachi dolorem
+     patietur nec iocineris nec eparis nec splenis nec renium nec cordis neque sciaticus erit, nec
+     latus ei dolebit, neque pulmones nec aliquem spasmum patietur nec tussem nec perfrictionem nec
+     coli dolorem nec disentericus erit, nec idropitia eum temptabit aut suspirium. Facit et ad
+     coleras et ad omnes humores et ad pectoris dolorem et ad toracem et proderit omni corpori, qui
+     usus hoc pastillum fuerit. Facit et ad pericula mortalia, qui uenena accipiunt, at ab omni
+     periculo liberabitur, omnia mala expellet. Accipitur quasi pastilli genus. Conpositio eius tali
+     est:<lb/> Feniculi semen uncia I, cimini Thebaici uncia I, timi uncia I, pulei uncia I, origani
+     uncia I, piperis albi uncia I, abrotani uncia I, piperis nigri uncia I, elelisfaci herbae, quae
+     est saluia, uncia I, petroselini uncia I, citri semen uncia I, camedrios uncia I, cassiae uncia
+     I, <unclear/>bonia id est Iouis barba uncia I, rapae semen uncia I, nardostacios uncia I, iunci
+     semen uncia I, eupatorii uncia I, eciu radices id est capsella uncia I, ciperi uncia I,
+     trifolii semen, quod mulieres in capite utuntur, uncia I, amomi uncia I, serpulli sicci uncia
+     I, gentianae uncia I, aristolociae longae uncia I, rutae agrestis semen uncia I, erucae semen
+     uncia I, acori uncia I, acini radicem hoc est samsucus siue amaracus uncia I, argimoniae
+     radices semuncia, draconteae radicem uncia I.<lb/> Haec omnia cuntunduntur in uno ad puluerem
+     lenissimum, et ita cum melle Attico teres, bene conmisces et sic contine <seg xml:id="an-7484d1f4d64f" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.giudizio">diligenter</seg> in buxide
+     cornea, utere quomodo uolueris, uel ante lucem dabis in magnitudinem abellanae. Hoc si usus
+     fueris, semper incolumis perseueras usque ad diem definitionis tuae.</p>
+   </div>
+</body></text>
+</TEI>
+</teiCorpus>
