@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Laudatio funebris in honorem Matidiae socrus; aliae orationis fragmentum</title>
+    <author>Hadrianus Caesar</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/hadrianus-caesar-laudatio-funebris-in-honorem-matid</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000240">Ch. P. Jones, A Speech of the Emperor Hadrian, in «The Classical Quarterly» 54, 2004, 266-273..</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Laudatio funebris in honorem Matidiae socrus; aliae orationis fragmentum: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-729, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Beatrice Strona e Nadia Rosso; Codifica XML: Nadia Rosso. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: Ch. P. Jones, A Speech of the Emperor Hadrian, in «The Classical Quarterly» 54, 2004, 266-273..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+    <p>
+     1   [                                          -]tate<lb/>
+     2   [                                                          -]bativa<lb/>
+     3   [                                          -]entissimus fui<lb/>
+     4   [                                          -]mam socrum aman-<lb/>
+     5   [              ] sibique saluam Sabinae meae<lb/>
+     6   [              ] matri meae facerem <hi rend="italic">vac</hi><lb/>
+     7   [auunculum post adeptum pri]ncipatum ac deinceps usque ad illam<lb/>
+     8   [nouissimam ualetu]dinem qua diem suum obiit comes et con-<lb/>
+     9   [tubernalis secuta est,] uerendo ut filia, comitate nulla non fa-<lb/>
+     10 [ciens pro eo, nec umquam sine illo] uisa est. <hi rend="italic">vac</hi><lb/>
+     11 [Sed quid plura dicam de] moribus socrus meae? Nam qui potuit effici<lb/>
+     12 [                     ] feminae grauitatem ferret omnino ne<lb/>
+     13 [                     ] summe probaret. <hi rend="italic">vac</hi><lb/>
+     14 [--------et sin]gillatim de uirtutibus eius omnia quae<lb/>
+     15 [sentirem eloquere]r si non ita uictus essem praesenti confusione. <lb/>
+     16 [Nunc autem facer]e uelim et dicere tantum quae possim, indig-<lb/>
+     17 [natus non aliud posse quod] aut laudibus eius dignum aut dolori meo<lb/>
+     18 [satis sit. Nam adhuc] est imago tristissima socrus optimae labentis<lb/>
+     19 [ante oculos, aure]is etiamnum strepunt luctuosis conclamatio-<lb/>
+     20 [nibus propinquar]um mearum. <hi rend="italic">vac</hi><lb/>
+     21 [Quare dolorem ani]mi mei subleuate, et ea quae pulchre scitis de mo-<lb/>
+     22 [ribus eius mement]ote, si potius ut nota dicentur quam ut noua<lb/>
+     23 [Vixit marit]o carissima, post eum longissimo uiduuio in eximio flo-<lb/>
+     24 [re aetatis et] summa pulchritudine formae castissima, matri suae<lb/>
+     25 [obsequ]entissima, ipsa mater indulgentissima, cognata piis-<lb/>
+     26 [sima, omnes iuu]ans, nulli grauis, nemini tristis, iam quod ad me atti-<lb/>
+     27 [net, ante cura singu]lari, post tanta modestia uti nihil umquam a me pe-<lb/>
+     28 [tierit cre]braque non petierit quae peti maluissem. Inter meas<lb/>
+     29 [spes summa]e uoluntatis, plurimis et longissimis uotis precata, talem<lb/>
+     30 [me qualem optauera]t uidit. Gaudere fortuna mea maluit quam frui.<lb/>
+     31 [Diui patris mei nept]em sanguine, adoptione in consobrinae<lb/>
+     32 [locum mihi constitutam,] Augustae filiam et diuae, avun-<lb/>
+     33 [cul-                              -]tum decus pro meritis hones-<lb/>
+     34 [tum                              consecrationis hono]re dignemini rogo<lb/>
+     35 [                                                                                 uol]untate adversus<lb/>
+     36 [                                                                  ] in re tali<lb/>
+     37 [                                                                                           -]ucereue<lb/>
+    </p>
+    
+   </div>
+</body></text>
+</TEI>
+</teiCorpus>
