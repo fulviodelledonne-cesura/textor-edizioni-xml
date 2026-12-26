@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Liber de aduerbio (in Charisio)</title>
+    <author>Iulius Romanus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/iulius-romanus-liber-de-aduerbio-in-charisio</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000314">Flauii Sosipatri Charisii, Artis grammaticae libri V, ed. Carolus Barwick addenda et corrigenda collegit et adiecit F. Kühnert, editio Stereotypa editionis correctioris (MCMLXIV), Stutgardiae - Lipsiae 1997, pp. 246-252..</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Liber de aduerbio (in Charisio): testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-750, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); transcodifica di base da rtf a xml-tei: piero colombo - step srl; Testo: Marinone, GL-CD; Controllo marcatura XML-TEI: Beatrice Bersani. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: Flauii Sosipatri Charisii, Artis grammaticae libri V, ed. Carolus Barwick addenda et corrigenda collegit et adiecit F. Kühnert, editio Stereotypa editionis correctioris (MCMLXIV), Stutgardiae - Lipsiae 1997, pp. 246-252..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+            <head>Iulii Romani liber de adverbio</head>
+            <div type="section">
+                <head>de adverbio</head>
+                <p> G(aius) Iulius Romanus ita refert de aduerbio sub titulo <foreign xml:lang="grc"><hi rend="italic">ἀφορμῶν</hi></foreign>. aduerbium est pars orationis
+                    quae adiecta uerbo significationem eius explanat atque implet. est enim uerbum
+                    scribo, cui si adiciatur bene siue male, quod est aduerbium, faciet bene scribo,
+                    male scribo. eadem est et in Graecis aduerbiis cum partibus constitutio,
+                        <foreign xml:lang="grc">ἐπίρρημά ἐστιν μέρος λόγου ἄκλιτον ἐπὶ τὸ ῥῆμα τὴν
+                        ἀναφορὰν ἔχον</foreign>. qua ratione igitur <foreign xml:lang="grc">σχετλιασμοῦ δηλωτικὰ ἐπιρρήματα</foreign> dixerunt parum specto. quam
+                    partem orationis nostri, non ut numerum octo partium <milestone unit="page" n="p. 247 Barwick 1925"/> articulo, id est<foreign xml:lang="grc"> τῷ ἄρθρῳ</foreign>, deficiente supplerent, sed quia uidebant
+                    aduerbium esse non posse, segregauerunt. non quia nesciam quaedam aliis partibus
+                    orationis aduerbia esse communia et uelut nominis iuncta consortiis, ut gratis
+                    falso uero subito, domi est, domo uenit; nec minus uerbo, ut subito; item
+                    coniunctionum nexibus strictiora, ut cum dicimus, inquit Vmbrius Primus, ubi si
+                    ut ergo; aut praepositionibus similia, ut pro sub prae propter. et Vmbrius tamen
+                    interiectionibus locum non dedit, cum uelut extrema linea duci postremo uel ab
+                    his posset qui eam orationis partem aduerbii totam esse uoluerunt. quorum siquis
+                    defensionis ineat tutamen, quod idcirco <foreign xml:lang="grc">πανδέκτης</foreign> a stoicis ea pars orationis habeatur, eodem illo
+                    summoueri se posse respiciet unde confidit. nam cum <foreign xml:lang="grc">πανδέκτης </foreign> iure dicatur, cur non alligauit ad consortium sui
+                    eandem quoque interiectionis partem uocauitque secretius, nisi quia rideri
+                    metuit et inludi: tamen ne nostra quidem ratio temere se deliberationi suae
+                    sententiisque permisit, quin separando uiam propriae uirtutis cum orationem
+                    istam uinclis alienae seruitutis eximeret non etiam timeret altioris exitus
+                    Graeciae, qui tamen nulli sunt. itaque nomen ei parti tam acriter reddiderunt.
+                    interiectionem uero * cachinnum gemitumue dici media pergentes aestimauerunt, ut
+                    inter aduerbia quoque pergere si iuberet adfectus uel, ut id multis solet,
+                        <milestone unit="page" n="p. 248 Barwick 1925"/> casus
+                    adferret, esset inpunitas. et quid ego de meris interiectionis uiribus
+                    pertimesco, cum etiam quae omnium confessione putantur aduerbia ratio subtilior
+                    eius partis esse noluerit sed interiectionis sensibus reseruarit? quis enim
+                    uocandi respondendiue heus uel ohe non potius nominibus adiunxit? nec uerbis
+                    potuit, licet mallet. omnes etenim aduerbiorum cernimus semitas ire cum uerbis
+                    siue per uerba, nec potest ulla qualitas nisi uerbo subsequente sonare. loci
+                    namque si fuerit aduerbium, uelut illic istic hoc huc illoc illuc istoc istuc,
+                    per se nihil faciet nec ullam poterit significationis expedire caliginem, nisi
+                    coniunctum uerbo uelut quaedam in tenebris lux clarior et facies anteuertat.
+                    itaque illic sto, illic ero, illic abeo, illicue luctabor, uerborum accessu fit
+                    aduerbium multi luminis ac potestatis. </p>
+                <p> temporis non minus fiet aduerbium, nunc ueni, modo fecit, cras abibo. sed et
+                    numeri par causa rationis est. semel etenim feci dicimus, bis dixi, ter ante
+                    praeceperam. negandi quoque similis inceptio est, minime dixeram, non putaui;
+                    adfirmandi, ut quidni putaueram, quippe respondit, utique certauit, nempe
+                    dicebam, prorsus extinxit; demonstrandi en abit, ecce uenit, currit, adsistit;
+                    hortandi, age, propera, macte, nitier, <quote type="poetry">«heia age, rumpe
+                        moras»</quote>; optandi utinam ueniat, uelim, currat. quam uoluntatem dubio
+                    proximam esse cum dicimus, ut <quote type="poetry">«seque ortum antiqua
+                        Teucrorum a stirpe uolebat»</quote>, uotis esse comparem credimus. itaque
+                    nec fidei commissorum uoluntas sequius accessit, ut haec in ea <milestone unit="page" n="p. 249 Barwick 1925"/> praeter iudicium,
+                    quamuis tacitum nec adscriptum, uotorum solis nisibus et beneficiis crederemus.
+                    ordinis item produntur aduerbia, ut dein dixit, denique subsecuta ratio est. non
+                    minus expedit qualitatis, strenue uersatus, fortiter restitit, segniter
+                    subremansit; interrogandi, cur reliquisti? <quote type="poetry">«quianam tanti
+                        cinxerunt aethera nimbi?»</quote>; comparandi quoque ita est: ut dicimus
+                        et<quote type="poetry">«sic pater ille deum faciat, sic sanctus
+                        Apollo»</quote>, et <quote type="poetry">«quasi cum ludas tesseris»</quote>,
+                    tam quam currat; praeferendi, magis potest, potius est credere; dubitandi, num
+                    fortasse an, aut fecit aut facturus erit; adnuendi, scilicet plane uero, uero
+                    dicit, licet facias; causalis, ideoque feci, idcirco dixi; personalis etiam: uis
+                    enim aduerbiorum per eandem uiam tenoremque rationis incedit, mecum it, tecum
+                    est, secum duxit, uobiscum putauit, nobiscum fuit: uocandi respondendiue, qui
+                    uideri potest similis incessus uel ordo sermonis, heus curro, heu ueniebant. </p>
+                <p> absurdum utique nec socium isti <foreign xml:lang="grc">πανδέκτῃ</foreign>
+                    dignumque quod interiectionis propria uis et potestas adgnoscat. </p>
+                <p> sed collatio quam conparationem Vmbrius Primus <del>ita</del> nominat
+                    defensionis aliquid possit adferre, quantitatis uix posse fatearis, quando
+                    propemodum solis qualitatis aduerbiis nec aliis obsecundet. iustus etenim facit
+                    iuste, dein iustius; superlatiuo iustissime factum esse profitebitur. item docte
+                    doctius doctissime * ut tam ea quae qualitatis aut quantitatis habentur aduerbia
+                    collatione priuentur. quorum ratio cum in e <milestone unit="page" n="p. 250 Barwick 1925"/> litteram dirigatur, ut rare
+                    rarius rarissime et manifeste manifestius manifestissime, Cicero tamen <hi rend="italic">ad Atticum</hi> libro VIII <quote type="prose">«ubi tutissimo
+                        'inquit' essent»</quote>. ferendum etenim est illud ad eundem Atticum <quote type="prose">«rhetoris tu conuiuis tuis arcano legis»</quote>; immo uero cum
+                    ratione prolatum. etenim hoc non capit collationis officia, ut arcane arcanius
+                    arcanissimeque dicamus aut false falsius falsissime, sed ut sedulo,
+                        <del>nec</del> consulto uel tuto. </p>
+                <p> haec enim duo possunt ordines ducere et per augmenta uenire sublimius. itaque
+                    clanculo, non item dicere raro sed rare dumtaxat cum ratione poterimus. uiderit
+                    etenim Helenius Acron <hi rend="italic">commentariis</hi>, quos <hi rend="italic">adelphis</hi> Terenti non indiligentes attulit, quid altioris
+                    causae reiue perspexerit. nam ita disserit: <quote type="prose">«ut falso
+                        'inquit' et consulto, ita sedulo dictitatum»</quote>, nisi forte sine dolo
+                    putat esse sedulo nec cum industria, <del>uel ideo cum industria</del> cum sit
+                    utique diuersum. nec enim conuenit ei cui puerorum ineunte uita salus credita
+                    est retexenti curam sollicitudinemue quam ceperat <quote type="poetry">«ego uos
+                        usque a pueris curaui ambos sedulo»</quote>, quasi ei de satisfactione
+                    criminis dolique certandum esset ac non prae se ferendum de ostentatione
+                    meritorum. sed quidam non ea contenti ratione consortii iure putant e et o inter
+                    se litteras expedire, quod ego uix adducor ut credam, non quia negem Voturios
+                    pro Veturios et uorsus et olli et contra dictum esse reperiri. </p>
+                <p> in mediis haec est uerborum partibus lepidi pictura sermonis. ubi uero finis e
+                    littera terminatur aiunt, quia succedens ei o uel <del>ei</del> contra e littera
+                    modo uincit modo uincitur modo alternat modo par est. uincit, cum <milestone unit="page" n="p. 251 Barwick 1925"/> dicimus liquido uel
+                    raro, non liquide <supplied>uel rare</supplied>, et uero, non uere; et cum
+                    cotidiano, nec cotidiane disserimus; uincitur, cum rarissime dicimus, non
+                    rarissimo, alternat, cum possumus dicere digno te et indigno te fecisti, et cum
+                    digne et indigne; par est, ut in multis generibus istius modi dictionis, commodo
+                    commodeque, ut Plautus in <hi rend="italic">friuolaria</hi><quote type="poetry">«commodo dictitemus»</quote>. </p>
+                <p> non quia negem ultra Sassinum interque Vestinos sed et Teatinis et Marucinis
+                    esse moris e litteram relegare, o uidelicet pro eadem littera claudentibus
+                    dictionem. </p>
+                <p> itaque ueteres nec haec seu facultas siue ratio seu quidquid est elegantiarum
+                    potuit euadere. denique Q(uintus) Caepio <hi rend="italic">in M(arcum) Aemilium
+                        Scaurum lege Varia</hi><quote type="prose">«cum ab isto uiderem 'inquit'
+                        cotidie hostis adiuuari»</quote>. quae quidem ego reprehendenda non iudico,
+                    siqua ratio fortasse non firma nec in legibus suis durans interdumue succumbit
+                    alienis elegantiarum remediis adquiescens fidemque proclamat, auctoritatis
+                    uidelicet nec adeo sanctionis, alienis uiribus manus tradens. </p>
+                <p> nam et cum dialecticae statum non eadem uia nec substantia terminarint <del>et
+                        cetera quae Graece sequuntur</del> aliqui, ut <foreign xml:lang="grc">ὁ
+                        Ἀκύλας περὶ κατηγοριῶν δέκα<hi rend="italic">
+                        Αριστοτέλους·</hi></foreign><quote type="poetry">«<foreign xml:lang="grc">διαλεκτικἡ ἐστι μέθοδος καὶ ἐπιστήμη τῶν <milestone unit="page" n="p. 252 Barwick 1925"/> σημαινουσῶν καὶ
+                            σημαινομένων φωνῶν</foreign>.<foreign xml:lang="grc"> οἱ δέ
+                            τινες</foreign>,<foreign xml:lang="grc"> ἡ κατὰ φύσιν ὁδὸς ἐπὶ τὴν φύσιν
+                            φέρουσα πρότερον»</foreign></quote>, multo magis ego cui danda quidem
+                    est, sed tamen cautior inpunitas disserendi, differentia morabor ingenia
+                    loquellarum, quod adeo iudico moderatius exsequendum, ut exemplis idem istud
+                    bonorum sit nobis ratio subrogata. </p>
+            </div>
+        </div>
+</body></text>
+</TEI>
+</teiCorpus>
