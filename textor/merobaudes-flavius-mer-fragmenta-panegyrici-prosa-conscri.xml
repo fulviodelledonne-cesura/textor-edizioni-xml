@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Fragmenta panegyrici prosa conscripti</title>
+    <author>Merobaudes (Flavius Merobaudes)</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/merobaudes-flavius-mer-fragmenta-panegyrici-prosa-conscri</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000360">Flavio Merobaude, Panegirico in prosa per Aezio, a cura di Antonella Bruzzone, Bari 2018..</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Fragmenta panegyrici prosa conscripti: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-774, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Dario Gabutti; Codifica XML: Nadia Rosso. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: Flavio Merobaude, Panegirico in prosa per Aezio, a cura di Antonella Bruzzone, Bari 2018..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="cap" n="Frg. IA (Sangallensis 908, p. 274)">
+     
+     <p>***<lb/>
+      ... [tum minime ea probitas videtur conse-]<lb/>
+      <milestone unit="line" n="1"/>      [qui a fort]una tua potius quam a na[tura, cum]<lb/>
+      nihil quod cupias latere deprehendi [potest; de-]<lb/>
+      nique omnia agis ut qui scias in conspe[ctu et iudi-]<lb/>
+      cio omnium esse quod gesseris.<lb/>
+      <milestone unit="line" n="5"/>    Lateant ergo {h}ii quos deprehendi pudet [– nec vero]<lb/>
+      bonae conversationis est nimis pet[ere secre-]<lb/>
+      tum; et tamen mali frustra arbitros f[ugiunt:]<lb/>
+      quid enim eis prodest non habere co[nscios, cum]<lb/>
+      habent conscientiam? Veniant sane ad [nos qui vo-]<lb/>
+      <milestone unit="line" n="10"/>    lunt arbitri, quam volunt severi iudic[es morum]<lb/>
+      atque virtutum nec tantum Catones nost[ri, sed et pe-]<lb/>
+      regrina Lac{a}ed<supplied>a</supplied>emoniorum et Athen[iensium]<lb/>
+      nomina: nullum profecto tempus, null[um diem,]<lb/>
+      nullam denique horam in actibus tuis quam [non admi-]<lb/>
+      <milestone unit="line" n="15"/>    rentur invenient.     Tibi enim cubil[e nudus caes-]<lb/>
+      pes aut tenue velamen in caespite, nox [in vigiliis,]<lb/>
+      dies in laboribus, iniuria iam pro volunta[te, lorica]<lb/>
+      non tam munimen quam vestimentum, [comitatus]<lb/>
+      non adparatus sed conversatio: postre[mo militia,]<lb/>
+      <milestone unit="line" n="20"/>    qui aliis procinctus, tibi usus est.<lb/>
+      Nec inmerito: te ita communem alacrit[ati ac ro-]<lb/>
+      bori, labori ac potestati natura forma[vit, ut te in]<lb/>
+      ore ọ[mni]um gravares <unclear>la[.]oran[.]ra[.........]</unclear><lb/>
+      proximitas tua i[..] velocitatem tuam [......]
+     </p></div>
+    
+    <div type="cap" n="Frg. IB (Sangallensis 908, p. 273)">
+     
+     <p>***<lb/>
+      <milestone unit="line" n="1"/>                             ...na tentorio in aequum q[.......]gu[.]<lb/>
+      [se in suum] tentorium ducit.     Tunc, si quid a bellis<lb/>
+      [vacat, a]ut situs urbium aut angustias montium<lb/>
+      [aut lata] camporum aut fluminum transitus aut<lb/>
+      <milestone unit="line" n="5"/>      [viarum] spatia metiris atque ibi quis pediti, quis<lb/>
+      [equiti] accommodatior locus, quis excursui<lb/>
+      [aptior, qu]is receptui tutior, quis stationi uberi-<lb/>
+      [or, explo]ras: ita ad bellum proficit etiam ipsa in-<lb/>
+      [tercaped]o bellorum.     Iam vero praeter Mar-<lb/>
+      <milestone unit="line" n="10"/>    [tias laud]es cuius tanta in consiliis alacritas, in<lb/>
+      [iudici]is severitas, in conloquiis mansuetu-<lb/>
+      [do, in vult]u aequalitas, in ira brevitas, in amore<lb/>
+      [diuturn]itas? O fortunatissimum orationis<lb/>
+      [meae te]mpus: vera me dicere omnes fatentur;<lb/>
+      <milestone unit="line" n="15"/>    [queruntu]r hactenus me de actibus tuis aliquanta<lb/>
+      [omisisse]. Et quidem multum dicturo obest igno-<lb/>
+      [rantia: d]ebet nosse quem loquitur. Nec sola<lb/>
+      [illa de v]iris fortibus praedicanda sunt quae pu-<lb/>
+      [blica fa]ma denuntiat. Nam et cum victoria per-<lb/>
+      <milestone unit="line" n="20"/>    [hibetur tan]tum, designatur hoc nomine quidquid<lb/>
+      [recipi]t favens fortuna bellorum: non tamen<lb/>
+      [hoc nom]ẹn tum impleat animos, ut si ipsa itinera<lb/>
+      [atque moli]mina et imago certaminum et vulnera<lb/>
+      [et exit]ia et hostili caede pulvis cruentatus<lb/>
+      [exprimantur et oculis mentis ostendantur.]
+     </p></div>
+    
+    <div type="cap" n="Frg. IIA (Sangallensis 908, p. 270)">
+     
+     <p>***<lb/>
+      ... [pro his me laudibus]<lb/>
+      [tuis, tua merita licet dicendo aequare non va-]<lb/>
+      <milestone unit="line" n="1"/>      lentem, in collegium togae senatus adscivit,<lb/>
+      pro his me laudibus tuis Roma cum principe victuro<lb/>
+      aere formavit, pro his denique nuper ad honoris<lb/>
+      maximi nomen ille nascenti soli prox[i-]<lb/>
+      <milestone unit="line" n="5"/>      mus imperator evexit. Intellexit enim, qua fide eius pr[ae-]<lb/>
+      sentis gesta memorarem, qui de absentis<lb/>
+      meritis non tacerem. Iam considera, ductor<lb/>
+      invicte, quanta tibi haec agenti praemia deb[e-]<lb/>
+      antur, pro quibus mihi tanta sunt conlata refe-<lb/>
+      <milestone unit="line" n="10"/>    renti.     Tibi quidem nullum commune praemium<lb/>
+      nec par ceteris honor aut laus aliqua usit[a-]<lb/>
+      ta referenda est. Habes tamen praemiatrice[m]<lb/>
+      conscientiam tuam: etenim recte factorum<lb/>
+      summus fructus est fecisse nec ullum virtu-<lb/>
+      <milestone unit="line" n="15"/>    tum pretium dignum ipsis extra ipsas est. Ergo<lb/>
+      vel ego vel alii qui in hac dicendi professione<lb/>
+      sunt, quotiens de actibus tuis aliqua disserimus,<lb/>
+      aut ingenia nostra exercemus aut vota; ceter[um]<lb/>
+      tu tibi inniteris, ad te respicis nec ullum quod<lb/>
+      <milestone unit="line" n="20"/>    imitari velis exemplar extra te quaeris; et tamen<lb/>
+      nulla regio, nullus locus, nulla denique lingua<lb/>
+      laudibus tuis vacua est. Euntes in Thracia[m]<lb/>
+      triumphum, qui consiliis tuis intra Hispanias [..]
+     </p></div>
+    
+    <div type="cap" n="Frg. IIB (Sangallensis 908, p. 269)">
+     
+     <p>***<lb/>
+      ... [aspice, qui parcissimus]<lb/>
+      <milestone unit="line" n="1"/>      [t]ui aestimator es, quam enormis ubique et quam<lb/>
+      [i]nsueta gratulatio sit, cum aliquis index de ac-<lb/>
+      [t]ibus tuis secunda loquitur. Praeter id enim quod<lb/>
+      [i]n te mundi amor consonat, quem probasti, tum<lb/>
+      <milestone unit="line" n="5"/>      [i]n successibus tuis veritas ipsa delectat: nemo<lb/>
+      enim de fama dubitat quotiens vicisse te nuntiat.<lb/>
+      [D]elatus ego in augusti litoris sinum, qua Salonas usque<lb/>
+      per anfractus terrae pronum pelagus<lb/>
+      [i]nlabitur, nactus sum quendam qui se tuis re-<lb/>
+      <milestone unit="line" n="10"/>    centibus gestis interfuisse memoraret.<lb/>
+      «Gothorum» inquit «manus universa cum rege<lb/>
+      exierat Romana populatum. Hoc ut dux comperit» —<lb/>
+      [I]am non expectavi ut diceret «progressus est, manum<lb/>
+      contulit», neque enim haec a te acta dubitabam,<lb/>
+      <milestone unit="line" n="15"/>    quaesivi statim, ubi qualiter quantosve fudisses.<lb/>
+      Tunc ille: «Ad montem» inquit, «quem Colubra-<lb/>
+      rium quasi praescia vocavit antiquitas (in eo<lb/>
+      enim nunc rei publicae venena prostrata sunt), maximam<lb/>
+      hostium partem inprovisus, ut solet, neci dedit<lb/>
+      <milestone unit="line" n="20"/>    [f]usisque peditum copiis, quae plurimae erant, ipse<lb/>
+      [p]alantes turmas persecutus stantes robore,<lb/>
+      [f]ugientes alacritate conpressit. Nec multo<lb/>
+      p]ost rex ipse cum reliquis copiis suis adfuit<lb/>
+      [d]efixusque horrore subito calcata prope cadavera
+     </p></div>
+</body></text>
+</TEI>
+</teiCorpus>
