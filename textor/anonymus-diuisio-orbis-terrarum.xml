@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Diuisio orbis terrarum</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/anonymus-diuisio-orbis-terrarum</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000148">P. Schnabel, Die Weltkarte des Agrippa als wissenschaftliches Mittelglied zwischen Hipparch und Ptolemaeus, «Philologus» 90 (1935), 405-40: Divisio orbis terrarum, 432-440..</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Diuisio orbis terrarum: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-660, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Beatrice Strona; Codifica XML: Nadia Rosso. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: P. Schnabel, Die Weltkarte des Agrippa als wissenschaftliches Mittelglied zwischen Hipparch und Ptolemaeus, «Philologus» 90 (1935), 405-40: Divisio orbis terrarum, 432-440..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+   
+    <head>DIVISIO ORBIS TERRARVM</head>
+    <div type="cap" n="1">
+     <p n="1.1.1"> Terrarum orbis dividitur tribus nominibus: Europa, Asia, Libya. Quem divus Augustus primus
+      omnium per chorographiam ostendit.</p>
+    </div>
+    <div type="cap" n="2">
+     <p n="1.2.1"> Principium ergo erit omnibus ab Europae freto, quem locum Graeci ‘Heracleos stelas’
+      appellant. </p>
+    </div>
+    <div type="cap" n="3">
+     <p n="1.3.1"> Hispaniarum igitur provinciae tres ex eo loco ad montes Pyrenaeos per milia passuum DCCCC
+      in longitudinem porriguntur. Eademque latitudo, sed qua contrahitur, CCC milium passuum
+      videtur. Itaque proxima a Pyrenaeis montibus citerior. </p>
+    </div>
+    <div type="cap" n="4">
+     <p n="1.4.1"> Cordubensis Baetica prima itaque provincia finitur ab oriente saltu Carthaginensi et
+      Mauritania, a septentrione flumine Ana, ab occidente oceano, a meridie mari Celtiberico
+       <supplied>. . . . . . . . . . . . . . . . . . . .</supplied>
+     </p>
+    </div>
+    <div type="cap" n="5">
+     <p n="1.5.1"> Hispania Lusitania cum Asturica et Gallaecia finitur ab oriente Noëca Asturum, quae est ad
+      mare oceanum, inde recta regione in meridiem ad fl. Atacum <supplied>. . . . . . . . . .
+       .</supplied>, a septentrione oceano, a meridie flumine Ana. Patet in longitudine m. p.
+      CCCCLXXX, latitudine <num value="450000">CCCCL</num>. </p>
+    </div>
+    <div type="cap" n="6">
+     <p n="1.6.1"> Hispania citerior finitur ab oriente saltu Pyrenaeo, ab occidente Noëca
+       <supplied>Asturum</supplied>, quae est ad oceanum, inde recta <supplied>regione Carthaginem,
+       a</supplied> septentrione oceano, <supplied>a</supplied> meridie mari Celtiberico. Longitudo
+       <num value="500000">D</num>, latitudo <num value="200000">CC</num>. </p>
+    </div>
+    <div type="cap" n="7">
+     <p n="1.7.1"> Gallia Comata cum insulis Brittanicis finitur ab oriente flumine Rheno, ab occidente
+      Pyrenaeo, a septentrione oceano, <supplied>a</supplied> meri<supplied>di</supplied>e flumine
+      Rhodano et montibus Cebennicis. Longitudo m. p. DCCCCXXVIII, latitudo <num value="263000">CCLXIII</num>. </p>
+    </div>
+    <div type="cap" n="8">
+     <p n="1.8.1"> Provincia Narbonensis finitur ab oriente Alpibus, ab occidente saltu Pyrenaeo, a
+      septentrione finibus Viennensium et montibus Cebennicis, a meridie mari Gallico. Longitudo m.
+      p. CCC <num value="30000">XXX</num> IIII, latitudo CL <num value="35000">XXXV</num> IIII. </p>
+    </div>
+    <div type="cap" n="9">
+     <p n="1.9.1"> Italia finitur ab oriente mari <supplied>I</supplied>on<supplied>i</supplied>o, ab
+      occidente Alpibus et flumine <supplied>V</supplied>aro, a septentrione mari Adriatico et
+      flumine Arsia, a meridie mari Tyrrhenico. Longitudo <num value="1000000">X</num> <num value="200000">CC</num>, latitudo <num value="420000">CCCCXX</num>, qua contrahitur <num value="60000">LX</num>. </p>
+    </div>
+    <div type="cap" n="10">
+     <p n="1.10.1"> Raetia, a<supplied>g</supplied>er Noricus, Pannonia, Illyricum, Dalmatia, Liburnia
+      finiuntur ab oriente Dardania, ab occidente flumine Rheno, a septentrione flumine Danubio, a
+      meridie mari Adriatico. Longitudo m. p. DCXXXIIII, latitudo <num value="321000">CCCXXI</num>.
+     </p>
+    </div>
+    <div type="cap" n="11">
+     <p n="1.11.1"> Germania omnis et Dacia finiuntur ab oriente flumine Vistla, ab occidente flumine Rheno, a
+      septentrione mari oceano, a meridie flumine Danubio. Patent in longitudine m. p. circiter
+      DCCC, <supplied>in</supplied> latitudine <num value="394000">CCCLXXXXIIII</num>. </p>
+    </div>
+    <div type="cap" n="12">
+     <p n="1.12.1"> Epirus, Achaia, Attice, Thessalia. Hae finiuntur ab oriente mari Aegaeo, ab occidente mari
+      Adriatico, a septentrione montibus Cercetio, Olympo, Pelio, a meridie Aegaeo Tusco mari.
+      Patent in longitudine m. p. CCCCX, in latitudine <num value="375000">CCCLXXV</num>. </p>
+    </div>
+    <div type="cap" n="13">
+     <p n="1.13.1"> Macedonia, Thracia, Hellespontus et pars sinisterior Ponti. Hae finiuntur ab oriente mari
+      Pontico, ab occidente desertis Dardaniae, a septentrione flumine Histro, <supplied>a meridie .
+       . . . . . . .</supplied>. Patent in longitudine m. p. DCCXX, in latitudine <num value="370000">CCCLXX</num> XI. </p>
+    </div>
+    <div type="cap" n="14">
+     <p n="1.14.1"> Dacia finitur ab oriente desertis Sarmatiae, ab occidente flumine Vistla, a septentrione
+      oceano, a meridie flumine Histro. Patens in longitudine <num value="1000000">X</num><num value="200000">CC</num>, latitudo, qua cognoscitur, <num value="386000">CCCLXXXVI</num>. </p>
+    </div>
+    <div type="cap" n="15">
+     <p n="1.15.1"> Sarmatia, Scythia Taurica. Hae finiuntur ab oriente iugis montis Caucasi, ab occidente
+      flumine Borysthene, a septentrione oceano, a meridie provincia Pontica. Longitudo m.p.
+      DCCCCLXXX, latitudo <num value="700000">DCC</num>XV. </p>
+    </div>
+    <div type="cap" n="16">
+     <p n="1.16.1"> Asiae pars citerior finitur ab oriente <supplied>. . . . . . . . . . . . . . . . . . . . .
+       . .</supplied>
+     </p>
+    </div>
+    <div type="cap" n="16b">
+     <p n="1.16b.1">
+      <supplied>. . . . . . . . . . . . . . .</supplied> litoribus Asiae, ab occidente Graecia, a
+      septentrione mari Aegaeo, a meridie Cretico et Carpathico. Longitudo m. p. DCC, latitudo <num value="400000">CCCC</num>. </p>
+    </div>
+    <div type="cap" n="17">
+     <p n="1.17.1"> Asiae pars superior finitur ab oriente Armenia minore, ab occidente finibus Phrygiae,
+      Lycaoniae, Pamphyliae, a septentrione provincia Pontica, a meridie mari Pamphylico, quod inter
+      Cyprum et Ciliciam est. Longitudo m.p. DXXX, latitudo <num value="220000">CCXX</num>. </p>
+    </div>
+    <div type="cap" n="18">
+     <p n="1.18.1"> Armenia et mare Caspium, quae circa gentes sunt ad oceanum finiuntur ab oriente oceano
+      Serico, ab occidente iugis montis Caucasi, a septentrione oceano, a meridie monte Tauro. In
+      longitudine m. p. CCCCLXXX, latitudine <num value="280000">CCLXXX</num>. </p>
+    </div>
+    <div type="cap" n="19">
+     <p n="1.19.1"> Syria finitur ab oriente flumine Euphrate, ab occidente mari Aegyptio, a septentrione quod
+      inter Cyprum et Syriam est <supplied>mari</supplied>, a meridie Arabia quae est inter mare
+      Rubrum et sinum Persicum. Huius spatium patet longitudine <num value="470000">CCCCLXX</num>,
+      latitudine <num value="175000">CLXXV</num>. </p>
+    </div>
+    <div type="cap" n="20">
+     <p n="1.20.1"> Aegyptus inferior finitur ab oriente Scenitarum Arabia Trogodyt<supplied>ic</supplied>e, ab
+      oriente Libya deserta, a septentrione mari Aegyptio, a meridie Aethiopia. Longitudo m. p.
+      CCCLXIIII, latitudo <num value="167000">CLXVII</num>. </p>
+    </div>
+    <div type="cap" n="21">
+     <p n="1.21.1"> Arabia Eudaemon, Pe<supplied>tra</supplied>ea inter duos sinus Arabicum et Persicum itemque
+      citra Arabicum sinum Trogodyt<supplied>ic</supplied>e, Arabia Aegypto proxima. Hae finiuntur
+      ab oriente solis sinu Persico, ab occidente Nilo, a septentrione Pharon et
+       <supplied>N</supplied>ab<supplied>ataea</supplied> Arabia, a meridie oceano Erythro. Patet in
+      longitudine m. p. <num value="1000000">X</num> CLX, in latitudine <num value="930000">DCCCCXXX</num>. </p>
+    </div>
+    <div type="cap" n="22">
+     <p n="1.22.1"> Mesopotamia finitur ab oriente flumine Tigri, ab occidente flumine Euphrate, a septentrione
+      Tauro, a meridie mari Persico. Longitudo m. p. CCCC, latitudo <num value="360000">CCCLX</num>.
+     </p>
+    </div>
+    <div type="cap" n="23">
+     <p n="1.23.1"> Media, Parthia, Persis finiuntur ab oriente flumine Indo, ab occidente flumine Tigri, a
+      septentrione Tauro, a meridie mari Rubro. Longitudo m. p. <num value="1000000">X</num>
+      CCCCXXI, latitudo <num value="920000">DCCCCXX</num>. </p>
+    </div>
+    <div type="cap" n="24">
+     <p n="1.24.1"> India ulterior finitur ab oriente flumine Gange et oceano Persico, ab occidente flumine
+      Indo, a septentrione monte Tauro, a meridie oceano Indico. Longitudo <num value="3000000">XXX</num>
+      <num value="300000">CCC</num>, latitudo <num value="1000000">X</num>
+      <num value="200000">CC</num>. </p>
+    </div>
+    <div type="cap" n="25">
+     <p n="1.25.1"> Africa Carthaginensis et Numidia finiuntur ab oriente Syrti minore, ab occidente flumine
+      Amsaga, a septentrione mari Africo, a meridie oceano. Longitudo <num value="570000">DLXX</num>X, latitudo <num value="200000">CC</num>. </p>
+    </div>
+    <div type="cap" n="26">
+     <p n="1.26.1"> Gaetulia et Mauritania finiuntur ab oriente flumine Amsaga, ab occidente oceano Atlantico,
+      a septentrione mari Africo, a meridie mari oceano Aethiopico. In longitudine m.p. <num value="1100000">XI</num> XXX, in latitudine <num value="462000">CCCCLXII</num>. </p>
+    </div>
+    <div type="cap" n="27">
+     <lg n="1.27.1">
+      <l>Hoc opus egregium, quo mundi summa tenetur,</l>
+      <l>Aequora quo, montes, fluvii, freta, portus et urbes</l>
+      <l>Signantur, cunctis ut sit cognoscere promptum</l>
+      <l>Quicquid ubique latet, clemens genus, inclita proles, </l>
+      <l>Ac per saecla pius, totus quem vix capit orbis, </l>
+      <l>Theodosius princeps venerando iussit ab ore</l>
+      <l>Confici, ter quinis aperit cum fascibus annum, </l>
+      <l>Supplices hoc famuli, dum scribit, pingit et alter, </l>
+      <l>Mensibus exiguis, veterum monumenta secuti, </l>
+      <l>In melius reparamus opus culpamque priorum</l>
+      <l>Tollimus ac totum breviter comprehendimus orbem. </l>
+      <l>Sed tamen hoc tua nos docuit sapientia princeps. </l>
+     </lg>
+    </div>
+   
+
+  </div>
+</body></text>
+</TEI>
+</teiCorpus>
