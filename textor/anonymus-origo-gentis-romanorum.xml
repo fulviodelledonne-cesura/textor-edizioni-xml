@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Origo gentis Romanorum</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/anonymus-origo-gentis-romanorum</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000381">Valentini R. - Zucchetti G., Codice topografico della Città di Roma, I, Roma 1940, 269-281..</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Origo gentis Romanorum: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-783, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Sara Centrella; Codifica XML: Nadia Rosso. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: Valentini R. - Zucchetti G., Codice topografico della Città di Roma, I, Roma 1940, 269-281..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="ptext" n="ptext"><head>EX QVO PRIMVNI IN ITALIA REGNARE COEPERVNT</head>
+    <p>Picus, Saturni filius, regnavit agro Laurentino usque ad eum locum ubi nunc Roma est, ann. .XXXVIII. Eo tempore ibi nec oppida nec vici erant, sed passim habitaverunt.</p>
+    <p>Faunus, Pici filius, eisdem locis regnava annis .XLIIII. Eo tempore Hercules, cum ab Hispania reverteretur, aram quae est Romae ad forum Boarium posuit et dedicavit, eo quod Cacum, filium Vulcani, ibi in spelunca sua occiderat.</p>
+    <p>Latinus isdem locis regnavit <gap/> Hic ex suo nomine civessuos Latinos appellavit. Hoc regnante Troia capta est, unde Aeneas, Veneris et Anchisae filius, venit et se cum Latino iunxit, unaque bellum gesserunt advcrsus Rutulos. Eo proelio Latinus occisus est et regnum eius penes Aeneam remansit.</p>
+    <p>Aeneas oppidum condidit Lavinium ibique regnavit annis tribus.Ascanius, Aeneae filius, regnava annis .XXXVI. Albam longam condidit.</p>
+   </div>
+   
+   <div type="ptext" n="ptext-2"><head>REGES ALBANI</head>
+    <p>Postumus Silvius, Aeneae nepos, regnavit ann.XXXVII. Ab hoc postea prognati Albae regnaverunt ac Silvi sunt cognominati. Aeneas Silvius regnavit annos .XXXI.</p>
+    <p>Latinus .XI.<lb/>
+     Alba .xxvIIII.<lb/>
+     Appius .XLI.<lb/>
+     Capys .xxvIII.<lb/>
+     Campeius .xxI.<lb/>
+     Titus .vIII.<lb/>
+     Agrippa .LI.<lb/>
+     Adventinus .xxxvIII.<lb/>
+     Procas .vIII.<lb/>
+     Amulius .LI.<lb/>
+     Remus Silvius regnavit .xvII. Eum Romulus interfecit.</p>
+   </div>
+   
+   <div type="ptext" n="ptext-3"><head>REGES ROMANORVM NVMERO VIII</head>
+    <p>Romulus, Martis et Iliae filius, regnavit annos .xxxvIII. Vrbem Romam condidit .XI. kal. maii, qui dies appellatur Parilia. Hic .x. menses in annum constituit a marcio in decembrem. Mille iuvenes de plebe Romana legit, quos milites appellavit, et centumseniores, quos senatores dixit. Congiarium dedit congium vini inter homines .xII. Hic cum natat ad paludem Caprae, subito nusquam conparuit. In numerum deorum sublatus, deus Quirinus appellatus est.</p>
+    <p>Titus Tatius, dux Sabinorum, una cum Romulo regnavit annosquinque. Hic Tarpeiam, virginem Vestalem, vivam armis defoditeo quod secreta Romuli ei propalare noluisset.</p>
+    <p>Numa Pompilius regnavit ann .XLI. Pontifices, virgines Vestales instituit. Hic duos menses ad .x. menses Romuli instituitianuarium diis superis, februarium diis inferis. Hic prior homi-nibus adinvenit grabata, mensas, sellas, candelabra. Congiarium dedit scortinos asses et militibus donativum aere incisum dipondium semis.</p>
+    <p>Tullius Hostilius regnavit annos .xxxII. Hic prior censumegit edictoque suo cavit ut quicumqne temporibus ipsius falsum fecisset, daret pro capite suo dimidium verbecem.</p>
+    <p>Marcius Philippus regnavit ann. .xxxvI. Congiarium dedit assem semis et militibus donativum dipondium semis. Ostiam coloniam condidit.</p>
+    <p>L. Tarquinius Priscus regnavit annos .xxvIII. Hic cum fun-damenta Capitolii cavaret, invenit caput humanum literis ruscis scriptum CAPVT • OLIS • REGIS, unde hodieque Capitolium appellatur. Hic prior Romanis duo paria gladiatorum edidit, quae comparavit per annos .xxvII.</p>
+    <p>Servius Tullius, serva natus, regnavit ann. .XLV. Hic votumfecit ut quotquot annos regnasset, tot ostia ad frumentum publicum constitueret.</p>
+    <p>Tarquinius Superbus regnavit ann. .xxv. Hic prior hominibus invenit lautumias, tormenta, fustes, metalla, flagella, carceres, exilia. Ipse prior exilium meruit. Inter duos pontes a populo Romanofuste mactatus <del>est</del> et positus in circo Maximo sub delfinos.</p>
+   </div>
+   
+   <div type="ptext" n="ptext-4"><head>NOMINA DICTATORVM</head>
+    <p>P. Cornelius Scipio Africanus. Fabius Maximus. Apulius Claudius. Popilius Laenas. Valerius Publicola. Pocapeius Maximus. Aeneas Iulius. Sulla Felix. Barbatus. Scipio Nasica. Aemilius Paulus. Fabius Cincinnatus. Decimus. Titus Marius. Q. Lutatius Catus. Marius Rutulus. Valerius Corvinius. Cornelius Scipio. P. Decius. Q. Fabius. Metellus Pius. Marius. Licinius Salinator. Curius Dentatus. Iulius Brutus.</p>
+   </div>
+   
+   <div type="ptext" n="ptext-5"><head>IMPERIA CAESARVM</head>
+    <p>C. Iulius Caesar imperavit annos .III. menses .vII. dies .VI. Congiarium dedit den .c. Occisus curia Pompeia.</p>
+    <p>Divus Octavianus Augustus imperavit annos .LVI. menses .IIII. diem unum. Congiarium dedit ter den.CCCLXII. semis. Hoc imperante navis Alexandrina primum in portu Romano introivit nomine acatus, qui attulit frumenti modios .cccc., vectores .MCC.piper, linteamen, carta, vitria et opoliscum cum sua sibi base, qui est in circo Maximo, altum pedes .LXXXVIII. semis. Excessit Nola. Tiberius Caesar imperavit annos .XXII. menses .VII. dies .XXVIII. Congiarium dedit den. .LXXII. semis. Hoc imperante in civitate Fidenis populo spectante amphitheater ruit et oppressa homines IIII.ccv. Excessit Miseno.</p>
+    <p>C. Gallicula imperavit annos III menses .VIII. dies .XII. Congiarium dedit den. .LXXII. semis et de basilica lulia sparsa aureos et argenteos, in qua rapina perierunt homines .xxxII..ccXLVII. et spada. Occisus Palatio.</p>
+    <p>Tiberius Claudius imperavit annos III menses .VIIII. dies XXVII. Congiarium dedit den. .LXXV. Hoc imperante primum venerarii et malefici comprehensi sunt; homines .XLV., mulieres .LXXXV, ad supplicium ducti sunt. Hic metas in circo Maximo deauravit . Excessit Palatio.</p>
+    <p>Nero imperava annos .XIIII. menses .v. dies .XXVIII. Congiarium dedit den. .c. Hoc imperante fuit polyfagus narione Alexandrinus, nomine <del>H</del>arpocras, qui manducavit pauca: aprum coctum, gallinam vivam cum suas sibi pinnas, ova .c., pineas .c., clavos galligares, vitrea fracta, thallos de scopa palmea, mappas .IIII., porcellum lactantem, manipulum feni, et adhuc esuriens esse videhatur. Nero occisus via Patinarla.</p>
+    <p>Galba imperava menses .VIIII. dies .XII. Congiarium promisit, sed non dedit. Hic domum suam deposita et horrea Galhae instituic. Decollatus foro Romano iacuit.</p>
+    <p>Otho imperavit dies .xc. Ipse se Brixellis interfecit Vitellius imperavit menses .VIIII. dies .XI. Occisus Palatio.</p>
+    <p>Divus Vespasianus imperavit annos .XII. menses .VIII. dies .xxvIII. Congiarium dedit den. .LXXV. Hic prior tribus gradibus amphitheatnan dedicavit. Excessit Curibus Sabinis.</p>
+    <p>Dívus Titus imperavit annos   Hic amphitheatro a tribus gradibus patris sui duos adiecit. Excessit Curibus Sabinis cubiculo patris.</p>
+    <p>Domitianus imperavit annos .XVII. menses .v. dies .v. Congiarium dedit ter den. LXXV. Hoc imperante multae operae publicae fabricatae sunt: atria VII, borrea piperataria, ubi modo at basilica Constantiniana et borrea Vespasiani, templum Castorum et Minervae, portam Capenam, gentem Flaviam, Divorum, Iseum et Serapeum, Minervam Chalcidicam, Odiura, Minuciam veterem, Stadium, et thermas Titianas et Traianas, Amphitheatrum usque ad clypea, templum Vespasiani et Titi, Capitolium, Senatum, ludos IIII, Palatium, Metam sudantem et Panteum, Occisus Palatio.</p>
+    <p>Nerva imperavit annos .v. menses .IIII. diem unum. Congiarium dedit den. .LXXV. et funeraticum plebi urbane instituit den. .LXII. semis. Excessit hortis Salustianis.</p>
+    <p>Traianus imperavit annos .XIX. menses .IIII. dies .XXVII. Congiarium dedit den. .DCL. Hoc imperante mulieres in thermis Traianis laverunt. .VII. idus iulias excessit Selinunti.</p>
+    <p><del>H</del>adrianus imperavit annos .xx. menses .x. dies XIIII. Congiarium dedit den. .M. Hoc imperante templum Romae et Veneris fabricatum est. Excessit Bais veteribus.</p>
+    <p>Antoninus Pius imperavit annos .xxII. menses .VIII. dies .XXVIIII. Congiarium dedit den. DCCC. Hoc imperante circensibus Apollina ribus partectorum columna ruit et oppressa hornines .m.CXII. Excessit Lorio.</p>
+    <p>Divus Verus imperavit annos .VII menses .VIIII. dies .XII. Congiarium dedit den..cccc. Hoc imperante scrofa porcellum peperit in effigiem elefanti. Excessit Altino.</p>
+    <p>Marcus Antoninus imperavit annos .XVIIII. menses .XI. dies .XIIII. Congiarium dedit. den. .DCCCL. Hoc imperante instrumenta debitorum lisci in foro Romano arserunt per dies .xxx. Excessit Pannonia superiore.</p>
+    <p>Commodus imperavit annos .XVI. menses .VIIII. dies .XII. Congiarium dedit. den. .DCCCL. Hoc imperante thermae Commodianae dedicatae sunt. Excessit domo Victiliana.</p>
+    <p>Pertinax imperavit dies .LXXV. Congiarium dedit den. .CL. Excessit Palatio.</p>
+    <p>Iulianus imperavit dies .Lxv. Occisus Palatio.</p>
+    <p>Divus Severus imperavit annos .XVII. menses .XI. dies .XXVIII. Congiarium dedit den. .MC. Hoc imperante Septizonium et thermae Severianae dedicatae sunt. Excessit Britaniae.</p>
+    <p>Geta imperavit menses .x. dies .XII. Occisus Palatio.</p>
+    <p>Antoninus Magnus imperavit annos .VI.menses .II. dies .xv. Congiarium dedit den. .cccc. Hoc imperante ianuae circi ampliatae sunt et tbermae Antoninianae dedicatae sunt. Hic suam matrern babuit Excessit inter Edessam et Carras.</p>
+    <p>Macrinus imperavit annum unum, menses .IIII. dies .II. Congiarium dedit den. .CL. Hoc imperante amphitheater arsit. Occisus Arcelaida.</p>
+    <p>Antoninus <del>H</del>eliogaballus imperavit annos .VI. menses .VIIII. dies .XVIIII. Congiarium dedit den. .CCL. <del>H</del>eliogaballium dedicaturn est. Occisus Romae.</p>
+    <p>Alexander imperavit annos .XIIII. menses .VIIII. dies .IX. Congiarium dedit den. .DC. Hoc imperante fuit polyfigus, nazione Italus, qui manducavit pauca: cistam, lactucas, vascellum sardinarium, sardas .x., melopepories .LXX. T<del>h</del>lallos de scopa palmea, mappas .IIII., panes castrenses .IIII., cistam, cardos cum suas cibi spinas, et ebibit vini graecana<del>ci cadum</del> plenum et venit ad remplum Iasurae et ebibit labrum plenum et adhuc esuriens esse videbatur. Et thermae Alexandrinae dedicatae sunt. Alexander occisus Mogontiaco.</p>
+    <p>Maximinus imperavit annos .III. menses .IIII. dies duos. Congiarium dedit den. .CL. Hoc imperante magna pugna fuit cum Romanis et praetorianis. Occisus Aquileia.</p>
+    <p>Duo Gordiani imperaverunt dies .xx. Excesserunt Africae.</p>
+    <p>Pupenius et Balbinus imperaverunt dies .XCIX. Congiarium dederunt den. .CCL. Occisi Romae.</p>
+    <p>Gordianus imperavit annos .v. menses .v. dies .v. Congiarium dedit den. .CCCL. Hoc imperante mula hominem comedit. Agonem Minervae instituit. Excessit finibus Part<del>b</del>iae.</p>
+    <p>Duo Philippi imperaverunt annos .v. menses .v. dies .XXIX. Congiarium dederunt den. .CCCL. Hi seculares veros in circo Maximo ediderunt. Occisus senior Verona, iunior Romae in castris praetoriis.</p>
+    <p>Decius imperavit annum unum, menses .V. dies .XVIIII. Congiarium dedit den .CCL. Hoc imperante thermae Commodianae dedicatae sunt. Occisus praetorio Abrypto.</p>
+    <p>Gallus et Volusianus imperaverunt annos .II. menses .IIII. dies .XI. Congiarium dederunt den. .CCL. His imperantibus magra mortalitas fuit. Occisi in foro Flamini.</p>
+    <p>Aemilianus imperavit dies .LXXXVIII. Occisus ponte Sanguinario.</p>
+    <p>Gallienus cum Valeriano imperavit annos .XIIII. menses .IIII. dies .XXVIIII. Valerianus occisus in Syria. Gailienus congiarium dedit den. .M.CCL. et binionem aureum. Occisus Mediolano.</p>
+    <p>Claudius imperavit annum unum, menses .IIII. dies .XIIII. Congiarium dedit den. .CCL. Excessit Sirmi.</p>
+    <p>Quintillus imperavit dies .LXXVII. Congiarium promisi sed non dedit. Occisus Aquilegia.</p>
+    <p>Aurelianus imperavit annos .v. menses .IIII. dies .XX. Congiarium dedit den. .D. Hic muro urbem cinxit, templum Solis et castra in campo Agrippae dedicavit, genium populi Romani aureum in rostra posuit. Porticus thermarum Antoniniarum arserunt et fabricatum est. Panem, oleum et sal populo itissit dari gratuite. Agonem Soli instituit. Occisus Caenophrurio.</p>
+    <p>Tacitus imperavit menses .VIII. dies .XII. Occisus Ponto.</p>
+    <p>Florianus imperavit dies .LXXXVIIII. Occisus Tharso.</p>
+    <p>Probus imperavit annos .VI. menses .II. dies .XII. Hoc imperante senatores agitaverunt in circo Maximo missus .XIIII. Occisus Sirmi.</p>
+    <p>Carus imperavit menses .x. dies .V. Excessit Seleucia Babyloniae.</p>
+    <p>Carinus et Numerianus imperaverunt annos .II. menses .XI. dies .II. Congiarium dederunt den. .D. His imperantibus fames magna fuit et operae publicae arserunt: Senatum, forum Caesaris, basilicam Iuliam et Graecostadium. Occisus campo Margense.</p>
+    <p>Diocletianus et Maximianus imperaverunt annos .XXI. menses .XI. dies .XII. Congiarium dederunt den. .M.DL His imperantibus multae operae publicae fabricatae sunt: Senatum, forum Caesaris, basilica Iulia, scaena Pompei, porticus .II., nymfea .III., tempia .II. Iseum et Serapeum, arcum novum, rhermas Diocletianas. Sparserunt in circo aureos et argenteos. Partectorum podius ruit et oppressit homines .XIIII.; et mulier nomine Irene peperit pueros tres et puellam. Regem Persarum cum omnibus gentibus et tunicas eorum ex margaritis numero .XXXII. circa tempia domini posuerunt. Elephantes .XIIII., agitatores .VI., equos .CCL. in urbem adduxerunt. Excessit Diocletianus Salonis, Maximianus in Gallia.</p>
+    <p>Constantius et Maximianus imperaverunt annos .XVI. menses .VIIII. dies .XII. Congiarium ded. bis den. .M.D. Constantius excessit in Gallia, Maximianus in Dardania.</p>
+    <p>Severus imperavit annos .III. menses .IIII. dies .xv. Ipse se interfecit via Latina miliario .III.</p>
+    <p>Maxentius imperavit annos .VI. Hoc imperante templum Romae arsit et fabricatum est. Thermas in Palatio fecit et circum in catecurobas. Fames magna fuit. Romani traxerunt militem Moesiacum et occisi sunt Romani a militibus hominess .VI. Romanis omnibus aurum indixit et dederunt. Fossatum aperuit,sed non perfecit. Occisus ad pontem Mulvium in Tiberim.</p>
+    <p>Maximinus imperavit annos .IX. menses .VIIII. dies .VI. Occisus Tarso.</p>
+    <p>Licinius imperavit annos .xv. menses .IIII. dies .XVI. Occisus Thessalonica.</p>
+   </div>
+</body></text>
+</TEI>
+</teiCorpus>
