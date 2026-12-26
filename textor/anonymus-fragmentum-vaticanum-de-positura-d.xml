@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Fragmentum Vaticanum de positura, de chria, de poemate, de versu, de accentibus</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/anonymus-fragmentum-vaticanum-de-positura-d</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000221">Caesii Bassi De metris et Atilii Fortunatiani De metris Horatianis a c. di G. Morelli, Hildesheim 2011-2012 (Collectanea Grammatica Latina 11), vol.1, pp. 47-51.</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Fragmentum Vaticanum de positura, de chria, de poemate, de versu, de accentibus: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-714, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); transcodifica di base da rtf a xml-tei: Piero Colombo - Step srl; Testo: Marinone, CD-GL, adeguato su edizione Morelli; Adeguamento testo su nuova edizione: Alice Borgna; Controllo marcatura XML-TEI: Alice Borgna. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: Caesii Bassi De metris et Atilii Fortunatiani De metris Horatianis a c. di G. Morelli, Hildesheim 2011-2012 (Collectanea Grammatica Latina 11), vol.1, pp. 47-51.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+   <head>Fragmentum Vaticanum de positura, de chria, de poemate, de versu, de accentibus</head>
+   <div type="section">
+    <head>
+     <hi rend="bold"> De positura</hi></head>
+    <p> Distinctio est temporis et sensus finitio; subdistinctio est nec temporis nec sensus
+     finitio; mora est requies animi. Inter distinctionem et subdistinctionem et moram hoc interest,
+     quod distinctio perfectum sensum declarat, subdistinctio inferri aliquid significat, mora
+     reficit lectorem simulque sensibus lumen accommodat. </p>
+   </div>
+   <div type="section">
+    <head>
+     <hi rend="bold"> De chria</hi>
+    </head>
+    <p> Chria est dicti uel facti praecipua memoratio: facti, ut: <lb/> «Diogenes, cynicus
+     philosophus, cum animaduertisset pueros nobiles inhumane cibum appetentes, paedagogum eorum
+     scipione percussit». <lb/> Dicti autem chria in tres species diuiditur: est enim praepositiua,
+     ut: «Titus Genucius Cipus dixit uiros bonos scire oportere male agere, sed non agere»,
+     percunctatiua, ut: «M. Porcius Cato interrogatus, quid ita post quadragesimum annum litteras
+     Graecas disceret, dixit: ‛non ut doctus, sed ut ne indoctus moriar’»; refutatiua, ut: «Antisthenes, cynicus philosophus, cum oluscula lauaret et animaduertisset Aristippum Cyrenaeum
+     philosophum cum Dionysio, tyranno Siculorum, ingredientem, dixit: ‛Aristippe, si his contentus
+     esses, non regis pedes sequereris’. cui respondit Aristippus: ‛at tu si posses commode cum rege
+     loqui, non his contentus esses’». <lb/> Adicitur his quartum quoque genus, quod Graece <foreign xml:lang="grc">δεικτικόν</foreign>
+     <supplied>dicitur</supplied>, Latine demonstratiuum dici potest, ut: «Achilles interrogatus,
+     quem ad modum uicisset Hectorem, arma ostendit» quam quidam in facti speciem redegerunt. <lb/>
+     Est item et coniunctiua, ut: «Diogenes, cynicus philosophus, cum manu haurientem rusticum ad
+     potandum aquam uidisset, poculum, quod in pera gerebat, abiecit et dixit: ‛hoc ego leuior esse
+     iam possum’». </p>
+    <milestone unit="page" n="p. 274 vol. VI Keil"/>
+   </div>
+   <div type="section">
+    <head>
+     <hi rend="bold"> De poemate</hi>
+    </head>
+    <p> Poema est narratio numeris et uersibus con<del>n</del>exa. Poesis est poematum series
+      <supplied><gap/></supplied> qualitatis rebus gestis. Poetice est facultas uersificationibus
+     fingendis. Poematum uersificationes laudantur grauis et plena, aequalis et temperata, subtilis
+     et circumspecta, florida et uenusta, quibus contrariae sunt tumida et dissoluta, exilis et
+     fucosa. Poeseos genera sunt tria, actuale, narratiuum, coniunctiuum. Actuale est quod Graeci
+      <foreign xml:lang="grc">δραματικόν</foreign> dicunt, ubi poeta <supplied><gap/></supplied>
+     <supplied>epos sive dactylicum, epigramma. iambica</supplied> lyrica, tragoedia, satyrica,
+     praetextata, comoedia, tabernaria, Atellana,
+     R<supplied>h</supplied>int<supplied>h</supplied>onica, mimica. </p></div>
+   <div type="section">
+     <head><hi rend="bold"> De uersu</hi></head>
+    <p> Versus est pedum certa mensura. Genera uersuum sunt nouem. Princeps genus uersuum heroicum,
+     quod et epos dicitur et dactylicon; alterum, quod iambicon dicunt, unde Graecos uersus
+     trimetros nos senarios dicimus; tertium, quod trochaicon appellatur; quartum, quod anapaesticon
+     dicitur, aptum choris et tragicae dignitati; quintum, quod antispasticon vocant, unde plures
+     meli componuntur; sextum contrarium, quod choriambicon nominant; septimum ionicon <foreign xml:lang="grc">ἀπὸ μ<supplied>ε</supplied>ίζονος</foreign> aptum sotadicis uersificationibus
+     et mollibus uersibus; octauum, quod <supplied>ionicon<foreign xml:lang="grc"> ἀπ’
+       ἐλάσ</foreign></supplied><foreign xml:lang="grc">σονος </foreign> dicitur, et hoc ad rhythmum
+     tibicinum conuenit; nonum, quod paeonicon appellatur. </p>
+   </div>
+   <div type="section">
+    <head>
+     <hi rend="bold"> De accentibus</hi>
+    </head>
+    <p> Accentus sunt tres, acutus, grauis et circumflexus. Reliqui enim quattuor, longus, breuis,
+     lenis, adspiratus, tenores potius quam accentus dictionis sunt existimandi. Nam omnis syllaba,
+     quae aliquem trium superiorum sibi uindicat, utique alias ingenitam sibi habet aut longitudinem
+     aut breuitatem aut lenitatem aut adspirationem. quae si accentus essent, pariter duo syllaba in
+     una constare non possent. </p>
+    <milestone unit="page" n="p. 275 vol. VI Keil"/>
+    <p> Longum accentum transuersa I littera notat, breuem <supplied>C</supplied> sursum spectans.
+     Sed in illis <supplied>sonos, in his</supplied> tempora dinosci uidemus. <lb/>
+      A<supplied>d</supplied>spirationem H <supplied>ad</supplied>scripta praestabit; si adscripta
+     non erit, siccitatem. <lb/> His adiciunt hyphen fere, cum duo uerba quasi in unum
+      pronuntiatione<supplied>m</supplied> colligimus, et formam eius hanc faciunt
+      <supplied>U</supplied>: utri<supplied>u</supplied>sque uerbi<del>s</del> proximas litteras
+     inflexa subter uirgula iungunt, ut est: <lb/> <quote type="poetry">«Turnus ut anteUuolans»</quote>.
+     Item apostropho<supplied>n</supplied>, cum uocalem ultimam subtrahimus: hanc sic notant ’, ad caput eius
+     consonantis, cui uocalis subtracta est, inflexam uirgulam quae ad eam spectat apponunt: <lb/> <quote type="poetry">«‛tanton’ me crimine dignum <lb/> duxisti?»</quote>. </p>
+   </div>
+  </div>
+</body></text>
+</TEI>
+</teiCorpus>
