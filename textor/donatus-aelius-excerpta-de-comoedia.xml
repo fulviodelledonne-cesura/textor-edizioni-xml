@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Excerpta de comoedia</title>
+    <author>Donatus, Aelius</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/donatus-aelius-excerpta-de-comoedia</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.facetia">
+      <catDesc xml:lang="it">Arguzia e urbanità. Motti arguti, battute pronte, scherzo garbato (facete, urbane, iocose).</catDesc>
+      <catDesc xml:lang="en">Wit and urbanity</catDesc>
+     </category>
+     <category xml:id="an.sapientia">
+      <catDesc xml:lang="it">Sapienza e prudenza. Saggezza nel giudicare, nel consigliare e nel provvedere, accortezza nelle decisioni (nel Panormita: sapienter, prudenter, sagaciter, attente, perite).</catDesc>
+      <catDesc xml:lang="en">Wisdom and prudence</catDesc>
+     </category>
+     <category xml:id="an.virtus">
+      <catDesc xml:lang="it">Virtù e onestà (in generale). La virtù nominata in generale, l’onestà, la probità, la lode delle qualità morali.</catDesc>
+      <catDesc xml:lang="en">Virtue and honesty (in general)</catDesc>
+     </category>
+     <category xml:id="an.avaritia">
+      <catDesc xml:lang="it">Avidità (vizio). Il contrario della liberalità: avarizia, cupidigia, rapacità.</catDesc>
+      <catDesc xml:lang="en">Greed (vice)</catDesc>
+     </category>
+     <category xml:id="an.luxuria">
+      <catDesc xml:lang="it">Lussuria e intemperanza (vizio). Il contrario della temperanza: lussuria, lusso, libidine, intemperanza.</catDesc>
+      <catDesc xml:lang="en">Lust and intemperance (vice)</catDesc>
+     </category>
+     <category xml:id="an.gravitas">
+      <catDesc xml:lang="it">Gravità e dignità. Serietà e dignità nel parlare e nel comportarsi, autorevolezza (graviter, auctoritas).</catDesc>
+      <catDesc xml:lang="en">Gravity and dignity</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.politica">
+     <desc>Concetti politici — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.exemplar">
+      <catDesc xml:lang="it">Esemplarità del principe (exemplar mundi). Il principe come modello e specchio per i sudditi e per il mondo: exemplar, speculum, norma.</catDesc>
+      <catDesc xml:lang="en">Exemplarity of the prince (exemplar mundi)</catDesc>
+     </category>
+     <category xml:id="an.fortuna">
+      <catDesc xml:lang="it">Fortuna. La fortuna avversa o propizia con cui la virtù del principe si misura.</catDesc>
+      <catDesc xml:lang="en">Fortune</catDesc>
+     </category>
+     <category xml:id="an.gloria">
+      <catDesc xml:lang="it">Gloria e fama. La gloria e la fama come fine e premio dell’azione virtuosa, la memoria presso i posteri.</catDesc>
+      <catDesc xml:lang="en">Glory and fame</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+     <category xml:id="an.rif.giudizio">
+      <catDesc xml:lang="it">lode o biasimo di chi scrive</catDesc>
+      <catDesc xml:lang="en">praise or blame by the writer</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000150">Aeli Donati quod fertur commentum Terenti, accedunt Eugraphi commentum et Scholia bembina, recensuit P. Wessner, Lipsiae vol. I 1902, 22-31..</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-24c68e09b95f" ana="#an.facetia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-e0cf859b47df" ana="#an.sapientia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-388b9cb02b7b" ana="#an.virtus">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-de2382c2b7ea" ana="#an.avaritia">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-cfee23ce8a7a" ana="#an.luxuria">Nota: Contesto (giudizio di chi scrive): vizio</seg>
+<seg type="analisi" corresp="#an-be735be7daff" ana="#an.gravitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-2808dca2d05e" ana="#an.gravitas">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-0936c5e48481" ana="#an.facetia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-6e2986ae3eae" ana="#an.facetia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Excerpta de comoedia: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-663, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Tommaso Brusasca e Beatrice Strona; Codifica XML: Nadia Rosso. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: Aeli Donati quod fertur commentum Terenti, accedunt Eugraphi commentum et Scholia bembina, recensuit P. Wessner, Lipsiae vol. I 1902, 22-31..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="lib" n="V"> <div type="cap" n="1"><p n="V.1.1"> Comoedia est fabula diuersa instituta continens affectuum ciuilium ac priuatorum, quibus discitur, quid sit in uita utile, quid contra euitandum. Hanc Graeci sic definiuerunt ‘<foreign xml:lang="grc">κωμῳδία ἐστὶν <supplied>ἰδιωτικῶν πραγμάτων</supplied> περιοχὴ ἀκίνδυνος</foreign>’.<lb/>
+    <hi rend="italic">Comoediam esse Cicero ait imitationem uitae, <seg xml:id="an-9c69a0ee17a0" type="politica" subtype="exemplar" ana="#an.exemplar">speculum</seg> consuetudinis, imaginem ueritatis.</hi></p></div>
+    
+    <div type="cap" n="2"><p n="V.2.1"> Comoediae autem more antiquo dictae, quia in uicis huiusmodi carmina initio agebantur apud Graecos — ut in Italia compitaliciis ludicris —, <hi rend="italic">admixto pronuntiationis modulo, quo, dum actus commutantur, populus attinebatur</hi>, <foreign xml:lang="grc">ἀπὸ τῆς κώμης</foreign>, hoc est ab actu uitae hominum, qui in uicis habitant ob mediocritatem <seg xml:id="an-d75ede9c8dc4" type="politica" subtype="fortuna" ana="#an.fortuna">fortunarum</seg>, non in aulis regiis, ut sunt personae tragicae. </p></div>
+    
+    <div type="cap" n="3"><p n="V.3.1"> <hi rend="italic">Comoedia autem, quia poema sub imitatione uitae atque morum similitudine compositum est, in gestu et pronuntiatione consistit.</hi></p></div>
+    
+    <div type="cap" n="4"><p n="V.4.1"> <hi rend="italic">Comoediam apud Graecos dubium est quis primus inuenerit, apud Romanos certum: et comoediam et tragoediam et togatam primus Liuius Andronicus repperit.</hi></p></div>
+    
+    <div type="cap" n="5"><p n="V.5.1"> <hi rend="italic">Aitque esse comoediam cotidianae uitae <seg xml:id="an-f1a1cb7e2e35" type="politica" subtype="exemplar" ana="#an.exemplar">speculum</seg>, nec iniuria. Nam ut intenti <seg xml:id="an-d2cf735c3d32" type="politica" subtype="exemplar" ana="#an.exemplar">speculo</seg> ueritatis liniamenta facile per imaginem colligimus, ita lectione comoediae imitationem uitae consuetudinisque non aegerrime animaduertimus.</hi></p></div>
+    
+    <div type="cap" n="6"><p n="V.6.1"> Huius autem originis ratio ab exteris ciuitatibus moribusque prouenit. Athenienses namque Atticam custodientes elegantiam cum uellent male uiuentes notare, in uicos et compita ex omnibus locis laeti alacresque ueniebant ibique cum nominibus singulorun uitia publicabant, unde nomen compositum, ut <hi rend="expanded">comoedia</hi> uocaretur. </p></div>
+    
+    <div type="cap" n="7"><p n="V.7.1"> Haec autem carmina in pratis mollibus primum agebantur. Nec deerant praemia, quibus ad scribendum doctorum prouocarentur ingenia; sed et actoribus munera offerebantur, quo libentius iucundo uocis flexu ad dulcedinem commendationis uterentur: caper namque pro dono his dabatur, quia animal uitibus noxium habebatur. A quo etiam tragoediae nomen exortum est. Nonnulli autem ex amurca, olei faece, quae est humor aquatilis, tragoediam <supplied>quasi trygodiam</supplied> dici uocarique maluerunt. </p></div>
+    
+    <div type="cap" n="8"><p n="V.8.1"> Qui lusus cum per artifices in honorem Liberi patris agerentur, etiam ipsi comoediarum tragoediarumque scriptores huius dei uelut praesens numen colere uenerarique coeperunt. Cuius rei probabilis ratio exstitit. Ita enim carmina incohata proferebantur, ut per ea laudes eius et facta gloriosa celebrari proferrique constaret. </p></div>
+    
+    <div type="cap" n="9"><p n="V.9.1"> Tum paulatim <seg xml:id="an-0805cd583e66" type="politica" subtype="gloria" ana="#an.gloria">fama</seg> huius artis increbruit. Thespis autem primus haec scripta in omnium notitiam protulit, postea Aeschylus secutus prioris exemplum <unclear/>publicauit. De quibus ita Horatius in arte poetica loquitur</p>
+     <lg n="V.9.2"><l>‘ignotum tragicae genus inuenisse Camenae</l>
+      <l>dicitur et plaustris uexisse poemata Thespis,</l>
+      <l>quae canerent agerentque peruncti faecibus ora.</l>
+      <l>Post hunc personae pallaeque repertor honestae</l>
+      <l>Aeschylus et modicis instrauit pulpita tignis</l>
+      <l>et docuit magnumque loqui nitique coturno.</l>
+      <l>Successit uetus his comoedia non sine multa</l>
+      <l>laude: sed in uitium libertas excidit et uim</l>
+      <l>dignam lege regi. Lex est accepta chorusque</l>
+      <l>turpiter obticuit sublato iure nocendi.</l>
+      <l>Nil intemptatum nostri liquere poetae:</l>
+      <l>nec minimum meruere decus uestigia Graeca</l>
+      <l>ausi deserere et celebrare domestica facta,</l>
+      <l>uel qui praetextas uel qui docuere togatas.’</l></lg></div></div>
+   
+   <div type="lib" n="VI"> <div type="cap" n="1"><p n="VI.1.1"> Fabula generale nomen est: eius duae primae partes, tragoedia et comoedia. <supplied>Tragoedia</supplied>, si Latina argumentatio sit, praetexta dicitur. Comoedia autem multas species habet: aut enim palliata est aut togata aut tabernaria aut Atellana aut mimus aut Rinthonica aut planipedia. </p></div>
+    
+    <div type="cap" n="2"><p n="VI.2.1"> Planipedia autem dicta ob humilitatem argumenti eius ac uilitatem actorum, qui non coturno aut socco nituntur in scaena aut pulpito sed plano pede, uel ideo quod non ea negotia continet, quae personarum in turribus aut in cenaculis habitantium sunt, sed in plano atque in humili loco. </p></div>
+    
+    <div type="cap" n="3"><p n="VI.3.1"> Personati primi egisse dicuntur comoediam Cincius Faliscus, tragoediam Minucius Prothymus. </p></div>
+    
+    <div type="cap" n="4"><p n="VI.4.1"> Omnium autem comoediarum inscripta ex quattuor rebus omnino sumuntur: nomine, loco, facto, euentu. nomine, ut Phormio <del>Hecyra</del> Curculio Epidicus; loco, ut Andria Leucadia Brundisina; facto, ut Eunuchus Asinaria Captiui; euentu, <supplied>ut</supplied> Commorientes Crimen Heautontimorumenos. </p></div>
+    
+    <div type="cap" n="5"><p n="VI.5.1"> Comoediarum formae sunt tres: palliatae Graecum habitum referentes, togatae iuxta formam personarum habitum togarum desiderantes, quas nonnulli tabernarias uocant, Atellanae salibus et <seg xml:id="an-24c68e09b95f" type="virtu" subtype="facetia" ana="#an.facetia #an.rif.azione">iocis</seg> compositae, quae in se non habent nisi uetustatum elegantias. </p></div></div>
+   
+   <div type="lib" n="VII"> <div type="cap" n="1"><p n="VII.1.1"> Comoedia autem diuiditur in quattuor partes: prologum, <foreign xml:lang="grc">πρότασιν, ἐπίτασιν, καταστροφήν</foreign>.</p></div>
+    
+    <div type="cap" n="2"><p n="VII.2.1"> Prologus est prima dictio, a Graecis dicta <foreign xml:lang="grc">πρῶτος λόγος</foreign> uel antecedens ueram fabulae compositionem elocutio, <foreign xml:lang="grc"><supplied>ὁ πρὸ τοῦ δράματος λόγος</supplied></foreign>. Eius species sunt quattuor:
+     <foreign xml:lang="grc">συστατικός</foreign> commendatiuus, quo poeta uel fabula commendatur;<lb/>
+     <foreign xml:lang="grc">ἐπιτιμητικός</foreign> relatiuus, quo aut aduersario maledictum aut populo gratiae referuntur;<lb/>
+     <foreign xml:lang="grc">δραματικός</foreign> argumentatiuus, exponens fabulae argumentum;<lb/>
+     <foreign xml:lang="grc">μικτός</foreign> mixtus, omnia haec in se continens. </p></div>
+    
+    <div type="cap" n="3"><p n="VII.3.1"> <hi rend="italic">Inter prologum et prologium quidam hoc interesse uoluerunt, quod prologus est, ubi aut poeta excusatur aut fabula commendatur, prologium autem est, cum tantum de argumento dicitur.</hi></p></div>
+    
+    <div type="cap" n="4"><p n="VII.4.1"> <foreign xml:lang="grc">Πρότασις</foreign> est primus actus fabulae, quo pars argumenti explicatur, pars reticetur ad populi exspectationem tenendam; <foreign xml:lang="grc">ἐπίτασις</foreign> inuolutio argumenti, cuius elegantia conectitur; <foreign xml:lang="grc">καταστροφή</foreign> explicatio fabulae, per quam euentus eius approbatur. </p></div></div>
+   
+   <div type="lib" n="VIII"> <div type="cap" n="1"><p n="VIII.1.1"> In plerisque fabulis priora ponebantur ipsarum nomina quam poetarum, in nonnullis poetarum quam fabularum, cuius moris diuersitatem antiquitas probat. Nam cum primum aliqui fabulas ederent, ipsarum nomina pronuntiabantur, antequam poetae pronuntiaretur, ne aliqua inuidia ab scribendo deterreri posset. Cum autem per editionem multarum poetae iam esset auctoritas adquisita, rursus priora nomina poetarum proferebantur, ut per ipsorum uocabula fabulis attentio adquireretur. </p></div>
+    
+    <div type="cap" n="2"><p n="VIII.2.1"> Actas diuersis ludis manifestum est inscribi. Nam sunt ludorum species quattuor, quos aediles curules munere publico curant: Megalenses, magnis dis consecrati, quos Graeci <foreign xml:lang="grc">μεγάλους</foreign> appellant; funebres, ad attinendum populum instituti, dum pompa funeri decreta in honorem patricii uiri plene instruitur; plebei, qui pro salute plebis eduntur; Apollinares, Apollini consecrati. </p></div>
+    
+    <div type="cap" n="3"><p n="VIII.3.1"> <hi rend="italic">In scaena duae arae poni solebant: dextera Liberi, sinistra eius dei, cui ludi fiebant. Vnde Terentius in Andria ait ‘ex ara sume hinc uerbenas tibi’.</hi></p></div>
+    
+    <div type="cap" n="4"><p n="VIII.4.1"> <hi rend="italic">Vlixen pilleatum semper inducunt, siue quod aliquando insaniam simulauit, quo tempore tectum se esse uoluit, ne agnitus cogeretur in bella prodire, seu ob singularem <seg xml:id="an-e0cf859b47df" type="virtu" subtype="sapientia" ana="#an.sapientia #an.rif.azione">sapientiam</seg>, qua tectus munitusque plurimum sociis profuit; huius enim <seg xml:id="an-388b9cb02b7b" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">uirtus</seg> erat animi semper decipientis ingenium. Nonnulli Ithacae incolas sicut Locros pilleatos fuisse commemorant.</hi></p></div>
+    
+    <div type="cap" n="5"><p n="VIII.5.1"> <hi rend="italic">Achillis et Neoptolomi personae diademata habent, quamuis numquam regalia sceptra tenuerunt. Cuius argumenti probatio talis inducitur, quod numquam cum reliqua Graeciae iuuentute ad gerenda cum Troianis bella sacramenta coniurationis inierunt nec umquam sub Agamemnonis imperio fuerunt.</hi></p></div>
+    
+    <div type="cap" n="6"><p n="VIII.6.1"> <hi rend="italic">Comicis senibus candidus uestitus inducitur, quod is antiquissimus fuisse memoratur, adulescentibus discolor attribuitur. Serui comici amictu exiguo teguntur paupertatis antiquae gratia uel quo expeditiores agant. Parasiti cum intortis palliis ueniunt. Laeto uestitus candidus, aerumnoso obsoletus, purpureus diuiti, pauperi phoenicius datur. Militi chlamys purpurea, puellae habitus peregrinus inducitur. Leno pallio colore uario utitur, meretrici ob <seg xml:id="an-de2382c2b7ea" type="virtu" subtype="avaritia" ana="#an.avaritia #an.rif.giudizio">auaritiam</seg> luteum datur.</hi></p></div>
+    
+    <div type="cap" n="7"><p n="VIII.7.1"> <hi rend="italic">Syrmata dicta sunt ab eo quod trahuntur, quae res ab Ionica <seg xml:id="an-cfee23ce8a7a" type="virtu" subtype="luxuria" ana="#an.luxuria #an.rif.giudizio">luxuria</seg> instituta est. Eadem in luctuosis personis incuriam sui per neglegentiam significant.</hi></p></div>
+    
+    <div type="cap" n="8"><p n="VIII.8.1"> <hi rend="italic">Aulaea quoque in scaena intexta sternuntur, quod pictus ornatus ex Attalica regia Romam usque perlatus est; pro quibus siparia aetas posterior accepit. Est autem mimicum uelum, quod populo obsistit, dum fabularum actus commutantur.</hi></p></div>
+    
+    <div type="cap" n="9"><p n="VIII.9.1"> Deuerbia histriones pronuntiabant, cantica uero temperabantur modis non a poeta sed a perito artis musicae factis. Neque enim omnia isdem modis in uno cantico agebantur sed saepe mutatis, ut significant qui tres numeros in comoediis ponunt, qui tres continent ‘mutatis modis cantici’. </p></div>
+    
+    <div type="cap" n="10"><p n="VIII.10.1"> Eius qui modos faciebat nomen in principio fabulae post scriptoris et actoris superponebatur. </p></div>
+    
+    <div type="cap" n="11"><p n="VIII.11.1"> Huiusmodi carmina ad tibias fiebant, ut his auditis multi ex populo ante dicerent, quam fabulam acturi scaenici essent, quam omnino spectatoribus ipsius antecedens titulus pronuntiaretur. Agebantur autem tibiis paribus, id est dextris aut sinistris, et imparibus. Dextrae autem tibiae sua <seg xml:id="an-be735be7daff" type="virtu" subtype="gravitas" ana="#an.gravitas #an.rif.azione">grauitate</seg> seriam comoediae dictionem praenuntiabant, sinistrae <del>Serranae</del> acuminis leuitate <seg xml:id="an-0936c5e48481" type="virtu" subtype="facetia" ana="#an.facetia #an.rif.azione">iocum</seg> in comoedia ostendebant. Vbi autem dextra et sinistra acta fabula inscribebatur, mixtim <seg xml:id="an-6e2986ae3eae" type="virtu" subtype="facetia" ana="#an.facetia #an.rif.giudizio">ioci</seg> et <seg xml:id="an-2808dca2d05e" type="virtu" subtype="gravitas" ana="#an.gravitas #an.rif.giudizio">grauitates</seg> denuntiabantur. </p></div></div>
+</body></text>
+</TEI>
+</teiCorpus>
