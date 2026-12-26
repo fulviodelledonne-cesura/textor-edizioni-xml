@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Notitia urbis Constantinopolitanae</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/anonymus-notitia-urbis-constantinopolitanae</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000374">Geographi latini minores, collegit, recensuit, prolegomenis instruxit A. Riese, Heilbronne 1878, 133-139..</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Notitia urbis Constantinopolitanae: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-780, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Beatrice Strona; Codifica XML: Nadia Rosso. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: Geographi latini minores, collegit, recensuit, prolegomenis instruxit A. Riese, Heilbronne 1878, 133-139..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="pr" n="pr"><head>Praefatio.</head>
+    <p>Saepe litteris dediti, quos pro ingenii facultate latentium rerum cura sollicitat, nunc peregrina gentium nunc secreta terrarum curiosius animo peragrante metiuntur, ne quid ad familiaris scientiae detrimentum relinquatur ignotum, inertiae esse ducentes, si lateat homines quod in orbe consistit humano. Illis igitur terrena passibus, freta stadiis, caelestia coniectura captantibus, brutum et desidem iudicavi, cum totius absit mundi cura, urbis etiam Constantinopolitanae, in qua vivendi palaestra est, latere notitiam; quam supra conditoris laudem THEODOSII invicti principis, in navam faciem vetustate detersa, ita virtus et cura decoravit, ut eius perfectioni, quamvis sit quispiam diligens, nihil possit adiungere. Vniversis igitur eius partibus diligenter inspectis, corporum quoque eidem inservientium recensito numero, fidem rerum omnium notitia circumscribente signavi, ut admirantis intentio singulis edocta monumetis, amplitudine quoque tantae felicitatis attonita fateatur, huic urbi nec laudem sufficere nec amorem.</p></div>
+   
+   <div type="section" n="2"><head>Regio prima.</head>
+    <p>Prima regio longa, situ plana, in angustum <supplied>producitur</supplied> a palatii inferiore parte contra theatrum maius euntibus, dextro latere declivis in mare descendit, regiis nobiliumque domiciliis clara.</p>
+    <p>Continet in se: idem palatium magnum, lusorium, palatium Placidianum, domum Placidiae Augustae, domum nobilissimae Marinae, thermas Arcadianas.</p>
+    <p>Vicos sive angiportus viginti novem, domos centum decem et octo, porticus perpetuas duas, balneas privatas quindecim, pistrina publica quattuor, pistrina privata quindecim, gradus IIII.</p>
+    <p>Curatorem unum, qui totius regionis sollicitudinem gerat. Vernaculum unum velut servum in omnibus et internuntium regionis. Collegiatos viginti quinque, qui e diversis corporibus ordinati incendiorum solent casibus subvenire. Vicomagistros quinque, quibus per noctem tuendae urbis cura mandata est.</p></div>
+   
+   <div type="section" n="3"><head>Regio secunda.</head>
+    <p>Secunda regio ab initio theatri minoris post aequlitatem sui latenter molli sublevata clivo mox ad mare praecipitiis abrupta descendit.</p>
+    <p>Continet in se: ecclesiam magnam, ecclesiam antiquam, senatum, tribunal purpureis gradibus exstructum, thermas Zeuxippi, theatrum, amphitheatrum.</p>
+    <p>Vicos sive angiportus triginta quattuor, domos nonaginta et octo, porticus magnas quattuor, balneas privatas tredecim, pistrina privata quattuor, gradus IIII.</p>
+    <p>Curatorem unum, vernaculum unum, collegiatos triginta quinque, vicomagistros quinque.</p></div>
+   
+   <div type="section" n="4"><head>Regio tertia.</head>
+    <p>Tertia regio plana quidem in superiore parte, utpote in ea circi spatio largius explicato, sed ab eius extrema parte nimis prono clivo mare usque descendit.</p>
+    <p>Continet in se eundem circum maximum, domum Pulcheriae Augustae, portum novum, porticum semirotundam quae ex similitudine fabricae sigma Graeco vocabulo nuncupatur, tribunal fori Constantini.</p>
+    <p>Vicos septem, domos nonaginta quattuor, porticus magnas quinque, balneas privatas undecim, pistrina privata novem . . . . . .</p>
+    <p>Curatorem unum, vernaculum unum, collegiatos viginti et unum, vicomagistros quinque.</p></div>
+   
+   <div type="section" n="5"><head>Regio IIII.</head>
+    <p>Regio quarta a miliario aureo, collibus dextra laevaque surgentibus, ad planitiem usque valle ducente perducitur.</p>
+    <p>Continet in se: idem miliarium aureum, Augusteum, basilicam, nymphaeum, porticum Phanionis, Liburnam marmoream navalis victoriae monumentum, ecclesiam sive martyrium sancti Menae, stadium, scalam Timasi.</p>
+    <p>Vicos XXXV, domos trecentas septuaginta quinque, porticus magnas quattuor, balneas privatas septem, pistrina privata quinque, gradus septem.</p>
+    <p>Curatorem unum, vernaculum unum, collegiatos XL, vicomagistros quinque.</p></div>
+   
+   <div type="section" n="6"><head>Regio V.</head>
+    <p>Regionis quintae non modica pars in obliquioribus posita locis planitie excipiente producitur; in qua necessaria civitatis aedificia continentur.</p>
+    <p>Continet in se: thermas Honorianas, cisternam Theodosianam, prytaneum, thermas Eudocianas; strategium in quo est forum Theodosiacum et obeliscus Thebaeus quadrus; horrea olearia, Nymphaeum, horrea Troadensia, horrea Valentiaca, horrea Costantiaca, portum prosphorianum, scalam Chalcedonensem.</p>
+    <p>Vicos viginti tres, domos centum octaginta quattuor, porticus magnas VII, balneas privatas undecim, pistrina publica septem, pistrina privata duo, gradus novem, macellos duos.</p>
+    <p>Curatorem unum, vernaculum unum, collegiatos quadraginta, vico magistros quinque.</p></div>
+   
+   <div type="section" n="7"><head>Regio VI.</head>
+    <p>Regio sexta, brevi peracta planitie, reliqua in devexo consistit; a foro namque Constatini scalam usque sive traiectum Sycenum porrigitur spatiis suis.</p>
+    <p>Continet in se: columnam purpuream Constantini, senatum eiusdem loci, neorium, portum, scalam Sycenam.</p>
+    <p>Vicos vigenti duos, domos quadringentas octoginta quattuor, porticum magnam unam, balneas privatas novem, pistrinum publicum unum, pistrina privata decem et septem, gradus decem et septem.</p>
+    <p>Curatorem unum, vernaculum unum, collegiatos quadraginta novem, vicomagistros quinque.</p></div>
+   
+   <div type="section" n="8"><head>Regio septima.</head>
+    <p>Regio septima in conparatione superioris planior, quamvis et ipsa circa lateris sui extremitatem habeatur in mare declivior. Haec a parte dextera columnae Constantini usque ad forum Theodosii continuis extensa porticibus et de latere aliis quoque pari ratione porrectis, usque ad mare velut se ipsam inclinat et ita deducitur.</p>
+    <p>Habet autem in se: ecclesias tres, hoc est Irenen, Anastasiam, et sancti Pauli; columnam Theodosii intrinsecus usque ad summitatem gradibus perviam; equites magnos duos, partem eiusdem fori <supplied>Theodosiani</supplied>, thermas Carosianas.</p>
+    <p>Vicos octoginta quinque, domos septingentas undecim, porticus magnas sex, balneas privatas XI, pistrina privata XII, gradus XVI.</p>
+    <p>Curatorem unum, vernaculum unum, collegiatos octoginta, vicomagistros quinque.</p></div>
+   
+   <div type="section" n="9"><head>Regio VIII.</head>
+    <p>Octava regio ex parte tauri, nulla maris vicinitate contermina; angustior magis quam lata spatia sua in longitudinem producta conpensat.</p>
+    <p>Continet in se: partem fori Constantini, porticum sinistram taurum usque, basilicam Theodosianam, Capitolium.</p>
+    <p>Vicos viginti unum, domos centum octo, porticus maiores quinque, balneas privatas decem, pistrina privata quinque, gradus V, macellos duos.</p>
+    <p>Curatorem unum, vernaculum unum, collegiatos XVII, vicomagistros quinque.</p></div>
+   
+   <div type="section" n="10"><head>Regio nona.</head>
+    <p>Regio nona prona omnis et in notum deflexa extensi maris litoribus terminatur.</p>
+    <p>Continet in se: ecclesias duas Caenopolim et Homonoeam, horrea Alexandrina, domum nobilissimae Arcadiae, thermas Anastasianas, horreum Theodosianum.</p>
+    <p>Vicos XVI, domos centum sedecim, porticus maiores duas, balneas privatas XV, pistrina privata XV, pistrina publica IIII, gradus IIII.</p>
+    <p>Curatorem unum, vernaculum unum, collegiatos triginta octo, vicomagistros quinque.</p></div>
+   
+   <div type="section" n="11"><head>Regio decima.</head>
+    <p>Regio decima in aliud civitatis latus <supplied>versa</supplied> a nona regione platea magna velut fluvio interveniente dividitur. Est vero tractu planior nec usquam praeter maritima loca inaequalis, longitudini eius latitudine non cedente.</p>
+    <p>Continet in se: ecclesiam sive martyrium sancti Acacii, thermas Constantinianas, domum Augustae Placidiae, domum Augustae Eudociae, domum noblissimae Arcadiae, nymphaeum maius.</p>
+    <p>Vicos viginti, domos sexcentas triginta sex, porticus maiores sex, balneas privatas <supplied>XXII</supplied>, pistrina publica duo, pistrina privata sedecim, gradus XII.</p>
+    <p>Curatorem unum, vernaculum unum, collegiatos nonaginta, vicomagistros quinque.</p></div>
+    
+    <div type="section" n="12"><head>Regio undecima.</head>
+     <p>Regio undecima, spatio diffusa liberiore, nulla parte mari sociatur; est vero eius extensio tam plana, quam etiam collibus inaequalis.</p>
+     <p>Continet in se: martyrium Apostolorum, palatium Flaccillianum, domum Augustae Pulcheriae, bovem aereum, cisternam Arcadiacam, cisternam Modestiacam.</p>
+     <p>Vicos VIII, domos quingentas tres, porticus maiores quattuor, balneas privatas quattuordecim, pistrinum publicum unum, pistrina privata tria, gradus septem.</p>
+     <p>Curatorem unum, vernaculum unum, collegiatos triginta septem, vicomagistros quinque.</p></div>
+    
+    <div type="section" n="13"><head>Regio duodecima.</head>
+     <p>Regio duodecima portam a civitate petentibus in longum plana omnis constitit, sed latere sinistro mollioribus clivis deducta maris confinio terminatur; quam moenium sublimior decorat ornatus.</p>
+     <p>Continet in se: portam auream, porticus Troadenses, forum Theodosiacum, columnam itidem intra se gradibus perviam, monetam, portum Theodosiacum.</p>
+     <p>Vicos undecim, domos trecentas sexaginta tres, porticus maiores tres, balneas privatas quinque, pistrina privatas quinque, gradus VIII.</p>
+     <p>Curatorem unum, vernaculum unum, collegiatos decem et septem, vicomagistros quinque.</p></div>
+    
+    <div type="section" n="14"><head>Regio tertia decima.</head>
+     <p>Tertia decima regio Sycena est, quae sinu maris angusto divisa societatem urbis navigiis frequentibus promeretur; tota lateri montis adfixa praeter unius plateae tractum, quam subiacentium eidem monti litorum tantum praestat aequalitas.</p>
+     <p>Continet in se: ecclesiam, thermas Honorianas, forum Honorianum, theatrum, navalia.</p>
+     <p>. . . . ., domos quadringentas triginta unam, porticum maiorem unam, balneas privatas quinque, pistrinum publicum unum, pistrina privata quattuor, gradus VIII.</p>
+     <p>Curatorem unum, vernaculum unum, collegiatos XXXIIII, vicomagistros quinque.</p></div>
+    
+    <div type="section" n="15"><head>Regio XIIII.</head>
+     <p>Regio sane licet in urbis quarta decima numeretur parte, tamen quia spatio interiecto divisa est, muro proprio vallata alterius quodammodo speciem civitatis ostendit. Est vero progressis a porta modicum situ planum, dextro autem latere in clivum surgente usque ad medium fere plateae spatium nimis pronum; unde mare usque mediocris haec, quae civitatis continet partem, explicatur aequalitas.</p>
+     <p>Continet in se: ecclesiam, palatium, nymphaeum, thermas, theatrum, lusorium, pontem sublicium sive ligneum.</p>
+     <p>Vicos undecim, domos centum sexaginta septem, porticus maiores duas, balneas privatas quinque, pistrinum publicum unum, gradus quinque.</p>
+     <p>. . . . . . . . . . . . . . . . . . . . . . . .</p></div>
+    
+    <div type="section" n="16"><head>Collectio civitatis.</head>
+     <p>Cognita urbe per partes, fas est etiam situm conclusae iam universitatis aperire, ut magnificentiae unicum decus non solum videatur opere et manu confectum, sed etiam conspirantibus elementis naturae felicitate munitum. Providentia ergo divina tot futurorum hominum domiciliis consulente, longo tractu in promunturii qualitatem spatiosior terra, faucinus Pontici maris apposita, sinuosis portuosa lateribus, angustior latitudine, circumflui maris tutela vallatur; hoc quoque spatium, quod solum apertum maris circulus derelinquit, duplici muro acies turrium extensa custodit. Intra quas saepta civitas continet in se omnia singillatim memorata, quae nunc ad firmioris memoriae qualitatem summatim collecta referemus.</p>
+     <p>Habet ergo urbs Constatinopolitana: palatia quinque, ecclesias quattuordecim, domos divinas Augustarum sex, domos nobilissimas tres, thermas octo, basilicas duas, fora quattuor, senatus duos, horrea quinque, theatra duo, lusoria II, portus quattuor, circum unum, cisternas quattuor, nymphaea IIII.</p>
+     <p>Vicos trecentos viginti duos, domos quattuor milia trecentas octoginta octo, porticus quinquaginta duas, balneas privatas centum quinquaginta tres, pistrina publica viginti, pistrina privata centum viginti, gradus centum decem et septem, macellos quinque.</p>
+     <p>Curatores tredecim, vernaculos quattuordecim, collegiatos quingentos sexaginta, vicomagistros sexaginta quinque.</p>
+     <p>Columnam purpuream. Columnas intra se pervias duas. Colossum unum. Tetrapylum aureum unum. Augusteum. Capitolium. Monetam. Scalas maritimas tres.</p>
+     <p>Habet sane longitudo urbis a porta aurea usque ad litus maris directa linea pedum quattuordecim milia septuaginta quinque, latitudo autem pedum sex milia centum quinquaginta.</p></div>
+</body></text>
+</TEI>
+</teiCorpus>
