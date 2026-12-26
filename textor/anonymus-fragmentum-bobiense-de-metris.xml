@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Fragmentum Bobiense de metris</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/anonymus-fragmentum-bobiense-de-metris</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000200">Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 629, 9-22 (reprografischer Nachdruck der Ausgabe Leipzig 1874)..</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Fragmentum Bobiense de metris: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-694, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); transcodifica di base da rtf a xml-tei: piero colombo - step srl; Testo: Marinone, GL-CD; Controllo marcatura XML-TEI: Ermanno Malaspina. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: Grammatici Latini, VI. Scriptores artis metricae. Marius Victorinus, Maximus Victorinus, Caesius Bassus etc., ex recensione H. Keilii, Hildesheim 1961, 629, 9-22 (reprografischer Nachdruck der Ausgabe Leipzig 1874)..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+   <head>Fragmentum Bobiense de metris</head>
+   <div type="section">
+     <head>de arte metrica</head>
+    <p n="1.1"> metrum phalaecium pedibus his constat, spondeo, dactylo et tribus trochaeis. </p>
+   <p n="1.2"> metrum asclepiadeum <del>dodecasyllabum</del> his pedibus constat, spondeo, duobus choriambis
+    et pyrrichio siue iambo, quia ultima indifferenter accipitur. </p>
+   <p n="1.3"> metrum glyconium his pedibus constat, spondeo, choriambo, pyrrichio siue iambo. </p>
+   <p n="1.4"> metrum pherecratium <supplied>constat</supplied> spondeo, choriambo et syllaba. </p>
+   <p n="1.5"> metrum alcaicum constat penthemimeri iambica et duobus dactylis. </p>
+   <p n="1.6"> item sequentes uersus siue hypercatalectus iambicus siue pindaricus, qui est logaoedicus.
+    constat hypercatalectus iambicus inparibus spondiis, paribus iambis. pindaricus constat duobus
+    dactylis et duobus iambis. metrum sapphicum constat paeone II, choriambo, bacchio siue
+    amphibrachi. quartus uersus dactylo et spondio, qui uocatur adonius. <milestone unit="page" n="p. 630 vol. VI Keil"/></p>
+  </div>
+  </div>
+</body></text>
+</TEI>
+</teiCorpus>
