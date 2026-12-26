@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Fragmentum Parisinum de nominibus in ct</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/anonymus-fragmentum-parisinum-de-nominibus</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000211">Grammatici Latini, V. Artium Scriptores minores. Cledonius Pompeius Iulianus etc., ex recensione H. Keilii, Hildesheim 1961, 326, 25-30 (reprografischer Nachdruck der Ausgabe, Leipzig 1868)..</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Fragmentum Parisinum de nominibus in ct: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-704, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); transcodifica di base da rtf a xml-tei: piero colombo - step srl; Testo: Marinone, GL-CD; Controllo marcatura XML-TEI: Ermanno Malaspina. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: Grammatici Latini, V. Artium Scriptores minores. Cledonius Pompeius Iulianus etc., ex recensione H. Keilii, Hildesheim 1961, 326, 25-30 (reprografischer Nachdruck der Ausgabe, Leipzig 1868)..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+   <head>Fragmentum Parisinum de nominibus in ct</head>
+   <div type="section">
+    <head>de nomine</head>
+    <p n="1.1"> multi dixerunt quod lact dici deberet, ut apud Varronem, ea ratione quia, si lac esset
+     nominatiuus, lacis esset genetiuus, ut alec alecis. sed Caesar dixit rem ualentissimam contra
+     ipsum, id est nullum nomen duabus mutis terminari posse. c et t duae mutae sunt. Plautus namque
+     lacte tulit si melius ait. Virgilius dicit, lac dicendum est. alec autem genus est piscis. </p>
+    <milestone unit="page" n="p. 327 vol. V Keil"/>
+   </div>
+  </div>
+</body></text>
+</TEI>
+</teiCorpus>
