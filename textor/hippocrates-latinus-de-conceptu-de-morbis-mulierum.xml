@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>De conceptu (de morbis mulierum)</title>
+    <author>Hippocrates Latinus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/hippocrates-latinus-de-conceptu-de-morbis-mulierum</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.temperantia">
+      <catDesc xml:lang="it">Temperanza e moderazione. Misura nei desideri, nel cibo, nella vittoria e nella fortuna; modestia, continenza, frugalità (moderate, modeste, continenter, abstinenter, frugaliter).</catDesc>
+      <catDesc xml:lang="en">Temperance and moderation</catDesc>
+     </category>
+     <category xml:id="an.fortitudo">
+      <catDesc xml:lang="it">Fortezza e coraggio. Coraggio in battaglia e nei pericoli, fermezza fisica e morale (fortiter, animose, strenue).</catDesc>
+      <catDesc xml:lang="en">Fortitude and courage</catDesc>
+     </category>
+     <category xml:id="an.virtus">
+      <catDesc xml:lang="it">Virtù e onestà (in generale). La virtù nominata in generale, l’onestà, la probità, la lode delle qualità morali.</catDesc>
+      <catDesc xml:lang="en">Virtue and honesty (in general)</catDesc>
+     </category>
+     <category xml:id="an.diligentia">
+      <catDesc xml:lang="it">Diligenza e operosità. Cura, vigilanza, rapidità ed efficacia nell’agire (diligenter, attente, celeriter).</catDesc>
+      <catDesc xml:lang="en">Diligence and industry</catDesc>
+     </category>
+     <category xml:id="an.spes">
+      <catDesc xml:lang="it">Speranza. Virtù teologale: fiducia in Dio e nell’esito delle imprese giuste.</catDesc>
+      <catDesc xml:lang="en">Hope</catDesc>
+     </category>
+     <category xml:id="an.clementia">
+      <catDesc xml:lang="it">Clemenza e misericordia. Perdono dei vinti e dei colpevoli, mitezza nel punire, compassione (clementer, misericorditer, mansuete).</catDesc>
+      <catDesc xml:lang="en">Clemency and mercy</catDesc>
+     </category>
+     <category xml:id="an.gravitas">
+      <catDesc xml:lang="it">Gravità e dignità. Serietà e dignità nel parlare e nel comportarsi, autorevolezza (graviter, auctoritas).</catDesc>
+      <catDesc xml:lang="en">Gravity and dignity</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000117">De conceptu, Estratti di un'antica traduzione latina del Περὶ γυναικείων pseudoippocratico l. I, introduzione di I. Mazzini, testo critico di G. Flammini, rivisto da I. Mazzini Bologna 1983..</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-a465fe921e35" ana="#an.temperantia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-bdfc945df7d6" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-4eab74b60f2b" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-b4e7123b1bc5" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-8e32bc2cdf89" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-ee2dbc62cd70" ana="#an.diligentia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-4da8e72fddba" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-95023319ca4f" ana="#an.spes">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-81ffbac3637d" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-8f8b41201e55" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-62b351ebdc7f" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-cff0578f8404" ana="#an.clementia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-d98b22627b26" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-2b1d4f80d2ae" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-0970bfff6e1f" ana="#an.gravitas">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-b80712e5289f" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-b3b3403c3f00" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-27c2f717ef0a" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-cea59d9de77f" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>De conceptu (de morbis mulierum): testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-648, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Elena Menci; Codifica XML: Elena Menci. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: De conceptu, Estratti di un'antica traduzione latina del Περὶ γυναικείων pseudoippocratico l. I, introduzione di I. Mazzini, testo critico di G. Flammini, rivisto da I. Mazzini Bologna 1983..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="pr" n="pr">
+    <head>Prologus. </head>
+    <p n="pr.1">
+     <label>1</label> Praeco ueritatis et sine mendacio didasculus, sicut exinde <supplied>d</supplied>eorum semine confectus, solus in mundo Ippogrates inluminauit artem medicinae et praestitit generi humano salutem. In tantum cum praeterierat non solum Asclipeum et Sustratum et Ysocratem auum suum et patrem Araclidem et alios multos, ipse et generi mulierum praestitit salutem humanam et locutus est de curis ipsarum propter infirmitates mulierum.
+     <label>2</label> Dicit mulierem parientem uel non, parientem laboriose et in celeritate de menstruis infirmitatem, quoniam, quando mulier generat, inueniuntur apertiores uenae ad discurrendam menstruam. Plus apertiores quando post gemitum purgantur et quando descendunt omnia in corpore abundantia.
+     <label>3</label> Praeterea uentrem et mamillas discurrent aut et alia membra. Quomodo autem fit hoc? Dicit enim propter infirmitatem mulierum. Mulier autem quae generat pereclitatur et celeriter de menstruis infirmatur, quoniam generantibus apertiores inueniuntur uenae et menstruis. Apertiores autem dico fieri pos partus purgationem et si descendat abundantia de corpore et magis de uentre et de mamillis, decurrit autem et de alio corpore. <label>4</label> Necesse est autem unde plus aperire et solubilis effici in menstruis, sed et matricem magis aperire et magis infantem nascentem uiolentiam simul et dolorem praestantem, et sic istud habentem, menstrua sin<supplied>e</supplied> labores procedent mulieri, si partus sui fuerit experta. <label>5</label> Nam si et passio contingat mulieri generanti, ut non possit postea menstruis purgari, facilius dolorem concipiet, propterea si non pariat, quoniam consuetudo est matrices et corporis compleri. Hoc quae pregnantes sunt. Nam apertiora sunt membra omnia in sanguinem, si generent, post partum omnia ex corpore descendendo et spatium accipiendo sanguine sine dolore efficitur et magis si non compleantur uenae. <label>6</label> Sterilis autem mulier et sine consuetudine si est, si compleatur sanguine forte et spissiore uel si enixa fuerit et matrices apertiores efficiuntur, tunc menstrua cum labore descendunt et passiones incident multae, ut ipsa ex his menstrua excludantur, maxime si sterilis est. Habet autem haec, sicut primo a me dic<supplied>t</supplied>um est. <label>7</label> Dico autem mulieres rare carnes et molliores esse a uiris, hoc sic habentes, a uentre duci humectatem et plus et inbecillitatem corporis, ueluti si quis per aquam uel uase aquario duobus diebus concludat lanam mundam et sanguinem mundum, ponderosam tollit et pensans multo graviorem inueniet lanam de sanguine.
+    </p>
+   </div>
+   <div type="cap" n="1">
+    <p n="1.1">
+     <label>1</label> 1. Si offocatio contingat de matrice subito, contingit autem quae non uiris utuntur, sed et senioribus mulieribus quam ad eas quae leuiora membra habent, quoniam et leuiores matrices sunt. Fit autem multotiens propter hoc: si multa euacuatio fuerit de uenis uel plus laborem in se intringant, calefactae matrices ex labore auersantur uacuae effectae et inanes, quoniam euacuatio est ut et uenter ipse soluat<supplied>ur</supplied>. 
+     <label>2</label> Si multa euacuatio fuerit, girantes autem recedent super epar et communem habitant in yppocondria, quod dicunt Latini pectinale, subcadent et inde recurrent superius ad humida loca propter quem laborem et sicca plus efficitur. 
+     <label>3</label> Epar autem humectum. est et tunc coniungendo ad epar desuper effocationem praestant suscipiendo flatu qui est circa uentrem et tunc inchoant communicare ad epar, sed de capite flegma descendit in inferiore et tunc consequitur offocatio. Est autem <supplied>quando</supplied> in ipso decurso flegmatis inchoant descendere de epar et statim adquiescit offocatio. 
+     <label>4</label> Descendent autem quando consument humectatem et grave efficiuntur, tunc ex ipsis procede<del>n</del>t quod dicent Greci borborismum, et tunt descendent in inferiora loca ad expositionem. Est autem quando uenter cum ipsa humectior efficitur, quoniam ex multo tempore de capite flegma in uentre descendit.
+    </p>
+   </div>
+   <div type="cap" n="2">
+    <p n="2.1">
+     <label>1</label> 2. Si iuxta epar coniungit matricem uel yppocondria, mox offocantur et albigo de oculis ipsarum uersatur, sed et frigida efficitur, multotiens et nigra efficitur et dentes suos conterent et babas <del>et</del> per os current, sed et similes sunt ad eas, qui patiuntur heracliam.
+    </p>
+   </div>
+   <div type="cap" n="3">
+    <p n="3.1">
+     <label>1</label> 3. Si longo tempore mater coniugatur ad epar uel iuxta epar, statim offocatur mulier. Nam si euacuata fuerit et laborem sustinet in matricem, sed et uersatur, re<supplied>g</supplied>irat ad uesicam sthomachum suum et stranguriam faciunt, quod dicunt Latini dissuriam. Nullum alterum periculum sustinent, sed momento ad sanitatem peruenit, accipiendo curam. Multotiens autem ex labore uel ex asecia, id est de <seg xml:id="an-a465fe921e35" type="virtu" subtype="temperantia" ana="#an.temperantia #an.rif.azione">abstinentia</seg> ciborum, ad spinam reuersantur et dolores inferunt. 
+     <label>3</label> Si mulier corpus infirmum habeat et cum colera commixta sunt menstrua, in <supplied>hoc</supplied> cognita sunt: et nigra sunt multum uel splendida, sed et modicum procedent et citius ligantur tamquam colostra. Tunc et semen adulteratus masculi uel feminae, purgatur diebus quibus <supplied>di</supplied>dicit, ex consuetudine procedent menstrua, multis diebus pur<supplied>gatur</supplied>, febres aut<supplied>em</supplied> contingunt, quas dicunt planetas, cum obripilatione et indigestionem et dolor in sthomacho est, sed plus dolores incident. 
+     <label>4</label> Si abundanter menstrua descendent, tunc post purgationem ad modicum tempus, sicut superius exposuimus, in celeritate sanitatem accipiunt.
+    </p>
+   </div>
+   <div type="cap" n="4">
+    <p n="4.1">
+     <label>1</label> 4. Si in cura <supplied>non</supplied> contingat, omnia plus dolent quae superiora dicta sunt, sed et dolorem suscipiunt in uentrem et sub umbilico et ad inguina et cinctura et inferiora omnia et in collo et offocatio subsequitur <seg xml:id="an-bdfc945df7d6" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortis</seg> et ante oculos caligo subsequitur et purgatio superiora loca festinat, quoniam corpus inaequale habet mulier, menstrua minime consequuntur.
+    </p>
+   </div>
+   <div type="cap" n="5">
+    <p n="5.1">
+     <label>1</label> 5. Si colliritica sit mulier et menstr<supplied>u</supplied>atus cibus ad eam non delectabilis est, et contingit multa si<supplied>mp</supplied>tomata, alice, quod dicunt Latini angustias, et insomnietas et ruptuatus multus, quae vult ambulare et non potest, sed et animi frigus consequitur et adtendere vult et non potest. Tunc si contingit purgatio, sana efficitur. 
+     <label>2</label> Nam si in longinquo tempus procedat, plus dolores congregantur. Vtilissimum est autem, si uomitus cum colera contingat et uenter exponat secundum rationem praeteritam <unclear>si et colera meliorem</unclear> aut sic et cursus matricis consequitur; quoniam si <seg xml:id="an-4eab74b60f2b" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortissime</seg> aliquae passiones ex ipsis quas dicimus incidant et constricto corpore sunt, grandis periculus subsequitur.
+    </p>
+   </div>
+   <div type="cap" n="6">
+    <p n="6.1">
+     <label>1</label> 6. Si cum silentio purgatio fiat, praeterea si colera menstrua consequuntur et omnia quae contristant corpus exponantur, momento sana efficitur. Si autem nihil ex ipsis purgationibus, quas superius diximus, contingat, mortiferum periculum significat. 
+     <label>2</label> Nam si plus contingat decursum esse praeterea cum coleribus ex ipsa infirmitate superius modica et postea <seg xml:id="an-b4e7123b1bc5" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortiore</seg> et per multos dies teneat, quanto tempore plus fuerit, tanto informitates acuta<supplied>e</supplied> efficiuntur et matrix mordetur ex ipso humore ex decursione colerum deseendentium et ulceratur, sed in hoc sanatur, si curetur, sed post decursionem.
+    </p>
+   </div>
+   <div type="cap" n="7">
+    <p n="7.1">
+     <label>1</label> 7. Quibus humor in matrice contingit amplius acutior infirmitas fit et multa et maleolida et putredinosa procedent ex ipsa matrice et sicut de carne humectas descendet, sed et omnia quae superius dicta sunt amplius possunt dolere et ulcera plus acerua efficiuntur usque ad sanitatem perueniat, sed posteaquam ad sanitatem peruenerit, infructuosa remanet.
+    </p>
+   </div>
+   <div type="cap" n="8">
+    <p n="8.1">
+     <label>1</label> 8. Si mulier corpus humectum habuerit et flegmaticum, cognitum est autem si decurrerit flegma: apparet in ipsis sicut araneum tenditur et albiginosa. Hoc fit, si corpus et caput nimium flegmaticum sit mulieris et flegma non purga<supplied>tur</supplied> neque nisi utique in menstrua inueniuntur et in turbulento sanguine cum purgatione foras ueniant et si hoc sic fiat, ad duo uel tres menses sana efficitur. 
+     <label>2</label> Nam si tempus plus prolongetur, plus dolores adduntur et febres suscipiunt, Greci planetas, et fastidium aut mestitia et dolor sthomachi. 
+     <label>3</label> Praeterea si incipiant abundare menstrua et post purgationem adsilentient modicum tempus, sicut antea dictum est, et est sine periculo et omnia contingent sicut et illi, quae flegmatica menstruabatur; habet et haec decursionem flegmaticam uel aliam, sicut ego dicturus sum post modicum, et si contingit decursio, comitatur omnibus diebus subito abundanter, saepius modica et sicut de carne aqua quae descendit et in ipsa parte multa sanguinis gelata inueniuntur, quae diffusa in terra sicut acetum, quando funditur et levat bullas, ita ut sanguis ipse, sed et morsuram facit in matrice et ulcera non cum foetore nec magna neque putridinosa omnia minus, sicut ille, quas superius diximus, et tunc ad sanitatem pristinam peruenient, sed haec ipse non sine fructu sunt.
+    </p>
+   </div>
+   <div type="cap" n="9">
+    <p n="9.1">
+     <label>1</label> 9. De his quae concumbunt cum uiris et non possunt concipere, credere debemus quia non ad eas apparent menstrua, nisi utique semen quod suscipiunt post diem tertiam uel sextam uel septimam. Tunc credimus constrinctum esse os matricis et non suscipere semen, nisi secunda uel tertia die uel posteriore tempore humecta est mater auf multum in ipsa humectum est, ut semen incadens delabatur uel si sexta uel septima die semen fraciscat et fracidum descendat qua in initio non potest semen suscipere, nisi utique os eius curetur primitus et rectum efficiatur. Tunc lauari secundo uel tertio die docent matricem et caput; et omnia quae fracida sunt delabentur. Haec omnia hinc cognoscentur. 
+     <label>2</label> Qualis esse debet purgatio? Quando contingent menstrua, pannum suppositum habeat de palmo et superaspargis pollinatium cinus, ut super ipso decurrant menstrua. Esse enim debent duo panni cotidiani, unus per diem alter per noctem, et qui inquinatur per diem, lauari oportet, alia die similiter et illum qui de nocte est, sed dum fuerit nox et dies, tunc debentur lauari panni et cognoscit in ipso panno quomodo illum lauas, qualis efficitur pannus lauatus. Melius est enim in loco subobscuro et si flegma est quae obstrupat, sicut de muccos ita apparent panni, si de colera rubidus efficitur pannus; haec cognoscens subitanea et magna purgatione inferunt corpori, considerando colorem et aetatem et <seg xml:id="an-8e32bc2cdf89" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtutem</seg> et horam uel quales dietas utatur. 
+     <label>3</label> Haec medicina est omnis corporis obseruatio et matrices, quoniam ipsum epar <supplied>per</supplied> apertionem ostendit os matricis: nam si clausum est aperire oportet, dirigere. Si autem humectatae sunt matrices, exsiccare et omnino multa cura consequi, ut deponatur menstrua. 
+     <label>4</label> Quibus autem contingit ut menstrua habeant, nihil eis fieri debet, quoniam laboriosum est menstruis et quando sunt flegmatica et sicuti membrana et colerica uel putridinosa uel tenera uel alba uel papillosa adque nigra sicut carbones uel nebulosa et agra et salsa et turbulenta. Haec ipsae occasiones contingent quae obstrupant concipere matricem. 
+     <label>5</label> Quanta autem flegmatica et sicut membrana ostenduntur ex menstruis sunt et ipsae matrices carnatae sunt et os humectum habent et sputum multum et blixidum et si acetonicum quodcumque accipiat mulier, talis acer efficitur sputus et rostrum delabatum et omnia quaecumque comederent vel potum acciperent, ita fit sicut dictum est, iterum tollitur de superioribus et inflatur uenter et angustia multa. 
+     <label>6</label> De capite reuma descendit, sed et multa humectas subsequitur et oculi nigri efficiuntur et tumidi; haec omnia oportet curari per calefactionem, quod dicitur grece pyria, et multotiens prouocare ad uomitum et cibos non dare, sed ieiunet, et diutissime frecare inferiora uentris et farmaca dare omnia leuia et cibum unum <supplied>et</supplied> exercitare, cibum uero siccum dare et potum minus, sed merosum, sed et uentrem solutum facere melius. 
+     <label>7</label> Matrices autem debemus, si non ad ista dieta audiunt, purgare adiutoriis qui non morsuram praestant, quod est pessus, et ante purgationem calefacere, prius calefactione de finiculo et postea de timiamata, sed sic calefactionis addere, ut omnia fiant ipso tempore, quando sunt menstrua, et si munda et sanguinea fuerint, sic ad uirum suum accedat, si secura est de menstruis suis; utilissimum est autem quando incipiunt minuere, sed quando concumbere habet cum uiro, utatur timiamata stiptica. 
+     <label>8</label> Fumigatio autem sic est: canna, calamum ad carbones molles esse debent et spargi desuper farmacum, quod iam dictum est; quando autem spargit farmacum, canna et calamum tollat et sedeat et calefaciat. Et postquod fumauerit plumbum utatur, sed aperto ore sumitur. Et dum se leuauerit in lecto uadat et ponat ipsum plumbum et concumbat cum uiro et dum concubuerit cum uiro suo, conclusis femoribus, adsilentiet et nihil utatur, nisi farres uel succos sine sale ex aqua; hoc faciat in die qua concubuerit cum uiro et alia die si cognouerit quia semen tenuit, a tertia die recedat a multis cibis et balneis; bibat autem alfita ex aqua secundo uel tertio in die. Ista autem dieta teneat diebus sex, melius est autem si potest usque ad septima die. 
+     <label>9</label> Omni enim tempore minus se debet movere et, si delectetur ambulare, in loco plano ambulet neque cum labore sedeat, nisi in loca mollia, praeterea quando concepit et omnem dietam sie facere ussque ad dies triginta et lauacro non utatur neque satis calidum neque caput infundat. Cibos autem accipiat hos, panem, carnem palumbina, pullina, marina aut quae possunt uentrem stringere; uitare aut<supplied>em</supplied> holera quae sunt agra, uinum nigrum utatur. Carnes vero assas melius est quam coctas et domesticas et salvaticas. Haec debent fieri quando concipiunt.
+    </p>
+   </div>
+   <div type="cap" n="10">
+    <p n="10.1">
+     <label>1</label> 10. Si non concipiat secundo uel tertio et rarus corpus effectus multa humectas consecutus, certissimum est quia humectate sunt matrices. Curare autem debemus, sicut superius dictum est, usque donec siccentur. Et quando uidentur quia sicca<supplied>e</supplied> sunt, tunc medicina utile prosequere mollia, quae supra dicta sunt, et iaceant usque ubi ad naturam suam reuertantur et statim concubat cum uiro suo, quando menstrua ei non sunt satis, nisi modica et colorem bonum, et tunc ad naturam suam reuertuntur matrices et libenter concipiunt. 
+     <label>2</label> Nam si mulier in dies, quibus dictum est, fuerit passa, tunc parata mater ad semen et facile tenet; si tenet dies octo uel decem, non uadat ad uirum suum. Multotiens enim non concipiunt, fit autem hoc, quando adhuc periculum matricis est, quoniam constringit reparatas esse matrices de farmacis uel de calefactionibus abundantibus et non sustinent semen, si non sunt consuetudinariae. 
+     <label>3</label> Cognoscere autem debemus secunda uel tertia uel supra decurrens spissa et stabilia et sic muccion esse malum propter infirmitatem. Alia de matrice semen decurrit et quando talia apparent minime cura in matrice facere debemus. 
+     <label>4</label> Corpus autem omne <seg xml:id="an-ee2dbc62cd70" type="virtu" subtype="diligentia" ana="#an.diligentia #an.rif.azione">diligentius</seg> curare, quoniam abundantia talis est et conclude<supplied>n</supplied>tur omne corpus, propterea et lauacrum modicum uti, quoniam agri et salsi sunt humores, propter hoc debet ante dies supra dictos uomitum fieri, ante dies in quibus habent menstrua uenire et dieta modica, sed et omnia facere quae superius dicta sunt in cura et sic concubere cum uiro, quoniam iam has matrices curatas inueniuntur, quia et mater post conceptionem concluditur. 
+     <label>5</label> Si autem minime concipiat, cum plumbo calefacere calefactionem leuem, sicut diximus, de feniculo et purgare suppotionem pessorum, quanti possunt adtenuare matricem; post purgationem enim et calefactionem per clistirem curare debet, quantum oportet, sed omnia contraria.
+    </p>
+   </div>
+   <div type="cap" n="11">
+    <p n="11.1">
+     <label>1</label> 11. In quibus matrices ore giratum est et subcadat a latus dextro uel sinistro, fiet hoc, ut obstrepat matricem et non suscipiat semen, sed si aliquid molestum de hoc contingit, calefieri debet mater ex omnibus bene olendis. 
+     <label>2</label> Et post calefacta fuerit, inicere digitum et evelle eam a latere et post evulsa fuerit, tunc debet recta, et ore apertiorem habuerit, tunc subpotiones molles adhibenda<supplied>e</supplied> sunt, quae possint purgare et omnia facere secundum rationem quae data est.
+    </p>
+   </div>
+   <div type="cap" n="12">
+    <p n="12.1">
+     <label>1</label> 12. Si iterum extra rationem aperiatur os matrices et ipse purgationibus utantur et post purgationem clistirium et fumationes et post hoc uomitum et calefieri exhi<supplied>n</supplied>c, quae male olenda sunt, usquedum mater in loco suo reuertatur, dieta uero utenda est, quae superius dicta est.
+    </p>
+   </div>
+   <div type="cap" n="13">
+    <p n="13.1">
+     <label>1</label> 13. Si os matrices pinguis sit et spissus aut grossus et propter hoc non concipiet, sinapes coctus debet comedere ieiuna et merum parum super ipsos bibere et subponere nitrum, ciminum et resinam et ciminum cum myrram et uinum album uel cornum ceruunum conbustum et cummiscere farinas lini seminis et fenegreci duas partes in uino et dies quattuor bibat. 
+     <label>2</label> Et post hoc pausauerit, porrus coquere et super eos sedere debet aut semen de faba tribulare facias et subponere et comedat allos uirides et potum accipere mulsam et sic ad uomitum peruenire. 
+     <label>3</label> Nam si aliquid remanserit et fecerit putredinem quod praestet laesionem, atriplices saluatici<del>s</del> fructum uel succum cum melle et cimino electuarium factum oportet dari. 
+     <label>4</label> Nam si male humectae sunt in se putridines aut si non concipiat, porcaclam et adipe anserino conmiscere et subponere. In quibus sexta uel septima die semen, quod susceptum fuerit, uiri semen ipsud, fracidum currit, his contingit et flegmatis uel colerum uim descendentium; curatur enim sic, surclum, scamonia, uel peplio, quia purgantes superiora et inferiora flegma et colera, et post purgationem calefactionem de timiamate et post calefactionem et purgationem uti debet, sicut et antea dictum est, et de linozostios facere et subponere et artemisia uel argemonis et surclum album uel nigrum et quae dicta sunt de farmaco usque hic tantum. 
+     <label>5</label> Nam de dietam uero considerandum est mulieris omne corpus ita ut uel <del>sic</del> sicca potest esse mulier uel plena; et si sicca est, lauacris omnino uti et omnia quae bene cocta sunt et omnia quae sunt maritima et carnes edenda sunt, uinum autem aquatum, holera uero cocta et pingui<supplied>a</supplied> et dulcia, quoniam haec multam humectatem praestant et in omni corpore et matrice. 
+     <label>6</label> Nam si humectas est matrice, nihil opus est de ista nisi contraria neque <del>e</del> clisterium opus est neque fumare, quia plus extra naturam humectatus, nisi tantum opus est exsiccare et fumare. Nam si colerica sunt menstrua, ipsud dare quod colera purgat; nam si salsedines, lacte asininum et uinum et allium. 
+     <label>7</label> Debet enim considerare infirmitates <seg xml:id="an-4da8e72fddba" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtutis</seg> unde facta<supplied>e</supplied> sunt, quia multa<supplied>e</supplied> per <del>h</del>os manifeste ostendunt culpam quomodo non concipiant. Melius est os ipsarum primitus considerare, quia et in quibus humectas obstrepat semen in omnibus causis mulierum. 
+     <label>8</label> Nam si ex omni corpore aliquid motum fuerit uel ex matrice, confortari debent matrices, ut non sint humectae neque extra rationem siccae, nisi quae siccae sunt secundum rationem, quae humectentur et quae humectae sunt secundum mensuram, ut dissiccentur. Nam quae humectae sunt et infusae essiccare debent, ita ut, relinquentes humectatem, aliquum habeant et non in moltitudinem dissiccentur, quoniam, quaecumque extra rationem effugere debent, ut concipiant <supplied>irratio</supplied>nabilis humectatio non debet fieri neque extra rationem siccitas, nisi est in antiquo et tunc debet ad uirum suum conuerti, dum rationabiliter ista omnia fuerint percurata, quia multotiens, venientia menstrua, dicimus possse concipere, sed melius est post decursionem menstruarum, quia in ipsis diebus experimentantur, si possunt generare et ipsae sunt dominatae conceptiones. 
+     <label>9</label> Nam si non statim concipiunt, nihil strepat et in conceptione uel in aliis diebus concubere cum uiro, descendunt simul, tenentur et concepit. Nam si humectum est os matrices, non potest suscipere semen, tunc enim subpositionis agere possunt, quoniam <unclear>mersos sthomacos matrices suscipiet et aliqua parte tumore</unclear> et melius acriora subponere, quia et tenera et calidiora sunt, et sciron ipsum, quod est duritia, possunt spargere, et ipsa duritia tangatur, cito mollis efficitur, sed citius concepit.
+    </p>
+   </div>
+   <div type="cap" n="14">
+    <p n="14.1">
+     <label>1</label> 14. Si per multum tempus non concepit, menstrua apparentes tertio uel quarto die, stiptiria tribulas, conmisces merum, hirinum cum s<supplied>in</supplied>ape et subponis et habeas per dies tres et quarta fel de bubus in oleo solvis et calefacies et suppones, quod habeat diebus tribus, postea tollat et cum uiro suo concumbat.
+    </p>
+   </div>
+   <div type="cap" n="15">
+    <p n="15.1">
+     <label>1</label> 15. Si semen non suscipiat mulier, tunc, muliebria secundum naturam venientia, membranum <del>a</del> ipsum in antea est; fiet enim ex aliis causis, sed cognosces, si cum digito tangas membranum ipsud quoll descendet. 
+     <label>2</label> Suppositionem autem facies hanc, resinam, anthos calcu cum melle, in lintiamine et congrue <supplied>et</supplied> superpone filum ligatum in ipso panno, ut intus decurrat, sed postea myrta in uino cocta delaua propter haec membrana, ut in loco suo reuertantur.
+    </p>
+   </div>
+   <div type="cap" n="16">
+    <p n="16.1">
+     <label>1</label> 16. De his quae in celeritate concipiunt et exponere non possunt et adulterantur in tribus uel quattuor mensibus nulla causa apparente, neque cibum accipiendum inrationabile neque altera culpa, ut impediant adcrescendum infantem, sed et uenter ipsarum conturbatur et febres et indignatio incadet in hoc tempore, <supplied>in quo</supplied> infans adulteretur in uentre. 
+     <label>2</label> Est autem culpa, si matrices lenes efficiuntur uel si ulcera in ipsis sint, quia, si lenes sint, membrana ab ipsis separantur. quando se inchoat infans moveri; quae sustinent eum membrana rumpuntur uel sicut per uitrium aqua decurrit, sic infantium causas descendunt. 
+     <label>3</label> Nam si de lenitiae, si altera mulier minus in matrice <unclear>uel si et in uenis est</unclear>, minus congruum est, sed post inchoantia menstrua decurrere, dolor incipiet et tunc cognoscitur quia innexati sunt infantes. Nam si de his signis nihil incadat, <seg xml:id="an-95023319ca4f" type="virtu" subtype="spes" ana="#an.spes #an.rif.azione">spes</seg> enim peruendi et hoc sic habet mulier, quia non potest parere. 
+     <label>4</label> Si uis ut generet, prius considera menstrua si flegmatica sunt et si<supplied>c</supplied> cognosces hoc esse, puluere tenera subponere et sic<supplied>ca</supplied>, quando menstrua sunt, pone in sole et super effunde sanguinem; si fuerit siccum et est de colera, in ipso puluere reficiendo uiride efficitur; nam si de flegma sicut mucci et in haec omnia oportet purgari uentrem, superiora et inferiora.
+    </p>
+   </div>
+   <div type="cap" n="17">
+    <p n="17.1">
+     <label>1</label> 17. Si uis per matricem purgare et hoc uis ut concipiat, hederae grana septem uel folia, menstrua quando ueniunt, dabis potum in uino; recedentibus menstruis autem floris mali granati cocta ex uino in lauacrum suppone et meridianis horis stiptiria aegyptica, hoc est tritulas, et infusas lanas suppone usque donec sol occidat et dum tolles lauas ex uino bene olendo. 
+     <label>2</label> Fieri enim oportet decedentibus menstruis et si perpurgata fuerit mulier ex matrice, celerius concipiet, si praeterea mox cum uiris cummisceant, quoniam tune os matrices apertum est et extensum. Et post purgationem flebes trahent ad se semper, sed et eo tempore os matrices concluditur et uenas plus sanguinem habent et non similiter contrahent semen. 
+     <label>3</label> Nam semen decurrit et non minus est, non commiscetur ideoque non concepit, sed et dolor in ipsis incadet et febres lenes et <seg xml:id="an-81ffbac3637d" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtus</seg> minor et animus minor. Tunc cognoscitur quia mater reuersata est de locis suis et succadet in latus uel in inferiora loca, hoc est intestinum, sed si propter plenitudinem fit, non est periculosum. 
+     <label>4</label> Nam si fatigata est mater et pervenit ad largitudinem, tunc die<supplied>ta</supplied> caute debet ferre, carnes porcinas, palumbos, uinum nigrum ad potum et omnia quae superius dicta sunt.
+    </p>
+   </div>
+   <div type="cap" n="18">
+    <p n="18.1">
+     <label>1</label> 18. Si mulier in conceptione est duorum mensuum uel trium aut plus et menstrua in celeritate consequuntur, necesse est eam tenera effici et infirma. Est autem quando febres consequuntur in his diebus, usque donec procedent menstrua et dum inchoauerint procedere, uirides efficitur; expone<supplied>t</supplied> <del>c</del>autem modica et matrix ipsius modico aperta est eodem tempore et impedimentum facit in uentrem, quoniam in ipsa causa ex omni corpore sanguis ad matricem descendit cata modicum et stat circum giro matricis et crescit; et si aperta fuerit mater ipso tempore, tunc per mensem menstrua descendent, sicut habent consuetudinem exponere mulieres. 
+     <label>2</label> Tunc qui intra matrem est infans tenues efficitur et infirmus. Nam sine labore istum fit, mulier et infans sani sunt, sin uero infirma est, cum periculo infans exitum patitur et mulier infirmitatem longinquam habet et purgatio plus a consuetudine fit. Posteaquam adulterata fuerit mater, plus constrictionem patiendo etiam periculum patiuntur.
+    </p>
+   </div>
+   <div type="cap" n="19">
+    <p n="19.1">
+     <label>1</label> 19. De his quae facilius concipiunt. Exponere non possunt in celeritate, adulterant infantes in tertio mense uel in quarto, nihil aliquod offendentes, neque decursio in ipsis peccauit neque impedimentum faciunt infanti matrices, quoniam et uenter ipsarum conturbatur et infirmitas et febris <seg xml:id="an-8f8b41201e55" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortiter</seg> et fastidius incedit tempore in quo habent adulterari. 
+     <label>2</label> Est autem culpa haec, si matrices patiuntur inflationes et ulcera fient uel len<del>t</del>es efficiuntur, quoniam, si len<del>t</del>es sint, membrana ex ipsa<supplied>s</supplied> separantur, quomodo se inchoat infans movere, qui constitutus in matrice est. 
+     <label>3</label> Nam si propter <seg xml:id="an-cff0578f8404" type="virtu" subtype="clementia" ana="#an.clementia #an.rif.azione">lenitatem</seg> matrices mulier offendit<supplied>ur</supplied>, quoniam fieri non potest, nisi per liniciem matricis infans adulteretur, mulier in conceptionem posita, caput flegmaticum habens, uel si flegma ipsa agrum descendat in uentrem et febres consequantur lenes et infirmetur et defectio, sed si postea acutae fiant febres et fastidius subsequatur et <seg xml:id="an-d98b22627b26" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtus</seg> minuetur, necesse est in celeritate adulterari infantem. 
+     <label>4</label> Nam si et uenter decurret, statim debet subuenire. Multa sunt et alia pericula propter quae infantes adulterantur, quoniam, si mulier pregnans infirmetur aut cursum in celeritate faciat pedum uel famem habeat aut animi fugium uel si plus aut minus cibum accipiat uel si ex timore concutitur aut expauescat uel si vocem <seg xml:id="an-62b351ebdc7f" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortissimam</seg> emittat aut si cibos malos accipiat aut si plus biberit, culpabilis efficitur adulteratio <del>mater</del>, quoniam et ipsa mater naturam habet et spiritum inflationes, sed et alia simul consequuntur.
+    </p>
+   </div>
+   <div type="cap" n="20">
+    <p n="20.1">
+     <label>1</label> 20. Si mulier pregnans, si uentrem uel spinam dolor comprehendat, significat homicidium esse infantem et aborsum facere, quoniam ex humectate rumpuntur membrana. 
+     <label>2</label> Adulterantur autem infantes etiam, si quid acrum comedant uel amarum extra consuetudinem uel potum accipiant propterea si tenuus est infans extra consuetudinem, deficit, et si aliquid extra rationem accipiat mulier, ut <seg xml:id="an-2b1d4f80d2ae" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortiter</seg> conturbet uentrem, dum tenuus est infans. 
+     <label>3</label> Nam et in matrice reuma de uentre decurrit et infirmatur mulier per multum tempus et uenter crescit et maior efficitur et sic infans calefactus ex infirmitate, sed concludendo de uentre; multum minores multotiens et maiores sic adulterantur infantes. 
+     <label>4</label> Ergo non debemus mirari de mulieribus quae aborsum faciunt, quoniam custodiam eius <supplied>et</supplied> disciplinam multum debent habere, ut teneant et nutriant infantes matrice et foveantur usque ad gemitum.
+    </p>
+   </div>
+   <div type="cap" n="21">
+    <p n="21.1">
+     <label>1</label> 21. Si mulier pregnans infirmetur et fuerit colerica, sed et febres eam consequentur, alia et alia febris, sed in febribus asperis patiendo, ruster amarus efficitur simul et lingua, uirides oculi, sicut morbiregius, et ungues uirides, orina acra et fervor ex diuersis febribus, contingunt ei etiam ad tempus gemitus sui purgatio colerica et infantem infirmum, sed et ipsum similiter colericum nasci et ipse infans exponet per uentrem colera. 
+     <label>2</label> Multotiens enim fit, ut in celeritate exponat colera ipsa mulier, aut<supplied>em</supplied> nigra colera et multa et multis diebus exponet et in extremitate matrices pinguedo contingit et uenit cata modicum, sed et <supplied>non</supplied> cito spissatur; primo tempore leuior est, postea uero periculum subsequitur et purgatio minor sicut et oportet, quia, si corpore inaequalis est et menstrua minora exponuntur et mala, credere autem debemus quoniam per singulos menses colerica exponuntur menstrua et minora et ideo periculum talem habet infirmitates et signa et inmutationes, quoniam et uomitus colericus et expositio uentris talis contingit et ulcerantur matrices. 
+     <label>3</label> Custodia autem multa debet habere mulier quando hoc contingit, ut non moriatur neque infructuosa fit. Nam si nihil de his omnibus ei apparuerit nec melioratur, in tricesima prima die <supplied>moritur</supplied>. 
+     <label>4</label> Ergo antequam contingat, ante multos dies ei debemus addere farmacum qui spargit colera, anesum propter urinas, exi<supplied>nde</supplied> uomicum prouocare et uentrem clistiria clistiriare de sucis tysanarum cum melle et oua et aqua malacarum.
+    </p>
+   </div>
+   <div type="cap" n="22">
+    <p n="22.1">
+     <label>1</label> 22. Si pregnantibus septimo mense uel octauo subito uenter et mamillas succadent et lac non apparet, significat infantem mortuum esse uel uiuere et esse exi<supplied>gu</supplied>um. Nam si pregnans sit et menstrua apparent, omnino exiguus efficitur infans.
+    </p>
+   </div>
+   <div type="cap" n="23">
+    <p n="23.1">
+     <label>1</label> 23. Si mulier pregnans flegmaticum caput habeat, et dolet et febres consequuntur et <seg xml:id="an-0970bfff6e1f" type="virtu" subtype="gravitas" ana="#an.gravitas #an.rif.azione">gravitas</seg> per spinam et frigdatio et omnis corpus decurrit per uenas quando caput completur flegma; tunc coloris ipsius efficitur sicut plumbum et uomitum subsequitur cum flegma, lingua uero et urinas albas et uenter exponet album et conturbatio frigida et inmobilis efficitur et post gemitum expositio flegmatica et sicut araneum extensa hoc bene uidetur; si menstrua decurrit flegmaticam, minorem <del>et</del> tempus infirmatur. 
+     <label>2</label> Nam et periculum similiter efficitur, infirmitatem consequitur et signa et inmutationes. Contingit quoniam uomitus subsequitur flegmaticus et passiones, sicut superius ad illa dicta sunt, in longo tempore. 
+     <label>3</label> Nam si ipso ordine menstruus flegmaticus non in tantum tempore subsequa<del>n</del>tur minime ed infirmitas subsequitur et sic leuius efficiendo mulier sanatur, sed tumor consequitur usque ad pristinam sanitatem, quoniam periculosa est ista passio. 
+     <label>4</label> Nam si non exponitur purgatio, ipsa moritur a quadragesima quinta die et ideo ante illi debemus addere farmacum quod debet flegma purgare et conmiscere lacte coctum caprinum cum mel. Nam si non exaudiat passio, cardamomum, azymum, filicula et sal modicum dare, ut flegma exponat.
+    </p>
+   </div>
+   <div type="cap" n="24">
+    <p n="24.1">
+     <label>1</label> 24. Si mulier pregnans splenetica sit uel passiones, quas superius diximus habuerit, menstrua eius aquata et flegmatica fuerint et purgatio flegmatica, sicut aqua descendit multotiens multa, multotiens pauca, multotiens enim apparet et aqua sicut de carne uel sicut <del>carne</del> lauatura sanguinea carne, aliquotiens modicum spissiore, sed non gelatur. 
+     <label>2</label> Haec omnia patitur, sicut ed illa quae <del>que</del> menstrua aquata habet, sed et periculum ipsa habet et infirmitates et inmutationes contingent, quoniam contingit ad eam decursio aquata uel fraudatur ipsa purgatio et mutatur in uentre et in femoribus et in tibiis aliquotiens et in torace et periculum consequitur sicut ad illam quam superius diximus. Nam et si tumor consequitur, cnidis fructum multum in uinum optimum utere in potum secundo in die.
+    </p>
+   </div>
+   <div type="cap" n="25">
+    <p n="25.1">
+     <label>1</label> 25. Si subito generantem colera contristent, sucos de tisane dato, ros siriacum, id est ros marinum, in poto; sanatur momento.
+    </p>
+   </div>
+   <div type="cap" n="26">
+    <p n="26.1">
+     <label>1</label> 26. Si offocatio contingat subito mulieri pregnanti, fiet hoc praeterea si mulier contristetur et ieiuna; calida efficitur matrix ex ipso laborem et minus humectata consequitur infans et ipso tempore, mulierem uentrem habentem uacuum, comitatur infans ad epar et in mediana et offocationem facit <seg xml:id="an-b80712e5289f" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortissima</seg> subito, quoniam excludet omnia spiritalia quae sunt super uentrem et mulier sine voce remanet et albugines oculorum regirat, sed et omnia quae dicta sunt patitur. 
+     <label>2</label> Incho<supplied>at</supplied> autem offocatio fieri his quae in concepto sunt mulieribus, cum de capite decurrit flegma in mediana, quae dicuntur ypocondria; per os non possunt flatum ducere propter euersionem flegmatis, tunc infans reuertitur in loco suo humectatem accipiens de flegma et descendit et mulier sanatur; soluto enim, descendentem infantem in locum suum, et uenter humectatur plus mulieris. 
+     <label>3</label> Nam si non in celeritate infans descendit in locum suum, duo constringent quae patiendo dolet infans. Nam flegma, quod descendet de capite, gravat et infrigidat diu tenendo et periculum consequitur aut offocatur mulier et hoc <supplied>sic</supplied> habet. Cum mulieri pregnanti tempus veniat generandi, dolorem habet; effugere mulier ab infirmitate non potest aut quomodo contingit multotiens ueniat in latus infans uel super pedes aut <del>pedes</del> utile est exponere infantem per caput. 
+     <label>4</label> Nam per latus si <del>ue</del> ueniat, periculosa passio efficitur, sicut homo qui in uaso, habentem rostrum minorem, per ueniam mittit grana tritici et iactat uasum in latus et non potest lente efficere, sicut et mulieri periculosam passionem facit infans, si in <supplied>la</supplied>tus uersetur. Fetis autem plus periculum est, si per pedes expona<supplied>n</supplied>tur, quoniam multotiens et ipsas perierunt et infans. Est autem et hic magna culpa, ut non in celeritate exponatur, uel mortuum uel apoplecticum uel si duplicetur. 
+     <label>5</label> Mulier si concipiat, uiride efficitur, quoniam, quod utile est, et tenerum sanguinem cotidie minus facit de corpore et descendit ad infantem. Minus autem in corpore faciendo sanguis, necesse est ut mulier uiridis efficitur, quoniam per uentrem sanguis descendit et infirmior efficitur mulier et hoc ipsum sangui<supplied>ni</supplied>s praestatio est. Tunc cognoscitur quoniam plus esse et purgationem obstrepare, et uenter eius calidus efficitur et reflatat spissum et multum, praeterea quando adbreuiat partus, tunc et spina inchoat dolorem, quia commouetur omnis spina cum infante et dolor in sthomaco omni tempore; alium atque alium dolorem patitur commouendo. 
+     <label>6</label> Si uenter conflans <del>quoniam si</del> aduertetur, epar ferum coque<supplied>re</supplied> debet et accipere cum uino ciatus calidiore usque ad quartam diem uel plus. Si spina doleat, anesum et ciminum etyopicum detur in poto et calefacto utatur lauacro. Nam et si suspirius fit, sulphur quantum fabae magnitudo est, cardamomum et rutam et ciminum etyopicum, omnia tribula et dabis potum in uino ieiune, sed cibum non accipiatur, sed sub celeritate, et si ad gemitum purgatio multa est et mater collegitur et vissica et intestinus, ut neque stercus descendat neque urina decurrat, et accipiat panem subcinericium et comedat et omnia quae scripta sunt. 
+     <label>7</label> Nam si in conceptione sicca et non humida est, dabis et oleum bibere et fomentare ipso loco ex oleo calido et malvatio fiant cerota humida et unguere adipe anserino et cum oleo subponere.
+    </p>
+   </div>
+   <div type="cap" n="27">
+    <p n="27.1">
+     <label>1</label> 27. Si mulier non potest generare, fumicare finiculum et ciminum et cortices de pino.
+    </p>
+   </div>
+   <div type="cap" n="28">
+    <p n="28.1">
+     <label>1</label> 28. Si tumores fiant in matrices tempore partus, in gemitu aut post gemitum, non debemus stipti<supplied>ri</supplied>as uti, quibus et alteri medici utuntur. 
+     <label>2</label> Farmaca autem utilia sunt haec, ciminum etyopicum, quantum potest tribus complectere digitis, et anisum et apium et siseleos quinque aut sex, gligesidis parte media, herba est quam alii pionia dicunt, et in uinum album qui praeterea bene olidus est ieiune potui dabis uel radices dauci uel anetum et siseleos et radicem gligesides <supplied>ad</supplied> similitudinem, sicut superius dictum est, facis et dabis in poto aliud et petrosilino dauci, id est sementia pastenaci, et ciminum etyopicum dabis in uino potui, quantum oboli quattuor attici, uel piper, anisu, daucum, gligesidis radices, haec omnia in uino potui dabis; aliud: myrtae ramusculus duo uel tria, ciminum etyopicum, gligesidis radices, semen de lino dabis similiter in uino bibere. 
+     <label>3</label> Nam si infans tussit, sisamum frixum dabis et cum amigdolas tritas et medulla et bubula cocta dabis cum modicum salis et perungues palatum eius et de labiis eius terge murt<supplied>e</supplied>a.
+    </p>
+   </div>
+   <div type="cap" n="29">
+    <p n="29.1">
+     <label>1</label> 29. Si mulier secunda<supplied>s</supplied> sua<supplied>s</supplied> non purgat neque menstrua subsequuntur et mater dura efficitur, et dolorem habet in spinam et omnia inferiora et femora et inguina et pedes dolent et uenter exaltetur et opripilatio corporis fit ex ipsa, febres contingant acutae et ipsa mulier, si sine febribus fuerit, dieta lauetur, ut caput infundat de oleo anitino uel irino aut ciprino, cummiscere cum aqua, ex ipsa fouere corpus et in omnibus infirmitatibus parigoricum est quam maxime ad matricem. 
+     <label>2</label> Nam si febres habet, lauacrum non oportet, nisi utique calefactionibus heracleam uentrem, quod dicitur uenter maior, et spina curare. Dare autem potui farmaca quae congrua sunt ad matricem, commiscendo oua de sepia uel castorium et post dare alfita cum ruta cocta uel sucos de tysanis.
+    </p>
+   </div>
+   <div type="cap" n="30">
+    <p n="30.1">
+     <label>1</label> 30. Si mulier<supplied>i</supplied> in gemitu cum infante non procedat humectas secundum quomodo debet, melius si in capite habet humectatem e sudore in ipso gemitu, ante quam modicus dolor in capite contingit. Nam si in uentre descendat uiolenta ipsa et non in longo, periculum adtendere autem debet uenter non post gemitum; decursus uentris ueniat et omne corpus molestet et doleat, quoniam si de capite descendit reuma tempore gemitus, procedat ad purgationem et multotiens adquiescit. Nam si in uentre decurrat, periculosa expositio fit infanti. 
+     <label>2</label> Nam si purgatio mulieri modica ueniat, dolor <seg xml:id="an-b3b3403c3f00" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortissimus</seg> subsequitur in spinam et in umbilico et in omni corpore, sed intumescit statim et femora complentur humore, de ore et de naribus concurrit flegma et aqua et dolet caput et dolor nimius subsequitur et opripilatio et dentes strident et animi fugius et uenter concludetur et uesica et oculi intumescunt et caligo oculorum subsequitur. 
+     <label>3</label> Mulier autem <gap/> purgationem, in qua non libenter expositio fit, quando tumorem habet et roster ipsius concludetur; expositionem factam, quoniam si ex ipsa nulla purgatio fiat, contingent febres et opripilatio et uenter maior efficitur et dolent omnia membra eius, quam maxime uenter et dolor in stomacho et spina dolet et fastidium fit et insomnietas et ligmos, quod dicimus sugglutium, fit usque diebus quinque, utatur commiscendos porros et allia et caulos et nucleum et sucus ipsorum, sed et marina quae sunt omnia non tangat, dulce uero nihil utatur. Bibat autem lacte quantum sufficit.
+    </p>
+   </div>
+   <div type="cap" n="31">
+    <p n="31.1">
+     <label>1</label> 31. Si mulier menstrua parua habuerit, praeterea quando matrix os clausum <supplied>habet</supplied> aut <del>si</del> reuersatum aut clusum satis ex humore flegmatico, tunc mulier ex acutis febribus comprehenditur et dolor in stomacho, sed et omne corpus dolet in articulis de manibus et in spina et pedibus dolor. 
+     <label>2</label> In haec omnia plangitur et inguina dolent et omnia quae sunt extrema de corpore et calor lentus et opripilatio <seg xml:id="an-27c2f717ef0a" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortis</seg> et uomitus colericus et acessus; si inpossibilis non est cura, sana efficitur. Nam si colerica non est infructuosa remanet.
+    </p>
+   </div>
+   <div type="cap" n="32">
+    <p n="32.1">
+     <label>1</label> 32. Si matrix ulcera habeat et non purgent<supplied>ur</supplied> quomodo debet, omnia dolent et non sint ulcera <seg xml:id="an-cea59d9de77f" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortiora</seg>, minime consequitur et sanatur. 
+     <label>2</label> Debet autem consuetudo purgationis sine labore esse, ulcera non sint in matrice, quoniam in loco molli et cito sentiant et neruosa sunt. Multa autem sunt quae communicant locis ipsis infusio stomachi et mentis et consuetudo mala et non libenter uult consentire ad coitum.
+    </p>
+   </div>
+   <div type="cap" n="33">
+    <p n="33.1">
+     <label>1</label> 33. Si matrices constrictae fiant et non laxatur uenter ad purgationem, et intumescunt et dolores multi efficiuntur et dolor pessimus procedet et plus intumescet et sine occasionibus intumescent matrices et putridae uel male olendae uel nigrae atque gramosae procedent putridines, tunt et mulier menstruatur. Multotiens autem non procedent menstrua nisi morte operata, si non in celeritate uena incidatur de corpore quaecumque uel uentrem prouocet uel uomitum. Melius autem si et diuritica accipiat ad bibendum.
+    </p>
+   </div>
+</body></text>
+</TEI>
+</teiCorpus>
