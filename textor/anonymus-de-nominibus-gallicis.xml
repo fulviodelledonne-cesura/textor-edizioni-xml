@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>De nominibus gallicis</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/anonymus-de-nominibus-gallicis</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000121">Itineraria et alia geographica. Itineraria Hierosolymitana. Itineraria Romana. Geographica, edd. P. Geyer, O. Cuntz, A. Franceschini, R. Weber, L. Bieler, J. Fraipont, F. Glorie, Turnhout 1965, 409-410 (Corpus Christianorum. Series Latina, 175)..</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>De nominibus gallicis: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-650, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Beatrice Strona; Codifica XML: Nadia Rosso. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: Itineraria et alia geographica. Itineraria Hierosolymitana. Itineraria Romana. Geographica, edd. P. Geyer, O. Cuntz, A. Franceschini, R. Weber, L. Bieler, J. Fraipont, F. Glorie, Turnhout 1965, 409-410 (Corpus Christianorum. Series Latina, 175)..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="cap" n="1"><p n="1.1"> <supplied><hi rend="italic">Lugdunum</hi></supplied> − lug-dun’ desideratum montem : <supplied><hi rend="italic">lug enim desideratum</hi></supplied>, dun’ montem.</p></div>
+   
+   <div type="cap" n="2"><p n="2.1"> <supplied><hi rend="italic">Aremurensis ?</hi></supplied> − are-*mur’ ante mare : are ante, *mur dicitur mare ; <lb/>
+    - *ideo *morini marini -.</p></div>
+   
+   <div type="cap" n="3"><p n="3.1"> <supplied><hi rend="italic">Aruernum</hi></supplied> − ar-uern’ ante obsta. </p></div>
+   
+   <div type="cap" n="4"><p n="4.1"> <supplied><hi rend="italic">Rho(d)anna</hi></supplied> − rho(d)-ann’ uiolentum, nam rho(d) nimium <del><hi rend="italic">*dan iudicem - hoc et gallice, hoc et hebraice - dicitur</hi></del>.</p></div>
+   
+   <div type="cap" n="5"><p n="5.1"> <supplied><hi rend="italic">Brigio</hi></supplied> − brig’ pontem. </p></div>
+   
+   <div type="cap" n="6"><p n="6.1"> <supplied><hi rend="italic">Amberta ?</hi></supplied> − amb’ riuum ;<lb/>
+    <supplied><hi rend="italic">Interambes</hi></supplied> − inter-amb’ inter riuos. </p></div>
+   
+   <div type="cap" n="7"><p n="7.1"> <supplied><hi rend="italic">Lutrensis</hi></supplied> − lutr’ balneum. </p></div>
+   
+   <div type="cap" n="8"><p n="8.1"> <supplied><hi rend="italic">Nantoniacum</hi></supplied> − nant’ uallem ;<lb/>
+    <supplied><hi rend="italic">Trinentium</hi></supplied>   tri-nant’ tres ualles. </p></div>
+   
+   <div type="cap" n="9"><p n="9.1"> <supplied><hi rend="italic">Ananocensis ?</hi></supplied> − an ann’ paludem. </p></div>
+   
+   <div type="cap" n="10"><p n="10.1"> <supplied><hi rend="italic">Gallensis</hi></supplied> − gal’ <supplied><hi rend="italic"><foreign xml:lang="grc">χολή</foreign> ; <lb/>
+    <supplied><hi rend="italic">Vergallum ?</hi></supplied> uer-gal’</hi></supplied> <foreign xml:lang="grc">οὐέρ-χολή</foreign> siue uecordiam. </p></div>
+   
+   <div type="cap" n="11"><p n="11.1"> <supplied><hi rend="italic">Annoniacus ?</hi></supplied> − onn’ flumen. </p></div>
+   
+   <div type="cap" n="12"><p n="12.1"> <supplied><hi rend="italic">    ?    </hi></supplied> − nat’ filium. </p></div>
+   
+   <div type="cap" n="13"><p n="13.1"> <supplied><hi rend="italic">Cambaricum</hi></supplied> − camb’-are rem pro re dare. </p></div>
+   
+   <div type="cap" n="14"><p n="14.1"> <supplied><hi rend="italic">Aballo</hi></supplied> − aball’ pomum. </p></div>
+   
+   <div type="cap" n="15"><p n="15.1"> <supplied><hi rend="italic">Doria</hi></supplied> − *dor’ ostium. </p></div>
+   
+   <div type="cap" n="16"><p n="16.1"> <supplied><hi rend="italic">Crennicensis ?</hi></supplied> − <supplied><hi rend="italic">c</hi></supplied>renn’ arborem grandem. </p></div>
+   
+   <div type="cap" n="17"><p n="17.1"> <supplied><hi rend="italic">Tricasses</hi></supplied> − treic’ pedem. </p></div>
+</body></text>
+</TEI>
+</teiCorpus>
