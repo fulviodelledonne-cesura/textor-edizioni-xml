@@ -1,0 +1,640 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Curiosum Vrbis Romae</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/anonymus-curiosum-vrbis-romae</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.fortitudo">
+      <catDesc xml:lang="it">Fortezza e coraggio. Coraggio in battaglia e nei pericoli, fermezza fisica e morale (fortiter, animose, strenue).</catDesc>
+      <catDesc xml:lang="en">Fortitude and courage</catDesc>
+     </category>
+     <category xml:id="an.facetia">
+      <catDesc xml:lang="it">Arguzia e urbanità. Motti arguti, battute pronte, scherzo garbato (facete, urbane, iocose).</catDesc>
+      <catDesc xml:lang="en">Wit and urbanity</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.politica">
+     <desc>Concetti politici — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.fortuna">
+      <catDesc xml:lang="it">Fortuna. La fortuna avversa o propizia con cui la virtù del principe si misura.</catDesc>
+      <catDesc xml:lang="en">Fortune</catDesc>
+     </category>
+     <category xml:id="an.pax">
+      <catDesc xml:lang="it">Pace e concordia. Pace, concordia e tranquillità del regno come effetti del buon governo.</catDesc>
+      <catDesc xml:lang="en">Peace and concord</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.giudizio">
+      <catDesc xml:lang="it">lode o biasimo di chi scrive</catDesc>
+      <catDesc xml:lang="en">praise or blame by the writer</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000113">Libellus de regionibus Vrbis Romae, recensuit A. Nordh, Lundae 1949, 73-106. (paginarum pars sinistra)..</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-b1cbcf9c43bb" ana="#an.fortitudo">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-26b63b313088" ana="#an.facetia">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Curiosum Vrbis Romae: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-644, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Beatrice Strona e Federico Massano; Codifica XML: Nadia Rosso. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: Libellus de regionibus Vrbis Romae, recensuit A. Nordh, Lundae 1949, 73-106. (paginarum pars sinistra)..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+   <p n="1.1">REGIO I PORTA CAPENA continet:<lb/>
+Aedem Honoris et Virtutis.<lb/>
+Camenas.<lb/>
+Lacum Prometei.<lb/>
+Balneum Torquati.<lb/>
+Thermas Seuerianas et Commodianas.<lb/>
+Aream Apollinis et Splenis.<lb/>
+Vicum uitrarium.<lb/>
+Aream pannariam.<lb/>
+Mutatorium Caesaris.<lb/>
+Balneum Abascantis et Mamertini.<lb/>
+Aream carruces.<lb/>
+Aedem Martis.<lb/>
+Flumen Almonis.<lb/>
+Arcum diui Veri et Traiani et Drusi.<lb/>
+Vici X.<lb/>
+Aed̄. X.<lb/>
+Vicomaḡ. XLVIII.<lb/>
+Curat̄. II.<lb/>
+Insulae <num value="3000">III</num> CCL.<lb/>
+Dom̄. CXX.<lb/>
+Horrea XVI.<lb/>
+Balnea LXXXVI.<lb/>
+Lacos LXXXI.<lb/>
+Pistrina XX.<lb/>
+Continet pedes <num value="12000">XII</num> CCXI s.<lb/>
+    <lb/>
+REGIO II CAELEOMONTIVM continet:<lb/>
+Claudium.<lb/>
+Macellum magnum.<lb/>
+Luparios.<lb/>
+Atrium Cyclopis.<lb/>
+Cohort. V uigilum.<lb/>
+Caput Africes.<lb/>
+Arborem sanctam.<lb/>
+Castra peregrina.<lb/>
+Domum Philippi.<lb/>
+Victiliana.<lb/>
+Ludum matutinum et Daticum.<lb/>
+Spoliarium.<lb/>
+Saniarium.<lb/>
+Micam auream.<lb/>
+Vici VII.<lb/>
+Aed̄. VII.<lb/>
+Vicomaḡ. XLVIII.<lb/>
+Curat̄. II.<lb/>
+Insulae <num value="4000">IIII</num> DC.<lb/>
+Dom̄. CXXVII.<lb/>
+Horr̄. XXVII.<lb/>
+Bal̄. LXXXV.<lb/>
+Lacos LXV.<lb/>
+Pist̄. XV.<lb/>
+Continet ped̄. <num value="12000">XII</num> CC.<lb/>
+   <lb/>
+REGIO III ISIS ET SERAPIS continet:<lb/>
+Monetam.<lb/>
+Amphiteatrum qui capet loca <num value="87000">LXXXVII</num>.<lb/>
+Ludum magnum.<lb/>
+Domum Britti Praesentis.<lb/>
+Summum coragum.<lb/>
+Lacum pastorum.<lb/>
+Schola<supplied>m</supplied> quaestorum et caplatorum.<lb/>
+Thermas Titianas et Traianas.<lb/>
+Porticum Libies.<lb/>
+Castra Mysenantium.<lb/>
+Vici XII.<lb/>
+Aed̄. XII.<lb/>
+Vicomaḡ. XLVIII.<lb/>
+Curat̄. II.<lb/>
+Insulae <num value="2000">II</num> DCCLVII.<lb/>
+Domos LX.<lb/>
+Horr̄. XVIII.<lb/>
+Bal̄. LXXX.<lb/>
+Lacos LXV.<lb/>
+Pistr̄. XVI.<lb/>
+Continet ped̄. <num value="12000">XII</num> CCCL.<lb/>
+    <lb/>
+REGIO IIII TEMPLVM <seg xml:id="an-b466f0bf4ebc" type="politica" subtype="pax" ana="#an.pax">PACIS</seg> cont̄.:<lb/>
+Porticum absidatum.<lb/>
+Aura<supplied>m</supplied>.<lb/>
+Bucinum.<lb/>
+Apollinem sandaliar<supplied>i</supplied>um.<lb/>
+Templum Telluris.<lb/>
+Tigilum sororum.<lb/>
+Colosum altum pedes CII s̄., habet in capite radia VII singula pedum XXII s̄.<lb/>
+Metam sudantem.<lb/>
+Templum Romae.<lb/>
+Aedem Iobis.<lb/>
+Viam sacram.<lb/>
+Basilicam nouam et Pauli.<lb/>
+Templum Faustinae.<lb/>
+Forum transitorium.<lb/>
+Siburam.<lb/>
+Balneum Dafinidis.<lb/>
+Vici VIII.<lb/>
+Aed̄. VIII.<lb/>
+Vicomaḡ. XLVIII.<lb/>
+Curat̄. II.<lb/>
+Insulae <num value="2000">II</num> DCCLVII.<lb/>
+Dom̄. LXXXVIII.<lb/>
+Horr̄. XVIII.<lb/>
+Bal̄. LXV.<lb/>
+Lacos LXXI.<lb/>
+Pist̄. XV.<lb/>
+Cont̄. ped̄. <num value="13000">XIII</num>.<lb/>
+    <lb/>
+REGIO V EXQVILIAE cont̄.:<lb/>
+Lacum Orfei.<lb/>
+Macellum Liuiani.<lb/>
+Nymfeum Alexandri.<lb/>
+Cohort. II uigilum.<lb/>
+Ortos Pallatianos.<lb/>
+Herculem Syllanum.<lb/>
+Ampitheatrum castrensem.<lb/>
+Campum Viminalem.<lb/>
+Subager.<lb/>
+Minerbam medicam.<lb/>
+Insidem patriciam.<lb/>
+Vici XV.<lb/>
+Aed̄. XV.<lb/>
+Vicomaḡ. XLVIII.<lb/>
+Curat̄. II.<lb/>
+Insulae <num value="3000">III</num> DCCCL.<lb/>
+Dom̄. CLXXX.<lb/>
+Horr̄. XXII.<lb/>
+Bal̄. LXXV.<lb/>
+Lacos LXXIIII.<lb/>
+Pist̄. XV.<lb/>
+    Cont̄. ped̄. <num value="15000">XV</num> DC.<lb/>
+    <lb/>
+REGIO VI ALTOSEMITA cont̄.:<lb/>
+Templum Salutis et Serapis.<lb/>
+Floram.<lb/>
+Capitolium antiquum.<lb/>
+Thermas Constantinianas.<lb/>
+Statu<supplied>a</supplied>m Mamyri.<lb/>
+Templum dei Quirini.<lb/>
+Ortos Salustianos.<lb/>
+Gentem Flabiam.<lb/>
+Thermas Diocletianas.<lb/>
+Cohort. III uigilum.<lb/>
+X tabernas.<lb/>
+Gallinas albas.<lb/>
+Vici XVII.<lb/>
+Aed̄. XVII.<lb/>
+Vicomaḡ. XLVIII.<lb/>
+. . . . . . . . . . . .<lb/>
+. . . . . . . . . . . .<lb/>
+. . . . . . . . . . . .<lb/>
+. . . . . . . . . . . .<lb/>
+Bal̄. LXXV.<lb/>
+Lacos LXXIII.<lb/>
+Pist̄. XVI.<lb/>
+Cont̄. ped̄. <num value="15000">XV</num> DCC.<lb/>
+    <lb/>
+REGIO VII VIA LATA cont̄.:<lb/>
+Lacum Galymedis.<lb/>
+Cohort. I uigilum.<lb/>
+Arcum nouum.<lb/>
+Nymfeum Iobis.<lb/>
+Aedicula<supplied>m</supplied> capraria<supplied>m</supplied>.<lb/>
+Campum Agrippae.<lb/>
+Templum Solis et castra.<lb/>
+Porticum Gypsiani et Constantini.<lb/>
+Equos Tigridatis regis Armeniorum.<lb/>
+Forum suarium.<lb/>
+Mansuetas.<lb/>
+Lapidem pertusum.<lb/>
+Vici XV.<lb/>
+Aed̄. XV.<lb/>
+Vicomaḡ. XLVIII.<lb/>
+Curat̄. II.<lb/>
+Insulae <num value="3000">III</num> DCCCV.<lb/>
+Dom̄. CXX.<lb/>
+Horr̄. XXV.<lb/>
+Bal̄. LXXV.<lb/>
+Lacos LXXVI.<lb/>
+Pist̄. XVI.<lb/>
+Continet pedes <num value="13000">XIII</num> CCC.<lb/>
+    <lb/>
+REGIO VIII FORVM ROMANVM MAGNVM cont̄.:<lb/> 
+       Rostras III.<lb/>
+Genium P. R.<lb/>
+Senatum.<lb/>
+Atrium Mineruae.<lb/>
+Forum Caesaris.<lb/>
+            Augusti.<lb/>
+            Neruae.<lb/>
+            Traiani.<lb/>
+Templum Traiani et columna<supplied>m</supplied> coclidem alta<supplied>m</supplied> pedes CXXVII s̄., grados intus habet CLXXX, fenestras XLV.<lb/>
+Cohort. VI uigilum.<lb/>
+Basilicam argentaria<supplied>m</supplied>.<lb/>
+Templum <seg xml:id="an-5cab4f96b3c0" type="politica" subtype="pax" ana="#an.pax">Concordiae</seg> et Saturni et Vespasiani et Titi.<lb/>
+Capitolium.<lb/>
+Miliarium aureum.<lb/>
+Vicum iugarium.<lb/>
+Graecostadium.<lb/>
+Basilica<supplied>m</supplied> Iulia<supplied>m</supplied>.<lb/>
+Templum Castorum et Mineruae.<lb/>
+Vestam.<lb/>
+Orrea Agripiana.<lb/>
+Aquam cernentem.<lb/>
+IIII sacros.<lb/>
+Sub aede.<lb/>
+Atrium Caci.<lb/>
+Porticum margaritarium.<lb/>
+Helefantum herbarium.<lb/>
+Vici XXXIIII.<lb/>
+Aed̄. XXXIIII.<lb/>
+Vicomaḡ. XLVIII.<lb/>
+Curat̄. II.<lb/>
+Insul̄. <num value="3000">III</num> CCCCLXXX.<lb/>
+Dom̄. CXXX.<lb/>
+Horr̄. XVIII.<lb/>
+Bal̄. LXXXVI.<lb/>
+Lacos CXX.<lb/>
+Pist̄. XX.<lb/>
+Cont̄. ped̄. <num value="14000">XIIII</num> LXVII.<lb/>
+    <lb/>
+REGIO VIIII CIRCVS FLAMMINEVS cont̄.:<lb/>
+Stabula IIII factionum VI.<lb/>
+Minuciam ueterem et frumentariam.<lb/>
+Cryptam Balbi.<lb/>
+Theatra III:<lb/>
+in primis Balbi qui capet loca <num value="11000">XI</num>DX.<lb/>
+Pompei capet loca <num value="17000">XVII</num>DLXXX.<lb/>
+Marcelli capet loca <num value="20000">XX</num>.<lb/>
+Odium capet loca <num value="10000">X</num>DC.<lb/>
+Stadium capet loca <num value="30000">XXX</num> LXXXVIII.<lb/>
+Campum Martium.<lb/>
+Trigarium.<lb/>
+Cyconias nixas.<lb/>
+Pantheum.<lb/>
+Basilica<supplied>m</supplied> Neptuni, Matidies, Marciani.<lb/>
+Templum Antonini et columnam coclidem alta<supplied>m</supplied> pedes̄ CLXXV s̄., gradus intus habet CCIII, fenestras LVI.<lb/>
+Thermas Alexendrinas et Agripianas.<lb/>
+Porticum Argonautarum et Meleagri.<lb/>
+Iseum et Serapeum.<lb/>
+Mineruam Calcidicam.<lb/>
+Diuorum.<lb/>
+Insulam Felicles.<lb/>
+Vici XXXV.<lb/>
+Aed̄. XXXV.<lb/>
+Vicomaḡ. XLVIII.<lb/>
+Curat̄. II.<lb/>
+Insulae <num value="2000">II</num> DCCLXXVII.<lb/>
+Dom̄. CXL.<lb/>
+Horr̄. XXV.<lb/>
+Bal̄. LXIII.<lb/>
+Lacos CXX.<lb/>
+Pist̄. XX.<lb/>
+Cont̄. ped̄. <num value="32000">XXXII</num> D.<lb/>
+    <lb/>
+REGIO X PALATIVM cont̄.:<lb/>
+Casam Romuli.<lb/>
+Aedem Matris deum et Apollinis Ramnusi.<lb/>
+Pentapylus.<lb/>
+Domum Augustianam et Tiberianam.<lb/>
+Auguratorium.<lb/>
+Aedem Iobis.<lb/>
+Curiam ueterem.<lb/>
+<seg xml:id="an-bb0fdd005f6f" type="politica" subtype="fortuna" ana="#an.fortuna">Fortunam</seg> respicientem.<lb/>
+Septizonium diui Seueri.<lb/>
+Victoriam Germanianam.<lb/>
+Lupercam.<lb/>
+Vici XX.<lb/>
+Aed̄. XX.<lb/>
+Vicomaḡ. XLVIII.<lb/>
+Curat̄. II.<lb/>
+Insulae <num value="2000">II</num> DCCXLII.<lb/>
+Dom̄. LXXXVIIII.<lb/>
+Horr̄. XLVIII.<lb/>
+Bal̄. XLIIII.<lb/>
+Lacos XC.<lb/>
+Pist̄. XX.<lb/>
+Cont̄. ped̄. <num value="11000">XI</num> DX.<lb/>
+    <lb/>
+REGIO XI CIRCVS MAXIMVS cont̄.:<lb/>
+Templum Solis et Lunae et Templum Mercurii.<lb/>
+Aedem Matris deum et Iobis.<lb/>
+Cererem.<lb/>
+XII portas.<lb/>
+Portam trigeminam.<lb/>
+Apollinem caelispicem.<lb/>
+Herculem oliuarium.<lb/>
+Velabrum.<lb/>
+Arcum diui Constantini.<lb/>
+Vici XXI.<lb/>
+Aed̄. XXI.<lb/>
+Vicomaḡ. XLVIII.<lb/>
+Curat̄. II.<lb/>
+Insulae <num value="2000">II</num> D.<lb/>
+Dom̄. LXXXVIIII.<lb/>
+Horr̄. XVI.<lb/>
+Bal̄. XV.<lb/>
+Lacos XX.<lb/>
+Pist̄. XVI.<lb/>
+Cont̄. ped̄. <num value="11000">XI</num> D.<lb/>
+    <lb/>
+REGIO XII PISCINA PVBLICA cont̄.:<lb/>
+Ariam radicariam.<lb/>
+Viam nouam.<lb/>
+<seg xml:id="an-ee3fec2271f3" type="politica" subtype="fortuna" ana="#an.fortuna">Fortunam</seg> mammosam.<lb/>
+Isidem Atenodoriam.<lb/>
+Aedem Bonae deae subsaxaneae.<lb/>
+Cleuum Delfini.<lb/>
+Thermas Antonianas.<lb/>
+VII domos.<lb/>
+Partorum.<lb/>
+Campum lanatarium.<lb/>
+Domum Cilonis.<lb/>
+Cohort. IIII uigilum.<lb/>
+Domum Cornificies.<lb/>
+Priuata Adriani.<lb/>
+Vici XVII.<lb/>
+Aed̄. XVII.<lb/>
+Vicomaḡ. XLVIII.<lb/>
+Curat̄. II.<lb/>
+Insulae <num value="2000">II</num> CCCCLXXXVII.<lb/>
+Dom̄. CXIII.<lb/>
+Horr̄. XXVII.<lb/>
+Bal̄. LXIII.<lb/>
+Lacos LXXX.<lb/>
+Pist̄. XXV.<lb/>
+Continet pedes <num value="12000">XII</num>.<lb/>
+    <lb/>
+REGIO XIII AVENTINVS continet:<lb/>
+Armilustrium.<lb/>
+Templum Dianae et Mineruae.<lb/>
+Nymfea III.<lb/>
+Thermas Syres et Decianas.<lb/>
+Dolocenum.<lb/>
+Mappa<supplied>m</supplied> aurea<supplied>m</supplied>.<lb/>
+Platanonis.<lb/>
+Horrea Galbes et Aniciana.<lb/>
+Porticum fabarium.<lb/>
+Scalam Cassi<supplied>a</supplied>m.<lb/>
+Forum pistorum.<lb/>
+Vici XVIII.<lb/>
+Aed̄. XVIII.<lb/>
+Vicomaḡ. XLVIII.<lb/>
+Curat̄. II.<lb/>
+Insul̄. <num value="2000">II</num> CCCCLXXXVII.<lb/>
+Dom̄. CXXX.<lb/>
+Horr̄. XXXV.<lb/>
+Bal̄. XLIIII.<lb/>
+Lacos LXXXVIIII.<lb/>
+Pist̄. XX.<lb/>
+    Cont̄. pedes <num value="18000">XVIII</num>.<lb/>
+    <lb/>
+REGIO XIIII TRANSTIBEREM cont̄.:<lb/>
+Gaianum et Frigianum.<lb/>
+Naumachias II et Vaticanum.<lb/>
+Ortos Domities.<lb/>
+Ianiculum.<lb/>
+Molinas.<lb/>
+Balineum Ampelidis et Dianes.<lb/>
+Cohort. VII uigilum.<lb/>
+Statuam Valerianam.<lb/>
+Caput Gorgonis.<lb/>
+Herculem [sub terram medium] cubantem [sub quem plurimum aurum positus est].<lb/>
+<seg xml:id="an-b1cbcf9c43bb" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.giudizio">Fortis</seg> <seg xml:id="an-e60fb50fd02e" type="politica" subtype="fortuna" ana="#an.fortuna">Fortuna</seg><supplied>e</supplied>.<lb/>
+Corariam Septimianam.<lb/>
+Campum Bruttianum et Codetanum.<lb/>
+Ortos Getes.<lb/>
+Castra lecticariorum.<lb/>
+Vici LXXVIII.<lb/>
+Aed̄. LXXVIII.<lb/>
+Vicomaḡ. XLVIII.<lb/>
+Curat̄. II<supplied>I.</supplied><lb/>
+Insul̄. <num value="4000">IIII</num> CCCCV.<lb/>
+Dom̄. CL.<lb/>
+Horr̄. XXII.<lb/>
+Bal̄. LXXXVI.<lb/>
+Lacos CLXXX.<lb/>
+Pist̄. XXIII.<lb/>
+Continet pedes <num value="33000">XXXIII</num>.<lb/>
+    <lb/>
+BIBLIOTHECAE XXVIII.<lb/>
+    <lb/>
+OBVLISCI VI.<lb/>
+In circo Maximo duo, minor habet pedes LXXXVII s., maior haƀ. ped̄. CXXII s.<lb/>
+In Vaticano una alta ped̄. LXXV.<lb/>
+In campo Martio una alta pedes LXXII s.<lb/>
+In musileo Augusti II altas sing. pedes XLII s.<lb/>
+    <lb/>
+PONTES VIII.<lb/>
+Aelius.<lb/>
+Aemilius.<lb/>
+Aurelius.<lb/>
+Molbius.<lb/>
+Sublicius.<lb/>
+Fabricius.<lb/>
+Cestius et Probi.<lb/>
+    <lb/>
+MONTES VII.<lb/>
+Caelius.<lb/>
+Aduentinus.<lb/>
+Tarpeius.<lb/>
+Palatinus.<lb/>
+Exquilinus.<lb/>
+Vaticanus et Ianiculensis.<lb/>
+    <lb/>
+CAMPI VIII.<lb/>
+Viminalis.<lb/>
+Agrippes.<lb/>
+Martius.<lb/>
+Codetanus.<lb/>
+Octauius.<lb/>
+Pequarius.<lb/>
+Lanatarius et Brutianus.<lb/>
+    <lb/>
+FORI XI.<lb/>
+Romanum magnum.<lb/>
+Caesaris.<lb/>
+Augusti.<lb/>
+Neruae.<lb/>
+Traiani.<lb/>
+Ahenobarbi.<lb/>
+Boarium.<lb/>
+<supplied>Suarium.</supplied> <lb/>
+Pistorum.<lb/>
+Gallorum et Rusticorum.<lb/>
+    <lb/>
+BASILICAE X.<lb/>
+Iulia.<lb/>
+Vlpia.<lb/>
+Pauli.<lb/>
+bestilia.<lb/>
+Neptunia.<lb/>
+Matidies.<lb/>
+Marcianes.<lb/>
+uascolaria.<lb/>
+floscellaria.<lb/>
+Constantiniana.<lb/>
+    <lb/>
+THERMAE XI.<lb/>
+Traianae.<lb/>
+Titianae.<lb/>
+Commodianae.<lb/>
+Antonianae.<lb/>
+Syranae.<lb/>
+<supplied>Decianae.</supplied><lb/>
+Agrippianae.<lb/>
+Alexandrinae.<lb/>
+Diocletianae.<lb/>
+Constantinianae.<lb/>
+Seuerianae.<lb/>
+    <lb/>
+AQVAE XVIIII.<lb/>
+Traiana.<lb/>
+Annia.<lb/>
+Attica.<lb/>
+Marcia.<lb/>
+Claudia.<lb/>
+Herculea.<lb/>
+Caerulea.<lb/>
+Iulia.<lb/>
+Augustea.<lb/>
+Appia.<lb/>
+Alseatina.<lb/>
+Ciminia.<lb/>
+Aurelia.<lb/>
+Damnata.<lb/>
+Virgo.<lb/>
+Tepula.<lb/>
+Seueriana.<lb/>
+Antoniana.<lb/>
+Alexandrina.<lb/>
+    <lb/>
+VIAE XXVIII<supplied>I</supplied>.<lb/>
+Traiana.<lb/>
+Appia.<lb/>
+Latina.<lb/>
+Lauicana.<lb/>
+Praenestina.	<lb/>
+Tiburtina.<lb/>
+Numentana.<lb/>
+Salaria.<lb/>
+Flamminea.<lb/>
+Aemilia.<lb/>
+Clodia.<lb/>
+Valeria.<lb/>
+Aurelia.<lb/>
+Campana.<lb/>
+Hostensis.<lb/>
+Portuensis.<lb/>
+Ianiculensis.<lb/>
+Laurentina.<lb/>
+Ardeatina.<lb/>
+Setina.<lb/>
+Tiberina.<lb/>
+Quintia.<lb/>
+Cassia.<lb/>
+Gallica.<lb/>
+Cornelia.<lb/>
+triumfalis.<lb/>
+patinaria.<lb/>
+asinaria.<lb/>
+Ciminia.<lb/>
+    <lb/>
+HORVM BREBIARIVM.<lb/>
+Capitolia II.<lb/>
+Circi II.<lb/>
+Ampitheatra II.<lb/>
+Colosi II.<lb/>
+Columnae coclidae II.<lb/>
+Macelli II.<lb/>
+Theatra III.<lb/>
+Ludi IIII.<lb/>
+Naumachiae II.<lb/>
+Nymfea XV.<lb/>
+Equi magni XXII.<lb/>
+Dei aurei LXXX.<lb/>
+eburnei LXXIIII.<lb/>
+Arci marmorei XXXVI.<lb/>
+Portae XXXVII.<lb/>
+Vici CCCCXXIII.<lb/>
+Aed̄. CCCCXXIII.<lb/>
+Vicomaḡ. DCLXXII.<lb/>
+Curat̄. XXVIII.<lb/>
+Insulae per totam urbem <num value="46000">XLVI</num> DCII.<lb/>
+Domos M DCCXC.<lb/>
+Horrea CCXC.<lb/>
+Balnea DCCCLVI.<lb/>
+Lacos <del>quod est putea</del> M CCCLII.<lb/>
+Pistrina CCLIIII.<lb/>
+Lupanariae XLVI.<lb/>
+Latrinae publicae <del>quod est sicessos</del> CXLIIII.<lb/>
+Cohortes praetoriae X.<lb/>
+               <seg xml:id="an-26b63b313088" type="virtu" subtype="facetia" ana="#an.facetia #an.rif.giudizio">urbanae</seg> IIII.<lb/>
+               uigilum VII, quorum excuuitoria XIIII.<lb/>
+Vexilla communia II.<lb/>
+Castrae equitum singulariorum.<lb/>
+peregrinorum.<lb/>
+Rauennantium.<lb/>
+lecticariorum.<lb/>
+silicariorum.<lb/>
+Misenatium.<lb/>
+tabellariorum.<lb/>
+uictimariorum.<lb/>
+Mensae oleareae per totam urbem <num value="2000">II</num> CCC.<lb/>
+</p>
+
+
+  </div>
+</body></text>
+</TEI>
+</teiCorpus>
