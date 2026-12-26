@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>De observantia ciborum = De uictu II</title>
+    <author>Hippocrates Latinus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/hippocrates-latinus-de-observantia-ciborum-de-uictu-ii</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.fortitudo">
+      <catDesc xml:lang="it">Fortezza e coraggio. Coraggio in battaglia e nei pericoli, fermezza fisica e morale (fortiter, animose, strenue).</catDesc>
+      <catDesc xml:lang="en">Fortitude and courage</catDesc>
+     </category>
+     <category xml:id="an.virtus">
+      <catDesc xml:lang="it">Virtù e onestà (in generale). La virtù nominata in generale, l’onestà, la probità, la lode delle qualità morali.</catDesc>
+      <catDesc xml:lang="en">Virtue and honesty (in general)</catDesc>
+     </category>
+     <category xml:id="an.iustitia">
+      <catDesc xml:lang="it">Giustizia. Rendere a ciascuno il suo, giudicare e punire secondo la legge, rispetto delle leggi e dei patti (iuste). L’equità è una categoria a sé (aequitas).</catDesc>
+      <catDesc xml:lang="en">Justice</catDesc>
+     </category>
+     <category xml:id="an.decorum">
+      <catDesc xml:lang="it">Decoro. Qualità etica del comportamento: ciò che conviene alla persona, al rango, al tempo e al luogo (decorum ciceroniano; nel De principe di Pontano regola portamento, abito e parola).</catDesc>
+      <catDesc xml:lang="en">Decorum</catDesc>
+     </category>
+     <category xml:id="an.luxuria">
+      <catDesc xml:lang="it">Lussuria e intemperanza (vizio). Il contrario della temperanza: lussuria, lusso, libidine, intemperanza.</catDesc>
+      <catDesc xml:lang="en">Lust and intemperance (vice)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.precetto">
+      <catDesc xml:lang="it">precetto o sentenza generale</catDesc>
+      <catDesc xml:lang="en">general precept or maxim</catDesc>
+     </category>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+     <category xml:id="an.rif.giudizio">
+      <catDesc xml:lang="it">lode o biasimo di chi scrive</catDesc>
+      <catDesc xml:lang="en">praise or blame by the writer</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000122">De observantia ciborum. Traduzione tardo-antica del Περὶ διαίτης pseudoippocratico l. II, introduzione, testo critico ed index verborum memorabilium a cura di I. Mazzini, Roma 1984..</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-389617076753" ana="#an.fortitudo">Nota: Contesto (precetto generale): virtù</seg>
+<seg type="analisi" corresp="#an-afc4dc72cf25" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-f6dc0e3548e4" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-630d8ca1f482" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-1f753c00a782" ana="#an.virtus">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-ad25aba1b4ef" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-7c2410950fb8" ana="#an.virtus">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-9c3605958acc" ana="#an.iustitia">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-df9c2b429f0d" ana="#an.virtus">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-6d4c1bb00f30" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-a2c08b92a67d" ana="#an.virtus">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-bfeb2057e5ee" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-60e0142267c3" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-cc6aaaec21a7" ana="#an.virtus">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-4851067bd978" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-250168db9e95" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-5280e4bf01d3" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-4b473f46d040" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-ff07cfa517e4" ana="#an.fortitudo">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-0523ad836a02" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-4844c38f2999" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-985c9805783a" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-5c0f5bdb8e27" ana="#an.fortitudo">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-512f55702b08" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-2d6dc8470f09" ana="#an.decorum">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-bdb846688809" ana="#an.fortitudo">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-9a7084eb253e" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-43aec23af422" ana="#an.fortitudo"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-dfd974830de6" ana="#an.fortitudo"><bibl>sovrano</bibl>. Nota: Contesto (azione narrata): virtù, di un sovrano o un principe</seg>
+<seg type="analisi" corresp="#an-611746f8f035" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-683eea603396" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-95ecbb6bbb3a" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-020c444aea84" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-8f538babf2f6" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-ea2e8364338e" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-cd0d5ec75eb7" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-2b4a499c0b81" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-37caf25294c5" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-dc760c50fe4b" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-7de57a84a5fa" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-bc3795113f65" ana="#an.fortitudo">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-d12eb439eae7" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-941897110431" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-bd4306b828ab" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-3a279041c1bc" ana="#an.virtus">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-7f5b6b1e1795" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-79405093ba6d" ana="#an.fortitudo">Nota: Contesto (precetto generale): virtù</seg>
+<seg type="analisi" corresp="#an-72730ad9a411" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-29c68fca8c88" ana="#an.virtus">Nota: Contesto (precetto generale): virtù</seg>
+<seg type="analisi" corresp="#an-e25d102fa420" ana="#an.fortitudo">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-6b228d04a327" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-942b1e4a84af" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-539914e33f9f" ana="#an.virtus">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-594f6135701f" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-d4bf65c2162e" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-ffa72e110160" ana="#an.luxuria">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-c5eb755af435" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-5bfa1d0ee23e" ana="#an.virtus">Nota: Contesto (giudizio di chi scrive): virtù</seg>
+<seg type="analisi" corresp="#an-e3cf8a34eb13" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-a6ee10d1e6f7" ana="#an.fortitudo">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-b9284933fff0" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-bfff443e1b44" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-8404adfa9f6c" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-70769acc253c" ana="#an.virtus">Nota: Contesto (azione narrata): virtù</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>De observantia ciborum = De uictu II: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-651, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Sofia Rota e Beatrice Strona; Codifica XML: Nadia Rosso. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: De observantia ciborum. Traduzione tardo-antica del Περὶ διαίτης pseudoippocratico l. II, introduzione, testo critico ed index verborum memorabilium a cura di I. Mazzini, Roma 1984..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="cap" n="&lt;I&gt;"><p n="&lt;I&gt;.1"> <hi rend="italic">De positione locorum</hi><lb/>
+<label>I</label> Regiones adaeque uniuscuiusque positione et naturam qualiter sese habeant, ut agnosci possint, hinc dicere incipiam. Meridiana pars calidior sicciorque est magis quam septentrionalis, ob hoc quia proximior est soli. In his autem regionibus necesse est et gentes ipsas hominum et quaecumque de eadem terra nascuntur, sicciora et calidiora et <seg xml:id="an-389617076753" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.precetto">fortiora</seg> esse in aduersa parte, ut puta Affricae Lybie contra Pontum et sibi adiacentia ex utraque parte. <label>2</label> Ipse etiam regiones inter se habent differentiam: nam quaecumque fuerint altiora loca, frigidiora sunt campestribus quoque; quae inter septentrionalia habentur, sicciora sunt his quae ex aduerso fuerint in hisdem locis ob hoc quia magis abundant humore: in his enim imbres non tenentur, in illis autem tenentur. Verum stagnosa et palustria calefaciunt et humectant: calefaciunt ideo quia cauis et conclusis locis detentus humor, nullum potest habere spiramentum; humectant autem ideo quia terra ipsa quae parit humida sunt, quibuscum homines nutriuntur, sed et spiritus ipse que accipimus, grassior est propter humorem qui inmobiles habetur.<label>3</label> Sed et illa loca quae caua sunt et carent humorem et sicca sunt et calida: calida quidem quia, cum sint in ualle, conclusa sunt; sicca autem quia ipse modicus humor per fructum siccatur et quoniam spiritus quem accipimus, cum sit siccus, humorem qui in nobis est ad suum trahit nutrimentum, non inueniens foris cibum quo alatur, ac sic efficitur ut nostra corpora siccentur. Nec non et illa regio que in meridiano posita montibus obscuratur: ab eadem parte Auster illic acerrimus et pernitiosus est. <label>4</label> Simili ratione et illa quae in septentrionali posita, montibus subiacet a parte uenti pernitiosum turbolentumque patitur Aquilonem. Sed et in Aquilone, regio quae fuerit in planitię posita, habuerit autem sibi uicinas ciuitates, uel ex mari insulam quae subiacet uentis calidis id est aestiuis, pernitiosa est ideo quia neque Aquilonis puram suscipit auram neque, grauantibus calidis uentis, potest ullum refrigerium habere. Insulae equidem que epyro subiacent frigidiores sunt, ob hoc quia niues et glacies in epiro diu manent atque hinc frigidior uentus cadet in subiacentibus insulis. Niues autem quae uicinae sunt pelago, minus possunt soliditatem habere in hieme.</p></div>
+
+<div type="cap" n="&lt;II&gt;"><p n="&lt;II&gt;.1"> Vero singulorum uis uentorum et natura ita agnoscenda est.<lb/>
+<hi rend="italic">De qualitate uentorum</hi><lb/>
+<label>I</label> Natura quidem omnium uentorum humectare et refrigerare nouit, non solum corpora animantum, uerum etiam ea quae terra parit, ob hoc quoniam sine dubio uenti omnes transitum per niues habent et glaciem et flumina et insulas, quae loca humorem et frigdorem habere dinoscuntur. Et quidem ualidiores uenti maiora et <seg xml:id="an-afc4dc72cf25" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortiora</seg> transeunt loca, minus autem <seg xml:id="an-f6dc0e3548e4" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortes</seg>, per minora et inualidiora; nam ut animantibus quibusdam uero imbecillior est spiritus, ita et aliis omnibus quibusdam uero iuxta magnitudinem maximus habetur. Natura ergo, ut diximus, uentorum humectare nouit et refrigerare. Sed locorum positio<supplied>ne</supplied> et regionum per quas transitum faciunt ad alias regiones, inmutantur etiam uenti iuxta naturam ita ut sint frigidiores, calidiores, humidiores, sicciores, salubriores. <label>2</label> Causa autem huius rei ita dinoscenda: Aquilo quidem frigidus est, humidus flat, ideo quia et loca et regiones tales pertransit quae minus inlustrantur sole cuiusque <seg xml:id="an-630d8ca1f482" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtus</seg> minus trahit humorem, <supplied>neque</supplied> calefacit aerem; ac per hoc fit ut, iuxta naturam loci, ubi quidem proximiores sunt niues, frigidus sit uentus, ubi uero longius, minus sit frigidus. <label>3</label> Sed et Auster de regionibus quidem et ipse natura frigidis exoritur, quem ad modum et Aquilo, pertransit loca frigida et niues et glaciem infinitam. His igitur qui in illis locis habitant, sic frigidum spirat quo modo nobis Aquilo, sed ad nos iam non talis peruenit. Cum enim radiis solis fuerit exhaustus et amiserit humorem transiens per loca calidiora et sicciora immutatur et extenuatur et hac causa ad nos siccior et calidior uenit. <label>4</label> Et est uicinis regionibus <seg xml:id="an-1f753c00a782" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">uirtute</seg> et natura qualem describsimus, siccus et calidus quemammodum in Africa. Illic enim huius flatus non solum fructus et germina siccat omnia, uerum etiam homines ipsos. Nam cum neque mare sit proximum, neque flumen unde possit humorem haurire uel adsumere, procul dubio, quasi indigens <seg xml:id="an-ad25aba1b4ef" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtute</seg>, utpote qui tantis regionum caloribus fatigatus atque distructus, trahit ad se omnem humorem, quem non solum in fructibus, uerum etiam in hominibus, ut supra dixi, repperit. Ad uero cum pelagum transierit et calidus et humectus et rarus, repletur maris humore quem superfundit regionibus ad quas deuenerit et erit calidus et humidus. Simili ratione et alii uenti repperiuntur. <label>5</label> Qualitas autem locorum et uentorum sic se habet: uenti quidem qui ex mare surgunt et cadent supra terras, siue de niuibus, siue de glatie, siue de stagnis, siue de fluminibus, uniuersi humectant et refrigerant non solum fructus sed et omnia animantia et salutem omnibus corporibus pręstant, hi tamen qui non nimium frigorem habent. Illi autem pernitiosi sunt qui maximas inmutationes corporibus faciunt, hoc est calidi et frigidi: haec autem patiuntur illi qui in regionibus palustribus habitant et calidis iuxta maxima flumina. Alii autem uenti qui de praedictis locis nascuntur, prosunt hominibus quique et serenitatem faciunt et aetherem purissimum, nam hi etiam anime prosunt irrorantes eandem. <label>6</label> Illi uero uenti qui per terram ueniunt, sine dubio sicci sunt, utpote qui a sole siccantur et alimentum de terra non accipiunt. Hii ergo carentes humorem, perniciem inferunt sed et arboribus et animantibus. Sed et illi qui de montibus inruunt ciuitatibus, non solum siccant, sed etiam conturbant spiritum quem spiramus et ita nocent corpora humana ut etiam ualitudinis et infirmitates creent. Igitur et <seg xml:id="an-7c2410950fb8" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">uirtutem</seg> et naturam singulorum ita debemus agnoscere; qualiter autem ad singula parati debeamus esse, procedenti sermone narrabo.</p></div>
+
+<div type="cap" n="&lt;III&gt;"><p n="&lt;III&gt;.1"> <hi rend="italic">De cibo et potu</hi><lb/>
+<label>I</label> Itaque cibi et potus <seg xml:id="an-df9c2b429f0d" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">uirtutem</seg> et naturam, siue illam quae naturalis est, siue eam quae per artem fit, ita debemus agnoscere. Quoniam multi de his rebus temptauerunt dicere, id est de suauitate et de pinguedine, de salsedine et de aliis ceteris rebus, nihil tamen <seg xml:id="an-9c3605958acc" type="virtu" subtype="iustitia" ana="#an.iustitia #an.rif.azione">integrae</seg> aut ad plenum, de eorum <seg xml:id="an-6d4c1bb00f30" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtute</seg> potuerunt agnoscere. Neque enim eiusdem <seg xml:id="an-a2c08b92a67d" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">uirtutis</seg> sunt omnes species quae uidentur dulcis esse, sed neque pinguis, nequae aliae ceterae species: est enim dulce quod facile egeritur, aliut restringit, aliut uero siccat. <label>2</label> Sunt aliae species quae, cum uideantur uiscide, facile egeruntur; sunt uero aliae quae neutrum faciunt, nec non et calidae species aliae quae quam plurime uarias habent <seg xml:id="an-bfeb2057e5ee" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtutes</seg>. Quoniam ergo simul de omnibus dicere nequeo, singularum specierum <seg xml:id="an-60e0142267c3" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtutes</seg> ut sese habent explanabo.</p></div>
+
+<div type="cap" n="IV"><p n="IV.1"> <hi rend="italic">De hordei <seg xml:id="an-cc6aaaec21a7" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">uirtute</seg></hi><lb/>
+<label>I</label> Hordeum natura humidum est et frigidum; et purgatorium sucus palearum: hoc ut agnoscas, hordeum non frixum sic coque in aqua et uidebis defluere sucum copiosissimum. Si uero frixeris, hordeum refrigerabit et restringit. Item si adusseris, it quod inest humidum aut purgatorium perit austeritate ignis, quod uero remanserit, erit frigidum et siccum. Cum ergo uolueris refrigerare quodlibet, facies de polenta sed et maza, cibus de pulentis quo adsidue utimur: huiusmodi <supplied>maza</supplied> habet <seg xml:id="an-4851067bd978" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtutem</seg>. <label>2</label> Farina consparsa <seg xml:id="an-250168db9e95" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtutem</seg> quidem non habet magnam, facilius egeritur; magis tamen nutrit et pascit, si fuerit candida et minus egeritur. Consparsum ergo ut praedixi, prius adroratum, minusque madefactum, laeuissimum est, egeritur et refrigerat quia frigida aqua adsparsa est. Egeritur autem quia cito conficitur; leuissimum est quia maxima pars cibi una cum uento egeritur; precludit enim aditos per quos procedit cibus; alium cibum superuenientem minus pręualent suscipere, id ergo quod spritui sociatum et extenuatum fuerit, uentos creat, sursum ructuatur, pars uero per inferiores meatos egeritur; maxima ergo pars supra memorati cibi consumitur. <label>3</label> Si uero uolueris hoc genus panis conspargere et ita dare, erit siccus <seg xml:id="an-5280e4bf01d3" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtute</seg> actenus, quia polenta natura cum calida sint minusque acceperint aquam, omnem humorem consumunt qui in uentrem est siccitate et calore suo. Ita etenim consueuit calor frigdorem ad se trahere et rursus frigdor calore; consumpto itaque humore qui in uentre est et necesse est illum siccari, simulque refrigerari partem aquae que cum polentis fuerit ingressa. Omne igitur quod uolueris <supplied>refrigerare</supplied> aut siccare siue fluxum uentris, siue aliud quodlibet calorem lesum, hoc genere panis medeberis. <label>4</label> Polenta uero sicca, trita, minus siccant ideo quia densa sunt, sed nutriunt corpus optime, paulatim enim conficiuntur et facile penetrant aditos corporis, unde fit ut tardius egerantur, uentos itaque non creant, neque ructos. Illa uero que prius consparsa, postea trita fuerint, minus quidem nutriunt, sed facile egeruntur et uentos creant. <label>5</label> Sed et <foreign xml:lang="grc">κυκεών</foreign> de quo Circe dicitur fecisse panem cum polentis, solum in aqua refrigerat et nutrit; in uino autem calefacit, nutrit et restringit; in melle etiam calefacit minus et nutrit, sed magis egeritur, nisi mellis fuerit abundantia, quae si fuerit, restringit.</p></div>
+
+<div type="cap" n="&lt;V&gt;"><p n="&lt;V&gt;.1"> <hi rend="italic">De lactis possibilitate</hi><lb/>
+Nec non et lac nutrit optime ea ratione qua ouilum restringit, caprinum magis egeritur, baccinum autem minus. Equinum <supplied>u</supplied>ero et asininum pręcipue egeritur.</p></div>
+
+<div type="cap" n="VI"><p n="VI.1"> <hi rend="italic">De tritici <seg xml:id="an-985c9805783a" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtute</seg></hi><lb/>
+<label>I</label> Triticum <seg xml:id="an-4b473f46d040" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortius</seg> est hordeo et melius nutrit, sed non sic egeritur, neque ipsum, neque sucus eius. Panis misculatus uero quidem et nutrit et egeritur, candidus autem nutrit magis, sed minus egeritur. Et ex ipsis panibus fermentacius quidem leuis est ex eo quia austeritas fermenti consumpsit humorem qui nutrire solet; egerimus autem ideo quia cito conficitur. Azimus autem, id est sine fermento, tardius quidem egeritur, sed magis nutrit. His etiam qui suco conspargitur leuissimus est et nutrit copiose et egeritur: nutrit propter candorem, leuis etiam est propter spuma qua consparsus est. Quo suco non solum fermentatur triticum, sed adnectitur quae digestio appellatur. <label>2</label> Item ex ipsis panibus, qui maximi fuerint, magis nutriunt ideo quia humor qui inest non facile exuritur uehementia ignis. Sed et hi qui in furno coquuntur magis nutriunt, ideo quia minus exuruntur igne. Clibanitius etiam et focatius ualde sicci sunt: focatius quidem quia in cineris amittit humorem, clibanitius autem in testo. <seg xml:id="an-ff07cfa517e4" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.giudizio">Fortior</seg> tamen in his omnibus est siligineus; sed et his qui de grussa farina fuerit factus, omnibus <seg xml:id="an-0523ad836a02" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortius</seg> nutrit, sed non ualde egeritur. <label>3</label> Similiter farina munda, cum aqua puta refrigerat. Consparsus sucus furfurum et colatus leuis est et egeritur. Simila etiam, in lacte cocta egeritur, magis tamen si in aqua coquatur, propter serum, maxime ergo ubi plus uolueris egerere. Simila in melle et oleo cocta aut ergo frixa et urit propter pinguedinem et dulcedinem. Et quia cum dissimilia sint et non debeant similiter coqui, in unum mixta rem contrariam faciunt. Siligo uel fatina cocta <seg xml:id="an-4844c38f2999" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortissima</seg> sunt et nutriunt sed non egeruntur. <label>4</label> Triticum trimenstrum leuius furfuribus et quod exinde factum fuerit, magis tamen egeritur. Haec quae saginant fruges refrigerant et humectant et in cibo et in soruitione. <label>5</label> Pulenta siue farina recentia sicciora sunt ueteribus ideo quia et naturali habundant calore et manibus uel opere diu tractata fatiscent. Ea cum autem ueterescunt, amittunt calorem et frigdor illis accedit. Panis calidus siccat, frigidus minus, multo minus siccus, sed ex parte extenuat.</p></div>
+
+<div type="cap" n="VII"><p n="VII.1"> <hi rend="italic">De faba</hi><lb/>
+Faba nutrit et stringit et uentos creat; replet quia superuenientem <supplied>cibum</supplied> non admittit suscipere meatus, stat autem quia modicas reliquias habet ciui.</p></div>
+
+<div type="cap" n="&lt;VIII&gt;"><p n="&lt;VIII&gt;.1"> <hi rend="italic">De piso</hi><lb/>
+Pisum uero minus inflat, sed magis egeritur.</p></div>
+
+<div type="cap" n="&lt;IX&gt;"><p n="&lt;IX&gt;.1"> <hi rend="italic">De faselo</hi><lb/>
+Faselum multo melius egeritur et minus inflat, nutritque optime.</p></div>
+
+<div type="cap" n="&lt;X&gt;"><p n="&lt;X&gt;.1"> <hi rend="italic">De cicere</hi><lb/>
+Cicer album et nigrum molliunt et urinam prouocant et nutriunt: nutrit quidem id quod in illo carnosum est, quod uero dulce fuerit prouocat urinam et egeritur etiam per uentrem salsedo ipsius.</p></div>
+
+<div type="cap" n="&lt;XI&gt;"><p n="&lt;XI&gt;.1"> <hi rend="italic">De millio et panico</hi><lb/>
+Panicum siccum est et restringit. <supplied>Farina</supplied> cum caricis mixta <seg xml:id="an-5c0f5bdb8e27" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.giudizio">fortiter</seg> medetur dolentis. Ipsum uero milium saginat quidem sed non egeritur, neque restringit.</p></div>
+
+<div type="cap" n="&lt;XII&gt;"><p n="&lt;XII&gt;.1"> <hi rend="italic">De lenticula</hi><lb/>
+Lenticula deducit uentrem magis et urinam.</p></div>
+
+<div type="cap" n="&lt;XIII&gt;"><p n="&lt;XIII&gt;.1"> <hi rend="italic">De erbo</hi><lb/>
+Eruum <seg xml:id="an-512f55702b08" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortissimum</seg> est et restringit et saginat et replet et <seg xml:id="an-2d6dc8470f09" type="virtu" subtype="decorum" ana="#an.decorum #an.rif.azione">decorum</seg> facit hominem.</p></div>
+
+<div type="cap" n="&lt;XIV&gt;"><p n="&lt;XIV&gt;.1"> <hi rend="italic">Semen lini</hi><lb/>
+Lini semen nutrit et restringit et ex parte refrigerat.</p></div>
+
+<div type="cap" n="&lt;XV&gt;"><p n="&lt;XV&gt;.1"> <hi rend="italic">De ormino</hi><lb/>
+Orminum similes res facit.</p></div>
+
+<div type="cap" n="&lt;XVI&gt;"><p n="&lt;XVI&gt;.1"> <hi rend="italic">De lupino</hi><lb/>
+Lupini natura quidem calidi et <seg xml:id="an-bdb846688809" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.giudizio">fortissimi</seg> sunt, sed cocti leuiores et frigidiores sunt et egeruntur.</p></div>
+
+<div type="cap" n="&lt;XVII&gt;"><p n="&lt;XVII&gt;.1"> <hi rend="italic">Eryssimum</hi><lb/>
+Eryssimum humectat et egeritur. <del>Vrtica egeritur</del>.</p></div>
+
+<div type="cap" n="&lt;XVIII&gt;"><p n="&lt;XVIII&gt;.1"> <hi rend="italic">De cucumere</hi><lb/>
+Cucumis semen urinam magis quam uentrem mouet.</p></div>
+
+<div type="cap" n="&lt;XIX&gt;"><p n="&lt;XIX&gt;.1"> <hi rend="italic">De sesamum</hi><lb/>
+Sesamum egeritur sed et replet et saginat: egeritur quidem cortex, sucus; saginat uero caro ipsius, sed solutum minus quidem egeritur, sed et replet et saginat <seg xml:id="an-9a7084eb253e" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortiter</seg>. Humectat etiam et exurit propter insitam sibi pinguitudinem.</p></div>
+
+<div type="cap" n="&lt;XX&gt;"><p n="&lt;XX&gt;.1"> <hi rend="italic">De papauere</hi><lb/>
+Papauer restringit quidem et replet et est <seg xml:id="an-43aec23af422" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortissimum</seg>, sed <seg xml:id="an-dfd974830de6" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortius</seg> est quod nigrum fuerit. Horum omnium sucus magis egeritur quam carnes; coquendo ergo seruabis ita ut cum uolueris aliquid siccare, sucum prius detrahens, carnibus utaris. Vbi autem mollire, magis sucum eorum quam carnibus utaris.</p></div>
+
+<div type="cap" n="&lt;XXI&gt;"><p n="&lt;XXI&gt;.1"> De animalibus <del>uero</del>. De carne animalium quae ad escam proficiunt ita agnosce:<lb/>
+<hi rend="italic">De carne bubula</hi><lb/>
+Bubula <seg xml:id="an-611746f8f035" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortissima</seg> est et uix egeritur, nec non conficitur in uentrem propter sanguinis densitatem, nam et habundat sanguis huic animali: unde et carnes eius grauissimae sunt homini, non solum autem, sed et sanguis et lac. Nam quibus sanguis et lac simile est, sine dubio et carnes erunt similes.</p></div>
+
+<div type="cap" n="&lt;XXII&gt;"><p n="&lt;XXII&gt;.1"> <hi rend="italic">De carne caprina</hi><lb/>
+Caprina uero leuior est, et magis egeritur.</p></div>
+
+<div type="cap" n="&lt;XXIII&gt;"><p n="&lt;XXIII&gt;.1"> <hi rend="italic">De porcina</hi><lb/>
+Porcina <del>maior etiam</del> <seg xml:id="an-683eea603396" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtutem</seg> maximam prestat corpori et egeritur copiose, ideo quia uenas habet subtilissimas et sanguinis parum, carnes uero abundantes.</p></div>
+
+<div type="cap" n="&lt;XXIV&gt;"><p n="&lt;XXIV&gt;.1"> <hi rend="italic">De agni carne</hi><lb/>
+Agnina adęque leuior est quam uerbicina; aedina magis quam caprina; sunt enim humidiores carnes et minus habundantes sanguinem. Nam cum sicca sint et <seg xml:id="an-95ecbb6bbb3a" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortissima</seg> animalia haec naturaliter, cum tenera sunt facile egeruntur, cum uero creuerint efficiuntur grauissima.</p></div>
+
+<div type="cap" n="&lt;XXV&gt;"><p n="&lt;XXV&gt;.1"> <hi rend="italic">De carne uituli</hi><lb/>
+Nam et uitulorum carnes, sicut superius dictum est, melius intelleguntur.</p></div>
+
+<div type="cap" n="&lt;XXVI&gt;"><p n="&lt;XXVI&gt;.1"> <hi rend="italic">De carne porcina</hi><lb/>
+Porcina adęque grauior est quam apruna. Cum enim animal hoc natura sit pingue et carnosum, minusque abundans sanguine, recens multo humore abundat, itaque <supplied>cum</supplied> superuenientis cibi minus potuerint adire meatos.</p></div>
+
+<div type="cap" n="&lt;XXVII&gt;"><p n="&lt;XXVII&gt;.1"> <hi rend="italic"><del>De catti carnes</del></hi><lb/>
+<supplied>manentes</supplied> <del>cattus</del> calefaciunt et conturbant uentrem.</p></div>
+
+<div type="cap" n="&lt;XXVIII&gt;"><p n="&lt;XXVIII&gt;.1"> <hi rend="italic">De asini<supplied>na</supplied></hi><lb/>
+Asinina etiam egeritur magis quam pollitrina.</p></div>
+
+<div type="cap" n="&lt;XXIX"><p n="&lt;XXIX.1"> <hi rend="italic">De caballina&gt;</hi><lb/>
+Caballina leuior est.</p></div>
+
+<div type="cap" n="&lt;XXX"><p n="&lt;XXX.1"> <hi rend="italic">De canina&gt;</hi><lb/>
+Canina siccat et saginat et <seg xml:id="an-020c444aea84" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtutem</seg> dat, sed minus egeritur. Catulorum uero carnes humectant et egeruntur et urinam magis mouent.</p></div>
+
+<div type="cap" n="&lt;XXXI&gt;"><p n="&lt;XXXI&gt;.1"> <hi rend="italic">De apruna</hi><lb/>
+Apruna siccat et <seg xml:id="an-8f538babf2f6" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtutem</seg> dat et magis egeritur.</p></div>
+
+<div type="cap" n="&lt;XXXII&gt;"><p n="&lt;XXXII&gt;.1"> <hi rend="italic">De ceruina</hi><lb/>
+Ceruina minus siccat et egeritur sed urinam magis mouet.</p></div>
+
+<div type="cap" n="&lt;XXXIII&gt;"><p n="&lt;XXXIII&gt;.1"> <hi rend="italic">De carne leporina</hi><lb/>
+Leporina siccat et constringit et ex parte tamen mouet urinam.</p></div>
+
+<div type="cap" n="&lt;XXXIV"><p n="&lt;XXXIV.1"> <hi rend="italic">De uulpina&gt;</hi><lb/>
+Vulpina humidior est et prouocat urinam.</p></div>
+
+<div type="cap" n="&lt;XXXV&gt;"><p n="&lt;XXXV&gt;.1"> <hi rend="italic">De hericina</hi><lb/>
+Herici caro humidior est et prouocat urinam.</p></div>
+
+<div type="cap" n="&lt;XXXVI&gt;"><p n="&lt;XXXVI&gt;.1"> <hi rend="italic">De auibus ita agnosce</hi><lb/>
+Aues pene omnes sicciores sunt quadripedibus, nam predicte neque uesicam habent, nec mingunt, neque spuma aut saliba est in ipsis propter nimium calorem uentris; ita fit ut per hoc humor uniuersus consummatur qui in corporibus illorum est et esca efficiatur caloris. Ideo ergo non mingunt, neque potest habere humorem quia, ut supra comprehendi, natura siccę sunt.</p></div>
+
+<div type="cap" n="&lt;XXXVII&gt;"><p n="&lt;XXXVII&gt;.1"> <hi rend="italic">De columbina carne</hi><lb/>
+Nimium ergo sicca est caro columbi agrestis, secundo perdicis, tertio columbae, pulli et turturis; humidior uero anseris. Quaecumque ergo aues colligunt sementa, sicciores sunt aliis.</p></div>
+
+<div type="cap" n="&lt;XXXVIII&gt;"><p n="&lt;XXXVIII&gt;.1"> <hi rend="italic">De uolatilibus aquaticis</hi><lb/>
+Anates uero et quecumque aues in paludibus remorantur humectiores sunt.</p></div>
+
+<div type="cap" n="&lt;XXXIX&gt;"><p n="&lt;XXXIX&gt;.1"> <hi rend="italic">De piscibus</hi><lb/>
+<label>I</label> Nec non et pisces sicci sunt hii: scorpena, draco, glaucus, perca; leuissimi autem aspratiles pene omnes ut puta turdus, apua, gobio. Hi pisces leuiores sunt pelagicis. Cum enim uno loco sint et non habeant discursos, rariores carnes habent et leuiores. <label>2</label> Pelagici uero qui in profundo sunt et fluctibus fatigantur laborem, <seg xml:id="an-ea2e8364338e" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortiorem</seg> et profundiorem habent carnem; torpedo uero et serra et lolligo et his similes leuiorem. Sed et illi qui in cenosis et aquossis locis pascuntur ut puta capitones, pectines et anguillę grauissimi sunt, ideo quia de luto et ceno nutriuntur, unde et spiritus ingrediens in hominem laedit eum et grauat. <label>3</label> Fluminales uero et stagnensis his grauiores sunt. Polypi etiam et saepiae his quae similia neque leuia sunt, sic utique plerique aestimant, neque egeruntur sed et oculis caliginem incutiunt; liquor tamen historum egeritur. Sed et conculae, id est concilium, bucini, nicli, ostrea et his similia, ipsa quidem sicca sunt, sed liquor eorum egeritur. Muscli adque et pectines magis egeruntur quam illa. Ortica autem et mel marinum humectat et egeritur. <label>4</label> Echinorum oua et lucustę egeruntur, similiter et cancri, sed magis fluminales urinam prouocant. Pisces salsi extenuant et siccant. Qui autem pinguis sunt <del>et</del> egeruntur paulatim. Sicciores sunt pisces salsi maritimi, secundo loco fluminales, satis autem humidi sunt stagnenses. Ipsi autem pisces non solum salsi, uerum etiam recentes sicciores sunt.</p></div>
+
+<div type="cap" n="&lt;XL&gt;"><p n="&lt;XL&gt;.1"> <hi rend="italic">De diuersis animalibus</hi><lb/>
+<label>I</label> Animalia quoque agrestia uel siluestria sicciores pascuntur cibos, quoniam labore et exercitio, sole quoque et frigore siccantur; nam et spiritos sicciores et leuiores potiuntur. <label>2</label> Igitur agrestia sicciora sunt mansuetis et illa quae terram uorant his quae herbis aluntur, et illa quae fructuosa sunt his quae minus comedunt fructos, sed et illa quae parum bibunt et sine sanguine sunt, et ea quae aetate uigent his quę seniora sunt et parua, masculi magis quam femine et qui testibus uirent, his quę sine testibus sunt, et nigra candidis et hirsuta leuibus: his autem aduersa omnia humidiora sunt. <label>3</label> Nec non ipsorum animalium <seg xml:id="an-cd0d5ec75eb7" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortissimę</seg> carnes sunt quę inopia cibi et labore sibimet adquirunt; leuiores uero sunt carnes quae minus laborant et sanguinis non multum habent, sunt et interanea animalium. Eorum ergo quae sanguine carent, cerebrum et medullam <seg xml:id="an-2b4a499c0b81" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortia</seg> sunt. Lebissimi autem capita, pedes et musculi. Piscium uero sicciores sunt et leuiores qui fuerint uetustiores: capita et uentriculi humidiores sunt propter medullam et cerebellum.</p></div>
+
+<div type="cap" n="&lt;XLI&gt;"><p n="&lt;XLI&gt;.1"> <hi rend="italic">De ouis</hi><lb/>
+Oua gallinacia <seg xml:id="an-37caf25294c5" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortia</seg> sunt, nutriunt multum et inflant: <seg xml:id="an-dc760c50fe4b" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortia</seg> ideo quia natiuitas est animantes, nutrit autem quia cum sit modica molis, dispergitur in maiorem.</p></div>
+
+<div type="cap" n="&lt;XLII&gt;"><p n="&lt;XLII&gt;.1"> <hi rend="italic">De caseo</hi><lb/>
+Caseus <seg xml:id="an-7de57a84a5fa" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortis</seg> est et calidus, nutrit et replet: <seg xml:id="an-bc3795113f65" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.giudizio">fortis</seg> quidem, quia prope natiuitate est; nutrit autem, quia lactis quod carnosum, in eo remanet; calidum uero quia pingue est; replet autem quia suco et quagulo consparsum est.</p></div>
+
+<div type="cap" n="&lt;XLIII&gt;"><p n="&lt;XLIII&gt;.1"> <hi rend="italic">De aqua</hi><lb/>
+Aqua frigida et humida est.</p></div>
+
+<div type="cap" n="&lt;XLIV&gt;"><p n="&lt;XLIV&gt;.1"> <hi rend="italic">De uino diuerso</hi><lb/>
+<label>I</label> Vinum calidum et siccum, habet autem et purgatorii quippiam ex materia. Vina tamen diuersa sunt: nam quod fuerit nigrum et austerum, siccius est et neque egeritur, neque mingitur, neque spuitur. Siccat autem consumens humorem ex corpore calore suo. Nigrum uero quod fuerit, humidum est et <supplied>in</supplied>ualidum et inflat et magis egeritur, dulce uero quod fuerit humidum est et <supplied>in</supplied>ualidum, dulce uero quod fuerit inflat et humorem prestat. <label>2</label> Vinum album austerum calefacit, non tamen siccat, magisquae per urinam quam per uentrem egeritur. Vinum nouellum magis egeritur quam uetus ex eo quia prope dulce est, nam et melius nutrit; id quod odorem habet, magis quam illud quod non fuerit <del>nam</del> aromaticum eiusdem aetatis, <del>leue</del> est enim maturius et illut quod pingue fuerit ab eo quod delicatum est. Nam uina delicatiora, candida et dulcia urinam magis prouocant quam uentrem, umectant etiam corpus et inualidum faciunt nutrientes quod contrarium est in corpore. <label>3</label> Mustum inflat et uentrem turbat et deducit: inflat quidem calore suo et deducit, purgat; feruore autem suo, turbat uentrem et deducit. Vinum acetonicum refrigerat, humectat et extenuat; euacuat humorem corporis, humectat etiam aqua quae cum uino ingressa est. <label>4</label> Acetum frigidum est ex eo quia consumit humorem qui in corpore est; restringit autem magis quam egeritur, ideo quia neque nutrit et est austerum. Sapa calefacit et humectat et deducit; calefacit quia de uino est, humectat quia nutrit, deducit etiam quia cum sit calida et cocta est. Loticium humectat deducit et inflat sicut mustum.</p></div>
+
+<div type="cap" n="&lt;XLV&gt;"><p n="&lt;XLV&gt;.1"> <hi rend="italic">De melle</hi><lb/>
+Mel purum calidum est et siccum, cum aqua uero mixtum humectat et deducit, fellitis et flegmaticis restringit. Vinum dulce quod fuerit, flegmaticis magis deducit uentrem.</p></div>
+
+<div type="cap" n="&lt;XLVI&gt;"><p n="&lt;XLVI&gt;.1"> <hi rend="italic">De oleribus <supplied>ita</supplied> est: de aleo</hi><lb/>
+Alium calidum est et deducit et mingitur; corpori quidem bonum est, oculis uero perniciosum. Cum enim mouet uentrem et deducit quod in uentrem simulque urinam, oculis caliginem facit. Coctum tamen inualidum est. Inflat autem calore suo et uentos mouet.</p></div>
+
+<div type="cap" n="&lt;XLVII&gt;"><p n="&lt;XLVII&gt;.1"> <hi rend="italic">De caepa</hi><lb/>
+Caepe oculis quidem prosunt, sed corpori inutiles propter calorem et acrimonia quia nec egeruntur, nec nutriunt corpus, ob hoc inutiles. Nam et calefacientes siccant artos.</p></div>
+
+<div type="cap" n="&lt;XLVIII&gt;"><p n="&lt;XLVIII&gt;.1"> <hi rend="italic">Porrorum qualitas</hi><lb/>
+Porrus minus quidem calefacit, urinam tamen mouet et egeritur; habet etiam et partem purgatoriam. Humectat et carbunculum curat stomachi, sed post cibum accipiendus est.</p></div>
+
+<div type="cap" n="&lt;IL&gt;"><p n="&lt;IL&gt;.1"> <hi rend="italic">De rafano</hi><lb/>
+Rafani humectant dispergentes flecmata austeritate sua; folia tamen minus austera sunt. Artriticis hoc est articulis dolentibus contrarius est, supernatat etiam et uix digeritur.</p></div>
+
+<div type="cap" n="&lt;L&gt;"><p n="&lt;L&gt;.1"> <hi rend="italic">De cardamomo</hi><lb/>
+Cardamomum calidum est et conficit carnes<del>ei</del>; ita autem constringit flegmata ut faciat stranguriam, id est meatum urinae obtrudat.</p></div>
+
+<div type="cap" n="&lt;LI&gt;"><p n="&lt;LI&gt;.1"> <hi rend="italic">De sinapi et eruca</hi><lb/>
+Sinape calidum est et egeritur, sed hoc urinam restringit. Eruca similia his operatur.</p></div>
+
+<div type="cap" n="&lt;LII&gt;"><p n="&lt;LII&gt;.1"> <hi rend="italic">De <seg xml:id="an-d12eb439eae7" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtute</seg> coriandri</hi><lb/>
+Coriandrum calefacit et stringit. Sommum etiam facit et caruunculum curat, sed postea comestum.</p></div>
+
+<div type="cap" n="&lt;LIII&gt;"><p n="&lt;LIII&gt;.1"> <hi rend="italic">De lactuca</hi><lb/>
+Lactuca frigidissima est prius quam habeat sucum. Imbecillum tamen corpus facit ex parte.</p></div>
+
+<div type="cap" n="&lt;LIV&gt;"><p n="&lt;LIV&gt;.1"> <hi rend="italic">Anethum</hi><lb/>
+Anethum calefacit et constringit et prohibet etiam sternutum, naribus aplicitum.</p></div>
+
+<div type="cap" n="&lt;LV&gt;"><p n="&lt;LV&gt;.1"> <hi rend="italic">De apio</hi><lb/>
+Apium mingitur, magis quam egeritur, cuius magis radices egeruntur quam ipsum apium.</p></div>
+
+<div type="cap" n="&lt;LVI&gt;"><p n="&lt;LVI&gt;.1"> <hi rend="italic">Ocimum</hi><lb/>
+Ocimum siccat et restringit.</p></div>
+
+<div type="cap" n="&lt;LVII&gt;"><p n="&lt;LVII&gt;.1"> <hi rend="italic">Ruta</hi><lb/>
+Ruta mingitur magis quam egeritur; habet etiam quippiam frigoris et superat uenenum si prius fuerit austus sucus eius.</p></div>
+
+<div type="cap" n="&lt;LVIII&gt;"><p n="&lt;LVIII&gt;.1"> Aelaelisfaco<supplied>s</supplied><lb/>
+Aelęlisfacos siccat et restringit.</p></div>
+
+<div type="cap" n="&lt;LIX&gt;"><p n="&lt;LIX&gt;.1"> <hi rend="italic">Herba lupina</hi><lb/>
+Herba lupina id est strignos frigida est et retinet semen quod per somnum solet proici.</p></div>
+
+<div type="cap" n="&lt;LX&gt;"><p n="&lt;LX&gt;.1"> <hi rend="italic">Portulaca</hi><lb/>
+Portulaca recens refrigerat, salefacta uero calefacit et purgat.</p></div>
+
+<div type="cap" n="&lt;LXI&gt;"><p n="&lt;LXI&gt;.1"> <hi rend="italic">Menta</hi><lb/>
+Menta calefacit et mingitur et uomicas restringit, quam qui frequenter comederit priuabitur semine, minusque ualebit natura et corpus habebit debile.</p></div>
+
+<div type="cap" n="&lt;LXII&gt;"><p n="&lt;LXII&gt;.1"> <hi rend="italic">Lapatium</hi><lb/>
+Lapatium calefacit et humorem maxime deducit.</p></div>
+
+<div type="cap" n="&lt;LXIII&gt;"><p n="&lt;LXIII&gt;.1"> <hi rend="italic">De atriplice</hi><lb/>
+Atriplicis frigidam et humidam <seg xml:id="an-941897110431" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtutem</seg> habet, in cibo sumta uentrem <supplied>non</supplied> soluit.</p></div>
+
+<div type="cap" n="&lt;LXIV&gt;"><p n="&lt;LXIV&gt;.1"> <hi rend="italic">Bletus</hi><lb/>
+Bletus calefacit, non tamen egeritur.</p></div>
+
+<div type="cap" n="&lt;LXV&gt;"><p n="&lt;LXV&gt;.1"> <hi rend="italic">Brassica</hi><lb/>
+Brassica calefacit et fel deducit.</p></div>
+
+<div type="cap" n="&lt;LXVI&gt;"><p n="&lt;LXVI&gt;.1"> <hi rend="italic">Baetae</hi><lb/>
+Beta<supplied>e</supplied> sucus deducit; ipsa beta restringit. Radices autem <seg xml:id="an-bd4306b828ab" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortius</seg> deducunt.</p></div>
+
+<div type="cap" n="&lt;LXVII&gt;"><p n="&lt;LXVII&gt;.1"> <hi rend="italic">Cucurbitae</hi><lb/>
+Cucurbita frigida est et humectat et deducit.</p></div>
+
+<div type="cap" n="&lt;LXVIII&gt;"><p n="&lt;LXVIII&gt;.1"> <hi rend="italic">Napi</hi><lb/>
+Napi calidissimi sunt et conturbant corpus; non tamen deducuntur, sed minguntur.</p></div>
+
+<div type="cap" n="&lt;LXVIIII&gt;"><p n="&lt;LXVIIII&gt;.1"> <hi rend="italic">Pulegium</hi><lb/>
+Puleium calefacit et deducit.</p></div>
+
+<div type="cap" n="&lt;LXX&gt;"><p n="&lt;LXX&gt;.1"> <hi rend="italic">Origanum et thumum</hi><lb/>
+Origanum calefacit et <supplied>t</supplied>hymum uero calidum est et mingitur, deducit etiam flecmata.</p></div>
+
+<div type="cap" n="&lt;LXXI&gt;"><p n="&lt;LXXI&gt;.1"> <hi rend="italic">Ysopum</hi><lb/>
+Ysopum calefacit et flecma deducit.</p></div>
+
+<div type="cap" n="&lt;LXXII"><p n="&lt;LXXII.1"> <hi rend="italic">Agreste olus&gt;</hi><lb/>
+Agreste uero olus quod os calefacit et odorem reddit suauem, calefacit et urinam mouet magis quam deducit; quod uero humidam et frigidam uim habet, minus; quod suaue et odore gratissimum et egeritur; quod uero uiscidum et austerum fuerit, restringit; quodque acidum fuerit et suaui odore egeritur; sed id quod calefacit os calidum est et siccum; quod etiam acidum fuerit et frigidum, sucus huius mouet urinam. Sucus <foreign xml:lang="grc">κρήθμου</foreign> <unclear> capitalis sed et liquor in aqua cocta fuerit </unclear> uel infusa kitisu.</p></div>
+
+<div type="cap" n="&lt;LXXIII&gt;"><p n="&lt;LXXIII&gt;.1"> <hi rend="italic">De fenuculo et ceteris</hi><lb/>
+Feniculum semper uiuum, adiantu, porrus, strumus, strychnos infrigdant. Scolopendra, mentha, seseli, puleiu, ortica deducunt et purgant, sed et ciceris, lentis, hordei, betae, brassicę, herbe mercurialis quam ali uirginalem uocant, sabuci, urtice <supplied><gap/></supplied> nec ea quae salsę horum om<supplied>nium</supplied> deducit, magis quam urinam mouet.</p></div>
+
+<div type="cap" n="&lt;LXXIV&gt;"><p n="&lt;LXXIV&gt;.1"> <hi rend="italic">De pomis diuersis</hi><lb/>
+Sed et poma recentia facilius egeruntur, quam illa quae fuerint sicca. Sed et horum <seg xml:id="an-3a279041c1bc" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">uirtute</seg> dicimus. Mora calefaciunt. Pira matura calefaciunt, inmatura restringunt.</p></div>
+
+<div type="cap" n="&lt;LXXV&gt;"><p n="&lt;LXXV&gt;.1"> <hi rend="italic">De mespila</hi><lb/>
+Mespila hiemalia matura deducunt et uentrem purgant, inmatura uero restringunt.</p></div>
+
+<div type="cap" n="&lt;LXXVI&gt;"><p n="&lt;LXXVI&gt;.1"> <hi rend="italic">Mala</hi><lb/>
+Mala dulcia uix digeruntur, acida uero quae fuerint matura, minus grauia sunt, nam et frigdores habent quippiam. Horum sucus uomicas restringit.</p></div>
+
+<div type="cap" n="&lt;LXXVII&gt;"><p n="&lt;LXXVII&gt;.1"> <hi rend="italic">De agrestibus malis</hi><lb/>
+Agrestia uero mala restringunt, sed cocta magis egeruntur; quarumque sucos suspiriosus bene accipit.</p></div>
+
+<div type="cap" n="&lt;LXXVIII&gt;"><p n="&lt;LXXVIII&gt;.1"> <hi rend="italic">De sorbis et aliis pomis</hi><lb/>
+Sorba uero et precocia et mespila et omne huius modi pomum uiscidum est et constringit.</p></div>
+
+<div type="cap" n="&lt;LXXVIIII&gt;"><p n="&lt;LXXVIIII&gt;.1"> <hi rend="italic">De malis granatis</hi><lb/>
+Mali granati sucus dulcis egeritur, ex parte tamen urit; uinosa minus urunt, acida uero frigidiora sunt. Pyrenes uero magis his omnibus restringunt.</p></div>
+
+<div type="cap" n="&lt;LXXX&gt;"><p n="&lt;LXXX&gt;.1"> <hi rend="italic">De pepone</hi><lb/>
+Mingitur, egeritur et inflat.</p></div>
+
+<div type="cap" n="&lt;LXXXI&gt;"><p n="&lt;LXXXI&gt;.1"> <hi rend="italic">De uuis</hi><lb/>
+Vua calida est et humida et egeritur. Maxime tamen alba quae fuerit calefacit <seg xml:id="an-7f5b6b1e1795" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortiter</seg> ideo quia multum caloris habet; quae autem inmaturior fuerit, minus calefacit, sed mustum potum purgat. Vua passa egeritur quidem sed exurit.</p></div>
+
+<div type="cap" n="&lt;LXXXII&gt;"><p n="&lt;LXXXII&gt;.1"> <hi rend="italic">De ficis</hi><lb/>
+Ficus uiridis humectat et deducit et calefacit: humectat quidem quia pingui suco sunt; calefacit autem propter sucum; egeritur etiam dulcedo ipsorum. Primi ergo qui fuerint pessimi sunt propter nimium sucum, sequentes meliores sunt. Sicci autem calidissimi sunt et exurunt sed egeruntur.</p></div>
+
+<div type="cap" n="&lt;LXXXIII&gt;"><p n="&lt;LXXXIII&gt;.1"> <hi rend="italic">De amigdalis</hi><lb/>
+Amigdala calidissima sunt sed nutriunt: calida sunt ob pinguitudinem nutriunt quia carnosa sunt.</p></div>
+
+<div type="cap" n="&lt;LXXXIV&gt;"><p n="&lt;LXXXIV&gt;.1"> <hi rend="italic">Nuces rotunde</hi><lb/>
+Nuces rotunde adaeque idem faciunt. Latiores uero maturae nutriunt et egeruntur, cum fuerint mundatę inflant; cortices uero earum stringunt.</p></div>
+
+<div type="cap" n="&lt;LXXXV&gt;"><p n="&lt;LXXXV&gt;.1"> <hi rend="italic">De castaneis</hi><lb/>
+Castanee autem et balani et glandes stringunt sed uirides, cocte uero minus.</p></div>
+
+<div type="cap" n="&lt;LXXXVI&gt;"><p n="&lt;LXXXVI&gt;.1"> <hi rend="italic">De diuersis carnibus</hi><lb/>
+Carnes pingues caledissime sunt sed egeruntur. Carnes salfacte in uino quidem siccant et nutriunt: siccant quidem propter uinum, nutriunt uero carnes. Carnes in aceto salfacte minus quidem calefaciunt propter uim aceti, sed nutriunt copiose. Carnes sale tantum salfacte minus quidem nutriunt ob hoc quia humor sale consumptus est, estenuant ergo et siccant et egeruntur habundantissime. <label>2</label> Itaque hoc genere <seg xml:id="an-72730ad9a411" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtus</seg> adicienda est et minuenda, quoniam igne et aqua omnia constant, animalia et arbores et his nutriuntur et digeruntur. Quicumque cibi <seg xml:id="an-79405093ba6d" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.precetto">fortiores</seg> sunt, hos coquendo et refrigerando <seg xml:id="an-29c68fca8c88" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.precetto">uirtute</seg> euacuabis, humidos uero calefaciendo, adhurendo, siccos etiam coquendo; humectare amaros, adaeque austeros dulcedine condire; nec non duriores uel strictiores pinguioribus temperantur, ut puta quaecumque coquentur uel assantur, magis stringunt quam ea quę cruda sunt, ob hoc quia humor consumitur ab igne et sucus et pinguedo. Cum ergo in uentrem deuenerit, trahit ad se humorem de uentre obtrudens rostra uenarum, calefaciens et siccans; qua ratione fit ut restringat omnes humo<supplied>res</supplied>, aditibus omnibus pręclusis.</p></div>
+
+<div type="cap" n="&lt;LXXXVII&gt;"><p n="&lt;LXXXVII&gt;.1"> <hi rend="italic">Quae regiones qualia gignant</hi><lb/>
+<label>I</label> Quae regiones qualia gignant: nam et illa quae de siccis et minus aquosis et suffocatis regionibus nascuntur, uniuersa sicciora sunt et maiorem <seg xml:id="an-6b228d04a327" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtutem</seg> prestant corpori. Et cum uideantur aliis dissimilia esse, haec tamen et densiora sunt et <seg xml:id="an-e25d102fa420" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.giudizio">fortiora</seg> et meliores saporis sunt quam illa quae de humidis et frigidis regionibus colliguntur. Non solum ergo <seg xml:id="an-942b1e4a84af" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtutem</seg> cibi et potui et animalium debet unusquisque agnoscere, uerum etiam et regiones ipsas unde ueniunt singula. Itaque cum ex ipsis cibis uolueris maiorem <seg xml:id="an-539914e33f9f" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">uirtutem</seg> corpori prestare, his debes uti qui de locis siccioribus sunt; cum uero de leuioribus, de his locis quae aquosa sunt et riguatione. <label>2</label> Quod fuerit dulce, uiscidum, salsum, amarum et austerum, quodque pulposum calefacere nouit, siue sit humidum, siue siccum. Id ergo quod humores siccos in se habet, siccat et calefacit; illut uero quod plus uidetur humores habere, calefaciens humectat et egeritur magis quam quod siccum est: nutriens etenim corpus, temperatur in uentre et humectatum egeritur. <label>3</label> Sed illud quod calefaciens neque per aluum, neque per uescicam, neque alio ullo pacto egeritur, siccat corpus cur quoniam calefactum corpus uacuatur humorem: pars enim in ipsis cibis remanet, pars ad nutrimentum caloris animae proficit, pars etiam per inuisibiles meatos egeritur, foris calefacta et extenuata. Omne quod fuerit dulce, pingue et sucosum complere nouit, ob hoc quia de modica mole sucus abundans editur: calefactum etenim et diffusum cum replet calorem qui in corpore est et facit eum quiescere. <label>4</label> Illud uero quod fuerit acidum, austerum, durum, uiscidum et siccum non replet ideo quia meatus uenarum radet et purgat: unum etenim exsiccans, aliud mordens, aliud radens obstupefacit et constringit adque consumit humorem qui in carne est et grande spatium facit in corpore. Igitur cum uolueris de pinguioribus replere et de multis euacuare, his talibus uti. <label>5</label> Omnia recentiora maiorem prestant <seg xml:id="an-594f6135701f" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtutem</seg> uetustioribus quia prope uiuum sunt; illa uero quae uetera et deteriora sunt, egeruntur magis quam recentiora cur quoniam iuxta putredinem sunt. Nam et quae carnosa sunt, uento et humore habundant, ob hoc quoniam illut quod deberet igne confici, necesse habet uenter operari qui minus praeualet quam cibi quos suscipit. Pulmenta etiam quae adteruntur et condimentis saliuntur calida sunt et humida quoniam et pingue et calidum et siccum habent eis dissimiles <seg xml:id="an-d4bf65c2162e" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtutes</seg>, simul bulliunt. Quae uero salfacta fuerint, cum <supplied>non</supplied> sint calida, meliora sunt.</p></div>
+
+<div type="cap" n="&lt;LXXXVIII&gt;"><p n="&lt;LXXXVIII&gt;.1"> <hi rend="italic">De lauacro</hi><lb/>
+<label>I</label> De lauacro ita noscendum est: aqua ad potum quę proficit humectat, refrigerat specialiter corpus; nam salsum lauacrum calefacit et siccat, huius enim naturae est calor ut possit consumere humorem. Sed et calida lauacra ieiunum hominem extenuant et refrigerant, consumit enim corporis humorem calore suo. Priuatum autem corpus humorem necesse est frigidum esse: post cibum uero calefacit et humectat, diffundens humorem et cibos qui in corpore sunt, maiorem molem nutrit corporis. <label>2</label> <del>Qui in</del> frigidum adaeque lauacrum contraria his operatur: inani corpori et calido prestat frigdorem. Post cibum uero, cum sit calidum et plenum umbrae, calefacit et siccat humorem qui inest. <label>3</label> Et in refectione similiter pinguedo calefacit et humectat et mollit. Sol et calor siccat hac ratione quia calore suo et siccat et trahit ad se humorem de corpore. Vmbra etiam et frigdor ex parte humectat quia dat magis quam accipit. Sudores omnes uniuersos extenuant et siccant, hos enim egestos, sine dubio extenuatur corpus.</p></div>
+
+<div type="cap" n="&lt;LXXXVIIII&gt;"><p n="&lt;LXXXVIIII&gt;.1"> <hi rend="italic">De <seg xml:id="an-ffa72e110160" type="virtu" subtype="luxuria" ana="#an.luxuria #an.rif.azione">luxuria</seg></hi><lb/>
+Luxuria extenuat, siccat, humectat: et calefacit quidem propter laborem et frigdorem qui egeritur; extenuat autem permutatione; humectat uero quia id quod nimio labore confectum fuerit, proficit in humorem.</p></div>
+
+<div type="cap" n="&lt;XC&gt;"><p n="&lt;XC&gt;.1"> <hi rend="italic">De uomitu</hi><lb/>
+<label>I</label> Vomitus extenuat hac rationem qua cibus euacuatur, non tamen siccat nisi qui postera directe fuerit curatus, sed magis humectat corrupto corpore per laborem, si uero postera die parcus fuerit homo et calido, sed non nimio usus fuerit cibo, siccare potest. <label>2</label> Nam et uentrem strictum soluit et solutum restringit uomitus: ille enim humectat, hic uero abstrahit humorem. Igitur cum uolueris restrictum mollire aluum, acceptum cibum fac diutius retineri, dein potos cibusque acidos, salsos pinguesque offerre curato.</p></div>
+
+<div type="cap" n="&lt;XCI&gt;"><p n="&lt;XCI&gt;.1"> <hi rend="italic">De fluxu uentris</hi><lb/>
+Sed et nimium uentris fluxum restringes hoc genere: post cibum statim uomicam prouocabis prius quam cibus in humorem conuersus, omnibus artibus permisceatur; post uero cibos austeros et stipticos accipiant.</p></div>
+
+<div type="cap" n="&lt;XCII&gt;"><p n="&lt;XCII&gt;.1"> <hi rend="italic">De Sommo</hi><lb/>
+Somnus ieiuno homini corpus extenuat et refrigerat euacuans humorem qui inest ita tamen ut non sit prolixus. Si autem prolixior fuerit magis, calefaciens consumit adaeque dissoluens corpus et debilitans. Post cibum uero calefaciens humectat cibus effundens in corpore. Siccare autem maxime potest somnus qui fuerit post matutinam deambulationen.</p></div>
+
+<div type="cap" n="&lt;XCIII&gt;"><p n="&lt;XCIII&gt;.1"> <hi rend="italic">De uigiliis</hi><lb/>
+Vigiliae uero laedunt hominem post cibum, quia non conficiuntur cibi; ieiunum uero extenuant quidem sed minus laedunt.</p></div>
+
+<div type="cap" n="&lt;XCIV&gt;"><p n="&lt;XCIV&gt;.1"> <hi rend="italic">De otio</hi><lb/>
+Otium humectat et debilitat corpus, quietus enim calor animae torpescit, minus conficiens humorem corporis.</p></div>
+
+<div type="cap" n="&lt;XCV&gt;"><p n="&lt;XCV&gt;.1"> <hi rend="italic">De labore</hi><lb/>
+Labor siccat et <seg xml:id="an-c5eb755af435" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortius</seg> efficit corpus. Vnus cibus extenuat et siccat, uentrem restringit ideo quia calor animi consumit humorem qui in uentrem et carnibus habetur, prandium uero diuersum contraria his operatur.</p></div>
+
+<div type="cap" n="&lt;XCVI&gt;"><p n="&lt;XCVI&gt;.1"> <hi rend="italic">De aqua</hi><lb/>
+Aqua calida extenuat omnia, sed et frigida similiter. Nam et frigdor nimius et cibi et potus et spiritus constringit humorem corporis et uentrem difficilem nimio frigdore et glacię deficiente humore animae, similiter et caloris nimietas sic constringit ut vix resolvi possit. Id vero quod nimio calore carnes <supplied><gap/></supplied> euacuatum humorem, minusque impertit nutrimentum, frigdorem prestat homini: ideo autem hoc facit, quia corpus priuatum humore et frigido spiritu repletum, procul dubio totum potest torpescere.</p></div>
+
+<div type="cap" n="&lt;XCVII&gt;"><p n="&lt;XCVII&gt;.1"> <hi rend="italic">De uarietate laboris</hi><lb/>
+Noscendum est etiam de uarietate laboris. Est enim labor naturalis, est etiam qui per necessitatem obuenit. Itaque naturalis labor est oculorum, aurium, uocis, sollicitudinis: oculorum quidem sic: respiciens animam quamlibet rem, mouetur adque in ipso motu calefit; calefacta uero siccatur, priuata humore qui inerat. Aurium: ita sonus inruens auribus commouet animam, quae commota et calefacta siccatur; <label>2</label> curis etiam diuersis quibus mouetur homo, his animam et calefacit et priuat ab humore, dolet consumetque carnes et maciem infert homini; sed et uocis labor, siue per canticum, siue per lectionem, siue per declamatione permouet animam, calefacit, siccat et consumit insitum humorem. <label>3</label> Nec non et pedum gressus naturalis quidem sunt, sed ipsi habent partem necessitatis. Quorum <seg xml:id="an-5bfa1d0ee23e" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.giudizio">uirtus</seg> sic agnoscitur; incessus deambulationis post caenam siccat uentrem et corpus, neque permittit saginam increscere hac ratione: commoto homine calefaciunt cibi et corpus ipsum: adtrahit ergo humorem et <supplied>caro</supplied>, non permittit increscere pinguedinem in uentrem, quare fit ut corpus quidem repleatur, uenter uero extenuetur. <label>4</label> Siccaturque hac ratione: cum plenum cibo corpus fuerit permotum, id quod ualde suptile fuerit et delicatum, naturali permixtum calori adsumitur, quod uero adspiramine fuerit austum, flatu resoluitur in aerem, pars etiam egeritur per urinam unde fit, siccior pars sola relinquatur, sicceturque uenter et carnes extenuentur. <label>5</label> Matutini adeque incesus extenuant et caput et uisum et auditum acuunt et aluum molliunt: extenuant quidem quia permoto et calefacto corpore, humor consumitur et pars quidem in aerem attollitur, pars per muccos et salibas proicitur, pars etiam calori animae proficit. Sed et aluus ideo mollitur quia desuper ueniens frigdor, calorem qui inest deprimit deorsum. <label>6</label> Atque ideo caput leuius efficitur quia, grauiori parte egesta, calor qui in uentre est, trahit ad se uniuersum humorem de capite ac sic oculi <supplied>aures</supplied>que purgati acuuntur.</p></div>
+
+<div type="cap" n="&lt;XCVIII&gt;"><p n="&lt;XCVIII&gt;.1"> <hi rend="italic">De exercitio</hi><lb/>
+<label>I</label> Exercitium atque incessus purum et delicatum faciunt corpus, neque permittunt labore ipso confici corpus, sed magis purificant illum. <label>2</label> Nec non et cursus, siue velox, siue his qui per metas fit calefaciens, carnes concoquentur et diffundet et <seg xml:id="an-b9284933fff0" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtutem</seg> ciui conficit, corpus autem currentis graue et <supplied>t</supplied>ardum efficit; solis uero potest hic talis cursus prodesse comestoribus, sed et ipsis hieme potius quam aestate. <label>3</label> Sed etiam cursus <supplied>cum amictu</supplied> <seg xml:id="an-bfff443e1b44" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtutem</seg> quidem habet eandem, sed magis calefacit et carnes humidiores efficit et pallidiores ob hoc quia inruentem sincerum spiritum non purgat, sed in uno adque eodem loco uertitur adque exercetur: igitur prodest his qui fuerint siccis corporibus, similiter et obessis qui deducere uolunt carnes et senioribus propter corporis frigdorem. <label>4</label> Sed et cursus per longa spatia iterati et aequi, carnes quidem minus nutriunt, sed magis extenuant et enim interioribus partibus animae <supplied><gap/></supplied> siccant. Rotae etiam minus laborantes adque humorem ad se trahentes minuunt et dissoluunt carnes, sed potius extenuant et constringunt carnes simul et uentrem ex eo quia uelocissimum aurientes spiritum, humore uniuersum consumunt. Sed et apala manus iactata ad utramque, siccis quidem et repente incongrua sunt: solent enim contrahere corpus. Calefactum uero corpus <supplied>cutem</supplied> <seg xml:id="an-e3cf8a34eb13" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortiter</seg> extenuat, potius uero carnes solidat quam rotae, uacuat tamen humorem carnes. <unclear> <foreign xml:lang="grc">Διὰ κινήματα κουφίσματα</foreign> duri <seg xml:id="an-a6ee10d1e6f7" type="virtu" subtype="fortitudo" ana="#an.fortitudo #an.rif.azione">fortius</seg> caballus </unclear> carnes quidem minus calefacit, corpus uero et animam <supplied>excitat</supplied>, spoliat spiritum.</p></div>
+
+<div type="cap" n="&lt;IC&gt;"><p n="&lt;IC&gt;.1"> <hi rend="italic">De palestra et luctatione</hi><lb/>
+Lucta uero et unctio exteriori carni incutiunt laborem, calefaciunt etiam et constringunt carnes, simulque nutriunt hac de causa, quia carnes naturaliter robustae balidiores efficiuntur, quae molliores fuerint nutriuntur. Sicut ergo superius dixi, carnes quae densę fuerint roborantur, uacuę autem quae fuerint nutriuntur. Carnes itaque quasi uaene calefactę et siccate trahent ad se cibum per uenas adque nutriuntur.</p></div>
+
+<div type="cap" n="&lt;C&gt;"><p n="&lt;C&gt;.1"> <hi rend="italic">Cylistra uel uolutatio</hi><lb/>
+<label>I</label> Volutatio eadem operatur, potius autem siccat propter puluerem afae et minus nutrit carnes. Calefactio manuum extenuat et lene corpus facit carnesquae sursum trahit. Culeus plenus sablo caesus manibus et rotatio manuum it idem operatur; retentio uero spiritus adoperit poros, corpus mollit et spiritum sub cute foris excludit. <label>2</label> Et exercitium palestre tale est: sablo quidem frigidus est, oleum uero calidum. Ita hiemis tempore oleum nutrit hac causa quia frigus excludit e corpore; aestate uero oleum abundanti calore, corrumpit carne nimietate non solum olei, sed etiam laborum. <label>3</label> Sablo etiam aestate congruit corpori ideo quia cum sit frigidus, non sinit carnes nimio labore consumi, e contra hieme frigdori nimio dissipatur. Aestate ergo post exertitium debet in afa uolutari quia frigdor hoc tempore iuuat corpus, sed si nimius fuerit, dura et lenta corpora facit. Confricatio olei cum aqua mollitiem prestat corpori et non eum sinit nimis calefieri.</p></div>
+
+<div type="cap" n="&lt;CI&gt;"><p n="&lt;CI&gt;.1"> <hi rend="italic">De laboribus corporalibus</hi><lb/>
+<label>I</label> De laboribus qui in corpore fiunt, dicemus. Quicumque hominum otiosiores fuerint et subito laborare ceperint, sine dubio fatigantur et opprimuntur necessitate laboris, utpote quorum corpus insuetum peregrinari coeperint. Laborat etiam corpora eorum qui cotidie exercentur nouitate alterius minus consueti laboris. Sed et illi laborant qui cotidie exercentur ui et necessitate maximi laboris. <label>2</label> Figurae ergo laboris hae sunt: <seg xml:id="an-8404adfa9f6c" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtus</seg> uero huius se ita habet: hi qui se otio dederunt, minusque exercentur, humidas carnes habent, cum laborare uoluerint, excitato calore, corpora dissoluuntur. Carnes itaque cum aut per sudorem, aut cum ipso corpore confecte fuerint, ille solus dolet locus unde maxima pars uidetur humoris recessisse. Id uero quod iam dissipatum calore laboris resederit in corpore, non solum ipsud dolet, sed et locus qui suscipit partem humoris, cur quoniam confectus et maceratus humor iam non prodest predictis membris corporis sed impugnatę agit<del>ur</del>. In membris ossosis non potest habere stabilitatem, sed in carnosis, adque his prestat dolorem quousque abscedat. Et cum non ualeat transire, corrumpitur et ipse humor in loca in quibus residere <supplied>potuit</supplied> quodque in his locis superuenerit. <label>3</label> Si ergo maxima pars fuerit illius humoris residens in carnibus, ut supra memoraui, sanis, calefaciens corpus facit febrem flagrantissimam. Calefactus etenim sanguis atque corruptus, uelocissimam causam facit corpori unde et totum corpus delimatur a spiritu, et id quod uidetur consistere, prius calefactum, extenuatum et inminutum, extruditur per cutem foris, quodque sudor nuncupat<supplied>ur</supplied> calidus. Hoc uero digesto, reformatur sanguis et ad priorem redit statum, febris etiam extinguitur, laborquae desinit tertio die. <label>4</label> Hoc itaque genere curandus est (sc. labor): calefaciens et labans calidę soluis id quod fuerit strictum, sed et gressum <supplied>non</supplied> uiolento purgabis; parco etiam cibo et potu paulatim reformabis statum corporis; confricare etiam oportet oleo leuiter, ne forte ui et necessitate et calefactum corpus exuratur; sed et perunctiones et mollimentis his qui sudorem prouocent et molliant corpus prodest uti. <label>5</label> His etiam qui insueto labore fatigantur, ideo quoniam corpus quod non ante laborauit necesse est humidum esse, occurrente ei necessitate nobi laboris, sicuti et illi qui nullum nouit laborem. Itaque mouilitate laboris huius, procul dubio conficiuntur carnes primo, deinde uaporant, postea reformantur, sicut et illius prioris, igitur et hic curabitur ita: exerceri primo debet consuetis exercitiis ut id quod fuerat constrictum, modo calefactum, extenuetur et purgetur et alia pars corporis neque otiosa neque humida inueniatur. <label>6</label> Medetur itaque et huic lauacrum et confricatio similis priori. Calefactionis uero genus huic non conuenit ideo quia labor uel exercitium calefaciens extenuat et repurgat id quod fuerit constrictum. <label>7</label> Solitus uero labor qui de consuetudine uenit, hoc genere fit, quando plus quam oportet laborauerit: consumuntur uero carnes, adque priuate humore confraglantur et dolent adque perhorrescunt, correptae diuturnis febribus, nisi recte curatus fuerit homo. Oportet ergo eum primo lauacro, neque calido nimio lauari, post lauacrum uero bibere uinum lene, cenare etiam largissime cibos diuersos, bibere autem aquatas potiones, uinum etiam lene et abundantissimum, quousque bene repletę extollantur. Ad haec uomere conuenit adque inde dormire deliciose; post sommum uero paulatim reuerti ad prioris cibos et potos et conuersationem; hoc autem fiat per dies VI iugitur quibus repetitur consuetudo cibi et potus. <label>8</label> Virtus autem curationis huiusce talis est: sex diebus si potuerit sustinere corpus frugalitatem ut siccetur et superflui laboris nimietate aut parcitate cibi extenuetur, ualde bene cedet. Sed hoc aliis facere <supplied>facile</supplied>, aliis onerosum est: siccat enim corpus et accipient diuersos cibos apparatos; singula membra trahunt ad se cibi id quod illis fuerit congruum, quibus repletis, cum per uomicam uenter fuerit uacuatus, incipit superfluo humore ad se trahere escae <seg xml:id="an-70769acc253c" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.azione">uirtutem</seg>. Proinde ita curabis ut id quod superfluum est in carnibus egeratur, siue ui, siue labore, siue medicamine. Paulatim uero reddatur homo priscae consuetudini cu<supplied>m</supplied> moderamine.<lb/>
+<lb/>
+Ippocratis peri dietes explicit hoc est de obseruantia ciborum.</p></div>
+</body></text>
+</TEI>
+</teiCorpus>
