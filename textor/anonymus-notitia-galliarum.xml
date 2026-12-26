@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Notitia Galliarum</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/anonymus-notitia-galliarum</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000372">Itineraria et alia geographica. Itineraria Hierosolymitana. Itineraria Romana. Geographica, edd. P. Geyer, O. Cuntz, A. Franceschini, R. Weber, L. Bieler, J. Fraipont, F. Glorie, Turnhout 1965, 385-406 (Corpus Christianorum. Series Latina, 175)..</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Notitia Galliarum: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-779, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Federico Massano; Codifica XML: Nadia Rosso. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: Itineraria et alia geographica. Itineraria Hierosolymitana. Itineraria Romana. Geographica, edd. P. Geyer, O. Cuntz, A. Franceschini, R. Weber, L. Bieler, J. Fraipont, F. Glorie, Turnhout 1965, 385-406 (Corpus Christianorum. Series Latina, 175)..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="pr" n="pr"><head>NOTITIA PROVINCIARVM ET CIVITATVM GALLIAE</head>
+    <p>Notitia in prouinciis Galliarum uel Gallicanis decem titulis nominatae qualiter statutum aut quantae prouinciae uel ad metropolim ciuitatem urbes per capitulum superius nuncupatae redire aut constitutionis designatae debeant respondere aut rei publicae, ut ordo exposcit pontificum, conseruentur aut requirantur arbitrio, ut antiquitas nulla possit conuelli condicione.<lb/>
+     IN PROVINCIIS GALLICANIS *DECEM QVAE CIVITATES SINT</p></div>
+   <div type="cap" n="I"><p> Prouincia Lugdunensis prima,<lb/>
+    ciuitates n. iii:<lb/>
+    <label>1</label> metropolis ciuitas Lugdunensium<lb/>
+    <label>2</label> ciuitas Aeduorum<lb/>
+    <label>3</label> ciuitas Lingonum<lb/>
+    castrum Cabillonense<lb/>
+    castrum Matisconense.</p></div>
+   
+   <div type="cap" n="II"><p>Prouincia Lugdunensis secunda,<lb/>
+    ciuitates n. uii:<lb/>
+    <label>1</label> metropolis ciuitas Rotomagensium<lb/>
+    <label>2</label> ciuitas Baiocassium<lb/>
+    <label>3</label> ciuitas Abrincatum<lb/>
+    <label>4</label> ciuitas Ebroicorum<lb/>
+    <label>5</label> ciuitas Saiorum<lb/>
+    <label>6</label> ciuitas Lexouiorum<lb/>
+    <label>7</label> ciuitas Constantia.</p></div>
+   
+   <div type="cap" n="III"><p> Prouincia Lugdunensis tertia,<lb/>
+    ciuitates n. uiiii:<lb/>
+    <label>1</label> metropolis ciuitas Turinorum<lb/>
+    <label>2</label> ciuitas Cenomannorum<lb/>
+    <label>3</label> ciuitas Redonum<lb/>
+    <label>4</label> ciuitas Andecauorum<lb/>
+    <label>5</label> ciuitas Namnetum<lb/>
+    <label>6</label> ciuitas Coriosolitum<lb/>
+    <label>7</label> ciuitas Venetum<lb/>
+    <label>8</label> ciuitas Osismorum<lb/>
+    <label>9</label> ciuitas Diablintum</p></div>
+   
+   <div type="cap" n="IV"><p> Prouincia Lugdunensis Senonia,<lb/>
+    ciuitates n. uii:<lb/>
+    <label>1</label> metropolis ciuitas Senonum<lb/>
+    <label>2</label> ciuitas Carnotum<lb/>
+    <label>3</label> ciuitas Autisiodorum<lb/>
+    <label>4</label> ciuitas Tricassium<lb/>
+    <label>5</label> ciuitas Aurelianorum<lb/>
+    <label>6</label> ciuitas Parisiorum<lb/>
+    <label>7</label> ciuitas Melduorum.</p></div>
+   
+   <div type="cap" n="V"><p> Prouincia Belgica prima,<lb/>
+    ciuitates n. iiii:<lb/>
+    <label>1</label> metropolis ciuitas Treuerorum<lb/>
+    <label>2</label> ciuitas Mediomatricum<lb/>
+    <label>3</label> ciuitas Leucorum<lb/>
+    <label>4</label> ciuitas Verodunensium.</p></div>
+   
+   <div type="cap" n="VI"><p> Prouincia Belgica secunda,<lb/>
+    ciuitates n. xii:<lb/>
+    <label>1</label> metropolis ciuitas Remorum<lb/>
+    <label>2</label> ciuitas Suessionum<lb/>
+    <label>3</label> ciuitas Catalaunorum<lb/>
+    <label>4</label> ciuitas Veromandorum<lb/>
+    <label>5</label> ciuitas Atrabatum<lb/>
+    <label>6</label> ciuitas Camaracensium<lb/>
+    <label>7</label> ciuitas Turnacensium<lb/>
+    <label>8</label> ciuitas Siluanectum<lb/>
+    <label>9</label> ciuitas Bellouacorum<lb/>
+    <label>10</label> ciuitas Ambianensium<lb/>
+    <label>11</label> ciuitas Morinorum<lb/>
+    <label>12</label> ciuitas Bononiensium.</p></div>
+   
+   <div type="cap" n="VII"><p> Prouincia Germania prima,<lb/>
+    ciuitates n. iiii:<lb/>
+    <label>1</label> metropolis ciuitas Mogontiacensium<lb/>
+    <label>2</label> ciuitas Argentoratensium<lb/>
+    <label>3</label> ciuitas Nemetum<lb/>
+    <label>4</label> ciuitas Vangionum.</p></div>
+   
+   <div type="cap" n="VIII"><p> Prouincia Germania secunda,<lb/>
+    ciuitates n. ii:<lb/>
+    <label>1</label> metropolis ciuitas Agrippinensium<lb/>
+    <label>2</label> ciuitas Tungrorum.</p></div>
+   
+   <div type="cap" n="IX"><p> Prouincia maxima Sequanorum,<lb/>
+    ciuitates n. iiii:<lb/>
+    <label>1</label> ciuitas Vesontientium<lb/>
+    <label>2</label> ciuitas Equestrium<lb/>
+    <label>3</label> ciuitas Heluetiorum<lb/>
+    <label>4</label> ciuitas Basiliensium<lb/>
+    castrum Vindonissense<lb/>
+    castrum Ebrodunense<lb/>
+    castrum Argentariense<lb/>
+    castrum Rauracense<lb/>
+    portus Bucini.</p></div>
+   
+   <div type="cap" n="X"><p> Prouincia alpium Graiarum et Poeninarum,<lb/>
+    ciuitates n. ii:<lb/>
+    <label>1</label> ciuitas Ceutronum<lb/>
+    <label>2</label> ciuitas Vallensium.<lb/>
+    <lb/>
+    PROVINCIAE ET CIVITATES GALLIAE<lb/>
+    ITEM *IN PROVINCIIS N. SEPTEM</p></div>
+   
+   <div type="cap" n="XI"><p> Prouincia Viennensis,<lb/>
+    ciuitates n. *xiiii:<lb/>
+    <label>1</label> metropolis ciuitas Viennensium<lb/>
+    <label>2</label> ciuitas Genauensium<lb/>
+    <label>3</label> ciuitas Gratianopolitana<lb/>
+    <label>4</label> ciuitas Albensium<lb/>
+    <label>5</label> ciuitas Deensium<lb/>
+    <label>6</label> ciuitas Valentinorum<lb/>
+    <label>7</label> ciuitas Tricastinorum<lb/>
+    <label>8</label> ciuitas Vasensium<lb/>
+    <label>9</label> ciuitas Arausicorum<lb/>
+    <label>10</label> <supplied> *ciuitas Carpentoratensium</supplied><lb/>
+    <label>11</label> ciuitas Cabellicorum<lb/>
+    <label>12</label> ciuitas Auennicorum<lb/>
+    <label>13</label> ciuitas Arelatensium<lb/>
+    <label>14</label> ciuitas Massiliensium.</p></div>
+   
+   <div type="cap" n="XII"><p> Prouincia Aquitanica prima,<lb/>
+    ciuitates n. uiii:<lb/>
+    <label>1</label> metropolis ciuitas Biturigum<lb/>
+    <label>2</label> ciuitas Aruernorum<lb/>
+    <label>3</label> ciuitas Rutenorum<lb/>
+    <label>4</label> ciuitas Albigensium<lb/>
+    <label>5</label> ciuitas Cadurcorum<lb/>
+    <label>6</label> ciuitas Lemouicum<lb/>
+    <label>7</label> ciuitas Gabalum<lb/>
+    <label>8</label> ciuitas Vellauorum.</p></div>
+   
+   <div type="cap" n="XIII"><p> Prouincia Aquitanica secunda,<lb/>
+    ciuitates ui:<lb/>
+    <label>1</label> metropolis ciuitas Burdigalensium<lb/>
+    <label>2</label> ciuitas Aginnensium<lb/>
+    <label>3</label> ciuitas Ecolismensium<lb/>
+    ciuitas Santonum<lb/>
+    <label>5</label> ciuitas Pictauorum<lb/>
+    <label>6</label> ciuitas Petrocoriorum.</p></div>
+   
+   <div type="cap" n="XIV"><p> Prouincia Nouempopulana,<lb/>
+    ciuitates n. xii:<lb/>
+    <label>1</label> metropolis ciuitas Elusatium<lb/>
+    <label>2</label> ciuitas Ausciorum<lb/>
+    <label>3</label> ciuitas Aquensium<lb/>
+    <label>4</label> ciuitas Lactoratium<lb/>
+    <label>5</label> ciuitas Conuenarum<lb/>
+    <label>6</label> ciuitas Consorannorum<lb/>
+    <label>7</label> ciuitas Boatium<lb/>
+    <label>8</label> ciuitas Benarnensium<lb/>
+    <label>9</label> ciuitas Aturensium<lb/>
+    <label>10</label> ciuitas Vasatica<lb/>
+    <label>11</label> ciuitas Turba ubi castrum Bogorra<lb/>
+    <label>12</label> ciuitas Elloronensium.</p></div>
+   
+   <div type="cap" n="XV"><p> Prouincia Narbonensis prima,<lb/>
+    ciuitates n. *ui:<lb/>
+    <label>1</label> metropolis ciuitas Narbonensium<lb/>
+    <label>2</label> ciuitas Tolosatium<lb/>
+    <label>3</label> ciuitas Beterrensium<lb/>
+    <label>4</label> ciuitas Nemausensium<lb/>
+    <label>5</label> ciuitas Luteuensium<lb/>
+    <label>6</label> <supplied>*ciuitas Carcassonensium</supplied><lb/>
+    castrum Vcetiense.</p></div>
+   
+   <div type="cap" n="XVI"><p> Prouincia Narbonensis secunda,<lb/>
+    ciuitates n. uii:<lb/>
+    <label>1</label> metropolis ciuitas Aquensium<lb/>
+    <label>2</label> ciuitas Aptensium<lb/>
+    <label>3</label> ciuitas Regensium<lb/>
+    <label>4</label> ciuitas Foroiuliensium<lb/>
+    <label>5</label> ciuitas Vappincensium<lb/>
+    <label>6</label> ciuitas Segesteriorum<lb/>
+    <label>7</label> ciuitas Antipolitana.</p></div>
+   
+   <div type="cap" n="XVII"><p> Prouincia alpium Maritimarum,<lb/>
+    ciuitates n. uiii:<lb/>
+    <label>1</label> metropolis ciuitas Ebrodunensium<lb/>
+    <label>2</label> ciuitas Diniensium<lb/>
+    <label>3</label> ciuitas Rigomagensium<lb/>
+    <label>4</label> ciuitas Saliniensium<lb/>
+    <label>5</label> ciuitas Sanitiensium<lb/>
+    <label>6</label> ciuitas Glanatina<lb/>
+    <label>7</label> ciuitas Cemenelensium<lb/>
+    <label>8</label> ciuitas Vintiensium.</p></div>
+</body></text>
+</TEI>
+</teiCorpus>
