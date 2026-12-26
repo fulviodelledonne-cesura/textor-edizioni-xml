@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>De speciebus locutionis</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/anonymus-de-speciebus-locutionis</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000235">U. Schindel, Ein unedierter lateinischer Figurentraktat: karolingische Neuschöpfung oder antike Theorie?, «Philologus», 138, 2 (1994), pp. 335-348.</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>De speciebus locutionis: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-726, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Controllo testo e codifica TEI: Eva Menga. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: U. Schindel, Ein unedierter lateinischer Figurentraktat: karolingische Neuschöpfung oder antike Theorie?, «Philologus», 138, 2 (1994), pp. 335-348.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+            <head>DE SPECIEBUS LOCUTIONIS</head>
+            <p>Species locutionis quot? XVIIII. prosphthenxis, parecbasis, nuthetesis, euche,
+                apeuche, horcos, cateuche, deesis, epicauchesis, oectos, odyrmos, apile, apegoria,
+                gnome, prostaxis, onidismos, prognosis, topographia, epigramma. <lb/>
+                <label>1</label> PROSPHTHENXIS est allocutio, quae communem utilitatem
+                habet, ut (Aen. 12, 565) <quote type="poetry">ne qua meis esto dictis mora</quote>
+                <lb/><label>2</label> PARECBASIS est, quotiens narratione proposita
+                narratio altera subicitur conveniens superiori, ut (Aen. 3, 414)<quote type="poetry">vasta convulsa ruina</quote>. <lb/><label>3</label> NUTHETESIS est
+                castigatio, ut (Aen. 1, 132) <quote type="poetry">tantane vos tenuit generis fiducia
+                    vestri?</quote>. <milestone unit="page" n="p.347"/>
+                <lb/>
+                <label>4</label> EUCHE est, <supplied>cum</supplied> rerum humanarum
+                causa dii immortales advocatur, ut est (Aen. 3, 85) <quote type="poetry">da propriam
+                    Thymbree domum</quote>. <lb/>
+                <label>5</label> APEUCHE est, cum preces diis adhibemus, ne imminens
+                periculum noceat et avertatur potius. <lb/><label>6</label> HORCOS est
+                ius iurandum, ut (Aen. 4, 618) <quote type="poetry">nec cum se sub leges pacis
+                    iniquae tradiderit</quote>. <lb/><label>7</label> CATEUCHE est
+                imprecatio, ut (Aen. 4, 618) <quote type="poetry">nec cum se sub leges pacis iniquae
+                    tradiderit</quote>. <lb/><label>8</label> DEESIS est supplicantis
+                petitio, ut (Aen. 1, 606) <quote type="poetry">per te, per te, qui te talem genuere
+                    parentes</quote>. <lb/><label>9</label> EPICAUCHESIS elocutio
+                superba, (Aen. 10, 279) <quote type="poetry"><supplied>quot votis</supplied>
+                    optastis adest</quote>. <lb/><label>10</label> OECTOS est miseratio,
+                ut (Aen. 1, 198) <quote type="poetry">o socii neque enim ignari sumus ante
+                    malorum</quote>. <lb/><label>11</label> ODYRMOS est fletus, ut (Aen.
+                11, 42) <quote type="poetry">tene inquit puer</quote>. <lb/><label>12</label> APILE est indignatio, ut (Aen. 4, 565) <quote type="poetry">non fugis
+                    hinc praeceps, dum praecipitare potestat?</quote>. <lb/><label>13</label> APEGORIA est dissuadentis renuntiatio, ut (Aen. 11, 278) <quote type="poetry">ne, quaeso, ne me a<supplied>d</supplied> tales impellite
+                    pugnas.</quote>
+                <lb/>
+                <label>14</label> GNOME est per silentium demonstrata elocutio, ut est
+                hoc (Aen. 3, 56) <quote type="poetry">quae non mortalia pectora cogis</quote>. <lb/>
+                <label>15</label> PROSTAXIS est futurae rei accomodata elocutio, (Aen.
+                9, 156) <quote type="poetry">nunc adeo melior quoniam acta pars diei est</quote>.
+                    <lb/><label>16</label> ONIDISMOS est inprobantis castigatio, ut est
+                (Aen. 12, 229) <quote type="poetry">non pudet o Rutuli</quote>. <label>17</label> PROGNOSIS praescia fati condicio, ut est (Aen. 10, 501)
+                    <quote type="poetry">nescia mens hominum fati sortisque</quote>. <lb/><label>18</label> TOPOGRAPHIA est loci discriptio. <lb/><label>19</label> APOLOGIA est excusatio, ut est hoc (Aen. 11, 112) <quote type="poetry">nec veni nisi fata locum sedemque dedissent</quote>. <milestone unit="page" n="p.348"/>
+                <lb/><label>20</label> EPIGRAMMA est per titulum demonstratio, ut (Aen.
+                3, 288) <quote type="poetry">Aeneas <supplied>haec de Da</supplied>nais victoribus
+                        <supplied>armis</supplied></quote>. </p>
+        </div>
+</body></text>
+</TEI>
+</teiCorpus>
