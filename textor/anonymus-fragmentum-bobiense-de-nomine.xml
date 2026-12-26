@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Fragmentum Bobiense de nomine</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/anonymus-fragmentum-bobiense-de-nomine</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>Dichiarazioni autoriali, uso delle fonti, figure retoriche, parti, date e fasi della composizione sono marcati con &lt;seg type=&quot;…&quot; subtype=&quot;…&quot; ana=&quot;#…&quot;&gt; (o &lt;date&gt;), che rinviano alle categorie dichiarate in &lt;classDecl&gt;; ogni occorrenza è stata proposta da Textor o dall’Assistente IA e controllata dai curatori. Altri dati (fonte, redazione, fase) sono in &lt;standOff&gt;.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <classDecl>
+    <taxonomy xml:id="an.virtu">
+     <desc>Virtù ed esemplarità — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.spes">
+      <catDesc xml:lang="it">Speranza. Virtù teologale: fiducia in Dio e nell’esito delle imprese giuste.</catDesc>
+      <catDesc xml:lang="en">Hope</catDesc>
+     </category>
+     <category xml:id="an.perfidia">
+      <catDesc xml:lang="it">Perfidia e tradimento (vizio). Il contrario della fedeltà: inganno, spergiuro, tradimento.</catDesc>
+      <catDesc xml:lang="en">Perfidy and treason (vice)</catDesc>
+     </category>
+     <category xml:id="an.decorum">
+      <catDesc xml:lang="it">Decoro. Qualità etica del comportamento: ciò che conviene alla persona, al rango, al tempo e al luogo (decorum ciceroniano; nel De principe di Pontano regola portamento, abito e parola).</catDesc>
+      <catDesc xml:lang="en">Decorum</catDesc>
+     </category>
+     <category xml:id="an.virtus">
+      <catDesc xml:lang="it">Virtù e onestà (in generale). La virtù nominata in generale, l’onestà, la probità, la lode delle qualità morali.</catDesc>
+      <catDesc xml:lang="en">Virtue and honesty (in general)</catDesc>
+     </category>
+     <category xml:id="an.fidelitas">
+      <catDesc xml:lang="it">Fedeltà e lealtà (virtù politica). Rispetto della parola data, dei patti e della fedeltà verso il signore, il re o gli alleati (fidem servare, fidelitas, fideliter, observanter). La fides come credibilità di una testimonianza (fidem facere, fide dignus) non è una virtù.</catDesc>
+      <catDesc xml:lang="en">Faithfulness and loyalty (political virtue)</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.politica">
+     <desc>Concetti politici — tassonomia d’analisi di Textor (PRIN HISTORIALE MARE)</desc>
+     <category xml:id="an.fortuna">
+      <catDesc xml:lang="it">Fortuna. La fortuna avversa o propizia con cui la virtù del principe si misura.</catDesc>
+      <catDesc xml:lang="en">Fortune</catDesc>
+     </category>
+    </taxonomy>
+    <taxonomy xml:id="an.rif">
+     <desc>Riferimento</desc>
+     <category xml:id="an.rif.azione">
+      <catDesc xml:lang="it">azione narrata (esempio)</catDesc>
+      <catDesc xml:lang="en">narrated action (example)</catDesc>
+     </category>
+     <category xml:id="an.rif.detto">
+      <catDesc xml:lang="it">detto o discorso di un personaggio</catDesc>
+      <catDesc xml:lang="en">saying or speech of a character</catDesc>
+     </category>
+    </taxonomy>
+   </classDecl>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000201">S. Mariotti, Il Fragmentum Bobiense de nomine (Gramm. Lat. VII 540-544 Keil), in Atti del convegno internazionale il libro e il testo, Urbino 20-23 settembre 1982, a cura di Cesare Questa e Renato Raffaelli, Urbino 1984, 59-68..</bibl>
+  </listBibl>
+
+<seg type="analisi" corresp="#an-37f734eadbf2" ana="#an.spes">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-f932ee6802dc" ana="#an.perfidia">Nota: Contesto (azione narrata): vizio</seg>
+<seg type="analisi" corresp="#an-264dc0cc3667" ana="#an.decorum">Nota: Contesto (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-d7e3851fef8f" ana="#an.virtus">Nota: Contesto (detto o discorso di un personaggio): virtù</seg>
+<seg type="analisi" corresp="#an-7ab25c7dc084" ana="#an.fidelitas">Nota: Contesto (probabile): fedeltà (virtù politica); (azione narrata): virtù</seg>
+<seg type="analisi" corresp="#an-b4c4e71d6a96" ana="#an.fidelitas">Nota: Contesto (probabile): fedeltà (virtù politica); (azione narrata): virtù</seg>
+</standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Fragmentum Bobiense de nomine: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-695, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); transcodifica di base da rtf a xml-tei: piero colombo - step srl; Testo: Marinone, GL-CD; Controllo marcatura XML-TEI: Beatrice Bersani. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: S. Mariotti, Il Fragmentum Bobiense de nomine (Gramm. Lat. VII 540-544 Keil), in Atti del convegno internazionale il libro e il testo, Urbino 20-23 settembre 1982, a cura di Cesare Questa e Renato Raffaelli, Urbino 1984, 59-68..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+ <head>Fragmentum Bobiense de nomine</head>
+ <div type="section">
+ <head>de nomine</head>
+ <p n="1.1"> omnis genetiuus is syllaba terminatus accusatiuum pluralem es syllaba terminatum facit. </p>
+ <p n="1.2"> omnia nomina a terminata si Latina fuerint, genetiuo ae faciunt, si Graeca, tis. </p>
+ <p n="1.3"> omnia nomina Graeca o terminata et nis et us genetiuo singulari faciunt, ut Dido Didus et Didonis. </p>
+ <p n="1.4"> omnia nomina monosyllaba genetiuo singulari is faciunt exceptis septem, tribus declinabilibus, res <seg xml:id="an-37f734eadbf2" type="virtu" subtype="spes" ana="#an.spes #an.rif.azione">spes</seg> uir, <supplied>quattuor indeclinabilibus, fas ir</supplied> git pus. </p>
+ <p n="1.5"> omnia nomina ser terminata si ex se aliud genus fecerint, ri faciun<supplied>t</supplied> genetiuo, ut miser miseri, si non feceri<supplied>n</supplied>t, is, anser anseris, passer passeris. </p>
+ <p n="1.6"> omnis nominatiuus es correpta terminatus siue pura siue aliqua consonanti praeposita et iuncta genetiuo singulari tis faciat necesse est, ut miles seges. </p>
+ <p n="1.7"> omnis nominatiuus es producta terminatus pura genetiuo singulari ei faciat necesse est tamen productam, ut dies diei, series seriei et si qua talia, exceptis duobus, ut haec lues huius luis et haec quies huius quietis. </p>
+ <p n="1.8"> es uero producta terminatus nominatiuus habens iunctam <milestone unit="page" n="p. 60 Mariotti"/><milestone unit="row" n="riga 8 Mariotti"/> consonantem genetiuo is facit, hic Hercules huius Herculis, haec nubes huius nubis. </p>
+ <p n="1.9"> con syllaba tunc producitur, quando post illam <supplied>f</supplied> aut <supplied>s</supplied> sequitur, ut confisus constans; si quae uero alterae consonantes fuerint subsecutae, corripiatur. </p>
+ <p n="1.10"> er syllaba terminatus accusatiuus singularis nullius alterius generis reperitur nisi neutri solum. </p>
+ <p n="1.11"> omnis nominatiuus singularis <supplied>er syllaba terminatus</supplied> si Graecus fuerit, producitur, si Latinus, corripitur. </p>
+ <p n="1.12"> omnia nomina us terminata i ante us habentia in genetiuo i duplicant, in uocatiuo uero, si propria fuerint, i faciunt, ut Vergilius o Vergili, Terentius o Terenti, si autem appellatiua, e correpta faciu<supplied>n</supplied>t, ut hic egregius o egregie, excepto generis neutri comparatiuo, quod secundum rationem us syllaba terminatum ris facit genetiuo, uocatiuo us similem nominatiuo. </p>
+ <p n="1.13"> omnia nomina us syllaba terminata facientia aduerbia e producto faciunt, ut summus summe, primus prime, egregius egregie, exceptis tribus, quae e correpto faciunt contra rationem, ut bonus bene, malus male, ritus rite, excepto uno, quod o facit, non e, ut falsus falso, ut Sallustius <quote type="prose">«falso queritur de natura sua genus humanum»</quote>; et rarus raro, ut est <quote type="poetry">«hic raro in urbem commeat»</quote>, quod Terentium dixisse est notum. </p>
+ <p n="1.14"> <seg xml:id="an-6e071dc3aed5" type="politica" subtype="fortuna" ana="#an.fortuna">fortunam</seg>: euentum teli. </p>
+ <p n="1.15"> haec compago Latinum non est, sed haec compages, et ab eo quod est <supplied>compages</supplied> compagibus facit, a compago compaginibus facit, quod nemo dixit. </p>
+ <milestone unit="page" n="p. 61 Mariotti"/>
+ <milestone unit="row" n="riga 16 Mariotti"/>
+ <p n="1.16"> luere: absolui pecunia aput antiquos, quoniam pecunia damnabantur. </p>
+ <p n="1.17"> participium praesentis temporis a passiuo Romani non habent ideoque participio utuntur praeterito. </p>
+ <p n="1.18"> omnia nomina des exeuntia aut propria sunt, ut Thucydides, aut patronymica, ut Tydides, nam nullum nomen a patria exit in des; quoniam dubitant in illo, quod dixit Vergilius, Mygdonides, unde alii dicun<supplied>t</supplied> a patria, sed errant, nam Mygdonius dicitur; sed melius patronymicon ut sit. </p>
+ <p n="1.19"> legit: secutus est. </p>
+ <p n="1.20"> hic et haec cognominis, huius cognominis. </p>
+ <p n="1.21"> piabunt: placabunt. </p>
+ <p n="1.22"> dira dicta quasi deorum ira. </p>
+ <p n="1.23"> haec tiara dicitur gener<supplied>e</supplied> feminino. </p>
+ <p n="1.24"> apud antiquos non licebat sacrificari sine Iano et Vesta. </p>
+ <p n="1.25"> Coo deriuatiuum est, ceterum principale est Cos. </p>
+ <p n="1.26"> Cyllenes: huius Cyllenes, genetiuus singularis. </p>
+ <p n="1.27"> in Teucros: pro Teucris, et in hoc loco solum in non pro contra posita est, sed pro pro uel circa. </p>
+ <p n="1.28"> hoc locum lectum est aput Ennium, sed nemo dicit hodie. </p>
+ <p n="1.29"> miscellanea patella de rebus uariis dicitur. </p>
+ <p n="1.30"> nomen pro aduerbio, aeternum pro aeterne. </p>
+ <p n="1.31"> caput aperit: nudat. </p>
+ <p n="1.32"> informi limo: magno, infinito. </p>
+ <p n="1.33"> personat: aut personare facit aut per regna sonat; de Cerbero. </p>
+ <p n="1.34"> Cerberus dictus quasi <foreign xml:lang="grc">κρεοβόρος</foreign>. </p>
+ <milestone unit="page" n="p. 62 Mariotti"/>
+ <milestone unit="row" n="riga 35 Mariotti"/>
+ <p n="1.35"> et hos colubros et has colubras legimus. </p>
+ <p n="1.36"> sepultus: immobilis, quasi sine pulsu. </p>
+ <p n="1.37"> exsortes: ignaros; una pars orationis, sicut exspes. </p>
+ <p n="1.38"> et fortúitu et fortuítu dicitur. </p>
+ <p n="1.39"> perosus sum illam rem. </p>
+ <p n="1.40"> fas: naturalis lex. </p>
+ <p n="1.41"> inamabilis: pessima. </p>
+ <p n="1.42"> suaue et suadet disyllaba sunt, non, ut quidam imperiti putant, trisyllaba. </p>
+ <p n="1.43"> securus: contemnens Vergilius. </p>
+ <p n="1.44"> dilectus mihi est figuratum est; hodie dilectus a me est dicimus. </p>
+ <p n="1.45"> retexit: indicauit. </p>
+ <p n="1.46"> opes: possibilitates. </p>
+ <p n="1.47"> opus est consulto: opus est ut consulas, et sunt omnia gerundi modi. </p>
+ <p n="1.48"> ueniam: beneficium. </p>
+ <p n="1.49"> geminentur: copulentur. </p>
+ <p n="1.50"> exlex, exspes, exsors. </p>
+ <p n="1.51"> age aduerbium est, plerumque uerbum. </p>
+ <p n="1.52"> struices compositiones dicuntur patinariae, unde etiam structores dicuntur. </p>
+ <p n="1.53"> pygargus: caper cum candidis clunibus. </p>
+ <p n="1.54"> hirquitalli: <foreign xml:lang="grc">βούπαιδες</foreign>. </p>
+ <milestone unit="page" n="p. 63 Mariotti"/>
+ <milestone unit="row" n="riga 55 Mariotti"/>
+ <p n="1.55"> Gaditana: Tyria, quod Gades insulas Hispaniae Tyrii tenuerunt. </p>
+ <p n="1.56"> omnia nomina nis syllaba terminata Latina simplicia inanimalia generis masculini sunt excepto nullo. </p>
+ <p n="1.57"> Pharum genere feminino dicimus. </p>
+ <p n="1.58"> Apis taurus dicitur apud Aegyptios, qui in pectore lunam albam habet, quae aduersus lunam et crescit et decrescit. </p>
+ <p n="1.59"> imperatores qui uicerant honoris gratia et praemii tibicinem accipiebant, candelam et sellam curulem; milites ad colonias ducebantur et territoria accipiebant. </p>
+ <p n="1.60"> metatores domuum dicuntur, mensores frumenti et frugum. </p>
+ <p n="1.61"> haec conpages dicitur, non haec conpago. </p>
+ <p n="1.62"> antiqui declinabant uello uulsi, modo nemo dicit. </p>
+ <p n="1.63"> seminecus declinatur et ab hoc semineco his seminecis. </p>
+ <p n="1.64"> sensus nomen, sensa participialiter, sicut sib<supplied>il</supplied>us et sibila. </p>
+ <p n="1.65"> deductum: tenue aput Vergilium. </p>
+ <p n="1.66"> Vindex: sic nomine fuit qui Neronem occidit. </p>
+ <p n="1.67"> rapti: cursim facti. </p>
+ <p n="1.68"> defendo: munio. </p>
+ <p n="1.69"> dapem singulariter non dicimus, sed pluraliter tantum. </p>
+ <p n="1.70"> Quiritem non dicimus, sed numero plurali tantum; ceterum si uolueris facere nominatiuum singularem, erit hic Quiritis. </p>
+ <p n="1.71"> ab <supplied>h</supplied>ac lauru non dicimus, sed ab hac lauro. </p>
+ <p n="1.72"> tesserarum apud antiquos eran<supplied>t</supplied> uaria nomina, uulturis, caniculi, Veneris; sed tamen Veneris erant optimae. </p>
+ <p n="1.73"> Canusium oppidum est Apuliae. </p>
+ <milestone unit="page" n="p. 64 Mariotti"/>
+ <milestone unit="row" n="riga 74 Mariotti"/>
+ <p n="1.74"> Berenices nomen soronis est Ptolemaei, quam amauit et dedit ei optimum anulum cum gemma pretiosa; exinde pretiosae gemmae berenices appellantur. </p>
+ <p n="1.75"> Cea insula est patria Simonidis, qui neniarum metrum primus scripsit. </p>
+ <p n="1.76"> <seg xml:id="an-f932ee6802dc" type="virtu" subtype="perfidia" ana="#an.perfidia #an.rif.azione">perfidus</seg> est qui <seg xml:id="an-7ab25c7dc084" type="virtu" subtype="fidelitas" ana="#an.fidelitas #an.rif.azione">fidem</seg> frangit aliquotiens, perfidiosus qui omnino caret <seg xml:id="an-b4c4e71d6a96" type="virtu" subtype="fidelitas" ana="#an.fidelitas #an.rif.azione">fidei</seg>. </p>
+ <p n="1.77"> apud antiquos numerus uitae dierum et qualitas numerabatur et boni dies albis calculis signabantur, mali nigris; etiam post mortem proferebantur et numerabantur et de bonis dicebatur: uixit dies tot, de malis: durauit dies tot. haec erat consuet<supplied>ud</supplied>o. <seg xml:id="an-264dc0cc3667" type="virtu" subtype="decorum" ana="#an.decorum #an.rif.azione">dedecet</seg>: deformat. </p>
+ <p n="1.78"> grypes animalia quaedam in <supplied>H</supplied>yperboreis montibus omni corpore leones praeter os, quod habent aquilae siue accipitris, et quod pinnata sunt. </p>
+ <p n="1.79"> Cannae Apuliae uicus est. </p>
+ <p n="1.80"> prouectum mercedem, fructum Lucanus dicit: <quote type="poetry">«tanton prouectu»</quote>. </p>
+ <p n="1.81"> uix tanti: uix utile Lucanus dicit. </p>
+ <p n="1.82"> Cyrna: Corsica. </p>
+ <p n="1.83"> Anser poeta fuit, qui Antonio laudes scribebat. </p>
+ <p n="1.84"> si ualeam scribsisse nemo dicit, sed si ualeam scribere; et meminere, non meminisse. </p>
+ <p n="1.85"> insani: magni, sicut <quote type="poetry">«insanam uatem»</quote>. </p>
+ <p n="1.86"> depositum: commendationem Lucanus: <quote type="poetry">«depositum, <seg xml:id="an-0ec23ebec45b" type="politica" subtype="fortuna" ana="#an.fortuna">fortuna</seg>, tuum»</quote>. </p>
+ <p n="1.87"> legibus aeui: fatali ratione Lucanus. </p>
+ <milestone unit="page" n="p. 65 Mariotti"/>
+ <milestone unit="row" n="riga 89 Mariotti"/>
+ <p n="1.88"> Latine camilla, Graece <foreign xml:lang="grc">σύμμυστις</foreign>. </p>
+ <p n="1.89"> accusatiuus pluralis in as exiens semper longus est. </p>
+ <p n="1.90"> uerbenas: rorem marinum. </p>
+ <p n="1.91"> pellexit: euocauit. </p>
+ <p n="1.92"> inter uuidum et umidum hoc interest: uuidus est qui intrinsecus habet umores, umidus qui a foris, unde etiam uua dicta ab eo quod intrinsecus habeat umorem musti. </p>
+ <p n="1.93"> Bianor, quem dicit Vergilius in <hi rend="italic">bucolicis</hi> (<quote type="poetry">«incipit apparere Bianoris»</quote>), Ocnus dicebatur; is enim est, qui condidit Mantuam. </p>
+ <p n="1.94"> Gallus poeta fuit optimus; is imperator et comes fuit Aegypti; postea amauit meretricem quandam nomine Cytheride<supplied>m</supplied>, quam Vergilius Lycorida dicit; hanc etiam dicit Volum<supplied>n</supplied>i cuiusdam libertam. </p>
+ <p n="1.95"> omnia parent: in omnibus; figuratum est. </p>
+ <p n="1.96"> incultus: <foreign xml:lang="grc">ἀπολιτικός</foreign>. </p>
+ <p n="1.97"> profecto: sine dubio. </p>
+ <p n="1.98"> Aemilium ludum: locum dicit. </p>
+ <p n="1.99"> hunc: huic similem. </p>
+ <p n="1.100"> uenus: uenustats. </p>
+ <p n="1.101"> cinctutis: militaribus. </p>
+ <p n="1.102"> Chalcidico: Euphorionio. </p>
+ <p n="1.103"> Sithoniis: Thracicis. </p>
+ <p n="1.104"> uersemus: pascamus. </p>
+ <p n="1.105"> Parthenius mons Arcadiae dictus a uirgine Atalante, quod in illo exercebatur. </p>
+ <p n="1.106"> uinitor: uitium custos. </p>
+ <p n="1.107"> Vulcanalia Vulcanalium, non Vulcanaliorum. </p>
+ <milestone unit="page" n="p. 66 Mariotti"/>
+ <milestone unit="row" n="riga 109 Mariotti"/>
+ <p n="1.108"> gradu pleno: cum cursu. </p>
+ <p n="1.109"> iuuencis: adulescentibus, unde apud Graecos adulescens <foreign xml:lang="grc">βούπαις</foreign> dicitur. </p>
+ <p n="1.110"> macte illa re dicimus, non illius rei. </p>
+ <p n="1.111"> Garganus mons est Apuliae. </p>
+ <p n="1.112"> centenos, ducenos, trecenos, quadrigenos, quingenos et deinde per omnia sic declinandum est et dicendum est, non ducentenos et tricentenos. </p>
+ <p n="1.113"> caecuba uina optima dicuntur. </p>
+ <p n="1.114"> liquor si nomen est, corripitur, si uerbum, producitur. </p>
+ <p n="1.115"> et uomer et uomis in nominatiuo uarie, in genetiuo similiter. </p>
+ <p n="1.116"> ueniunt: crescunt; <quote type="poetry">«ueniens in corpore <seg xml:id="an-d7e3851fef8f" type="virtu" subtype="virtus" ana="#an.virtus #an.rif.detto">uirtus</seg>»</quote>. </p>
+ <p n="1.117"> Sabei dicti <foreign xml:lang="grc">ἀπὸ το</foreign><supplied><foreign xml:lang="grc">ῦ</foreign></supplied><foreign xml:lang="grc"> σέβεσθαι</foreign>, quod apud ipsos nascitur tus, quo deos pacamus. </p>
+ <p n="1.118"> frictas dicimus, non frixas. </p>
+ <p n="1.119"> Atrine, sicut <quote type="poetry">«Nerine <del>Regine</del> Galatea»</quote>. </p>
+ <p n="1.120"> situm: obliuionem in Statio lectum. </p>
+ <p n="1.121"> poppysma: sibilum. </p>
+ <p n="1.122"> morbus regius dicitur <foreign xml:lang="grc">ἴκταρις</foreign>. </p>
+ <p n="1.123"> Chaldaeis: mathematicis. </p>
+ <p n="1.124"> formidatam tabellam: pinacem. </p>
+ <p n="1.125"> cadurcum: fascem lecti. </p>
+ <p n="1.126"> palea Vergilius singulariter dixit, nos tantum numero plurali dicimus. </p>
+ <milestone unit="page" n="p. 67 Mariotti"/>
+ <milestone unit="row" n="riga 128 Mariotti"/>
+ <p n="1.127"> nux plurima: <foreign xml:lang="grc">ἀμύγδαλα</foreign>, quae etiam nux longa dicitur. </p>
+ <p n="1.128"> buris: curuamentum aratri, dicta quasi <foreign xml:lang="grc">βοὸς οὐρά</foreign>. </p>
+ <p n="1.129">
+ <foreign xml:lang="grc">κύλινδρον</foreign>: arealem lapidem. </p>
+ <p n="1.130"> sublicii dicuntur pontes lignei. </p>
+ <p n="1.131"> nitelae: mures rustici. </p>
+ <p n="1.132"> Ripaeis: Scythicis; dicti<foreign xml:lang="grc"> ἀπὸ τῆς ῥιπῆς</foreign>, hoc est a ui uentorum. </p>
+ <p n="1.133"> denseo denses dicitur, aliter non. </p>
+ <p n="1.134"> riuos deducere: agros siccare. </p>
+ <p n="1.135"> salubri: u naturaliter longa est. </p>
+ <p n="1.136"> omnes comparationes generis sunt communis excepto uno senior. </p>
+ <p n="1.137"> occentassere: in alios conuiciosa carmina dicere. </p>
+ <p n="1.138"> fescennina: conuiciosa. </p>
+ <p n="1.139"> defluxit: lenitus est Horatius. </p>
+ <p n="1.140"> uestigia ruris: imperitia. </p>
+ <p n="1.141"> lituram: emendationem. </p>
+ <p n="1.142"> incogitat: cogitat. </p>
+ <p n="1.143"> secundo pane: uili, <foreign xml:lang="grc">δευτερίῳ</foreign>. </p>
+ <p n="1.144"> obscenis: uitiosis. </p>
+ <p n="1.145"> ualeat: pereat; <quote type="poetry">«ualeant qui inter nos discidium uolunt»</quote>. </p>
+ <p n="1.146"> ballaena: monstrum marinum. </p>
+ <p n="1.147"> Setinum uinum d * tunica Iouis: toga * <milestone unit="page" n="p. 68 Mariotti"/><milestone unit="row" n="riga 150 Mariotti"/> Sarrana: Tyria. </p>
+ <p n="1.148"> compendia uia cita, dispendia uia per circuitiones difficilis. </p>
+ <p n="1.149"> uertigine: confusione. </p>
+ <p n="1.150"> hoc caenum, hoc lutum, genere neutro dicitur. </p>
+ <p n="1.151"> eructo eructas hodie neutrale dicimus tantum, antiqui utraque dicebant, et eructo et eructor, quod hodie non dicitur. </p>
+ <p n="1.152"> portitorem dicimus proprie qui portat. </p>
+ <p n="1.153"> seruat: tenet. </p>
+ <p n="1.154"> stant: plena sunt, horrent. </p>
+ </div>
+ </div>
+</body></text>
+</TEI>
+</teiCorpus>
