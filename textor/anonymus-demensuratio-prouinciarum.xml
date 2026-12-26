@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Demensuratio prouinciarum</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/anonymus-demensuratio-prouinciarum</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000143">P. Schnabel, Die Weltkarte des Agrippa als wissenschaftliches Mittelglied zwischen Hipparch und Ptolemaeus, «Philologus» 90 (1935), 405-440; Demensuratio prouinciarum, 425-431..</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Demensuratio prouinciarum: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-656, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Federico Massano, Beatrice Strona; Codifica XML: Nadia Rosso. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: P. Schnabel, Die Weltkarte des Agrippa als wissenschaftliches Mittelglied zwischen Hipparch und Ptolemaeus, «Philologus» 90 (1935), 405-440; Demensuratio prouinciarum, 425-431..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="cap" n="1"><p n="1.1"> India ulterior finitur ab oriente oceano Eoo, ab occidente flumine Sintho, a septentrione monte Tauro, a meridie oceano Serico. Cuius spatia patent in longitudine m. p. <num value="30000">XXX</num> et CCC, in latitudine milia <num value="11000">XI</num> et CC. Ganges flumen ibi est, et regio, ubi piper nascitur et elephanti, dracones, sphingae, siptaci.</p></div>
+   
+   <div type="cap" n="2"><p n="2.1"> Media, Parthia, A<supplied>r</supplied>iana, Carmania, Persida finiuntur ab oriente flumine Sintho, ab occidente Mesopotamia, a septentrione monte Tauro, a meridie mari Persico. Quarum spatia habent in longitudine m. p. <num value="11000">XI</num> et CCCXX, in latitudine m. p. DCCCXI. </p></div>
+   
+   <div type="cap" n="3"><p n="3.1"> Mesopotamia finitur <supplied>ab oriente</supplied> flumine Tigri, ab occidente flumine Euphrate, a septentrione monte Tauro, a meridie mari Persico. Cuius spatia habent in longitudine m.p. DCCC<supplied>, in latitudine . . . . . . . . . </supplied>. </p></div>
+   
+   <div type="cap" n="4"><p n="4.1"> Babylon.</p>
+    <p n="4.2">Syria finitur ab oriente flumine Euphrate, ab occidente mari Aegyptio, a septentrione quod inter Cyprum et Syriam est mari, a meridie Arabia, quae est inter mare Rubrum et sinum Persicum. Cuius spatia in longitudine m. p.CCCLXX, in latitudine m. p. CLXXV. </p></div>
+   
+   <div type="cap" n="5"><p n="5.1"> Mons Taurus.</p>
+    <p n="5.2">Insula Cyprus <supplied>finitur</supplied> ab oriente mari Syrio, ab occidente Pamphylio, a septentrione Aulone Ciliciae, a meridie mari Phoenicio. Cuius spatia in longitudine m.p. CLXXV, in latitudine m.p. CXXV. </p></div>
+   
+   <div type="cap" n="6"><p n="6.1"> Armenia, Mare Caspium, et quae circa gentes sunt ad oceanum, finiuntur ab oriente oceano Indico, ab occidente iugis montis Caucasi, <supplied>a septentrione ....... </supplied>, a meridie monte Tauro. Quarum spatia patent, quod cognitum est, <supplied>in longitudine</supplied> m. p. CCCCLXXX, in latitudine m. p. CCCCLXXX. </p></div>
+   
+   <div type="cap" n="7"><p n="7.1"> Insula Rhod<supplied>us</supplied>, C<supplied>o</supplied>u<supplied>s</supplied>, Samu<supplied>s</supplied>, Chiu<supplied>s</supplied> et quae circa sunt Cyclades finiuntur ab oriente litoribus Asiae, ab occidente mari <supplied>I</supplied>cario, a septentrione mari Aegaeo, a meridie mari Carpathio. Quae patent in longitudine m.p. D, in latitudine m.p. CC. </p></div>
+   
+   <div type="cap" n="8"><p n="8.1"> Dacia, Getica finiuntur ab oriente desertis Sarmatiae, ab occidente flumine Vistula, a septentrione oceano, a meridie flumine Histro. Quae patent in longitudine m.p. CCLXXX, in latitudine qua cognitum est, m.p. CCCLXXXVI. </p></div>
+   
+   <div type="cap" n="9"><p n="9.1"> Sarmatia et Scythia Taurica finiuntur ab oriente iugis montis Tauri, ab occidente flumine Borysthene, a septentrione oceano, a meridie provincia Pontica. Quae expanduntur in longitudine m.p. DCCCCLXXX, in latitudine, qua cognitum est, m.p. DCCCXVI. </p></div>
+   
+   <div type="cap" n="10"><p n="10.1"> Insula Creta et quae circa sunt finiuntur ab oriente mari Carpathio, ab occidente <supplied>et septentrione</supplied> mari Cretico, a meridie mari Libyco. Creta patet in longitudine m. p. CLXXIII, in latitudine m. p. VI. </p></div>
+   
+   <div type="cap" n="11"><p n="11.1"> Macedonia et Hellespontus et pars <supplied>sinisterior</supplied> Ponti finiuntur ab oriente mari Pontico, ab occidente desertis Dardaniae, a septentrione flumine Histro, a meridie <supplied>mari</supplied> Aegaeo. Quae patent in longitudine m.p. DCCXX, in latitudine m. p. CCCXXXII. </p></div>
+   
+   <div type="cap" n="12"><p n="12.1"> Epirus, Achaia, Thessalia finiuntur ab oriente mari <supplied>Aegaeo</supplied>, ab occidente mari Adriatico, a septentrione montibus P<supplied>i</supplied>n<supplied>d</supplied>o et Olympo, a meridie mari Siculo et Libyco. Quarum spatia in longitudine m.p. DCCXX, in latitudine m.p. CCCLXXVI. </p></div>
+   
+   <div type="cap" n="13"><p n="13.1"> Insula Sicilia et quae circa sunt finiuntur ab oriente et occidente item septentrione mari Tyrrhenico, a meridie mari Africo. Sicilia patet in longitudine m.p. <supplied>. . . . . </supplied>, a Peloro usque ad Pachynum <supplied>m. p. </supplied> CLXXXVII, in latitudine m.p. CLXXXVIIII. </p></div>
+   
+   <div type="cap" n="14"><p n="14.1"> Pars Italiae <supplied>. . . . . . </supplied> finitur ab oriente mari Adriatico et freto, quod est inter Siciliam et Italiam, ab occidente urbe Roma, a septentrione sinu Adriatico, a meridie mari Tyrrhenico. Cuius spatia in longitudine m. p. CCCXLVIIII, in latitudine m. p. CCXXIIII. </p></div>
+   
+   <div type="cap" n="15"><p n="15.1"> Pars Italiae ad Alpes finitur ab oriente iugis Alpium, ab occidente Histria et Carnia, a septentrione sinu Adriatico, a meridie mari Ligustico et Tyrrhenico. Cuius spatia in longitudine m. p. DCCCXX, in latitudine m. p. CCCXXX. </p></div>
+   
+   <div type="cap" n="16"><p n="16.1"> Insula Corsica ab oriente promuntorio Sacro, ab occidente Portu <supplied>Ti</supplied>tiano, a septentrione <supplied>mari</supplied> Ligustico, a meridie mari Africo <supplied>et</supplied> insula Il<supplied>v</supplied>a. Cuius spatia in longitudine m. p. CXXX, in latitudine m. p. XX. </p></div>
+   
+   <div type="cap" n="17"><p n="17.1"> Sardinia ab oriente Corsica, <supplied>ab occidente</supplied> mari Sardico, a septentrione mari Tyrrhenico, a meridie mari Africo. In longitudine m. p. CCLXXX, in latitudine m. p. CCXXX. </p></div>
+   
+   <div type="cap" n="18"><p n="18.1"> Illyricum, Pannonia ab oriente flumine <supplied>D</supplied>rino, ab occidente desertis, in quibus habitabant Boi et Carni, a septentrione flumine Danubio, a meridie mari Adriatico. Quarum spatia panduntur in longitudine m. p. DCXX, in latitudine m. p. CCCXXV. </p></div>
+   
+   <div type="cap" n="19"><p n="19.1"> Germania, Raetia, ager Noricus ab oriente flumine Vistula et silva Hyrcania, ab occidente flumine R<supplied>h</supplied>eno, a septentrione oceano, a meridie iugis A<supplied>lp</supplied>ium et flumine Danubio. Quarum spatia panduntur in longitudine m. p. DCXXIII, in latitudine m. p. CCCXXVIII. </p></div>
+   
+   <div type="cap" n="20"><p n="20.1"> Gallia Comata finitur ab oriente flumine Rheno, ab occidente saltu Pyrenaeo, a septentrione oceano, a meridie <supplied>Gallia Narbonensi . . . . . . . . . . . . . . . . . . . . . . . </supplied>. </p></div>
+   
+   <div type="cap" n="21"><p n="21.1"> Gallia Narbonensis et Aquitanica ab oriente Alpibus, ab occidente saltu Pyrenaeo, a septentrione monte Cebenna et Juribus, a meridie mari Gallico. Quarum spatia in longitudine m. p. CCCLXXIII, in latitudine m. p. CCXXXX. </p></div>
+   
+   <div type="cap" n="22"><p n="22.1"> <supplied>Hi</supplied>spania citerior finitur ab oriente saltu Pyrenaeo, ab occidente <supplied>Cantabria</supplied> et Oretania, a septentrione oceano, a meridie mari Iberico. Cuius spatia in longitudine m. p. DXXXV, in latitudine m. p. CLXXXIII. </p></div>
+   
+   <div type="cap" n="23"><p n="23.1"> Asturia Gallaecia et Lusitania ab oriente Cantabria et Oretania, ab occidente oceano, a septentrione oceano, <supplied>a meridie . . . . . </supplied>. Quarum spatia in longitudine m. p. DLXXX, in latitudine m. p. DLXXXV. </p></div>
+   
+   <div type="cap" n="24"><p n="24.1"> <supplied>Hi</supplied>spania ulterior ab oriente Oretania, ab occidente oceano, a septentrione flumine Ana, a meridie mari Iberico. Cuius spatia panduntur in longitudine m. p. CCCCLXXX, in latitudine m. p. CCLXXXIII. </p></div>
+   
+   <div type="cap" n="25"><p n="25.1"> Gaetulia et Mauritania finiuntur <supplied>ab</supplied> oriente flumine Amsaga, ab occidente oceano <supplied>Atlantico, a septentrione . . . . ., a meridie oceano</supplied> Aethiopi<supplied>co</supplied>. Quarum spatia in longitudine m.p. CCCCLII, in latitudine m. p. CCCCLXX. </p></div>
+   
+   <div type="cap" n="26"><p n="26.1"> Africa Carthag<supplied>iniensis</supplied>, Numidia finiuntur ab oriente Syrti minore, ab occidente flu<supplied>mine</supplied> Amsaga, a septentrione mari Africo, a meridie oceano Aethiopico. Quarum spatia in longitudine m. p. CCCCXX, in latitudine m. p. CCC. </p></div>
+   
+   <div type="cap" n="27"><p n="27.1"> Africa Cyrenaica<del>, Superior Libye,</del> ab oriente Catabathmo, ab occidente Syrti minore, a septentrione mari Cretico, a meridie mari Aethiopico. Quarum spatia in longitudine m.p. DCCCCLXXX, in latitudine m. p. CCCCXX. </p></div>
+   
+   <div type="cap" n="28"><p n="28.1"> Aegypti pars inferior et Mareotis Libya finiuntur ab oriente Arabia, ab occidente Libya deserta, a septentrione mari quod Aegyptium vocatur, a meridie Aegypto superiore et desertis. Habent in longitudine m. p. CLXL, in latitudine m. p. CLXXX. </p></div>
+   
+   <div type="cap" n="29"><p n="29.1"> Arabia, Aethiopia et Aegyptus superior et sinus Arabicus et Persicus ab oriente maritima Persida et Carmania, ab occidente Libya deserta, a septentrione Syria, a meridie mari Rubro. In longitudine m. p. CLXL, in latitudine m. p. CLXXX. </p></div>
+   
+   <div type="cap" n="30"><p n="30.1"> Brittania finitur ab oriente oceano <supplied>. . . . ., ab occidente oceano</supplied> Atlantico, a septentrione oceano Brittanico, a meridie <supplied>oceano . . . . . . </supplied>. In longitudine m. p. DCCC, in latitudine m. p. CCC. </p></div>
+   
+   <div type="cap" n="31"><p n="31.1"> Epitome totius orbis finitur. </p></div>
+</body></text>
+</TEI>
+</teiCorpus>
