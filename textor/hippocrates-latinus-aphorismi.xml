@@ -1,0 +1,859 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Aphorismi</title>
+    <author>Hippocrates Latinus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-26">Generato da Textor 3.0.2 il 2026-12-26</date>
+    <idno type="URI">https://www.cesura.info/textor/hippocrates-latinus-aphorismi</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000246">I. Müller-Rohlfsen, Die lateinische ravennatisctische Übersetzung der hippokratischen Aphorismen aus dem 5./6. Jahrhundert n. Chr., Textkonstitution auf der Basis der Übersetzungscodices, Hamburg 1980..</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Aphorismi: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-733, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Anna De Ferrari; Codifica XML: Nadia Rosso. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: I. Müller-Rohlfsen, Die lateinische ravennatisctische Übersetzung der hippokratischen Aphorismen aus dem 5./6. Jahrhundert n. Chr., Textkonstitution auf der Basis der Übersetzungscodices, Hamburg 1980..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="cap" n="1">
+    <p>
+     <label>1</label> Vita breuis, ars autem prolixa, tempus uero uelox, experimentum
+     autem fallens, determinatio molesta. Oportet autem non solum medicum se ipsum praebere quae
+     oportet facientem, sed et aegrotantem, et qui praesto sunt, et extraneos.<lb/>
+     <label>2</label> In perturbationibus uentrium et reiectationibus, quae sponte
+     fiunt, si quidem, qualia oportet purgari, purgentur, utile est et apte ferunt, sin minus,
+     contrarium; sic et inanitiones, si, quales oportet fieri, fiant, utile est et apte habentur,
+     sin minus, contrarie; contemplari ergo oportet tempus et regionem et aetatem et morbos, in
+     quibus oportet aut non.<lb/>
+     <label>3</label> In exercitationibus usque ad summum bona ualitudo est molesta, si
+     in ultimo fuerit; non enim possunt manere in eodem, neque silere; qui autem non silent, iam non
+     possunt ad melius accedere, superest ergo ad peius. Horum ergo ob causam bonam ualitudinem
+     soluere conuenit, non tarde, ut iterum initium refectionis accipiat corpus; neque repressiones
+     ad ultimum ducere, molestum est enim, sed qualis<supplied>cum</supplied>que fuerit natura eius,
+     qui habet sustinere, ad hoc ducere; similiter quidem et inanitiones,quae ad ultimum perducunt,
+     molestae, et iterum reparationes, quae ad ultimum fuerint, molestae.<lb/>
+     <label>4</label> Tenues et simplices cibi in longis semper causis et in acutis non
+     conueniunt. Quae ad ultimum simplicitatis perducentes dietae, pessimae; et enim repletiones,
+     quae ad ultimum ducunt, pessimae.<lb/>
+     <label>5</label> In tenuibus et simplicibus cibis delinquunt aegrotantes, propter
+     quod magis uexantur: omne enim, quodcumque fit, magnum fit, magis quam in modico fortioribus
+     dietis; propter hoc et sanis fallentes et pessimae sunt quae ualde definitae et adcertatae
+     dietae, quia, quae delinquuntur, moleste sustinentur; propterea ergo tenues et simplices cibi
+     fa(l)lentes a plurimis modico solidioribus.<lb/>
+     <label>6</label> In ultimas autem aegritudines ultimae curae ad perfectum optinent.<lb/>
+     <label>7</label> Vbi ualde secundum acumen est aegritudo, statim et ultimos
+     labores habent, illic et ultime tenuioribus cibis necesse est uti; ubi autem non, se(d)
+     conuenit humaniorem cibum adhibere, tantum subtrahere, quantum aegritudo melior ultimis sit.<lb/>
+     <label>8</label> Quando stabilita fuerit aegritudo, tunc tenuiore cibo necesse est uti.<lb/>
+     <label>9</label> Contemplari autem oportet aegrotantem, si sufficiat ad statum
+     aegritudinis et utrum ille deficiat prius et non sufficiat ad cibum aut aegritudo prius
+     deficiat et obtundatur.<lb/>
+     <label>10</label> Quibus enim continuo status, continuo tenuibus reficiendum,
+     quibus autem in posterum status, in illo et ad illum modicum subtrahendum; ulterius autem
+     uberius reficiendum, ut sufficiat aegrotans.<lb/>
+     <label>11</label> In accessionibus autem subtrahere decet, addere enim nociuum est;
+     et quaecumque per circuitum admonent, in admonitionibus subtrahere.<lb/>
+     <label>12</label> Admonitiones enim et deductiones declarant aegritudines, et
+     tempora anni, et circuitum ad inuicem incrementa, siue cotidie, siue die inter diem, siue per
+     multum tempus fiant; sed et ex his, quae apparebunt, quemadmodum in pleuriticis sputum, si
+     continuo apparuerit initiante quidem, breuiat, sin uero in posterum apparuerit, prolongat; et
+     urinae et uentris egestiones et sudores, bonas et malas consummationes et breues et prolixas
+     aegritudines apparere ostendunt.<lb/>
+     <label>13</label> Senes apte ieiunium ferunt, secundum consequentes aetate, minime
+     pueri; omnium uero infantes, horum autem, quicumque forte ipsi ad se ipsos animosiores sunt.<lb/>
+     <label>14</label> Qui crescunt, plurimum habent innatum calidum, plurimo ergo cibo
+     indigent, sin minus, corpus consumit<supplied>ur</supplied>. Senibus autem modicus calor,
+     propterea itaque fomite paruo indigent, de plurimo enim extinguntur; propterea et febres
+     senibus non similiter acutae, frigidum enim corpus est.<lb/>
+     <label>15</label> Ventres hieme et uerno feruentiores secundum naturam sunt et
+     somni prolixiores. In his ergo temporibus refectiones multae dandae sunt; et enim naturale
+     calidum multum est; nutrimento igitur plurimo indigent; exemplum aetates et athletae.<lb/>
+     <label>16</label> Liquida omnia nutrimenta febricitantibus conueniunt, maxime
+     autem pueris, et ceteris sic solitis nutriri.<lb/>
+     <label>17</label> Et <unclear>quibus</unclear> semel aut iterum aut multum aut
+     minus et in parte; concedendum est aliquid et tempori et regioni et aetati et consuetudini.<lb/>
+     <label>18</label> Aestate et autumno cibos grauiter ferunt, hieme facilius, uerno
+     autem consequenter.<lb/>
+     <label>19</label> Quibus per circuitum accessiones fiunt, non dare, neque cogere,
+     sed subtrahere adiectionem, antequam crisis fiat.<lb/>
+     <label>20</label> Quae soluuntur aegritudines et quae solutae sunt numero pari
+     dierum, nihil mouendum, neque noui aliquid faciendum, neque farmacia, neque aliis
+     exagitationibus, sed sinere.<lb/>
+     <label>21</label> Quae oportet deducere, qua magis elabuntur, hactenus deducere,
+     per congrua loca.<lb/>
+     <label>22</label> Matura purga et moue, non inmatura, neque in initio, nisi si oportet.<lb/>
+     <label>23</label> Quae feruntur uel manant, non multitudinem expetendam, sed
+     quousque feruntur, qualia oportet, tol<del>l</del>ere<supplied>t</supplied> bene; et ubi
+     oportet usque ad defectionem accedere, et hoc facere, si toleret aegrotus.<lb/>
+     <label>24</label> In acutis causis raro et in initiis farmacia utendum est, et hoc
+     bene et perfecte facere.<lb/>
+     <label>25</label> Si, qualia oportet purgari, purgentur, prodest et placide
+     ferunt, contraria autem incommode.<lb/>
+    </p>
+   </div>
+   <div type="cap" n="2">
+    <p>
+     <label>1</label> In quocumque morbo somnus laborem praestat, mortale est; si uero
+     somnus adiuuauerit, non est mortale.<lb/>
+     <label>2</label> Vbi alienationem somnus minuit, bonum est.<lb/>
+     <label>3</label> Somnus et uigiliae, utraque ultra modum, malum est.<lb/>
+     <label>4</label> Nec repletio nec indigentia nec aliud aliquid bonum est, quod
+     ultra naturam fuerit.<lb/>
+     <label>5</label> Labores spontanei indicant morbos.<lb/>
+     <label>6</label> Quicumque laborantes corporibus plurimum non sentiunt, his mens aegrotat.<lb/>
+     <label>7</label> Quae per multum tempus extenuata sunt, tardius reparanda sunt,
+     quae autem in modico, modice.<lb/>
+     <label>8</label> Si ex aegritudine cibum accipiens non conualescat, signum est,
+     quia corpus plurimum cibum accipit; si autem hoc non accipienti contingat, significat, quoniam
+     inanitionem expetit <del>corpora</del>.<lb/>
+     <label>9</label> <supplied>Corpora</supplied> oportet, cum uoluerit quis purgare, mollia reddere.<lb/>
+     <label>10</label> Quae non pura sunt corpora, quanto magis nutris, plus noces.<lb/>
+     <label>11</label> Facile est repleri potu quam cibo.<lb/>
+     <label>12</label> Quae relinquuntur in morbis post solutiones, iterationes faciunt.<lb/>
+     <label>13</label> Quibuscumque crisis fit, his nox grauis, quae ante accessionem
+     est, superueniens uero leuior plerumque.<lb/>
+     <label>14</label> In uentrium solutionibus immutationes, quae eduntur, iuuant,
+     nisi se ad pessima demutent.<lb/>
+     <label>15</label> Vbi fauces aegrotant aut pustulae in corpore nascuntur,
+     considerandae sunt egestiones: si enim cholodes fuerint, corpus conpatitur, sin uero qualia
+     sanis fiunt, certum est corpus nutriri debere.<lb/>
+     <label>16</label> Vbi est indigentia, non oportet laborare.<lb/>
+     <label>17</label> Vbicumque cibus plus a natura introierit, hoc aegritudinem facit
+     morbificat; manifestat autem sanatio.<lb/>
+     <label>18</label> Quae reficiunt copiose et uelociter, celerem et secessum faciunt.<lb/>
+     <label>19</label> Acutorum morborum non est in omnibus certa pronuntiatio neque
+     salutis neque mortis.<lb/>
+     <label>20</label> Quibuscumque iuuenibus constitutis uentres soluti sunt, his
+     senescentibus constringuntur, et quibus iuuenibus sicci sunt, his senescentibus humectantur.<lb/>
+     <label>21</label> Bolimum ebrietas soluit.<lb/>
+     <label>22</label> Quaecumque de repletione generantur aegritudines, inanitio
+     sanat, et quaecumque de inanitione, repletio et aliorum contrarietas.<lb/>
+     <label>23</label> Acutae aegritudines determinantur in XIIII dies.<lb/>
+     <label>24</label> Septem dierum quarta denuntians, alterium ebdomadis octaua
+     principatus, conspicienda autem undecima, ipsa enim est alterius ebdomadis quarta; contemplare
+     rursus septimam decimam; haec enim est quarta quidem a quarta decima, septima autem ab undecima.<lb/>
+     <label>25</label> Aestiuae quartanae plerumque fiunt breues, autumnales uero
+     prolixae et magis, quae ad hiemem coniunguntur.<lb/>
+     <label>26</label> Febres super spasmum fieri melius quam spasmum super febrem.<lb/>
+     <label>27</label> Eis, qui non secundum rationem releuantur, non oportet fidem
+     habere, nec ualde uereri mala nascentia extra rationem; pleraque enim eiusmodi sunt incerta, et
+     non ualde permanere nec remorari solent.<lb/>
+     <label>28</label> Febricitantium non ualde in superficie, permanere et nihil
+     minuere corpus, uel extenuare magis a ratione, molestum est; hoc enim longitudinem aegritudinis
+     ostendit, aliud uero imbecillitatem.<lb/>
+     <label>29</label> Inchoantibus morbis, si quid uidebitur mouere, moue; statum
+     autem accipientibus, silere melius est.<lb/>
+     <label>30</label> Circa initia et fines omnia inbecilla, circa autem statum fortiora.<lb/>
+     <label>31</label> Ei, qui ex aegritudine apte reficitur, nihil accedere corpori, molestum.<lb/>
+     <label>32</label> Plerumque omnes pessime habentes, bene reficientes circa initia,
+     et nihil addentes, in consummatione rursus abstinent; qui autem circa initia abstinent fortius,
+     post modum uero bene reficientes, melius carent.<lb/>
+     <label>33</label> In omni aegritudine uegetari mentem et bene habere ad
+     oblationes, bonum est; contrarium autem malum.<lb/>
+     <label>34</label> In morbis minus periclitantur, quibus propriae naturae et
+     aetatis et qualitatis et temporis morbus fuerit magis quam quibus non propriae in his fuerit.<lb/>
+     <label>35</label> In omnibus morbis diuturnis, quae circa umbilicum et super
+     pectinem, soliditatem habere, melius est, quod autem calde extenuatum et tabidum, pessimum;
+     perniciosum autem huiusmodi et ad inferiores purgationes.<lb/>
+     <label>36</label> Qui salubria habent corpora, in medicaminum purgationibus
+     debilitantur celerius et qui malo cibo utuntur.<lb/>
+     <label>37</label> Qui bono sunt corpore, in purgatione laborant.<lb/>
+     <label>38</label> Qui modico peius et potum et cibum, suauius autem, melioribus
+     quidem, insuauioribus autem, magis eligendum.<lb/>
+     <label>39</label> Seniores a<supplied>b</supplied> iunioribus plerumque aegrotant
+     minus; quaecumque autem eis diuturnae aegritudines nascuntur, plerumque commoriuntur.<lb/>
+     <label>40</label> Brances et corizae ualde senibus non maturantur.<lb/>
+     <label>41</label> Qui deficiunt frequenter et fortiter sine manifesta occasione,
+     repente consummant.<lb/>
+     <label>42</label> Soluere apoplexiam fortem quidem inpossibile, imbecillem autem
+     non facile.<lb/>
+     <label>43</label> Strangulatorum autem et deficientium, necdum mortuorum, non
+     resipiscunt, quibus spuma fuerit in ore.<lb/>
+     <label>44</label> Qui ualde crassi sunt secundum naturam, celerius moriuntur,
+     magis quam graciles.<lb/>
+     <label>45</label> Epilempticorum iuuenibus euadere contingit per inmutationem,
+     maxime aetatis et temporum et uitae.<lb/>
+     <label>46</label> Duo dolores simul innati, non in eodem loco, fortior opprimit alterum.<lb/>
+     <label>47</label> Circa natiuitates saniae et dolores et febres accedunt magis
+     quam factae.<lb/>
+     <label>48</label> In omni motu corporis, cum coeperit laborare, quiescere statim,
+     adimit laborem.<lb/>
+     <label>49</label> Qui consueuerint solitos labores ferre, uel si fuerint inhabiles
+     uel senes, ab insuetis, fortibus et iuuenibus, facile tolerant.<lb/>
+     <label>50</label> Post plurimum tempus consueta, et si sint peiora ab insuetis,
+     minime molestare solent; oportet ergo consueta mutare.<lb/>
+     <label>51</label> Plurimum et repente replere uel inanire, calefacere uel
+     infrigdare aut alio, quo libet, corpus mouere, molestum est et omne satis naturae inimicum;
+     quod autem paulatim, utile est, et aliter ex alio transire in aliud.<lb/>
+     <label>52</label> Omnia secundum rationem facienti non occurrentibus secundum
+     rationem, non transire ad alia, manente, quod fuerit uisum ex initio.<lb/>
+     <label>53</label> Quotquot uentres solutos habent, iuuenes constituti, melius
+     transeunt a siccos habentes; in senecta peius transigunt, siccantur enim plerumque senescentibus.<lb/>
+     <label>54</label> In magnitudine corporis iuuenescere quidem, decens et non
+     insuaue, senescere autem inutile et peius a modicis. </p>
+   </div>
+   <div type="cap" n="3">
+    <p>
+     <label>1</label> Inmutationes temporum maxime generant morbos, et in teluporibus
+     magnae inmutationes: frigus et aestus et cetera cum ratione similiter.<lb/>
+     <label>2</label> Naturarum quaedam ad aestatem, quaedam ad hiemem bene et male consistunt.<lb/>
+     <label>3</label> Morborum alii ad alias bene et male consistunt, et aetates
+     aliquae ad tempora et regiones et uictus.<lb/>
+     <label>4</label> In temporibus, quando eadem die aliquando aestus, aliquando
+     frigus facit, autumnales morbos oportet sperare.<lb/>
+     <label>5</label> Austrini auditum grauant, caliginem faciunt, grauedinem capitis,
+     maestificant, dissoluentes; quando hi praeualuerint, talia in morbis patiuntur; si autem
+     septentrionales, tussiculae faucis, uentres duri, urinae difficiles, horrores, dolores laterum
+     et pectorum, quando hi praeualuerint, talia sperare in aegritudinibus.<lb/>
+     <label>6</label> Quando aestas fuerit uerno similis, sudores in feribus multos sperare.<lb/>
+     <label>7</label> In siccis febres acutae nascuntur; et si praecipue fuerit annus
+     talis constitutus et qualitatem fecerit eiusmodi, plerumque aegritudines eiusmodi oportet sperare.<lb/>
+     <label>8</label> In qualitatibus temporum, et tempora si secundum se
+     repraesentantur, simplices et boni cursus aegritudines nascuntur, in inmoderatis autem
+     instabiles et insolubiles.<lb/>
+     <label>9</label> In autumno acutissimae aegritudines et mortiferae, uerno autem
+     salubriores et minime mortales.<lb/>
+     <label>10</label> Autumno ptysicis malum.<lb/>
+     <label>11</label> De temporibus autem, si quidem hiems sicca et frigida fuerit,
+     uernum autem austrunum et compluens, necesse est aestate febres acutas et oculorum dolores et
+     disinterias nasci, maxime mulieribus et quotquot humidas habent naturas.<lb/>
+     <label>12</label> Si uero austrina hiems fuerit et tranquilla et pluuialis, uernum
+     autem siccum et tempestiuum, mulieres, quibus partus ad uernum inest, ex omni occasione
+     abortiunt; quae autem generauerint, inutilia et morbida generant ita, ut statim moriantur aut
+     debilia et inutilia et languida constituta uiuant; reliquis autem disinteriae et oculorum
+     dolores sicci fiunt, senioribus autem catarrus celerius recedentes.<lb/>
+     <label>13</label> Si autem aestas sicca et frigida fuerit, autumnus autem
+     pluuialis sit et austrinus, capitis dolores fortes hieme et tussis et raucedines et corizae,
+     aliquibus et ptysis.<lb/>
+     <label>14</label> Si autem boreum sit et inaquosum, his quidem, qui humidae
+     naturae sunt, et mulieribus conueniens; reliquis autem oculorum causae erunt siccae et febres
+     acutae et corizae diuturnae, aliquibus autem et melancoliae.<lb/>
+     <label>15</label> Qualitates autem anni omni modo siccitates a pluuialibus sunt
+     salubriores et minime mortales.<lb/>
+     <label>16</label> Aegritudines autem in pluuialibus plerumque fiunt: febres
+     prolixae, uentres fluxus et putredines et epilemptici et apoplectici et sinancae; in siccis
+     autem ptysici, oculorum causae, artretici, stranguiriae, disinteriae.<lb/>
+     <label>17</label> Per dies autem, boreae qualitates corpora condensant et fortia
+     et boni motus et optimi coloris et boni auditus faciunt et uentres siccant et oculi
+     lacrimantur, et circa thoracem dolores, si forte antefuerint, magis dolent; austrini uero
+     dissoluunt corpora et humectant et capitis grauedinem et graues auditus et uertigines faciunt,
+     in oculis et in corpore difficiles motus, et uentres humectant.<lb/>
+     <label>18</label> Secundum tempora quidem uerno et initio aestatis pueri et qui
+     horum competunt aetatibus bene ualent et maxime sani sunt; aestate uero et autumno certo
+     tempore senes, reliquum uero et hieme medii aetate <del>bene et optime transeunti</del>.<lb/>
+     <label>19</label> Aegritudines autem omnes quidem in omnibus temporibus fiunt,
+     magis autem aliquae circa aliqua eorum efficiuntur et admonentur.<lb/>
+     <label>20</label> Et enim uerno melancoliae et maniae et epilempsiae et sanguinis
+     fluxus, sinancae quoque et corizae et raucedines et tussis et leprae et zernae et maculae et
+     ebullitiones uulnerum multae et pustulae et artreticae.<lb/>
+     <label>21</label> Aestate uero aliqua horum, et febres multae acutae continuae
+      <del>et spasmi</del> et causi et tertianae febres et reiectationes et solutiones uentris et
+     oculorum dolores et aurium et oris uulnerationes et putredines ueretrorum et desudationes.<lb/>
+     <label>22</label> Autumno uero aestiuorum multae febres: quartanae et errantes ab
+     splene et hydropes, et ptysis et stranguiriae et disinteriae et lienteriae et sciades et
+     sinancae et anelitus et ileus et epilempsiae et maniae et melancoliae.<lb/>
+     <label>23</label> Hieme uero pleuretides, peripleumoniae, corizae, brances,
+     tussiculae, dolores laterum, pectorum, lumborum, capitis dolores, uertigines, apoplexiae.<lb/>
+     <label>24</label> In aetatibus uero accidunt: minoribus quidem et nouellis pueris
+     apte, reiectationes, tussis, uigiliae, pauores, umbilici tumores, aurium humores.<lb/>
+     <label>25</label> Cum autem ad dentes uenerint, gingiuarum prurigines, febres,
+     spasmi, solutiones uentrium, uel maxime, quando eiciunt caninos dentes, et crassioribus pueris
+     et qui uentres duros habent.<lb/>
+     <label>26</label> Maioribus autem effectis tussillae, sponduli quod ad ineon, quod
+     Greci <unclear>sosuisies</unclear> uocant, anelitus, cauculi, lumbrici rotundi, ascarides,
+     uerrucae, satiriasis, scrofae et aliae pustulae.<lb/>
+     <label>27</label> Maioribus uero et ad iuuentam uenientibus horum plurimae, febres
+     diuturnae magis et ex naribus sanguinis fluxus.<lb/>
+     <label>28</label> Plerumque pueris causae determinantur, aliquae in XL dies, aliae
+     in septem menses, aliae in septem annos, aliae ad iuuentutem tendentibus; quaecumque autem
+     forte permanserint pueris et non recesserint in iuuenta siue feminis circa menstruarum
+     eruptiones, ueterescere solent.<lb/>
+     <label>29</label> luuenibus autem sanguinis sputum, ptysis, febres acutae,
+     epilempsiae, et aliae aegritudines, maxime autem, quae memoratae sunt.<lb/>
+     <label>30</label> Qui autem ultra aetatem istam sunt, anelitus, pleuretides,
+     peripleumoniae, litargia, frenesis, causi, cardiaca, diarriae diuturnae, colerica, disinteriae,
+     lienteriae, emorroidae.<lb/>
+     <label>31</label> Horum maioribus dipsniae, catarrus, tussiculae, stranguiriae,
+     dissuriae, articulorum dolores, nefretici, uertigines, apoplexiae, cacexiae, prurigines totius
+     corporis, uigiliae, uentris solutiones, oculorum et narium humiditates, caligines, glaucosis,
+     grauitas aurium. </p>
+   </div>
+   <div type="cap" n="4">
+    <p>
+     <label>1</label> Vtero grauidas medicaminibus purgare sic conuenit: a quattuor
+     mensibus usque ad septem menses, minime, autem ab his, minora et prouecta uitare.<lb/>
+     <label>2</label> In purgationibus talia educere ex corpore, qualia spontanea
+     procedunt, utile est, quae autem manant, statuere.<lb/>
+     <label>3</label> Si, qualia oportet purgari, purgentur, apte tolerant, quae autem
+     contrariae, grauiter.<lb/>
+     <label>4</label> Purgare aestate magis superiores uentres, hieme uero inferiores.<lb/>
+     <label>5</label> Sub caniculares et ante caniculares molestae sunt purgationes.<lb/>
+     <label>6</label> Macilentos et facile reicientes susum purgare conuenit, uitantes hieme.<lb/>
+     <label>7</label> Difficile autem uomentes et medie crassos aestate uitantes.<lb/>
+     <label>8</label> Ptinodeas autem uitantes aestate.<lb/>
+     <label>9</label> Melancolicos uero fortius deiusum, eadem ratione contraria opponens.<lb/>
+     <label>10</label> Purgare ualde in acutis, si necesse est, ea die, remorari enim
+     in huius modi malum est.<lb/>
+     <label>11</label> Quibus tortiones circa umbilicum et lumborum dolor non soluitur
+     neque medicaminibus neque aliter, in ydropem siccum deducitur.<lb/>
+     <label>12</label> Et quibus uentres lienterici, hieme purgare susum, malum.<lb/>
+     <label>13</label> Ab <unclear>elleboro</unclear>, qui non facile susum purgantur,
+     ante bibitionem praehumectare corpora plurimo cibo et resumere.<lb/>
+     <label>14</label> Cum biberit elleborum quis, ad commotionem corporis magis
+     adducere, ad autem somnos et non motus minime, ostendit autem nauigatio, quoniam motus corpora exagitat<lb/>
+     <label>15</label> Cum uolueris magis educere elleborum, moue corpus, cum autem
+     statuere, somnum fac et noli mouere.<lb/>
+     <label>16</label> Elleborum periculosum carnes sanas habentibus, spasmos enim facit.<lb/>
+     <label>17</label> Sine febribus constitutis ieiunium, stomachi morsus et
+     tenebricationes et os amaricans: in superiora farmacia postulare significat.<lb/>
+     <label>18</label> Qui supra diafragma dolores sunt: superiora farmacia exposcere
+     significat, qui autem inferius, inferiora.<lb/>
+     <label>19</label> Quicumque in farmaco positi non sitiunt, cum purgantur, non
+     desinunt, antequam sitiant.<lb/>
+     <label>20</label> Sine febribus constitutis, si fuerit tormentum et geniculorum
+     grauedo et lumbi dolor: inferius farmacia exposcere significat.<lb/>
+     <label>21</label> Egestiones nigrae, ueluti sanguis, sponte uenientes, et cum
+     febribus et sine febribus, pessimae; et quando colores multos pessimos habuerint, peius malum
+     est; cum medicamine autem, melius et, si plures colores, non est pessimum.<lb/>
+     <label>22</label> Aegritudinum quarumcumque initiantium, si colera nigra susum uel
+     iusum manauerit, mortale est.<lb/>
+     <label>23</label> Quibus aegritudines acutae aut diuturnae, uel ex abscessu
+     extenuatis, colera nigra susum uel iusum uelut sanguis niger manauerit, postera die morientur.<lb/>
+     <label>24</label> Disinteria si a colera nigra initiauerit, mortale est.<lb/>
+     <label>25</label> Sanguis susum quidem qualiscumque manauerit, malum,inferius
+     autem, bonum.<lb/>
+     <label>26</label> Nigrae egestiones si ex disinteria capto quasi carnes
+     exponantur, mortale.<lb/>
+     <label>27</label> In febribus sanguinis fluxus quantuscumque fuerit, in
+     refectionibus huiusmodi uentres soluuntur.<lb/>
+     <label>28</label> Quibuscumque colerica egestio est, exsurdatione facta, desinit;
+     et quibus surditas est, colerica egestione facta, soluitur.<lb/>
+     <label>29</label> Quibuscumque in febribus sexta die constitutis rigor fit, discreta.<lb/>
+     <label>30</label> Quibus accessiones fiunt, si ea hora qua dimiserit, in crastinum
+     eadem admoneat, discreta.<lb/>
+     <label>31</label> Laboriosis in febribus in articulis et circa maxillas maxime
+     apostasis nascuntur.<lb/>
+     <label>32</label> Quibus exurgentibus de morbis aliquid doluerit, illic apostasis fiunt.<lb/>
+     <label>33</label> Sed et si antedolens quis fuerit ante aegritudinem, illic
+     infixus erit morbus.<lb/>
+     <label>34</label> Si febricitanti, tumore non constituto in faucibus, praefocatio
+     subito superuenerit, mortale est.<lb/>
+     <label>35</label> Si febricitanti collum non conuertatur, ut uix gluttire
+     possit,tumore non constituto in collo,mortale est.<lb/>
+     <label>36</label> Sudores febricitanti, si coeperint tertia die et quinta et
+     septima et nona et undecima et XIIIIa et XVIIa et XXIa et XXXIa, hi sudores morbos determinant;
+     qui autem non sic fiunt, dolorem significant et longas aegritudines et iterationes.<lb/>
+     <label>37</label> Frigidi sudores cum acuta febre mortem pronuntiant, cum molliore
+     autem prolixitatem morbi.<lb/>
+     <label>38</label> Vbi in corpore sudor, illic indicai morbum.<lb/>
+     <label>39</label> Et ubi in corpore frigidus aut calidus, illic morbus.<lb/>
+     <label>40</label> Et ubi in omni corpore inmutationes, et aliquando corpus
+     infrigdat et iterum calescit aut color alius ex alio fit, longitudinem morbi significat.<lb/>
+     <label>41</label> Sudor multus in somno sine aliqua causa factus ostendit, quia
+     multo cibo utitur; si autem cibum non accipienti hoc fiat, inanitionem postulat.<lb/>
+     <label>42</label> Sudor multus frigidus aut calidus semper manans, frigidus
+     maiorem, calidus minorem morbum significat.<lb/>
+     <label>43</label> Febres, quaecumque non deficiunt, tertia die fortiores fiunt et
+     periculosae; quocumque modo defecerint, ostendit, quod sine periculo sint.<lb/>
+     <label>44/45</label> Quibus febres prolixae, his aut tumores aut in articulis
+     dolores ex febribus nascuntur; hi cibis multis utuntur.<lb/>
+     <label>46</label> Si rigor obuenerit febre non deficiente iam debili, mortale est.<lb/>
+     <label>47</label> Excreationes in febribus non deficientibus, liuidae et
+     sanguinolentae et grauis odoris et coloris, omnes malae; procedentes autem bene et optimae, et
+     circa secessum et circa urinas; nisi quid ex utilibus reddatur de locis, malum.<lb/>
+     <label>48</label> In non deficientibus autem febribus, si quidem foris frigidi
+     sint, intus autem ardeant et sitim habeant, mortale.<lb/>
+     <label>49</label> In non deficiente febre, si labium aut oculus aut supercilium
+     aut naris torqueatur aut non uideat aut non audiat, debilis constitutus, si quid autem eorum
+     factum fuerit, proxima mors.<lb/>
+     <label>50</label> Quibus forte in febre non deficiente suspirium nascitur et
+     desipientia, mortale.<lb/>
+     <label>51</label> In febribus apostema non soluta ad primas crisis, longitudinem
+     morbi significat.<lb/>
+     <label>52</label> Quotquot in febribus uel in aliis infirmitatibus uoluntarie
+     lacrimantur, nihil molestum; quotquot inuiti, molestissimum.<lb/>
+     <label>53</label> Quibus in dentibus in febribus limositates fiunt, fortiores
+     febres et periculosae erunt.<lb/>
+     <label>54</label> Quibus plurimum tussiculae siccae modice exagitantur in febribus
+     urentibus, non ualde sitiunt.<lb/>
+     <label>55</label> Quae ex inguinibus febres, omnes malae, exceptis simplicibus.<lb/>
+     <label>56</label> Si febricitanti sudore superueniente non minuitur febris, malum,
+     extenditur enim morbus et humorem plurimum significat.<lb/>
+     <label>47</label> De spasmo uel tetano possesso febris acuta superueniens soluit aegritudinem.<lb/>
+     <label>58</label> De causo laboranti rigore superueniente solutio.<lb/>
+     <label>59</label> Tertianus uerus determinatur in septem periodos, si tardius.<lb/>
+     <label>60</label> Quibuscumque autem in febribus aures insurdauerint, sanguis ex
+     naribus fluens aut uenter turbatus soluit aegritudinem.<lb/>
+     <label>61</label> Febricitantem nisi cretica die dimiserit febris, iterare solet.<lb/>
+     <label>62</label> Quibuscumque in febribus hicter innascitur ante septem dies, malum.<lb/>
+     <label>63</label> Quibuscumque in febribus cotidie rigores fiunt, cotidie febres soluuntur.<lb/>
+     <label>64</label> Quibuscumque in febribus septima uel nona uel quarta decima
+     hicterici nascuntur bonum, nisi praecordia dextra dura fuerint, sin minus, non utile.<lb/>
+     <label>65</label> In febribus circa uentrem cauma forte et praecordiorum dolor, malum.<lb/>
+     <label>66</label> In febre acuta spasmi et uiscerum dolores fortes, malum.<lb/>
+     <label>67</label> In febribus ex somno timor uel spasmus, malum.<lb/>
+     <label>68</label> In febribus spiritus deficiens, malum; spasmum enim significat.<lb/>
+     <label>69</label> Quibus urinae crassae et globosae, modicae, non sine febribus,
+     copia ueniens extenuata, iuuat; maxime autem talia ueniunt, quibus ab initio aut percelerius
+     ypostasis est.<lb/>
+     <label>70</label> Quibus urina inuoluta uelut in iumentis, his capitis dolores aut
+     adsunt aut aderunt.<lb/>
+     <label>71</label> Quibus septima die determinantur, his quarta innubilatam
+     habebunt et rubicundam urinam et alia secundum rationem.<lb/>
+     <label>72</label> Quibus urinae limpidae, albae, malignum; maxime autem in
+     freneticis apparent.<lb/>
+     <label>73</label> Quibus praecordia extant, subrugientia, aut lumbi dolores
+     superuenientes, uentres eis soluuntur, nisi eis uentositates eruperint aut urinae copia
+     superuenerit; in febribus autem fiunt haec.<lb/>
+     <label>74</label> Quibus spes est in articulis erumpere, liberat ab apostasi urina
+     pinguis multa et alba facta, quemadmodum in febribus laboriosis quattuor dierum incipit
+     aliquibus fieri; si autem ex naribus sanguis manauerit, ualde celerius soluitur.<lb/>
+     <label>75</label> Si sanguinem uel pus minxerint, renum aut uisicae ulcerationem ostendit.<lb/>
+     <label>76</label> Quibuscumque in urina pingui carnes modicae uelut capilli simul
+     exeunt, his de renibus feruntur.<lb/>
+     <label>77</label> Quibus in urina pingui constituta uelut furfures feruntur, his
+     uisica scabiat.<lb/>
+     <label>78</label> Qui repente sanguinem meiant, his ex renibus uenulae eruptionem significat.<lb/>
+     <label>79</label> Quibus in urina arenosa resident, his aut uisica aut renes
+     lithiasin habent.<lb/>
+     <label>80</label> Si sanguinem minxerint et trumbos, et stranguiriam habeant, et
+     dolor occurrat ad subuentralem et pectinem, circa uisicam dolent.<lb/>
+     <label>81</label> Si sanguinem et pus meiant <supplied>et</supplied> lipidas, et
+     odor grauis sit, uisicae ulcerationem ostendit.<lb/>
+     <label>82</label> Quibus in ueretro pustulae nascuntur, his, sanies facta et
+     erumpens, solutio.<lb/>
+     <label>83</label> Urina nocte plurimum facta, modicum secessum ostendit. </p>
+   </div>
+   <div type="cap" n="5">
+    <p>
+     <label>1</label> Spasmus de elleboro, mortale.<lb/>
+     <label>2</label> In uulnere spasmus factus, mortale.<lb/>
+     <label>3</label> Sanguinem multum fluentem spasmus innatus aut singultus, malum.<lb/>
+     <label>4</label> In inmoderata purgatione spasmus aut singultus innatus, malum.<lb/>
+     <label>5</label> Si inebriatus subito obmutuerit, ut sine uoce fiat, spasmus
+     innatus, moritur, nisi febris adueniat, aut, eadem hora ueniente, circa quam crapulae
+     soluuntur, locutus fuerit.<lb/>
+     <label>6</label> Quotquot de tetano adprehenduntur, in quattuor dies pereunt, si
+     autem istos euaserint, salui fiunt.<lb/>
+     <label>7</label> Epilempsiae, quibus ante iuuentam nascuntur, immutationem habent,
+     quibus autem quinto et uicesimo anno fiunt, his plerumque commoriuntur.<lb/>
+     <label>8</label> Quotquot pleuretici facti non purgantur in quarta decima die, his
+     in empyemata transit.<lb/>
+     <label>9</label> Ptysici maxime fiunt his aetatibus: ab octo et decem annorum
+     usque ad triginta quinque.<lb/>
+     <label>10</label> Quibuscumque sinance refugit, ad pulmonem eis conuertitur et in
+     septem dies moriuntur; si autem istos euaserint, in saniem conuertuntur.<lb/>
+     <label>11</label> His, qui de ptysin molestantur, si sputum, quod proiciunt, graue
+     putet super carbones impositum et capilli de capite fluxerint, mortales.<lb/>
+     <label>12</label> Quibuscumque ptysicis capilli de capite ceciderint, hi diarria
+     superueniente moriuntur.<lb/>
+     <label>13</label> Qui spumosum sanguinem expuunt, his de pulmone ascensus nascitur.<lb/>
+     <label>14</label> De ptysi laboranti solutio uentris facta, mortale.<lb/>
+     <label>15</label> Quotquot ex pleuretide empyici fiunt, si expurgati fuerint in XL
+     dies, ex qua die eruptio facta fuerit, soluuntur; sin minus, in ptysin transeunt.<lb/>
+     <label>16</label> Calidum nocet frequenter utentibus, et carnium dissolutiones
+     facit, neruorum incontinentiam, mentis stuporem, fluxum sanguinis, defectum spiritus, naec enim
+     adducunt mortem.<lb/>
+     <label>17</label> Frigidum uero spasmos, tetanos, nigrores, rigores et febres.<lb/>
+     <label>18</label> Frigidum inimicum ossibus dentibus <del>et</del> neruis cerebro
+      <del>et</del> miningis <del>et</del> spinae medullis, calidum uero aptum.<lb/>
+     <label>19</label> Quaecumque infrigdauerint, recalefacere, exceptis, quae
+     sanguinant aut sanguinabunt.<lb/>
+     <label>20</label> Vulneribus frigidum quidem demordens, cutem indurat, dolorem
+     sine sanie facit, nigrores facit, rigores febrium, spasmos et tetanos.<lb/>
+     <label>21</label> Est, quando in tetano sine uulnere in iuuene bene carnoso,
+     aestate media, frigida multa perfusa uaporis reuocationem facit, uapor autem haec liberat.<lb/>
+     <label>22</label> Calidum saniem faciens, non in omni uulnere, magnum signum ad
+     utilitatem: cutem commollit, attenuat, sine dolore, frigores, spasmos, tetanos mitigat, eorum,
+     qui in capite, grauedinem capitis soluit, multum autem differt ossorum fractioni, maxime quidem
+     nudatis eorum, uel maxime, qui in capite habent uulnera; et quaecumque ex frigido oriuntur uel
+     uulnerantur, et herpetibus consumentibus, ano, ueretro, uisicae, matrici, his calidum
+      <unclear>clarum</unclear> est et determinans, frigidum uero aduersum et occidens.<lb/>
+     <label>23</label> In his quidem oportet frigidum uti, unde sanguis fluit uel
+     fluiturus est, non in eis, sed circa ea, unde manat; et quotquot tumores, inflationes in
+     ruborem et sanguinolentum transeunt, recenti sanguine, in haec, nam uetera nigra facit, et
+     erisipila non exulcerata, nam exulceratam nocet.<lb/>
+     <label>24</label> Frigidum sicut niues, cristallum pectori nociuum, tussim
+     commouens sanguinolentam, catarrum faciens.<lb/>
+     <label>25</label> Articulorum tumores, sine uulnere, et podagrica et spasmata,
+     horum plurima frigida multa infusa releuat et extenuat; stupor modicus dolorem minuit.<lb/>
+     <label>26</label> Aqua, quae cito calefit et cito infrigdatur, leuissima est.<lb/>
+     <label>27</label> Quibus oportet bibere nocte, si non ualde sitiunt, si super
+     dormierint, optimum.<lb/>
+     <label>28</label> De mulieribus. Menstrua adducit ex aromatibus calefactio;
+     aliquotiens autem et in ceteris utilis esset, nisi capitis grauedinem fecisset.<lb/>
+     <label>29</label> <lb/>
+     <label>30</label> Mulier in utero habens, flebotomata, discutiet, et maxime,
+     quibus maius pecus est.<lb/>
+     <label>31</label> Mulieri in utero habenti, de acuta aegritudine teneri, mortale.<lb/>
+     <label>32</label> Mulieri sanguinem uomenti menstruis erumpentibus, solutio.<lb/>
+     <label>33</label> Menstruis deficientibus sanguinem ex naribus fluere, bonum est.<lb/>
+     <label>34</label> Mulieri in utero habenti, si uenter cucurrerit plurimum, metus abortiendi.<lb/>
+     <label>35</label> Mulieri de matrice laboranti aut difficulter generanti,
+     sternutatio superueniens, optimum.<lb/>
+     <label>36</label> Mulieri menstrua mali coloris et non secundum se uenientia,
+     purgatione indigere, significat.<lb/>
+     <label>37</label> Mulieri in utero habenti, si mamillae subito siccauerint, abortit.<lb/>
+     <label>38</label> Mulieri in utero habenti, si altera mamilla siccauerit, geminos
+     ferenti, alterum discutiet; et si quidem dextera siccauerit, masculum, si autem altera, feminam.<lb/>
+     <label>39</label> Mulier, quae neque conceperit, neque generauerit, si lac habeat,
+     menstrua ei defecerunt.<lb/>
+     <label>40</label> Mulieri, <unclear>cui libet</unclear>, si in mamillis sanguis
+     conuertitur, insanire significat.<lb/>
+     <label>41</label> Mulieri, si uelis scire, si concepit, quando dormitura est,
+     mulsa da bibere, et si tortiones habuerit circa uentrem, concepit, sin autem, non concepit.<lb/>
+     <label>42</label> Mulier, si quidem masculum fert, rubicunda est, si autem
+     feminam, pallet.<lb/>
+     <label>43</label> Si autem mulieri in utero habenti erisipila nata fuerit, mortale.<lb/>
+     <label>44</label> Quae extra naturam graciles constitutae conceperint, abortiunt,
+     antequam incrassent.<lb/>
+     <label>45</label> Quae autem moderatum corpus habentes abortierint secundo uel
+     tertio mense, nulla interueniente causa, his cotilidones muccilagine plenae sunt et non possunt
+     retinere prae grauedine pecus, sed abrumpuntur.<lb/>
+     <label>46</label> Quae extra naturam crassae sunt, non concipiunt in utero, ex
+     plenitudine orificium matricis obturatur et priusquam extenuetur, non concipiunt.<lb/>
+     <label>47</label> Si matrix ad uertebrum posita saniem fecerit, necesse est,
+     emmotum fieri.<lb/>
+     <label>48</label> Infantes, masculi quidem in dextris, feminae autem in sinistris magis.<lb/>
+     <label>49</label> Matricum praecipitationes: ptarmicum apponens, adprehende nares
+     et os mulieris.<lb/>
+     <label>50</label> Si uolueris menstrua retinere, cucurbitam maiorem sub mamillis appone.<lb/>
+     <label>51</label> Quae in utero habent, harum concluditur orificium matricum.<lb/>
+     <label>52</label> Si in utero habenti lac multum de mamillis manauerit, debilem
+     significat pecus, sin uero solida ubera fuerint, salubrem significat pecus.<lb/>
+     <label>53</label> Infantes quaecumque corrupturae sunt, his ubera extenuantur; sin
+     uero rursum dura fuerint, dolor erit in uberibus, aut in coxis, aut in oculis, et non discutiunt.<lb/>
+     <label>54</label> Quibus orificium matricum durum est, his necesse est orificium
+     matricum concludi.<lb/>
+     <label>55</label> Quae in utero habentes a febribus corripiuntur et fortiter
+     iactantur sine culpa euidenti, generant laboriose et periculose aut aborsae periclitantur.<lb/>
+     <label>56</label> In profluuio mulieris spasmus et animae defectio superuenit.<lb/>
+     <label>57</label> Menstruis multis uenientibus morbi accedunt, et non uenientibus,
+     de matrice morbi oriuntur.<lb/>
+     <label>58</label> Circa anum tumentem et matricem tumentem stranguiria superuenit,
+     et circa renes saniatos stranguiria superuenit, circa iecor tumens singultus innascitur; eis,
+     quae corrupturae sunt, mamillae siccae fiunt.<lb/>
+     <label>59</label> Mulier, si non conceperit in utero, uelis autem scire, si
+     conceptura est, contegens uestimentis et suffito deorsum gagatem lapidem et si peruenerit tibi
+     odor per corpus ad os et nares, intellegis, quoniam haec non per se ipsam non generat.<lb/>
+     <label>60</label> Mulieri in utero habenti, si menstrua multa uenerint,
+     inpossibile est pecus saluari.<lb/>
+     <label>61</label> Si mulieri purgatio non uenerit, neque obripilatione neque febre
+     superueniente, si ei fastidium et anelitus euenerit, iudica hanc in utero habere.<lb/>
+     <label>62</label> Quae densas et frigidas matrices habent, non concipiunt; et
+     quotquot humorosas matrices habent, non concipiunt; extinguitur enim semen; et quaecumque
+     siccas et magis feruentes matrices habent, indigentia enim nutrimenti corrumpitur semen; quae
+     autem ex utrisqde temperiem habent moderate, pariturae fiunt huiusmodi.<lb/>
+     <label>63</label> Similiter autem circa uiros; aut enim propter raritatem corporis
+     spiritus foris exalat et non commiscetur semen, aut propter densitatem humorum non quantum
+     oportet manat; aut propter frigdorem non ignescit ita, ut congregetur ad locum ipsum; aut
+     propter uaporem hoc idem fit. <lb/>
+     <label>64</label> Lac dare caput dolentibus pessimum est et febricitantibus et
+     quibus praecordia inflata rugiunt et siticulosis; malum autem et quibus colerici secessus sunt
+     et in acutis febribus constitutis et quibus sanguinis egestio per uentrem multa facta est;
+     conuenit autem ptysicis, non ualde febricitantibus dare et in febribus prolixis, lentis, nullo
+     praedictorum signorum praesentibus, extra rationem autem tabefactis.<lb/>
+     <label>65</label> Quibus tumores in uulneribus apparent, non ualde spasmantur nec
+     insaniunt, his autem exterminatis repente, aliquibus retro spasmi, tetani, aliquibus autem in
+     priore insania, lateris dolor acutus, aut sanies aut sanies aut disinteria.<lb/>
+     <label>66</label> Si rubri fuerint tumores, uulnerationum si solidis et molestis
+     constitutis tumor non appareat, magnum malum.<lb/>
+     <label>67</label> Molia apta, inmatura malum.<lb/>
+     <label>68</label> Posteriora capitis dolentis, quae in fronte directa uena est
+     exsecta iuuat.<lb/>
+     <label>69</label> Rigores incipiunt mulieribus quidem ex lumbis magis per dorsum
+     ad caput, sed et uiris a tergo magis quam in priore corpore, ueluti cubitorum, femorum, sed et
+     cutis rara, manifestant autem capilli.<lb/>
+     <label>70</label> Qui de quartano exagitantur, de spasmo non facile mouentur, si
+     autem moti fuerint prius et superuenerit quartana, desinunt.<lb/>
+     <label>71</label> Quibus corium extenditur siccum et durum, sine sudore
+     consummant, quibus relaxatum et rarum, cum sudore consummant.<lb/>
+     <label>72</label> Qui hicterici sunt, non ualde inflationem habent.<lb/>
+    </p>
+   </div>
+   <div type="cap" n="6">
+    <p>
+     <label>1</label> In diuturna lienteria oxiremia, si acciderit, quae non fuit prius,
+     signum bonum.<lb/>
+     <label>2</label> Quibus nares humidae naturaliter, et semen liquidum, sanis malum,
+     aegrotis uero de contrario salubria.<lb/>
+     <label>3</label> In longa disinteria abstinentia cibi, malum, cum febribus, malignius.<lb/>
+     <label>4</label> Defluentia uulnera malitiosa.<lb/>
+     <label>5</label> Dolores, qui in latere et in pectore et in aliis, si multum
+     differunt, discendum.<lb/>
+     <label>6</label> Nefretica et qui circa uisicam dolorem habent, laboriose sanantur.<lb/>
+     <label>7</label> Senioribus dolores circa uentrem nati, qui superiores, leuiores,
+     et qui non superiores, fortiores.<lb/>
+     <label>8</label> Ydropicis, quae nascuntur uulnera in corpore, non facile sanantur.<lb/>
+     <label>9</label> Latae pustulae non ualde pruriginosae.<lb/>
+     <label>10</label> Caput dolenti et circumdolenti, sanies, uel humor fluens per
+     nares, uel per os, soluit aegritudinem.<lb/>
+     <label>11</label> Melancolicis et nefreticis emorroidae innatae, bonum.<lb/>
+     <label>12</label> Emorroidae diuturnae curatae, visi una seruata fuerit, metus
+     ydropem fieri aut ptysin.<lb/>
+     <label>13</label> Qui singultum patiuntur, sternutatio superueniens soluit singultum.<lb/>
+     <label>14</label> Qui ydropici sunt, per uenas in uentrem aqua fluente, solutio;
+     si tussis aduenerit, sine spe fient.<lb/>
+     <label>15</label> De diarria possesso prolixa, uomitus spontaneus factus, soluit diarriam.<lb/>
+     <label>16</label> Pleuretin habenti, aut peripleumoniam, diarria superueniens, malum.<lb/>
+     <label>17</label> Oculos dolentem, diarria si occupauerit, bonum.<lb/>
+     <label>18</label> Visica exsecta, aut cerebrum, aut cor, aut diafragma, aut
+     intestinorum gracilium aliquid, aut iecor, mortale.<lb/>
+     <label>19</label> Cui incisum fuerit os, aut cartilago, aut neruus, aut maxillae
+     quod tenue est, aut praeputium, neque crescit, neque conglutinatur.<lb/>
+     <label>24</label> Intestinum, si concisum fuerit aliquod ex tenuioribus, non conglutinatur.<lb/>
+     <label>20</label> Si in uentriculum sanguis infusus fuerit extra naturam, necesse
+     est in saniem conuerti.<lb/>
+     <label>21</label> Menomenis uarices aut emorroidae innatae, maniam soluunt.<lb/>
+     <label>22</label> Quaecumque ruptiones de dorso in cubitum transeunt, flebotomia soluit.<lb/>
+     <label>23</label> Si timorem aut anxiam habens multo tempore permanserit,
+     melancolicus est huiusmodi.<lb/>
+     <label>25</label> Ignis acer foris incipiens, bonum; intro conuerti non bonum; de
+     interiore autem foris, bonum.<lb/>
+     <label>26</label> Quibus in causo tremor nascitur, alienatio mentis soluit.<lb/>
+     <label>27</label> Quotquot empyici aut ydropici conburuntur, defluente sanie et
+     aqua repente secedente, pereunt.<lb/>
+     <label>28</label> Eunuchi podagrici non sunt, neque calui fiunt.<lb/>
+     <label>29</label> Mulier non podagrat, nisi menstrua ei defecerint.<lb/>
+     <label>30</label> Puer non podagrat, antequam in uenerem coeat.<lb/>
+     <label>31</label> Dolores oculorum meraca potio, uel lauacrum, uaporatio,
+     flebotomia, farmacia soluit.<lb/>
+     <label>32</label> Trauli de diarria maxime capiuntur.<lb/>
+     <label>33</label> Acidum ructantes non,ualde pleuretici efficiuntur.<lb/>
+     <label>34</label> Quotquot calui sunt, his uarices magni non nascuntur; quibus
+     autem caluis uarices innascuntur, rursus capillantur.<lb/>
+     <label>35</label> Ydropicis tussis superueniens, malum.<lb/>
+     <label>36</label> Dissuriam flebotomia soluit: uena<supplied>m</supplied> incidere
+     de talo interiorem.<lb/>
+     <label>37</label> De sinance capto tumores in gutture foris nasci, bonum est.<lb/>
+     <label>38</label> Quibus absconditi carcini nascuntur, non curare est melius; cum
+     curantur enim, intereunt celerius; cum autem non curantur, multo tempore perseuerant.<lb/>
+     <label>39</label> Spasmus fit de repletione et de inanitione.<lb/>
+     <label>40</label> Quibus circa praecordia dolor fit sine feruore, his febris
+     superueniens soluit dolorem.<lb/>
+     <label>41</label> Quibuscumque sanies facta in quocumque loco non manifestatur,
+     his per soliditatem loci sanies non manifestatur.<lb/>
+     <label>42</label> In morbo regio iecor durum fieri, pessimum.<lb/>
+     <label>43</label> Si quis splenetici de disinteria exagitantur, his, superueniente
+     disinteria prolixa, ydrops efficitur aut lienteria, et pereunt.<lb/>
+     <label>44</label> Quibus de stranguiria ileus innascitur, in septem dies pereunt
+     huiusmodi, nisi febres superuenientes multum urina fluat.<lb/>
+     <label>45</label> Vulnera quaecumque annua nascuntur, aut longiore tempore
+     tenuerint, necesse est ossa dimittere, et cicatrices concauas fieri.<lb/>
+     <label>46</label> Quibus gibbi ex anelitu uel tussis fiunt, pereunt priusquam pubescant.<lb/>
+     <label>47</label> Plerumque quibus farmacia aut flebotomia competit, hos uerno
+     purgari et flebotomari.<lb/>
+     <label>48</label> Spleneticis disinteria superueniens non prolixa, bonum.<lb/>
+     <label>49</label> Quaecumque podagricae aegritudines fiunt, haec in quadraginta
+     dies deferuescentes recedunt.<lb/>
+     <label>50</label> Quibuscumque cerebrum conciditur, necesse est et febrem et
+     colerum proiectionem superuenire.<lb/>
+     <label>51</label> Quibuscumque sanis repente dolores nascuntur in capite, et
+     continuo obmutescunt, stertentes, pereunt in septem dies, nisi febris obuenerit.<lb/>
+     <label>52</label> Contemplari autem oportet et indicia oculorum in somno; si enim
+     aliquid apparuerit alboris in palpebris commissis, non ex diarria aut purgationibus
+     constitutis, pessimum signum et mortale ualde.<lb/>
+     <label>53</label> Desipientiae, quaecumque cum risu fiunt, securiores, quae autem
+     cum cogitatione, sollicitiores.<lb/>
+     <label>54</label> In acutis causis, quaecumque cum febribus, quae cum gemitu
+     anelationes, malum.<lb/>
+     <label>55</label> Podagrici uerno et autumno mouentur.<lb/>
+     <label>56</label> Melancolicis morbis in haec periculosae eruptiones: aut
+     apoplexiam corporis, aut spasmum, aut maniam, aut caecitatem facit.<lb/>
+     <label>57</label> Apoplectici autem maxime fiunt aetate a quadragesimo anno usque
+     ad sexagesimum.<lb/>
+     <label>58</label> Si omentum proruperit, necesse est, ut putriat.<lb/>
+     <label>59</label> Quibus de sciade laborantibus exilit uertebrum, et iterum
+     reuertitur, his muccores innascuntur.<lb/>
+     <label>60</label> Qui de sciade laborant diuturna, uertebrum resilit, his tabescit
+     crus, et claudi fiunt, nisi inurantur.<lb/>
+    </p>
+   </div>
+   <div type="cap" n="7">
+    <p>
+     <label>1</label> In acutis morbis frigdor articulorum, malum.<lb/>
+     <label>2</label> In ossa languenti caro liuida, malum.<lb/>
+     <label>3</label> Circa uomitum singultus et oculi sanguinolenti, malum.<lb/>
+     <label>4</label> In sudore obripilatio, inutile.<lb/>
+     <label>5</label> In mania disinteria uel ydrops, extollentia, bonum est.<lb/>
+     <label>6</label> In aegritudine diuturna sine cibo, uiscidae egestiones, malum.<lb/>
+     <label>7</label> Ex uinolentia rigor et alienatio, malum.<lb/>
+     <label>8</label> In pustula intro rumpente, dissolutio, reiactatio, animi defectio nascitur.<lb/>
+     <label>9</label> Super sanguinis fluxum alienatio aut spasmus, malum.<lb/>
+     <label>10</label> In ileon reiactatio, singultus, spasmus et allenatio, malum.<lb/>
+     <label>11/12</label> Circa pleuretin peripleumonia, frenesis, malum.<lb/>
+     <label>13</label> Circa uulnera fortia spasmus aut tetanus, si uenerint, malum.<lb/>
+     <label>14</label> In uulneratione capitis extollentia et alienatio, malum.<lb/>
+     <label>15</label> Circa sanguinis sputum sanies, malum.<lb/>
+     <label>16</label> Circa ptysin sanies, et defluxio, et retentio saliuae; et cum
+     saliua retinetur, moriuntur.<lb/>
+     <label>17</label> Circa feruorem iocineris singultus.<lb/>
+     <label>18</label> Circa uigilias spasmus et insaniae.<lb/>
+     <label>19</label> Circa ossi nudationem, erisipila.<lb/>
+     <label>20</label> Circa erisipilam putredo uel sanies.<lb/>
+     <label>21</label> Circa solidum feruoris pulsum in uulneribus, emorroida.<lb/>
+     <label>22</label> Circa dolorem multi temporis in concauitatibus, sanies.<lb/>
+     <label>23</label> In uiscida egestione, disinteria.<lb/>
+     <label>24</label> Circa ossi fractionem, desipientia, si in uacuum uenerit.<lb/>
+     <label>25</label> Ex medicaminis purgatione spasmus, mortale.<lb/>
+     <label>26</label> In dolore forti circa uentrem, si infrigdant articuli, malum.<lb/>
+     <label>27</label> In utero habenti tenismos innatus, abortire facit.<lb/>
+     <label>28</label> Quodcumque os, aut cartilago, aut neruus incisus fuerit in
+     corpore, non crescit.<lb/>
+     <label>29</label> Si albo flegmate capto fluxus uentris superuenerit fortis,
+     soluit aegritudinem.<lb/>
+     <label>30</label> Quibus spumosae egestiones in uentris fluxus, de capite defluit.<lb/>
+     <label>31</label> Quibuscumque febricitantibus in urinis crimnodis sedimina fiunt,
+     prolixam aegritudinem significat.<lb/>
+     <label>32</label> Quibus autem colerica sedimina, susum autem tenuis, acutam
+     aegritudinem ostendit.<lb/>
+     <label>33</label> Quibus autem instabiles urinae uidentur, his turbor solidus in
+     corpore est.<lb/>
+     <label>34</label> Quibus autem in urina supernatant bullae aut urinae saliuosae
+     sunt, freneticam ostendit et longam aegritudinem futuram.<lb/>
+     <label>35</label> Quibus pinguis sedimen multum, his nefreticam et acutam
+     aegritudinem significat.<lb/>
+     <label>36</label> Quibus autem nefreticis constitutis praedicta signa eueniunt,
+     dolores autem acuti circa musculos spinales fiunt, si quidem circa exteriora loca fiunt,
+     apostema sperare futurum foris, sin uero magis dolores circa interiora loca sint et apostema
+     spera futurum magis in interiora.<lb/>
+     <label>37</label> Quicumque sanguinem reiciunt, si quidem sine febre, salubre, si
+     autem cum febre, malum; curare autem de stipticis et frigidis. Acutae causae soluuntur in
+     quattuordecim dies.<lb/>
+     <label>38</label> Catarrus in superiore uentre in saniem conuertitur in dies duo
+     et uiginti.<lb/>
+     <label>39</label> Si sanguinem minxerint et trumbus et stranguiria obuenerit, et
+     dolor inruerit in peritoneon et pectinem, in uisica morbum ostendit.<lb/>
+     <label>40</label> Si lingua repente intemperata fuerit aut apoplecticum aliquid
+     corporis, melancolicus huiusmodi fit.<lb/>
+     <label>41</label> Si ultra modum purgatis senioribus singultus superuenerit, non bonum.<lb/>
+     <label>42</label> Si febres non de colera fuerint, sudore multo et calido circa
+     caput circumfuso, solutio febris fit.<lb/>
+     <label>43</label> Mulier ambas manus dextras habens non fit.<lb/>
+     <label>44</label> Quicumque empyici uruntur, si quidem sanies limpida cucurrerit
+     et alba, euadunt, si autem cenulenta et male olens, moriuntur.<lb/>
+     <label>45</label> Quibuscumque iecor saniatur, comburuntur, si quidem sanies munda
+     cucurrerit et alba, euadunt: in tunica enim haec sanies est; si uero ueluti amurca cucurrerit, pereunt.<lb/>
+     <label>46</label> Oculorum dolores, lauans calido multum, sincere potans, flebotoma.<lb/>
+     <label>47</label> Ydropicum si tussis exagitat, sine spe fit.<lb/>
+     <label>48</label> Stranguiriam repletio et flebotomia soluit, secare autem
+     interiorem tali uenam.<lb/>
+     <label>49</label> De sinance laborante tumorem et ruborem in pectore natum bonum
+     est: foris enim conuertitur aegritudo.<lb/>
+     <label>50</label> Quibus <unclear>forte resilierit cerebrum</unclear>, in triduo
+     pereunt; si hos euaserint, salui fiunt.<lb/>
+     <label>51</label> Sternutatio fit de capite, recalefacto cerebro, aut infrigdato
+     et humectato eo, quod in capite est uacuum; sonat autem, quia per angustum ei exitus est.<lb/>
+     <label>52</label> Quibuscumque iecor dolet, his febris innata soluit dolorem.<lb/>
+     <label>53</label> Quibus conuenit sanguinem detrahere de uenis, hos uerno oportet flebotomari.<lb/>
+     <label>54</label> Quibus inter praecordia et uentrem flegma concluditur et dolorem
+     praebet, non habens exitum in neutro uentre, his, per uenas in uisica conuerso flegmate,
+     solutio fit morbi.<lb/>
+     <label>55</label> Quibus autem iecor aqua plenum in omentum eruperit, his uenter
+     aqua repletur et moriuntur.<lb/>
+     <label>56</label> Alices, oscitationes, obripilationes uinum modicum intus bibitum soluit.<lb/>
+     <label>57</label> Quibus in ueretro pustulae fiunt, his, sanie facta et erupta,
+     soluitur dolor.<lb/>
+     <label>58</label> Quibus forte cerebrum commotum est, necesse est mutum fieri statim.<lb/>
+     <label>60</label> Corporibus, qui humidas carnes habent, famem adhibere: fames
+     enim siccat corpora.<lb/>
+     <label>59</label> Si febricitanti, tumore non constituto in faucibus, praefocatio
+     subito aduenerit et gluttire non potuerit nisi uix, mortale est.<lb/>
+     <label>59 bis</label> Si febrem habenti collum contorqueatur et gluttire non
+     possit, tumore non constituto in collo, mortale.<lb/>
+     <label>61</label> Et ubi in toto corpore inmutationes et si corpus infrigdet et
+     iterum calescat aut colorem alium ex alio inmutet, longitudinem morbi significat.<lb/>
+     <label>62</label> Sudor multus, calidus aut frigidus, semper currens, ostendit
+     humorem deducendum, forti ex superioribus, debili autem ex inferioribus. Sudor multus morbum
+     significat, frigidus grandem, calidus minorem.<lb/>
+     <label>63</label> Quaecumque febres non deminuentes tertia die fortiores fiunt:
+     periculosae; quocumque autem modo deminuerint, ostendit, quod innoxiae sint.<lb/>
+     <label>64/65</label> Quibuscumque febres prolixae, his aut pustulae diuturnae aut
+     in articulis dolores ex febribus fiunt, hi cibis plurimis utuntur.<lb/>
+     <label>66</label> Si quis febricitanti cibum dederit, <unclear>sani</unclear>
+     fortitudo, aegrotanti morbum.<lb/>
+     <label>67</label> Quae per uisicam manant, uideri oportet, si qualia sano manant;
+     quae minime his similia, haec morbida, quae autem similia sanis, minime morbida.<lb/>
+     <label>68</label> Et quaecumque egeruntur <supplied>et</supplied>, si dimiseris
+     requiescere et non commoueas, resident uelut rasurae – si pauca attulerit, modica aegritudo
+     est, si multa, magna - his conuenit subpurgare uentrem; si autem non purgas et des sorbitiones,
+     quantum plus dederis, magis noces.<lb/>
+     <label>69</label> Et quibus forte iusum indigesta secesserint, quia colera nigra
+     sunt, si multum, plurimum, si minus, minime.<lb/>
+     <label>70</label> Excreationes in febribus non deficientibus liuidae et
+     sanguinolentae et mali odoris et colericae, omnes malae; secedentes autem bene, optimae, et per
+     uentrem et uisicam;: et ubi aliquid secessus retinetur non purgato, malum est.<lb/>
+     <label>71</label> Corpora oportet, cum uoluerit quis purgare, bene fluentia
+     reddere, et si superiora uoluerit, retinere uentrem, si autem inferiora, relaxare et humectare uentrem.<lb/>
+     <label>72</label> Somnus et uigiliae, utraque amplius quam oportet, malum est;
+     neque repletio neque fames nec aliud aliquid bonum est, quod excedit naturam.<lb/>
+     <label>73</label> In non deficientibus febribus, si quae quidem foris frigida
+     sint, quae autem intro ardeant et sitem habeant et anxiam et febrem, mortale.<lb/>
+     <label>74</label> Et si in non deficientibus febribus labium aut nasum aut oculus
+     aut supercilium contortum fuerit, aut non uideat aut non audiat, debili iam constituto,
+     quodcumque eorum signorum fuerit, mortale est.<lb/>
+     <label>75</label> Circa album flegma ydrops innascitur.<lb/>
+     <label>76</label> Circa diarria disinteria.<lb/>
+     <label>77</label> Circa disinteriam lienteria innascitur.<lb/>
+     <label>78</label> Circa sfacilismon exclusio ossorum.<lb/>
+     <label>79/80</label> Circa sanguinis uomitum corruptio et sanies purgatio susum,
+     in ptysin reuma de capite, circa reuma diarria, circa diarriam retentio superioris purgationis,
+     circa retentionem mors.<lb/>
+     <label>81</label> Quemadmodum et circa uisicam et circa uentrem secessiones et ea,
+     quae circa carnes et sicubi alibi naturae corpus euaporauerit, si modicum, modica aegritudo
+     fit, si multum, magna, si ualde multum, mortale est huiusmodi.<lb/>
+     <label>82</label> Quotquot ultra XL annos frenetici fiunt, hi non ualde sanantur.<lb/>
+     <label>83</label> Quibus in aegritudine oculi lacrimantur uoluntarie, bonum est;
+     quibus autem inuitis, pessimum.<lb/>
+     <label>84</label> Quibus in febribus quatriduanis constitutis sanguis de naribus
+     fluit, pessimum.<lb/>
+     <label>85</label> Sudores periculosi, qui in creticis diebus fiunt, ualidi et
+     uelociter expelluntur de fronte, uelut guttae fluentes, et frigidi ualde et multi; necesse est
+     huiusmodi sudores pessimos esse, malignare cum uiolentia et laboris nimietate et defectione
+     breuis temporis.<lb/>
+     <label>86</label> Circa diuturnam aegritudinem uentris deductio, malum.<lb/>
+     <label>87</label> Quotquot dieta non curantur, medicaminibus curantur; quod si
+     medicaminibus non curantur, ferro curantur; quod ferro non curatum fuerit, igne curatur; quod
+     igne non curatum fuerit, istud puta incurabile. </p>
+   </div>
+</body></text>
+</TEI>
+</teiCorpus>
