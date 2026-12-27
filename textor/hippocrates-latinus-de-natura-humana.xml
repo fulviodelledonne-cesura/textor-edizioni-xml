@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>De natura humana</title>
+    <author>Hippocrates Latinus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-27">Generato da Textor 3.0.2 il 2026-12-27</date>
+    <idno type="URI">https://www.cesura.info/textor/hippocrates-latinus-de-natura-humana</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000562">M.E. Vázquez Buján, La antigua traducción latina del tratado &quot;De natura humana&quot; del Corpus Hippocraticum. [MS, Paris, B.N. latin 7027], «Revue d'histoire des textes», 12-13 (1982-1983), 387-396..</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>De natura humana: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-939, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Martina Maniscalco; Codifica XML: Nadia Rosso. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: M.E. Vázquez Buján, La antigua traducción latina del tratado "De natura humana" del Corpus Hippocraticum. [MS, Paris, B.N. latin 7027], «Revue d'histoire des textes», 12-13 (1982-1983), 387-396..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="cap" n="20">
+    <p> - <supplied><gap/></supplied> et marina aqua et cetera similia;
+     <supplied>reiac</supplied>tationis autem oportet actenus fieri quicumque hominum crassi sunt et
+     non tenues, ieiuni reicere currentes aut uelociter <supplied>iter</supplied> agentes circa
+     meridiem; sit autem dimidia quotala ysopo trita, admiscis acetum, addis etiam et salem quo
+      possit<supplied><gap/></supplied>; hoc bibat primo lentius, deinde celerius. Macilentos autem
+     et debilis post cibos faciunt reiactatione hoc modo: lotus calida aqua, ante bibat et contineat
+     post cibum quantum decem stadia transeat, deinde, conmiscens uini tria, dabis ei hibere
+     austerum, dulce et calidum, primum quidem meraclum et paulatim et post multum temporis, deinde
+     aquatum et celerius et multum. Qui autem solet uis in mense reicere, melius est consequentius
+     facere reiactationis duobus diebus magis quam post quindecim; aliqui uero omnia e contrario
+     faciunt. Quibuscumque uentris non facile obsecuntur, his omnibus conuenit aliquotiens in die
+     manducare, conuenit multiplicibus cibis uti et pulmentis uariis et confectis et uina bibere duo
+     et tria genera; quicumque autem reicent cibos || et uentres habent liquidos, his omnibus contra
+     huius modi modum conuenit facere.</p>
+   </div>
+
+   <div type="cap" n="21">
+    <p> – Pueros autem oportet breues lauare calida aqua, multo tempore uti et bibere eis dare
+     aquatum uinum et non frigidum omnino; hoc dare quoniam quidem minime uentrem egerant et
+     uentositatem prestat. Facere eis quibus<supplied><gap/></supplied> ueniunt; maiores fiunt et
+     fortiores. Mulieres actenus oportet cibari sicciori modo, etenim cibi aptioris sunt ad
+     mollitiem carnium, et pocula meracliora melius ad matrices et ad conceptus.</p>
+   </div>
+
+   <div type="cap" n="22">
+    <p> – Exercitantes hieme autem currere et luctari, est<supplied>ate</supplied> autem luctari
+     modicum, currere autem non, ambulare autem plurimum in refrigerio. Quicumque laborant de curso,
+     hos luctari oportet; quicumque luctantis laborauerint, currere oportet. Sic enim infatigabiles
+     erunt laborantes corpore; calefiet enim et conmiscitur maxime. Quoscumque
+      exercitantes<supplied><gap/></supplied> diarria corporum qui densiores carnis habent, maxime
+     autem cum cactus fuerit homo carnes uesci, natura constituta tali; bene densate non || sumunt
+     ciuos introeuntes. <supplied>Acuta</supplied> autem est haec natura, et conuertitur in utraque
+     et uegetatur paruo tempore bona ualitudo in eiusmodi corporibus. Quae autem rariores sunt
+     corporis species et capillos<supplied>iores</supplied> et cunctos cibos suscipiunt et labores
+     maxime, et diututurne eis fiunt bone ualitudinis. Et quicumque cibos ructuatur subsequenti
+      die<supplied><gap/></supplied> inflator eis ueluti indigestos cibos constitutos, his quidem
+     dormire multum temporis conuenit, alia et laborare cogenda sunt eorum corpora et uinum
+     meracliore bibentibus plurimum, et cibis paucioribus utatur eo tempore; manifestum est enim
+     quoniam uenter de inbecillitate et frigdore non potest multitudinem ciborum digerere.
+     Quoscumque sitis consecuntur, his quidem cibos et labors subtrahere, et uinum bibant aquatum.
+     Quibuscumque dolores nascuntur praecordiorum aut <supplied>ex</supplied> exercitatione aut ex
+     alio labore, eosdem oportet requiescere ieiunos, potum autem utendum cum modicum et si in
+     corpore ueniens plurimum urinam deducat, quatenus uene quae eundem dolorem fecerunt non
+     distendatur; ex huius modi enim || et pustule nascuntur et febres.</p>
+   </div>
+
+   <div type="cap" n="23">
+    <p> - Quibuscumque egritudines de cerebro fiunt, grauido habet caput, dolet et urinas facere
+     frequenter; talia patitur quicumque stranguiria; hic per dies nouem hoc patitur, et si quidem
+     erupuerit per nares uel per aures aqua uel petuita, caret morbum et stranguiria desinit; urina
+     autem facit sine dolore multa et alba per uiginti dies et de capite dolor deficit homini et
+     reparatur illius uisus.</p>
+   </div>
+</body></text>
+</TEI>
+</teiCorpus>
