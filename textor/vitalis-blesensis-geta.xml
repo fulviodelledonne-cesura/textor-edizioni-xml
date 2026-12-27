@@ -1,0 +1,594 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Geta</title>
+    <author>Vitalis Blesensis</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-27">Generato da Textor 3.0.2 il 2026-12-27</date>
+    <idno type="URI">https://www.cesura.info/textor/vitalis-blesensis-geta</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="bertini1980">Geta, a cura di F. Bertini, in Commedie latine del XII e XIII secolo, III, Genova, Istituto di filologia classica e medievale dell’Università, 1980.</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Commedia elegiaca di Vitale di Blois, rifacimento dell’<em>Amphitruo</em>: Giove prende l’aspetto di Anfitrione e Arcade quello del servo Geta, che finisce per dubitare di essere sé stesso.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Si riproduce il solo testo latino nell’edizione di F. Bertini (<em>Commedie latine del XII e XIII secolo</em>, III, Genova, Istituto di filologia classica e medievale dell’Università, 1980); restano fuori l’introduzione, l’apparato, la traduzione italiana a fronte e il commento. Il testo è stato ricavato per riconoscimento ottico dalla copia digitale (cartella «Libri» di F. Delle Donne), confrontando due letture e ricontrollando sulle immagini i punti dubbi; possono restare refusi. La numerazione dei versi segue l’edizione (vv. 1-10 l’<em>Argumentum</em>); i numeri di pagina rinviano all’edizione a stampa.</p>
+<p>Edizione di riferimento: <hi rend="italic">Geta</hi>, a cura di F. Bertini, in <hi rend="italic">Commedie latine del XII e XIII secolo</hi>, III, Genova, Istituto di filologia classica e medievale dell’Università, 1980.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="carmen" n="1"><head>Argumentum</head>
+<lg n="1">
+<l n="1"><pb n="182"/>Grecorum studia nimiumque diuque secutus,</l>
+<l n="2">Amphitrion aberat et sibi Geta comes.</l>
+<l n="3">Intrat ad Almenam ficto Saturnius ore,</l>
+<l n="4">Cui comes Archas erat. Credidit esse virum.</l>
+<l n="5">Geta redit tandem premissus ab Amphitrione;</l>
+<l n="6">Archadis ille dolis se putat esse nichil.</l>
+<l n="7">Se dolet esse nichil et ab Archade lusus abibat;</l>
+<l n="8">Visa refert domino: vir dolet, arma parant.</l>
+<l n="9">Letus abit socio pater Archade. Queritur illis</l>
+<l n="10">Mechus: abest. Gaudent; lis cadit, ira tepet.</l>
+</lg></div>
+<div type="carmen" n="2"><head>Geta</head>
+<lg n="1">
+<l n="11"><pb n="184"/>Carmina composuit voluitque placere poeta;</l>
+<l n="12">Fallitur hoc studio: carmina nulla placent.</l>
+<l n="13">Fabula nulla placet, queruntur seria cunctis:</l>
+<l n="14">Quemlibet immodicus alligat eris amor.</l>
+<l n="15">Vincit amor census et nummis carmina cedunt:</l>
+<l n="16">Multa licet sapias, re sine nullus eris.</l>
+<l n="17">Si quem scripta iuvant, istis tamen invidet ille</l>
+<l n="18">Et laudans veteres nescit amare novos.</l>
+<l n="19">Utilius tacuisse foret quam scribere versus;</l>
+<l n="20">Scriptor enim pretio scriptaque laude carent.</l>
+<l n="21">Quem iuvat iste labor soli sibi scriptitet ille</l>
+<l n="22">Et sibi pulcher eat et sua solus amet.</l>
+<l n="23">Ardet in Almenam Saturnius atque beatum</l>
+<l n="24">Amphitriona probans se dolet esse Iovem.</l>
+<l n="25">Et: « Quid », ait, « cetus superum Iove patre superbit?</l>
+<l n="26">Iam superum pater est Amphitrione minor! »</l>
+<l n="27">Exierat. Patri caducifer obvius ibat</l>
+<l n="28"><pb n="186"/>Nuntius. « Optato », Iupiter inquit, « ades.</l>
+<l n="29">Uror in Almenam nec eam tamen uro; sed utar</l>
+<l n="30">Tempore (sponsus ‘abest) utar et ipse loco:</l>
+<l n="31">Iupiter Almene studeat thalamo, vir Athenis”</l>
+<l n="32">Philosophetur; amet Iupiter, ille legat;</l>
+<l n="33">Disputet Amphitrion et fallat Iupiter; artes</l>
+<l n="34">Hic colat, Almenam Iupiter ipse suam.</l>
+<l n="35">Iam parat hic reditus; ergo, precor, indue Getam!</l>
+<l n="36">Induet ipse tuus Amphitriona pater ».</l>
+<l n="37">Sustinuere dii mortales sumere vultus:</l>
+<l n="38">Fit pater Amphitrion Getaque natus erat.</l>
+<l n="39">Nuntiat Almene variis rumoribus acta</l>
+<l n="40">Fama viri reditum Famaque iuvit eam.</l>
+<l n="41">Ad reditum domini domus exultare iubetur:</l>
+<l n="42">Atria vestit ebur, purpura lata thoros,</l>
+<l n="43">Arridet thalamus positoque refulgurat auro;</l>
+<l n="44"><pb n="188"/>Absenti assurgunt Amphitrionis opes.</l>
+<l n="45">Gaudia testatur domine nitor atque superba</l>
+<l n="46">Significat domui veste redire virum.</l>
+<l n="47">Arte iacent crines, auro quoque dextra superbit</l>
+<l n="48">Pingit et hec vultus, vivat ut arte decor.</l>
+<l n="49">Sic alias vincit, sic a se vincitur ipsa;</l>
+<l n="50">Fit nova plusque decens, plus placet ergo Iovi.</l>
+<l n="51">« Nunc age, nate, veni! », clamat Saturnius, « Ecce,</l>
+<l n="52">Quanta sit Aimena, quam bona quamque decens,</l>
+<l n="53">Quam melior Iunone mea! Mea sidera vincit,</l>
+<l n="54">Preradiat stellis obtenebratque diem.</l>
+<l n="55">Sic placet illa michi, sic exeat obvia nobis</l>
+<l n="56">Inque suo subeat Amphitrione Iovem. »</l>
+<l n="57">Deseritur celum; vernali mitis odore</l>
+<l n="58">Respiravit humus, sensit adesse deos.</l>
+<l n="59">« Gaudeat Almena: vir adest suus, ecce! », recurrens</l>
+<l n="60">Ingeminat Fama; iurat adesse rates.</l>
+<l n="61"><pb n="190"/>Li: « Ecce, meus redit Amphitrion! Cito, Birria, surge! »</l>
+<l n="62">Dixerat Almena. Clamat, at ille tacet.</l>
+<l n="63">Birria sic secum: « Clamet licet illa, taceto!</l>
+<l n="64">Hec vigilet, dormi! Cursitet illa, iace!</l>
+<l n="65">Hos habeat ludus, labor hos, te, Birria, sompnus:</l>
+<l n="66">Quicquid agant alii, sit labor iste tuus. »</l>
+<l n="67">Sic iterum Almena: « Propera, mi Birria, surge! »</l>
+<l n="68">Nil valuere preces; addidit ergo minas.</l>
+<l n="69">Paruit ille minis, cui sic hera: « Litus adito,</l>
+<l n="70">Vela nota, naves prospice, visa refer,</l>
+<l n="71">Verane sit — sed vera utinam, ne falsa sit oro —</l>
+<l n="72">Fama redire probans Amphitriona meum ».</l>
+<l n="73">Sic hera; sic servus: « Ha, Birria, quanta iuberis!</l>
+<l n="74">Audaces etiam territat unda maris.</l>
+<l n="75">Litore dum stabo, refugis ne fluctibus unda</l>
+<l n="76">Me ferat in preceps ipse cavebo michi.</l>
+<l n="77">Birria, tunc ires nulli plorandus in equor.</l>
+<l n="78">Quid tunc Amphitrion? “Birria nullus erat”.</l>
+<l n="79">Ve pedibus laterique meo! Gravis est via, longum</l>
+<l n="80">Est iter ad naves: irrediturus eo.</l>
+<l n="81">Seu redeam seu non, Almena, audito: redibit</l>
+<l n="82"><pb n="194"/>Amphitrion noster, E rediturus er M</l>
+<l n="83">Congeminans rata minas eat imperat</l>
+<l n="84">Inquit, « at ut redeam, queso, precare deos. »</l>
+<l n="85">Hic abit, hec orat: « Adsis, bone Iupiter », inquit;</l>
+<l n="86">Cui Getam simulans intulit Archas: « Adest ».</l>
+<l n="87">Intrat hic in Getam, subit alter in Amphitrionem.</l>
+<l n="88">I « Salva sit Almena! » Iupiter inquit ovans.</l>
+<l n="89">« Salvus et Amphitrion! » Almena subintulit ergo.</l>
+<l n="90">Oscula multiplicant, dant iterantque data.</l>
+<l n="91">Temperat Almena castigat et oscula blande</l>
+<l n="92">Et sua virgineo verba pudore domat.</l>
+<l n="93">Luxuriat deus: ore premens os lambit hiulco</l>
+<l n="94">Et mechum sapiunt oscula, verba Iovem.</l>
+<l n="95">Dependet collo Iovis illa premitque beato</l>
+<l n="96">Pondere colla Iovis: sic amat ille premi.</l>
+<l n="97">« Non equidem mage leta Iovem complecterer ipsum »,</l>
+<l n="98">Dixerat, atque Iovem comparat illa Îovi.</l>
+<l n="99">Oscula confundunt; iam Tupiter acrius ardet:</l>
+<l n="100">« Claude fores, Geta », dixit, « et obde seram!</l>
+<l n="101">Naute si veniant, hominum genus acre repellas;</l>
+<l n="102"><pb n="196"/>Nemo fores subeat, ianua limen amet.</l>
+<l n="103">Nos habeat thalamus secretior ». Annuit Archas;</l>
+<l n="104">Hos recipit thalamus, obserat ille fores.</l>
+<l n="105">Ipsa loci facies invitat ad oscula quemque;</l>
+<l n="106">Tam mora nulla placet, iungit utrumque thorus.</l>
+<l n="107">Birria carpit iter lento pede; claudus, iniquas</l>
+<l n="108">Atque graves queritur asperitate vias.</l>
+<l n="109">Imputat ille vie quod sit piger: « Heu michi », dixit,</l>
+<l n="110">« Auferet ecce meos hec via longa pedes!</l>
+<l n="111">Ad mala natus, ego crucior cum cuncta quiescunt.</l>
+<l n="112">Ve tibi, femineo quisquis adacte iugo!</l>
+<l n="113">Femina vult sudare suos didicitque iubere;</l>
+<l n="114">Pena tenet famulos, innovat illa cutem.</l>
+<l n="115">Mechus utintroeat mentitur adesse maritum;</l>
+<l n="116">Ne videas mechos, Birria, pulsus abis.</l>
+<l n="117">Iam redeam, queram quid agat: deprensa timebit,</l>
+<l n="118">Supprimet illa timens verbera, verba, minas ».</l>
+<l n="119">Sic ait atque redit; dubitat, deliberat, heret.</l>
+<l n="120">Sic iterum secum: « Non sapienter ago:</l>
+<l n="121">Crimina dant animos; odium deprensa fovebit.</l>
+<l n="122"><pb n="198"/>Birria, quicquid agat, semper iniquus erit.</l>
+<l n="123">Credulus uxori vir erit. Mala femina ficto</l>
+<l n="124">Crimine dampnabit: sic eruce visa luam.</l>
+<l n="125">Propositum repetatur opus; labor instat: eundum</l>
+<l n="126">Est michi. Secretam, Birria, perge viam!</l>
+<l n="127">Hac iter, hac ito ne Geta sit obvius ille,</l>
+<l n="128">Qui mea letifero pondere colla premat.</l>
+<l n="129">Geta, precor, pereat, homo natus pondera ferre;</l>
+<l n="130">Pondera portet equus, Birria vivat homo!»</l>
+<l n="131">Intrarat portus ventis ereptus et undis</l>
+<l n="132">Amphitrion letus litora nota tenens.</l>
+<l n="133">Regnat amor castus in pectore coniugis illi.</l>
+<l n="134">Geta vocatus adest. « I cito », dixit ei</l>
+<l n="135">« Tolle libros, precurre domum, salvere iubeto</l>
+<l n="136">Almenam! Reditu gaudeat illa meo.</l>
+<l n="137">Pars sit salva mei, salvetur ut altera, queso:</l>
+<l n="138">Pendet ab illius nostra salute salus ».</l>
+<l n="139"><pb n="200"/>Geta favet tollitque libros; prenuntius ibat.</l>
+<l n="140">Birria carpit iter; Geta videtur ei.</l>
+<l n="141">« Heu Geta est! », inquit, « Perii! Quodcumque verebar</l>
+<l n="142">Accidit. Heu, quantum quam bene portat onus!</l>
+<l n="143">Pondere sub tanto sudaret maximus Athlas;</l>
+<l n="144">Hoc humeris nostris impositurus erit.</l>
+<l n="145">Ecce caverna subest: lateam dum transeat ille;</l>
+<l n="146">Post iter aggrediar ». Dixerat atque latet.</l>
+<l n="147">Previdet hunc Geta, qui pulchre noverat illum;</l>
+<l n="148">Quo lateat notat hic dissimulatque tamen.</l>
+<l n="149">Substitit ad caveam; furca subeunte bicorni</l>
+<l n="150">Dum sustentat onus, sic ait ille sibi:</l>
+<l n="151">« Ve scapulis pedibusque meis! Ve pondere presso!</l>
+<l n="152">Colla fatigat onus et via longa pedes.</l>
+<l n="153">Sed quid in occursum non exit Birria Gete?</l>
+<l n="154">Penderet collo sarcina nostra suo,</l>
+<l n="155">Fasce sub hoc caderet ». « Ha, Birria! », Birria secum,</l>
+<l n="156">« Profuerat multum sic latuisse tibi! »</l>
+<l n="157"><pb n="202"/>Continuat Geta: « Ve ve michi! », dixit, « Athenis</l>
+<l n="158">Dicere longa mora est que mala quotve tuli!</l>
+<l n="159">Me frigus, me longa fames, sitis aspera, sompni</l>
+<l n="160">Nocte breves, miseri perdomuere cibi.</l>
+<l n="161">Non primo vivebat herus, sed pane secundo;</l>
+<l n="162">Qui me pascebat vix quoque quartus erat.</l>
+<l n="163">Sed pretium pene miranda sophismata porto</l>
+<l n="164">Iamque probare scio quod sit asellus homo.</l>
+<l n="165">Dum michi me reddent patine, focus, uncta popina,</l>
+<l n="166">Hos asinos, illos esse probabo boves.</l>
+<l n="167">Sum logicus: faciam quevis animalia cunctos;</l>
+<l n="168">Birria, qui nimis est lentus, asellus erit ».</l>
+<l n="169">Birria sic secum: « Quid? Birria fiet asellus?</l>
+<l n="170">Quod natura dedit, auferet iste michi?</l>
+<l n="171">Birria sic Gete, quecumque problemata solvet,</l>
+<l n="172">Respondebit: erit Birria semper homo ».</l>
+<l n="173">« Hoc etiam didici quod res nequit ulla perire:</l>
+<l n="174">Quod semel est aliquid non nichil esse potest.</l>
+<l n="175"><pb n="204"/>Cui semel esse datur numquam non esse licebit,</l>
+<l n="176">Sed faciem mutat et novat esse suum.</l>
+<l n="177">Sic nequeo nichil esse ». Sibi tunc Birria: « Geta</l>
+<l n="178">Vivei in eternum, si modo vera refert ».</l>
+<l n="179">« Omnia mors tollit; doctum cecidisse Platonem</l>
+<l n="180">Atque ipsum Socratem occubuisse ferunt.</l>
+<l n="181">Fama mei vivet, sed et hec quoque morte peribit,</l>
+<l n="182">Omnia mors delet, omnia morte cadunt ».</l>
+<l n="183">« Dissidet iste sibi: modo fine carere probabat</l>
+<l n="184">Omnia, cuncta modo morte perire dolet ».</l>
+<l n="185">« Ibo. Sed heu! Quid in hoc strepit et submurmurat antro?</l>
+<l n="186">En, lepus est; hercle, preda decora viro!</l>
+<l n="187">Utar ego saxis; nec enim michi retia presto:</l>
+<l n="188">Furcula pro reti, sint vice saxa canum.</l>
+<l n="189">Exeat aut lateat, saxis mea preda peribit:</l>
+<l n="190">Ditabit mensam preda reperta meam ».</l>
+<l n="191">« Ve michi! Quid latui? Mortem vitare volebam:</l>
+<l n="192">Iam moriar; volui vivere: vita fugit.</l>
+<l n="193">Ha! Volui tutus nimis esse: perhenne latebo</l>
+<l n="194"><pb n="206"/>Et fiet tumulus ista caverna michi.</l>
+<l n="195">Ve, quia non tacui! Nunc a me proditus ipso</l>
+<l n="196">Ne moriar timeo qui bene tutus eram ».</l>
+<l n="197">Geta premit saxis inculcat et ictibus ictus,</l>
+<l n="198">Et veniam timida Birria voce rogat:</l>
+<l n="199">« Birria sum; michi Geta, precor, modo parcat. Amicum</l>
+<l n="200">Nulla viro laus est sic lapidare suum:</l>
+<l n="201">Geta, teneto manus! Tuus est hic Birria ». « Non es</l>
+<l n="202">Birria », Geta refert. Iurat hic, ille negat;</l>
+<l n="203">Instat hic, hic clamat: « Non mentior, hercule! Notus</l>
+<l n="204">Sum tibi: me sola noscere voce potes.</l>
+<l n="205">Birria sum, mi Geta, tuus: tua saxa repone</l>
+<l n="206">Vivat ut obsequio Birria, Geta, tuo ».</l>
+<l n="207">« Ergo caput profer! » « Iam profero: saxa repone</l>
+<l n="208">Ne caput hoc pereat ad tua saxa meum! »</l>
+<l n="209">Cessat hic, hic exit. Cui Geta: « Quid ergo latebas?</l>
+<l n="210">Posset ab incauto mors tibi seva dari ».</l>
+<l n="211">« Quis dedit hoc Gete lapidare latentia queque?</l>
+<l n="212">Luna latet cum vult, Birria quando potest ».</l>
+<l n="213"><pb n="208"/>« I citus ad naves et que modo pondera restant</l>
+<l n="214">Tolle! Manent humeros pondera magna tuos;</l>
+<l n="215">Vel, mea si mavis hec tantula pondera ferre... »</l>
+<l n="216">« Tantula? Quis tanta pondera ferre queat? »</l>
+<l n="217">« O quanto maiora feres, quo fasce premeris! »</l>
+<l n="218">Et fascem ostendens: « Hoc leve pondus », ait.</l>
+<l n="219">« Cum leve vel nullum pondus te ferre queraris,</l>
+<l n="220">Cur ea non defers viribus apta tuis? »</l>
+<l n="221">« Dixerat Amphitrion michi maxima ferre volenti:</l>
+<l n="222">Accipies pondus hoc leve, Geta, tibi.</l>
+<l n="223">Birria magna feret, quem reddunt otia fortem;</l>
+<l n="224">Nam fortes humeros grande decebit onus ».</l>
+<l n="225">« Birria cogetur montes transferre ». « Teneto</l>
+<l n="226">Ergo meum! » « Quod fers, tu tibi pondus habe;</l>
+<l n="227">Si nequeam vitare, valei differre laborem ».</l>
+<l n="228">Discedunt. Litus hic petit, ille domum.</l>
+<l n="229">Geta domum properat, gaudet loca nota videre,</l>
+<l n="230">Gaudia dinumerat; sic breve reddit iter.</l>
+<l n="231">« Gaude, Geta: tui iam preteriere labores,</l>
+<l n="232"><pb n="210"/>Otia iam redeunt, iam tibi parta quies.</l>
+<l n="233">Assurgent Gete redeunti Sannio, Sanga,</l>
+<l n="234">Davus et applaudet cetera turba comes.</l>
+<l n="235">Accrescet nomen michi: dicar Geta magister;</l>
+<l n="236">Terrebit cunctos nominis umbra mei.</l>
+<l n="237">Magnus et in tota venerabilis ipse popina</l>
+<l n="238">Tam liber servos magna docebo meos.</l>
+<l n="239">Sed quid in occursum non est Almena? Quid autem</l>
+<l n="240">Ianua clausa michi est et silet ipsa domus?</l>
+<l n="241">Ad primam vocem pandetur ianua Gete:</l>
+<l n="242">Vel minimo digito iam reserabo fores.</l>
+<l n="243">Multa fero quibus ipsa placet sibi femina: peplum</l>
+<l n="244">Mittitur Almene, zona, monile, clamis.</l>
+<l n="245">Cultu forma nitet, hac femina dote superbit,</l>
+<l n="246">Hac placet illa viro, plus tamen ipsa sibi ».</l>
+<l n="247">Accedit pulsatque fores clauseque quietem</l>
+<l n="248">Obstupet ille domus; atria voce replet:</l>
+<l n="249">« Exeat Almena, pandatur ianua Gete,</l>
+<l n="250">Exeat et videat Amphitriona suum! »</l>
+<l n="251"><pb n="212"/>Archas adest foribus, Getam mentitur eratque</l>
+<l n="252">Persimilis Gete corpore, voce magis.</l>
+<l n="253">« Tam thalamum tenet Amphitrion, tenet hostia Geta;</l>
+<l n="254">Quisquis es », inquit, « abi! » Dixerat; ille stupet.</l>
+<l n="255">Terruerat Getam similis prolatio vocis.</l>
+<l n="256">Abstitit a foribus et sibi mestus ait:</l>
+<l n="257">« Qui loquitur mecum voce est et nomine Geta.</l>
+<l n="258">Voce loqui Gete quis nisi Geta potest?</l>
+<l n="259">Sed logici memorant quod vox est una duorum</l>
+<l n="260">Atque duos nomen significabit idem ».</l>
+<l n="261">Dixerat atque domum circumspicit undique clausam;</l>
+<l n="262">Omnia clausa videt cunctaque clausa silent.</l>
+<l n="263">Miratur. Stetit ante fores et: « Quisquis es », inquit,</l>
+<l n="264">« Pande fores, reseres hostia! Geta redit ».</l>
+<l n="265">« Iam rediit Geta », deus intulit, « Amphitrionque</l>
+<l n="266">In thalamo gaudet coniugis esse sue.</l>
+<l n="267">Birria iam rediit, quem, dum latitaret in antro,</l>
+<l n="268">Terruerantque mine saxaque missa manu.</l>
+<l n="269">Supprime clamorem, sine iam requiescere fessos!</l>
+<l n="270"><pb n="214"/>Fessis post onera fit mage grata quies.</l>
+<l n="271">Geta suum nomen novit nec clausa recludit</l>
+<l n="272">Ad nomen Gete limina Geta tibi! »</l>
+<l n="273">Obstupuit retroque pedem tulit, « Heu michi! », dicens,</l>
+<l n="274">« Hunc verum Getam factaque voxque probant.</l>
+<l n="275">Numquid oberravi? Numquid modo Birria missus</l>
+<l n="276">Vel citius rediit, vel breviore via?</l>
+<l n="277">Est ego qui mecum loquitur, sed nescio fiat</l>
+<l n="278">Qua ratione duo qui prius unus erat.</l>
+<l n="279">Omne quod est unum est, sed non sum qui loquor unus;</l>
+<l n="280">Ergo nichil Geta est nec nichil esse potest.</l>
+<l n="281">Unus eram, clausa cum primum limina voce</l>
+<l n="282">Intonui, sed me reddidit ille michi.</l>
+<l n="283">Respondine michi? Vocemne per echo relatam,</l>
+<l n="284">Ut solet in silvis, reddidit ipsa domus?</l>
+<l n="285">Ianua me dudum reserato cardine cepit;</l>
+<l n="286">Quid loquor ut subeam — proh furor! — intus ego?</l>
+<l n="287">Accedam, queram quo sit pede, dente, capillo,</l>
+<l n="288">An, sicut voce, corpore sic sit ego.</l>
+<l n="289"><pb n="216"/>Queram de factis, de moribus. Est metuendum</l>
+<l n="290">Non leve ne Geta sit duo sitve nichil ».</l>
+<l n="291">Instat et, ut frangat illata repagula posti,</l>
+<l n="292">Concutit irata limina clausa manu.</l>
+<l n="293">Clamat: « Ades, qui voce refers et nomine Getam!</l>
+<l n="294">Postibus oppositas, queso, repelle seras</l>
+<l n="295">Ut videam, non ut subeam, fore semireclusa,</l>
+<l n="296">Emula si tibi sint vultibus ora meis! »</l>
+<l n="297">« Non », sic Archas ait, « non est leve fallere Getam</l>
+<l n="298">Cuilibet. Intrare vi nequis, arte paras ».</l>
+<l n="299">Hic rogat, ille negat; hic instat, at ille repellit.</l>
+<l n="300">Viribus utuntur, fortior Archas erat.</l>
+<l n="301">Iurgia commiscent postique adnixus inanes</l>
+<l n="302">Fundit in oppositum tristis uterque minas.</l>
+<l n="303">Clamat Geta: « Seram posti ni dempseris ultro,</l>
+<l n="304">Pessime, iam vires senseris, hercle, meas!</l>
+<l n="305">Deme seram posti, scelus improbe! Ni cito pandas,</l>
+<l n="306">Protinus opposito ianua fuste cadet.</l>
+<l n="307">Turpe michi cumulare preces, qui cogere possum.</l>
+<l n="308">Quid facis, Almena? Surge, reclude domum!</l>
+<l n="309"><pb n="218"/>Turpe sit uxori non occursare marito</l>
+<l n="310">Dum redit; ecce tuus limina Geta tenet,</l>
+<l n="311">En tuus Amphitrion! Iubeas cito clausa recludi;</l>
+<l n="312">Introitum Gete furcifer iste negat ».</l>
+<l n="313">« Exagitent male me superi, si turpe quid audes,</l>
+<l n="314">Ni sapias Geta quid queat », Archas ait.</l>
+<l n="315">« Ianua fuste cadet! » « Ergo cadet et tua cervix!</l>
+<l n="316">Effuge! Terribili rudere voce sinas!</l>
+<l n="317">Mene putas terrere minis? Iniuria porte</l>
+<l n="318">Facta redundabit in caput, hercle, tuum! »</l>
+<l n="319">Geta timet ponitque minas. Ope Geta minandi</l>
+<l n="320">Lusus, ad assuetas confugit inde preces:</l>
+<l n="321">« Die », ait, « oro, tui quis sit modus et color oris</l>
+<l n="322">Et membris proprias omnibus adde notas;</l>
+<l n="323">Singula percurre quia multum scire laboro</l>
+<l n="324">Quisquam preter me si fore possit ego ».</l>
+<l n="325">Archas ait contra: « Dicam modo, namque precaris:</l>
+<l n="326">Non tumidis verbis, sed prece vincor ego.</l>
+<l n="327">Principio, ut sapias, Getam te credere noli —</l>
+<l n="328"><pb n="220"/>Nec puto quod credas — sed cito crede michi:</l>
+<l n="329">Non alium Getam nisi me modo Grecia novit;</l>
+<l n="330">Fallere me queris nomine nempe meo:</l>
+<l n="331">Solus ego Geta, Nunc accipe quis color et que</l>
+<l n="332">Forma michi, quo sint singula facta modo:</l>
+<l n="333">Totus inaudita fedaque nigredine dampnor</l>
+<l n="334">Atque color membris omnibus unus inest.</l>
+<l n="335">Sum velut Ethiopes aut quales India nutrit,</l>
+<l n="336">Eterna scabie leditur atra cutis.</l>
+<l n="337">Hirsutum caput est et cinctum crine caprino,</l>
+<l n="338">Frons brevis et naris longa, rubent oculi;</l>
+<l n="339">Menta genasque tegit et obumbrat silva pilorum</l>
+<l n="340">Collaque longa michi sunt humerique breves.</l>
+<l n="341">Sic tumeo ventre quod dicor ydropicus esse</l>
+<l n="342">Et stomacus parvum nescit habere modum</l>
+<l n="343">Zonaque nulla potest hunc castigare tumorem</l>
+<l n="344">Cum pane absortis dum tumet alvus aquis:</l>
+<l n="345">Deest spatium lateri, deest renibus. Hispida crura</l>
+<l n="346">Sunt michi que scabies ut sua regna tenet.</l>
+<l n="347"><pb n="222"/>Sed michi dum crebro singultu colligit iram,</l>
+<l n="348">Ad curvum muto tenditur usque genu.</l>
+<l n="349">Tibia curta michi sed grossa pedesque recurvi</l>
+<l n="350">Ut pedibus solea nulla sit apta meis.</l>
+<l n="351">Cuique sat est me nosse semel Getamque videntes</l>
+<l n="352">Fastiditi abeunt nec repetisse iuvat ».</l>
+<l n="353">Miratur Geta: qualis sit spectat et audit.</l>
+<l n="354">« Quisquis is est, Geta est; sum quoque talis », ait.</l>
+<l n="355">« Dic, age, quo pacto, quibus artibus Amphitrionem</l>
+<l n="356">Fallis ut et factis sis ego simque nichil! »</l>
+<l n="357">« Furta dolosque meos audi », caducifer inquit,</l>
+<l n="358">« Ut iures Getam me fore teque nichil.</l>
+<l n="359">Est, quamvis turpis, Geta que gaudet amari.</l>
+<l n="360"><pb n="224"/>Scire velis causam? Turpis et illa quidem.</l>
+<l n="361">Causa subest melior: numquam placata priapo</l>
+<l n="362">Semper inest rabies et modus absque modo.</l>
+<l n="363">Ut verum fatear, non Geta sed inguen amatur;</l>
+<l n="364">Si qua meos vultus non amat, inguen amat:</l>
+<l n="365">Quas hostes vultus, inguen michi reddit amicas.</l>
+<l n="366">Sic ut totus amer pars facit una mei.</l>
+<l n="367">Fallo senem, minuo commissa, recondita furor</l>
+<l n="368">Furtivisque opibus Thaida pasco meam.</l>
+<l n="369">Nulla manus Gete tenuit sera: dissipo queque</l>
+<l n="370">Prodigus et larga non mea dono manu.</l>
+<l n="371">Lenio muneribus quam vultu terreo turpi:</l>
+<l n="372">Si dare multa potes, quicquid avebis habes.</l>
+<l n="373">Accipe nunc iterum que gessi nuper Athenis,</l>
+<l n="374">Ut fore me Getam per mea facta probes:</l>
+<l n="375">Amphitriona scole, sua Getam Thais habebat.</l>
+<l n="376">Dum muto patriam Thaida quero novam,</l>
+<l n="377">Thaidas exquiro, quarum bona copia. Gratam</l>
+<l n="378"><pb n="226"/>Vincio muneribus: munere vivit amor.</l>
+<l n="379">Dumque sopore gravatur herus, castigo crumenam</l>
+<l n="380">Et minuo numerum: sic tumet illa minus.</l>
+<l n="381">Sepe erucem merui, merui persepe catenas,</l>
+<l n="382">Aspera sepe tuli verbera, sepe minas.</l>
+<l n="383">Nuper ego — sed ades, ne forte quis audiat illud! —</l>
+<l n="384">Incolumi cista bina talenta tuli.</l>
+<l n="385">Clavis adulterio feci mea furta latere:</l>
+<l n="386">Est leve deliros fallere posse senes.</l>
+<l n="387">Si mea me fallit fraus et deprendor in actu,</l>
+<l n="388">Nota nego, testor numina, iuro deos,</l>
+<l n="389">Non dubito superos testes adducere falsos:</l>
+<l n="390">Nil audet magnum qui putat esse deos ».</l>
+<l n="391">« Iam satis est, Geta es », respondit Geta stupetque;</l>
+<l n="392">Dicta recognoscit et fore nota dolet.</l>
+<l n="393">« Sis ego », respondit, « ego sum nichil! » atque recedit</l>
+<l n="394">Quaque via letus venerat ante redit.</l>
+<l n="395"><pb n="228"/>Solusabit, secum queritur: « Ve, ve michi! », dixit,</l>
+<l n="396">« Ve michi qui fueram, qui modo fio nichil!</l>
+<l n="397">Geta, quid esse potes? Es homo? Non, hercule! Namque</l>
+<l n="398">Si quis homo Geta est, quis nisi Geta foret?</l>
+<l n="399">Sum Plato. Me forsan artes fecere Platonem.</l>
+<l n="400">Geta quidem non sum Getaque dicor ego;</l>
+<l n="401">Si non sum Geta, non debeo Geta vocari.</l>
+<l n="402">Geta vocabar ego: quod michi nomen erit?</l>
+<l n="403">Nomen erit nullum, quia sum nichil. Heu michi, nil sum!</l>
+<l n="404">Jam loquor et video tangor et ipse manu ».</l>
+<l n="405">Seque manu tangens sic intulit: « Hercule, tangor!</l>
+<l n="406">Quodque valet tangi non erit, hercle, nichil!</l>
+<l n="407">Est aliquid quodcumque fuit nec desinit esse;</l>
+<l n="408">Est etiam semper cui datur esse semel.</l>
+<l n="409">Sic sum, sic non sum. Pereat dialectica per quam</l>
+<l n="410">Sic perii penitus! Nunc scio: scire nocet.</l>
+<l n="411">Cum didicit Geta logicam, tunc desiit esse</l>
+<l n="412">Queque boves alios me facit esse nichil.</l>
+<l n="413">Sic in me gravius experta sophismata: mutans</l>
+<l n="414">Tantum alios, michimet abstulit esse meum.</l>
+<l n="415"><pb n="230"/>Ve logicis, si sic est, omnibus! — Heu, redit ecce</l>
+<l n="416">Amphitrion. Miror an sit et ille nichil.</l>
+<l n="417">Et venit, et nichil est! Poteritne quod est nichil ire?</l>
+<l n="418">Hercule, cuncta suas deseruere vias!</l>
+<l n="419">Reddidit insanum de me dialectica stulto.</l>
+<l n="420">Geta sit an non sit Geta probare potest:</l>
+<l n="421">Sum, si me salvere iubet sub nomine Gete;</l>
+<l n="422">Si taceat, perii ». Dixerat itque citus.</l>
+<l n="423">Amphitrion relegebat iter; sequitur preeuntem</l>
+<l n="424">Vix quoque sub minimo Birria fasce gemens.</l>
+<l n="425">Dum videt hic Getam: « Proh maxime Iupiter! » inquit,</l>
+<l n="426">« Quid sibi vult Geta? Qua ratione redit?</l>
+<l n="427">Significat dampnum Gete citus iste recursus?</l>
+<l n="428">Fac, bona Iuno, precor, nuntiet ille bonum!</l>
+<l n="429">Ne mortem nati, ne casum coniugis egre</l>
+<l n="430">Afferat hic vereor: ora dolentis habet.</l>
+<l n="431">Turbor in aspectu: date, numina, ne sine prole</l>
+<l n="432">Dicar et in magna parte perisse mei!</l>
+<l n="433">Quid taceo? Queram ». Sic inquit et occupat illum:</l>
+<l n="434"><pb n="232"/>« Dic, age, dic, Geta: quid mea cura facit?</l>
+<l n="435">Stamus an occidimus? Periine in coniuge fida</l>
+<l n="436">An vivit quod amo? » Geta rogatus ait:</l>
+<l n="437">« Hercule! Sum Geta, quia Getam me vocat ille.</l>
+<l n="438">Quod non est aliquid nomen habere nequit! ».</l>
+<l n="439">Hec secum tacitus; adiecit protinus: « Hercle!</l>
+<l n="440">Nuntio mira: diu est quod sumus ambo domi.</l>
+<l n="441">Hercule! Non sumus hic, rediit iam Birria iamque</l>
+<l n="442">Amphitrion thalamos, hostia Geta tenet.</l>
+<l n="443">Vera quidem, vera nimium loquor. O ego felix,</l>
+<l n="444">Si quecumque loquor omnia falsa forent!</l>
+<l n="445">Si sis Amphitrion, a te dimissus abibam;</l>
+<l n="446">Inveni rigidis hostia clausa seris.</l>
+<l n="447">Insisto foribus; me Geta recedere iussit</l>
+<l n="448">Amphitriona probans iam rediisse domum.</l>
+<l n="449">Me michi descripsit, mea facta recensuit ipse</l>
+<l n="450">Quodque foret Geta multa dedere fidem ».</l>
+<l n="451">Birria subridens: « Accepit Grecia sanos</l>
+<l n="452">Hos », ait, « insanos illa remisit eos.</l>
+<l n="453">Insanire facit stultum dialectica quemvis;</l>
+<l n="454"><pb n="234"/>Ars ea numquam sit, Birria, nota tibi:</l>
+<l n="455">Arte carere bonum est que per fantasmata quedam</l>
+<l n="456">Aut homines asinos aut nichil esse facit.</l>
+<l n="457">Sit logicus quivis; tu, Birria, sis homo semper!</l>
+<l n="458">His studium placeat, uncta popina tibi ».</l>
+<l n="459">Geta relata refert et vix sibi credulus ipsi</l>
+<l n="460">Miratur. Movit Amphitriona dolor.</l>
+<l n="461">« Falleris », inquit ei, « qui te nichil esse vereris.</l>
+<l n="462">Mechus habet thalamos, cui bene notus eras.</l>
+<l n="463">Adsint arma michi! Gladio precingere, Geta!</l>
+<l n="464">Birria, tela cape! Vos lucra multa manent.</l>
+<l n="465">Quos nichil esse probat aliquid iam sentiet esse ».</l>
+<l n="466">Iussis Geta favet et prior arma capit.</l>
+<l n="467">Arma parant ambo: movet hunc iniuria lecti,</l>
+<l n="468">Hic parat ut gladio se neget esse nichil,</l>
+<l n="469">Birria dissimulat: « Satis hec », ait, « hercule, noram!</l>
+<l n="470">Cum petii naves, intus adulter erat.</l>
+<l n="471">Hinc mittebar ego! Nullus te; Birria, fallit.</l>
+<l n="472">Hos agit insanos ad sua dampna furor;</l>
+<l n="473">Hi sine bella gerant: nichil est ad prelia tutum.</l>
+<l n="474">Si potero, numquam Birria Marte cadet ».</l>
+<l n="475"><pb n="236"/>Inerepat, instat herus clamans: « Cape tela, preito! »</l>
+<l n="476">« Hoc me tardat onus; vos sequar », inquit, « ego ».,</l>
+<l n="477">« Proicito potius, cadat ut deprensus adulter! »</l>
+<l n="478">« Proiciam? Dampnis addere dampna nocet.</l>
+<l n="479">Non sumus, hercle, pares: plures sunt forsitan intus,</l>
+<l n="480">Non sine vi magna captus adulter erit:</l>
+<l n="481">Arma ferunt mechi. Vos subsequar, ite priores!</l>
+<l n="482">Ad bellum vires cominus ensis habet;</l>
+<l n="483">Eminus adsistam quia funda saxa rotabo:</l>
+<l n="484">Improvisa magis vulnera sepe nocent ».</l>
+<l n="485">Tela manu vibrant, abeunt et multa minantur</l>
+<l n="486">Inque Iovem auxilium querit uterque Lovis.</l>
+<l n="487">Birria ridet eos: « Unde hec audacia? », dixit,</l>
+<l n="488">« Quis furor? 0 utinam nosset adulter eos!</l>
+<l n="489">« O faciles dare terga viri! Si Grecia tales</l>
+<l n="490">Misisset quondam, nunc quoque Troia foret.</l>
+<l n="491">Birria, si sapias, fugias prior, ultimus instes;</l>
+<l n="492">Nil poterit timido tutius esse fuga ».</l>
+<l n="493"><pb n="238"/>Iam minus ardebat lenito Iupiter igne;</l>
+<l n="494">Oscula iungebat iam moderata magis.</l>
+<l n="495">« Me vocat officium, naves in litore liqui</l>
+<l n="496">Incustoditas. Geta, paretur iter! »</l>
+<l n="497">Dixerat; Archas adest gaudetque suo Iove celum;</l>
+<l n="498">Ridet terra minus: sensit abesse deos.</l>
+<l n="499">Stabat inornata positoque Almena decore,</l>
+<l n="500">Ut que iam placuit. Hostia queque patent,</l>
+<l n="501">Amphitrion armatus adest. Expavit ad arma</l>
+<l n="502">Femina et assurgit territa sponsa viro</l>
+<l n="503">Et « Quid opus gladio? Non arma, sed oscula sume! »,</l>
+<l n="504">Inquit, « Non fueram sic adeunda tibi ».</l>
+<l n="505">Lenia verba placent; armatus ad oscula venit,</l>
+<l n="506">Iamque manu mucro labitur, ira tepet.</l>
+<l n="507">Geta subit; reserata modo stupet hostia, mechum</l>
+<l n="508">Querit ut inveniat, et reperire timet.</l>
+<l n="509">Et, quia mechus abest, fit Geta audacior inde</l>
+<l n="510">Exit et in tumidas nil metuendo minas:</l>
+<l n="511">« Amphitrion, quo mechus abit? Satis oscula sumes!</l>
+<l n="512"><pb n="240"/>Mechus ubi est? Gladio iam cadet ille meo.</l>
+<l n="513">Dicat et Almena: cur hostia clausa negabant</l>
+<l n="514">Introitum Gete? » Risit et ista refert:</l>
+<l n="515">« Hostia servabas et per te clausa patebant</l>
+<l n="516">Et mox ad nutus clausa fuere tuos.</l>
+<l n="517">Amphitriona meum thalamis amplexa fovebam ».</l>
+<l n="518">Hec ad verba dolor Amphitriona movet;</l>
+<l n="519">Oscula rumpuntur, succedunt verbera paci:</l>
+<l n="520">Quas modo lambebat nunc secat ille genas.</l>
+<l n="521">« Heu michi! », clamabat, « recto modo calle venimus!</l>
+<l n="522">Hercule, mechus erat! » « Non erat », illa refert,</l>
+<l n="523">« Vos equidem vidi, vel vos vidisse videbar...</l>
+<l n="524">Luserunt animos sompnia sepe meos ».</l>
+<l n="525">« Sompnia sunt, hercle! », subiecit Birria, « Geta</l>
+<l n="526">Insanit, factus stultior arte sua,</l>
+<l n="527">Iurgia sint insana procul! Succedo coquine,</l>
+<l n="528">Gaudeat Amphitrion Getaque fiat homo ».</l>
+<l n="529">Letatur sponsa Amphitrion, nidore coquine</l>
+<l n="530">Birria, Geta hominem se fore. Queque placent.</l>
+</lg></div>
+</body></text>
+</TEI>
+</teiCorpus>
