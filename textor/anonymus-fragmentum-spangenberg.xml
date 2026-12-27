@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Fragmentum Spangenberg</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-27">Generato da Textor 3.0.2 il 2026-12-27</date>
+    <idno type="URI">https://www.cesura.info/textor/anonymus-fragmentum-spangenberg</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000610">Edizione digitale a cura di Fabio Stok, digilibLT 2018..</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Fragmentum Spangenberg: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-819, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Fabio Stok; Codifica XML: Nadia Rosso. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: Edizione digitale a cura di Fabio Stok, digilibLT 2018..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="lib" n="III">
+<div type="par" n="3.561"><p> rudentem: si rudentem proram, id est stridentem vel sonantem.</p></div>
+    <div type="par" n="3.578"><p><supplied><gap/></supplied>: Enceladus <gap/> fulmine percussit et Aetnam superimposuit.</p></div>
+<div type="par" n="3.587"><p> nox intempesta: media nox h<supplied>oc est obscura</supplied>.</p></div>
+<div type="par" n="3.649"><p> bacas: generale est, id est fructus arborum agrestium.</p></div>
+<div type="par" n="3.649"><p> lapidosa c.: hoc est dura.</p></div>
+<div type="par" n="3.670"><p> <supplied>adfectare</supplied>: intendere. </p></div>
+<div type="par" n="3.671"><p> nec potis: id est nec potis est. Potis nomen est et declinatur potis potis.</p></div>
+<div type="par" n="3.680"><p> aeriae e<supplied>celsae</supplied>.</p></div>
+<div type="par" n="3.681"><p> Iovis l.ve Dianae: Iovis propter quercum, Dianae propter cupressum.</p></div>
+<div type="par" n="3.687"><p> Pelori: Trinacria a tribus <supplied>extremitatibus</supplied>, unum Li<supplied>ly</supplied>beum quod Affricam expectat, Pelorum quod intra Tyrrenum mare procedi<supplied>t, Pachinum</supplied> quod in Adriam vergit.</p></div>
+<div type="par" n="3.688"><p> vivo: naturali.</p></div>
+<div type="par" n="3.689"><p> Panthagae: fluvius Siciliae.</p></div>
+    <div type="par" n="3.689"><p><supplied><gap/></supplied>: Thapsus insula non long<supplied>e a Syracusis</supplied>.</p></div>
+    <div type="par" n="3.694"><p><supplied><gap/></supplied>: Ortygia Delos Apollinis. </p></div>
+<div type="par" n=" 3.694"><p> Elidis amnem: Elis civitas est Arcadiae in qua est fons ingens qui se in duos al<supplied>veos</supplied> creat Alfeum et Arethusam.</p></div>
+<div type="par" n="3.696"><p> ore: fonte vivo, et bene ore de fluvio.</p></div>
+<div type="par" n="3.698"><p> stagnantis Helori: fluvii qui ad imitationem Nili superfunditur campis.</p></div>
+<div type="par" n="3.699"><p> proiecta: porrecta, extenta.</p></div>
+<div type="par" n="3.700"><p> radimus: preterimus.</p></div>
+<div type="par" n="3.701"><p> Camerina: palus est iuxta eiusdem nominis oppidum.</p></div>
+<div type="par" n="3.703"><p> Agragas: mons est muro cinctus in cuius summa parte oppidum est.</p></div>
+<div type="par" n="3.705"><p> Selynus: civitas est iuxta Lilybeum habundans palmis.</p></div>
+<div type="par" n="3.707"><p> Drepani me: civitas est Drepana ante pedem monti Erycis.</p> 
+<p>explicit III.</p></div>
+    </div>
+
+<div type="lib" n="IV"><p>Incipit quartus.</p>
+ <div type="par" n="4.30"><p> sinum lacrimis: sinus dicuntur orbes oculorum id est palpebrae.</p></div>
+<div type="par" n="4.36"><p> Iarbas: rex Libiae qui Didonem voluit ducere uxorem.</p></div>
+<div type="par" n="4.41"><p> infreni: saevi et feroces.</p></div>
+<div type="par" n="4.41"><p> inhospita: barbara, aspera.</p></div>
+ <div type="par" n="4.43"><p><supplied><gap/></supplied>: Barce civitas est Pentapoleos</p></div>
+<div type="par" n="4.47"><p> quam: qualem.</p></div>
+ <div type="par" n="4.58"><p><supplied><gap/></supplied>: Lyeus est libertatis deus.</p></div>
+<div type="par" n="4.64"><p> inspirantia: palpitantia.</p></div>
+<div type="par" n="4.73"><p> harundo: sagitta volans.</p></div>
+<div type="par" n="4.67"><p> vivit: pro vescitur.</p></div>
+<div type="par" n="4.88"><p> minae: eminentiae dicuntur murorum.</p></div>
+<div type="par" n="4.102-103"><p> paribus auspicis: aequali potestate.</p></div>
+<div type="par" n="4, 121"><p> trepidant: festinant.</p></div>
+<div type="par" n="4.131"><p> plagae: quidam retia dicunt plagas, proprie dicuntur funes quibus retia tenduntur circa imam et summam partem.</p></div>
+<div type="par" n="4.132"><p> Masyli: Masylorum gens est haud longe a Mauritania.</p></div>
+<div type="par" n="4.132"><p> odora canum vis: ac si diceret multitudo. Impropriae dixit: nam odorum est quod ex se odorem emittit, non odorem sequitur, nam odoratum est quod aliunde odorem accipit. Tria ergo sunt: <supplied>odorum</supplied> quod per se olet; odoratum quod aliunde accipit; odorisecum quod odorem sequitur, sicut modo de canibus debuit dicere.</p></div>
+<div type="par" n="4.133"><p> cunctantem: inmorantem.</p></div>
+<div type="par" n="4.137"><p> limbo: sax. thraese.</p></div>
+<div type="par" n="4.146"><p> Dryopes: populi sunt iuxta Parnasum montem.</p></div>
+<div type="par" n="4.147"><p> fluentem: unguentatum.</p></div>
+<div type="par" n="4.138"><p> in aurum: veluti reticulum est, quod colligit comas.</p></div>
+ <div type="par" n="4.147"><p><supplied><gap/></supplied>: Chinthyus mons est Apollini consecratus.</p></div>
+<div type="par" n="4.179"><p> Coeo Enceladoque: isti gigantes et germani fuerunt Famae filiae Terrae, qui Iovem de regno detrudere conati sunt. Eos Iupiter fulmine percussit.</p></div>
+<div type="par" n="4.196"><p> Hiarban: filium Iovis Ammonis dicunt.</p></div>
+<div type="par" n="4.206"><p> Maurusia: nomen gentis.</p></div>
+<div type="par" n="4.207"><p> Laeneum: Laeneus Liber pater dicitur.</p></div>
+<div type="par" n="4.216"><p> crinemque madentem: unguentatum.</p></div>
+<div type="par" n="4.239"><p> talaria: sax. fether haman.</p></div>
+<div type="par" n="4.247"><p> Athlantis dyri: Aetheris et Diei filius, postmodum mons dicitur.</p></div>
+<div type="par" n="4.252"><p> Cylenius: mons Carius a Cylonio Arcadiae monte, ubi dicitur esse nutritus vel natus.</p></div>
+<div type="par" n="4.254"><p> avi similis: mergum dicit.</p></div>
+ <div type="par" n="4.261"><p><supplied><gap/></supplied>: iaspis genus gemmae. </p></div>
+<div type="par" n="4.261"><p> fulva: pro viridi posuit.</p></div>
+<div type="par" n="4.262"><p> ensis erat: pro vagina dicit.</p></div>
+<div type="par" n="4.262"><p> laena: genus quoddam vestis est.</p></div>
+ <div type="par" n="4.259"><p><supplied><gap/></supplied>: magalia et mapalia Affrorum casas dicunt.</p></div>
+<div type="par" n="4.271"><p> teris: moraris.</p></div>
+<div type="par" n="4.283"><p> ambire: sub dolo circum venire.</p></div>
+<div type="par" n="4.287"><p> potior: melior.</p></div>
+<div type="par" n="4.295"><p> facessunt: saepe faciunt.</p></div>
+<div type="par" n="4.302"><p> Thyas: Bacha, nam sicut a Bacho Bachae, sic et a Thyone Thyades dicuntur.</p></div>
+<div type="par" n="4.302"><p> trieterica: trienalia.</p></div>
+<div type="par" n="4.303"><p> orgia: omnia sacra Grecorum dicuntur.</p></div>
+<div type="par" n="4.303"><p> Citheron: mons est.</p></div>
+<div type="par" n="4.309"><p> hiberno: hiemali.</p></div>
+<div type="par" n="4.345"><p> Gryneus: Cluzomeni civitas est Assiae, iuxta hanc nemus est Gryneum, ubi Apollo colitur.</p></div>
+<div type="par" n="4.346"><p> Lyciae: Apollinae.</p></div>
+<div type="par" n="4.367"><p> Caucasus: mons Scithiae inhospitalis.</p></div>
+<div type="par" n="4.367"><p> Hyrcaniae tigres: Hyrcania silva est Arabiae.</p></div>
+<div type="par" n="4.362"><p> aversa: id est irata.</p></div>
+<div type="par" n="4.364"><p> luminibus tacitis: pro ipsa tacuit.</p></div>
+<div type="par" n="4.380"><p> refello: retardo vel falsa esse convinco.</p></div>
+<div type="par" n="4.377"><p> Liciae sortes: Apollinae. Licia est regio in qua Apollo venabatur.</p></div>
+<div type="par" n="4.385"><p> artus: pro artubus.</p></div>
+<div type="par" n="4.407"><p> moras: tardas.</p></div>
+<div type="par" n="4.418"><p> coronas: multi funium accipi volunt, qui solent quoties navigatur in modum coronarum componi, quemadmodum fugientes naves coronabant.</p></div>
+<div type="par" n="4.422"><p> colere: colebat vel colit, infinitivus pro indicativo.</p></div>
+<div type="par" n="4.422"><p> credere: credit vel credebat, id est committebat.</p></div>
+<div type="par" n="4.426"><p> Aulide: Aulis insula est in qua iuraverunt Greci se ante non reversuros quam Troia caperetur.</p></div>
+<div type="par" n="4.435"><p> veniam: beneficium.</p></div>
+<div type="par" n="4.453"><p> vidit turicremis: id est cremantibus tura, vel in quibus tura incenduntur.</p></div>
+<div type="par" n="4.451"><p> orat: pro de<supplied>siderat</supplied>.</p></div>
+<div type="par" n="4.469"><p> Pentheus: Achionis filius et Agabes, Thebanorum rex, quem Bachae discerpserunt ira deorum.</p></div>
+<div type="par" n="4.470"><p> d<supplied>uplices</supplied> Thebas: civitas in Boetia a Chazdmo et a Zeto et Amphione constituta.</p></div>
+<div type="par" n="4.478"><p> viam: ratione<supplied>m</supplied>. </p></div>
+<div type="par" n="4.479"><p> <supplied>eo me: vel ut se</supplied> solvat vel ut alliget Aeneam.</p></div>
+<div type="par" n="4.483"><p> Masylae gentis: Masyla est in Hesperia locus cir<supplied>ca Atlantem</supplied>.</p></div>
+<div type="par" n="4.484"><p> Hesperidum: Hesperides Athlantis filiae nymfae quae hortum habuerunt in q<supplied>uo erant mala aurea</supplied> Veneri consecrata, quae pervigil draco servavit.</p></div>
+<div type="par" n="4.486"><p> spargens: commiscens <gap/>.</p></div>
+<div type="par" n="4.506"><p> intendit: inligat, hoc est intendit serta per locum aut a pariete in pariete <supplied>ligat</supplied>. </p></div>
+<div type="par" n="4.507"><p> <supplied>funerea: h</supplied>oc est cupressus.</p></div>
+<div type="par" n="4.511"><p> Echaten: Proserpinam Dianam dicit.</p></div>
+<div type="par" n="4.510"><p> tercentum: non tercentum <supplied>deos sed tonat tercentum</supplied> numina Echates. Unde et Echate dicta est et echaton, id est centum solemnitates <supplied>habens</supplied>.</p></div>
+<div type="par" n="4.511"><p> <supplied>tria v</supplied>irginis ora: iteratio est, Dianae, Lunae, Proserpinae.</p></div>
+<div type="par" n="4.513"><p> ad lunam: non ad noctem sed <supplied>ad lunae observa</supplied>tionem.</p></div>
+<div type="par" n="4.514"><p> nigri: noxii.</p></div>
+<div type="par" n="4.517"><p> ipsam molam: id est farre et sale, quam molam salsam appel<supplied>lant</supplied>.</p></div>
+<div type="par" n="4.538"><p> <supplied>quiane:</supplied> <gap/> est <supplied>una</supplied> pars orationis. </p>
+<p><gap/></p></div>
+<div type="par" n="4.565"><p> praeceps: festinus.</p>
+<p><gap/></p></div>
+<div type="par" n="4.585"><p> <supplied>Titho</supplied>ni cubile: Ti<supplied>thonus</supplied> frater Laomedontis fuit. Hunc <supplied>Aur</supplied>ora adamatum in caelum <supplied>rapuit, quem lon</supplied>gevitas <supplied>vitae in cica</supplied>dam convertit.</p></div>
+<div type="par" n="4.590"><p> pro Iuppiter: suppremo <gap/>.</p></div>
+<div type="par" n="4.606"><p> extrinxem: pro extrinxissem.</p></div>
+<div type="par" n="4.609"><p> Echate: Proserpina, a Cerere matre quaesita et ululata, quae f<supplied>uit</supplied> a P<supplied>luto</supplied> ne deo infern<supplied>o</supplied> rapta.</p></div>
+<div type="par" n="4.616"><p> extorris: extra suas terras remotus, sicut extra solum exul, significat.</p></div>
+<div type="par" n="4.625"><p> exoriare: exoriatur.</p></div>
+ <div type="par" n="4.634"><p><supplied><gap/></supplied>: siste adduc.</p></div>
+<div type="par" n="4.636"><p> piacula: purgationes.</p></div>
+<div type="par" n="4.665"><p> sparsasque manus: aut perfusas sanguine aut morte resolutas.</p></div>
+<div type="par" n="4.681"><p> sic te ut posita: exanimata.</p>
+<p>Expl. IIII. </p></div>
+ </div>
+
+<div type="lib" n="V">
+<p>Incipit V.</p>
+<div type="par" n="5.13"><p> qui<supplied>a</supplied>nam: id est cur.</p></div>
+<div type="par" n="5.77"><p> charchesia: genus poculorum hoc est in sax. uaeg.</p></div>
+<div type="par" n="5.121"><p> domus Sergia: familia. </p></div>
+<div type="par" n="5.144"><p> praecipites: festinantes.</p></div>
+<div type="par" n="5.147"><p> iugis: iugalibus.</p></div>
+<div type="par" n="5.192"><p> Getulis: Affricanis.</p></div>
+<div type="par" n="5.198"><p> aerea: fortis, excelsa.</p></div>
+<div type="par" n="5.200"><p> rivis: ac si rivatim diceret.</p></div>
+<div type="par" n="5.204"><p> procurrentibus: <supplied>preminentibus</supplied>.</p></div>
+ <div type="par" n="5.208"><p><supplied><gap/></supplied>: trudes latini, conti grece dicuntur. Conti sunt vel amites quae praefixae sunt ferro.</p></div>
+<div type="par" n="5.217"><p> radit: secat.</p></div>
+ <div type="par" n="5.240-241"><p><supplied><gap/></supplied>: Phoreus deus marinus et Portunus deus qui portubus preest.</p></div>
+<div type="par" n="5.267"><p> aspera signis: anaglypa, graecum est.</p></div>
+<div type="par" n="5.274"><p> gravis: fortis.</p></div>
+<div type="par" n="5.298"><p> Acarnan: Epirota. Acarnania pars Epiri.</p></div>
+<div type="par" n="5.306"><p> levato ferro: <supplied>nitido</supplied>.</p></div>
+<div type="par" n="5.344"><p> veniens: crescens.</p></div>
+<div type="par" n="5.346"><p> qui subiit palmae: <gap/> palmam t<supplied>enuit</supplied>.</p></div>
+ <div type="par" n="5.373"><p><supplied><gap/></supplied>: Amicus Neptuni filius.</p></div>
+<div type="par" n="5.387"><p> castigat: obiurgat.</p></div>
+<div type="par" n="5.396"><p> effetae: exaustae, <supplied>fess</supplied>ae <supplied>sunt</supplied>.</p></div>
+<div type="par" n="5.408"><p> versat: considerat.</p></div>
+<div type="par" n="5.373"><p> Bebriccia Bitinia est.</p></div>
+<div type="par" n="5.415"><p> aemula: contraria.</p></div>
+<div type="par" n="5.438"><p> exit: vitat, <supplied>de</supplied>clin<supplied>at</supplied>.</p></div>
+<div type="par" n="5.446"><p> ultro: e contrario.</p></div>
+<div type="par" n="5.448"><p> Erymantho: mons Arcadiae.</p></div>
+<div type="par" n="5.469"><p> utroque: in utramque partem.</p></div>
+<div type="par" n="5.513"><p> parato: extento.</p></div>
+<div type="par" n="5.516"><p> nigra sub nube: id est alta.</p></div>
+<div type="par" n="5.524"><p> sera: gravia.</p></div>
+<div type="par" n="5.613"><p> sola: deserta.</p></div>
+<div type="par" n="5.613"><p> acta: amoena pars litoris.</p></div>
+<div type="par" n="5.556"><p> tonsa: composita.</p></div>
+<div type="par" n="5.556"><p> pressa corona: id est galea.</p></div>
+<div type="par" n="5.595"><p> Carpathium: mare inter Aegyptum et Rhodum ad insulam Carpatha.</p></div>
+<div type="par" n="5.620"><p> Itmari Dorychilyrii: It<supplied>marus enim</supplied> mons est Epiri.</p></div>
+<div type="par" n="5.646"><p> Roethea: a promuntorio Roetheo.</p></div>
+<div type="par" n="5.713"><p> superant: supersunt.</p></div>
+<div type="par" n="5.718"><p> Acestam: alii Egestam dicunt apellatam, quod egestate navium conpulsus socios ibi reliquerit et <supplied>ur</supplied>bem condiderit, quae nunc Egesta dicitur.</p></div>
+<div type="par" n="5.732"><p> Avernus lacus est putidus et pluralem fecit Averna. <gap/></p></div>
+<div type="par" n="5.744"><p> Pergameumque Larem]: hic ostendere vult perinde ut hominibus Lar <gap/> gratus est et <gap/> urbibus quoque.</p></div>
+<div type="par" n="5.745"><p> farre pio: quia exinde sacrificabant, id est mola, pio puro <gap/> quia mos fuit apud maiores ut divinum ignem farre servarent.</p></div>
+<div type="par" n="5.744"><p> canae Vestae: antiquae, qu<supplied>ia</supplied> Caeli coniux fuit. Caelum Saturni pater erat.</p></div>
+<div type="par" n="5.745"><p> acerra: arcula turaria. Alii: quae ante mortuum poni solet ub<supplied>i o</supplied>dores incenduntur.</p></div>
+<div type="par" n="5.37"><p> Lybistidis ursae: <gap/></p></div>
+<div type="par" n="5.62"><p> in naves: per naves</p></div>
+<div type="par" n="5.69"><p> crudo: duro</p></div>
+<div type="par" n="5.99"><p> remissos: <supplied>ut</supplied> r<supplied>e</supplied>mitterentur.</p></div>
+<div type="par" n="5.37"><p> feram pro fera posuit, id est ursam pro feris quae in affrica sunt, leonibus siue <supplied>pardi</supplied>s.</p></div>
+<div type="par" n="5.105"><p> Phaetontis: solis.</p></div>
+<div type="par" n="5.110"><p> sacri tripodes: sic pulchros, ut sacros putares.</p></div>
+<div type="par" n="5.111"><p> palmae: palmam victores <supplied>acci</supplied>piunt. ut habeant indicium victoriae.</p></div>
+<div type="par" n="5.116"><p> Pistrim: bestia ex prora navis, in qua picta fuit.</p></div>
+<div type="par" n="5.119"><p> versu: ordine.</p></div>
+<div type="par" n="5.128"><p> apricis: <supplied>s</supplied>ole gaudentibus.</p></div>
+<div type="par" n="5.137"><p> haurit: ferit.</p></div>
+<div type="par" n="5.144"><p> biiugo: pro bigarum.</p></div>
+<div type="par" n="5.151"><p> elabitur: praecurrit.</p></div>
+<div type="par" n="5.163"><p> l<supplied>itu</supplied>s ama: omne quod aqua adluitur litus dicitur.</p></div>
+<div type="par" n="5.193"><p> Malae: Malea promuntorium e<supplied>st</supplied> Laconi<supplied>cae</supplied> provinciae. </p></div>
+<div type="par" n="5.193"><p> sequacibus: evadentibus.</p></div>
+<div type="par" n="5.199"><p> solum: unicuique rei quod subiacet solum est.</p></div>
+<div type="par" n="5.199"><p> A<supplied>nhe</supplied>litus: dicunt, <supplied>anim</supplied>um proferunt</p></div>
+<div type="par" n="5.203"><p> iniquo: angusto.</p></div>
+<div type="par" n="5.205"><p> murice: saxi aspero acum<supplied>en eminens</supplied>.</p></div>
+<div type="par" n="5.206"><p> obnixi: inlixi <gap/></p></div>
+<div type="par" n="5.212"><p> prona: vicina litoribus.</p></div>
+<div type="par" n="5.251"><p> m<supplied>ean</supplied>dro: sax. cringan.</p></div>
+<div type="par" n="5.251"><p> Meliboea: p<supplied>ro Me</supplied>liboensis, est autem <supplied>civitas</supplied> Thessaliae.</p></div>
+<div type="par" n="5.274"><p> gravis: pro fortis est.</p></div>
+<div type="par" n="5.285"><p> Pho<supplied>loe</supplied>: nomen propr<supplied>ium</supplied>.</p></div>
+<div type="par" n="5.295"><p> <supplied>viri</supplied>dis: prim<supplied>a aeta</supplied>te.</p></div>
+<div type="par" n="5.299"><p> Tegeae: Tegea est oppidum Arcadiae, a Tegeo Arcadis filio.</p>
+<p><gap/></p></div>
+<div type="par" n="5.317"><p> ultima signant: intuentur.</p></div>
+<div type="par" n="5.366"><p> velatum auro: id est coronatum </p>
+<p><gap/></p></div>
+<div type="par" n="5.442"><p> adsultibus: ab asiliendo nomen factum.</p></div>
+<div type="par" n="5.473"><p> superans: habundans.</p></div>
+<div type="par" n="5.483"><p> meliorem: aptio<supplied>rem</supplied> <gap/>.</p></div>
+ <div type="par" n="5.537"><p><supplied><gap/></supplied>: Cisseus rex Traciae.</p></div>
+<div type="par" n="5.589"><p> caecis: obscuris.</p></div>
+<div type="par" n="5.593"><p> impediunt: implicant vel intexunt.</p>
+<p><gap/></p></div>
+<div type="par" n="5.638"><p> iam tempus agi res: deest, patitur.</p></div>
+ <div type="par" n="5.651"><p><supplied><gap/></supplied>: aeger animo, egrotus corpore.</p>
+<p><gap/></p></div>
+</div>
+
+<div type="lib" n="VII">
+<div type="par" n="7.710"><p> priscique Quirites: id est Sabini, antiqui modo Romani dicuntur.</p></div>
+<div type="par" n="7.711"><p> Ereti manus: Eretum oppidum est.</p></div>
+<div type="par" n="7.711"><p> Mutuscae: <supplied>postea</supplied> Trebia dicta est.</p></div>
+<div type="par" n="7.712"><p> rosae rura Velini: Velinus lacus est circa Reate iuxta agrum qui Rosulanus dicitur.</p></div>
+<div type="par" n="7.713"><p> Te<supplied>tricae</supplied>: Tetricus mons asperrissimus in Sabinis, unde tristes hominis tetricos dicimus.</p></div>
+<div type="par" n="7.713"><p> montemque Severum: pro<supplied>prium</supplied> nomen montis est.</p></div>
+ <div type="par" n="7.714"><p><supplied><gap/></supplied>: Casperia et Forulus prop<supplied>e</supplied> <gap/></p>
+<p><gap/></p></div>
+<div type="par" n="7.741"><p> <supplied>cateia</supplied>s: tela gallica.</p></div>
+<div type="par" n="7.796"><p> <supplied>Labici: Glaucu</supplied>s Minois <gap/> sibi <gap/> ideo quod nihil praestabat sicut <supplied>eius</supplied> pater pr<supplied>aestite</supplied>rat <gap/> discincti essent, ostendit scutum a quo et ipse Labicus d<supplied>ictus est et</supplied> ex eo <gap/> apud maiores virorum fortium p<supplied>icta eran</supplied>t</p></div>
+<div type="par" n=" 7.799"><p> Anxy<supplied>rus</supplied>: <gap/> fons in Campania aliquando A<supplied>nxur dic</supplied>tus <gap/>.</p>
+<p><gap/></p></div>
+</div>
+
+<div type="lib" n="VIII">
+<div type="par" n="8.139"><p> Cylene: mons Arcadiae ubi Maia Mercur<supplied>ium est enixa</supplied>.</p></div>
+ <div type="par" n="8.149"><p><supplied><gap/></supplied>: <gap/> ad Hispaniam tendit, Inferum appellatur.</p>
+<p><gap/></p></div>
+<div type="par" n="8.183"><p> lustralibus: pinguibus.</p>
+<p><gap/></p></div>
+<div type="par" n="8.220"><p> gravatum: pro grave posuit scilicet <gap/></p>
+<p><gap/></p></div>
+<div type="par" n="8.269"><p> <gap/> Potitius <gap/></p>
+<p><gap/></p></div>
+<div type="par" n="8.278"><p> <gap/> <supplied>li</supplied>gneum poculum <supplied>adtulisse</supplied> quo utebantur <gap/></p>
+<p><gap/></p></div>
+<div type="par" n="8.298"><p> Typheus: gigans fuit Typheus <gap/> interfuit <gap/></p>
+<p><gap/></p></div>
+<div type="par" n="8.336"><p> Carmentis: nymfae, matris Evandri.</p></div>
+ <div type="par" n="8.344"><p><supplied><gap/></supplied>: Pharamia Arcadia dicta est.</p></div>
+<div type="par" n="8.344"><p> dictum: dicatum.</p></div>
+ <div type="par" n="8.344"><p><supplied><gap/></supplied>: Pan Panno<supplied>s</supplied> <gap/> genetivus. Deus Arcadiae.</p></div>
+<div type="par" n="8.344"><p> Lycei: mons Arcadiae. Pannos Lycei dictum ex more Arcadico.</p></div>
+<div type="par" n="8.345"><p> sacri: ex <supplied>exra</supplied>bilis.</p></div>
+<div type="par" n="8.349"><p> religio: metus, ab eo quod mentem religet. </p></div>
+<div type="par" n="8.350"><p> dira: magna, ammirabilis.</p></div>
+<div type="par" n="8.354"><p> egeda: accusativus, id est pel<supplied>lem</supplied> Amalthae caprae, a qua nutritus est Iovis.</p></div>
+<div type="par" n="8.357"><p> Ianus: in Ianiculo habitaret.</p></div>
+<div type="par" n="8.383"><p> filia Nerei: quae <supplied>Achilli arma im</supplied>petravit.</p></div>
+<div type="par" n="8.403"><p> <supplied>animae</supplied>: flatus.</p></div>
+<div type="par" n="8.409"><p> tenuique Minerua: pro arte posuit.</p></div>
+<div type="par" n="8.421"><p> stricturae Calybum: strictura est terra ferri <supplied>in mass</supplied>am coacta.</p></div>
+<div type="par" n="8.426"><p> informatum: in quandam formam designatum.</p></div>
+<div type="par" n="8.429"><p> Tris imbres torti radios: constricti et coacti <supplied>in grand</supplied>inem. Et sciendum velle eum ostendere toto anno iaci fulmen et tempora totius anni quae quatuor esse <supplied>et ter</supplied>nos menses habere, unde dicit “tris imbres torti radios”, hoc est quod habunt per hiemem, “tris nubis aquosae”, hoc est veris, quo tempore nimiae sunt pluviae, “rutuli tris ignes”, hoc est aestatis, et “alitis austri”, hoc est autumni, quo ventorum crebra sunt fulmina.</p></div>
+<div type="par" n="8.435"><p> aegida horriferram: aegis proprie est munimentum pectoris aereum habens in medio Gorgonis caput, quod monimentum, si in pectore numinis fuerit, aegis vocatur, si in hominis, lorica.</p></div>
+<div type="par" n="8.435"><p> turbatae: concit<supplied>ata</supplied>e vel iratae.</p></div>
+<div type="par" n="8.437"><p> conexos angues: Gorgonis scilicet et capite desecto.</p></div>
+<div type="par" n="8.453"><p> in numerum: in ordinem.</p></div>
+<div type="par" n="8.454"><p> Eoliis: Vulcania una est de Eoleis in quibus Eolus regnaverat.</p></div>
+<div type="par" n="8.454"><p> Lemnius: a Lemno insula dicitur, quia ibi cecidit a Iove praecipitatus.</p></div>
+<div type="par" n="8.458"><p> Tyrrena vincula: Tusca calciamenta.</p></div>
+<div type="par" n="8.459"><p> Tegeum ensem: Arcadicum gladium.</p></div>
+<div type="par" n="8.460"><p> demissa ad leva panthere: a sinistro umero pellem dimissam habuit, quam retorquens et in dexteram partem revocans se amiciebat. </p></div>
+<div type="par" n="8.493"><p> confugere: confugiebat.</p></div>
+<div type="par" n="8.493"><p> defendier: idem defendebatur vel defendi.</p></div>
+<div type="par" n="8.529"><p> per sudum: sub udum, serenum.</p></div>
+<div type="par" n="8.552"><p> exortem: autem optimum et praecipuum significat.</p></div>
+<div type="par" n="8.553"><p> obit: circumdat.</p></div>
+<div type="par" n="8.561"><p> Praeneste sub ipsa: in septimo neutro dixit “quique altum Praeneste”.</p></div>
+<div type="par" n="8.564"><p> Feronia: nympha Campaniae.</p></div>
+<div type="par" n="8.577"><p> durare: sustinere.</p></div>
+<div type="par" n="8.597"><p> Ceretis: nomen civitatis sub qua est fluvius Minonis.</p></div>
+<div type="par" n="8.614"><p> acrem: fortem.</p></div>
+<div type="par" n="8.635"><p> raptas: stupratas.</p></div>
+<div type="par" n="8.636"><p> cavea: est ubi populus spectat, vallis ipsa ubi circenses editi sunt.</p></div>
+<div type="par" n="8.638"><p> Tatius: fuit rex Sabinorum, qui cum Romulo pacabat.</p></div>
+<div type="par" n="8.638"><p> Curibusque severis: mire et merito dixit ‘severis’. Cum enim filias perdiderint Cennienses, Antemnates, Crustumini et Sabini, ceteris quiescentibus <supplied>Sabini</supplied> soli bella sumpserunt et intervenientibus triginta feminis, quae raptae fuerant, pax facta est. Ex quarum nominibus curiae apellatae sunt.</p></div>
+<div type="par" n="8.642"><p> citae: veloces. Metius Fufetius dictus est qui, cum <supplied>apud</supplied> Albanos summam rerum teneret, a Romanis in auxilium contra Fidenates vocatus iure societatis venit, sed in ipso proelio ad hostis defecit. Quem post victoriam Tullus Hostilius captum ligavit ad duas quadrigas ita ut ab unis quadrigis manus traherentur, ab alteris pedes. Quibus agitatis crudeli eum morte discerpserunt.</p></div>
+<div type="par" n="8.646"><p> Tarquinius Superbus rex Romae fuit et pro scelere filii sui, quod in scelere stuprum feminae perficit, regno privatus est. Quem Porsenna rex Tusciae cum exercitu Romam duxit et urbem obsidione premebat donec obsides ei darentur utriusque sexus. Ex quibus Cloelia femina inventa occassione Tiberim transatavit et Romam reversa est. Redditaque iterum pacis lege et miratus Porsenna virtutem feminae, dedit ei optionem ut cum quibus vellet Romam redisset. Quae cum feminis elegendo redit et Romae statuae dignitate ditata est.</p></div>
+<div type="par" n="8.650"><p> Cocles: qui impetum hostilem sustenu<supplied>it</supplied>, donec pons solveretur a sociis, et saltu fluvio se dedisset et sic natando evassit.</p></div>
+<div type="par" n="8.652"><p> Manlius: custos Capitoli<supplied>i</supplied>, qui Gallos anseris iudicio ab arce expulit.</p></div>
+<div type="par" n="8.653"><p> pro templo: pro defensione templi.</p></div>
+<div type="par" n="8.654"><p> regia culmo: curiam calabriam dicit, quam Romulus culmis texerat.</p></div>
+<div type="par" n="8.658"><p> dono noctis: somnus est donum noctis.</p></div>
+<div type="par" n="8.660"><p> virgatis: purpuratis.</p></div>
+<div type="par" n="8.660"><p> lactea: alba. </p></div>
+<div type="par" n="8.662"><p> gessa: hasta est virilis, nam Galli gessos vocant.</p></div>
+ <div type="par" n="8.664"><p><supplied><gap/></supplied>: anchile scutum breve et rotundum cael<supplied>o</supplied> lapsum tempore Numae Pompili.</p></div>
+<div type="par" n="8.663"><p> nudosque Lupercos: cum in honorem Panos Lupercalia celebrarentur, pecora Romanorum a latronibus rapta sunt. Illi proiectis uestibus nudi sequebantur et latronibus oppressis receptisque animalibus redirent. Deinde consuetudo permansit ut nudi Lupercalia celebrarent.</p></div>
+<div type="par" n="8.664"><p> lanigerosque apices: flamines in capite pilleum habebant, in quo erat desuper brevis virga habens lanae aliquid quod, cum per a<supplied>es</supplied>tum ferre non valent, filo tantum capita religare ceperunt. Nam nudis capitibus eos incedere nefas erat, unde a filo quo utebantur flamines sunt dicti quasi filanimes.</p></div>
+<div type="par" n="8.665"><p> extuderat: studiose fecerat.</p></div>
+<div type="par" n="8.666"><p> pilentis: pilenta sunt vehicula, sicut lasternas videmus. </p></div>
+<div type="par" n="8.668"><p> scelerum: pro sceleratorum.</p></div>
+<div type="par" n="8.672"><p> cano: albo.</p></div>
+<div type="par" n="8.677"><p> Leucaten: in promontorio Epiri mons Leucata.</p></div>
+<div type="par" n="8.677"><p> auroque fluctus: non hic ex auro fluctus esse dicat, sed mare ex auro expressum.</p></div>
+<div type="par" n="8.678"><p> Actium promuntorium est Epiri ubi ab Augusto victi sunt Antonius et Cleopatra.</p></div>
+<div type="par" n="8.680"><p> geminas flammas: naturaliter enim Augustus igneos oculos habuisse dicitur, ita ut quidam eques Romanus interrogatus ab eo cur se viso averteret faciem, dixerit: “quia fulmen oculorum tuorum ferre non possum”.</p></div>
+<div type="par" n="8.681"><p> aperitur sidus: hoc est super galeam instar sideris fuit.</p></div>
+<div type="par" n="8.684"><p> rostrata: rostratam coronam dedit Augustus Agrippae, quia vicerat navali certamine Sextum Pompei filium, qui in Sicilia piraticam exercuit.</p></div>
+<div type="par" n="8.686"><p> Aurorae populis: hoc est Parthos.</p></div>
+<div type="par" n="8.686"><p> litore rubro: Erythreo mari, quod est inter Aegyptum et Indiam.</p></div>
+<div type="par" n="8.687-688"><p> ultima Bactra vehit: ultima non quantum ad fines spectat <supplied>o</supplied>rbis terrarum, sed ultima imperio Antoniano. Constat enim Bactrianos multas post se habere gentes.</p></div>
+<div type="par" n="8.693"><p> <supplied>turr</supplied>itis: navibus. Nam Agrippa hoc genus turrium primum repperit.</p></div>
+<div type="par" n="8.697"><p> geminos angues: hoc est nondum <supplied>vid</supplied>ebat mortem futuram.</p></div>
+<div type="par" n="8.698"><p> latrator Anubis: quia capite canino pinguitur, hunc volunt esse Mercuriu<supplied>m, ide</supplied>o quia cane nihil est sagacius.</p></div>
+<div type="par" n="8.701"><p> Dirae: proprie ultrices deae sunt.</p></div>
+<div type="par" n="8.704"><p> Actius: ubi Antonium vicit Augustus. <supplied>Hic u</supplied>rbem Nicopolim condidit.</p></div>
+<div type="par" n="8.708"><p> iamiamque: scilicet aviditate fugiendi.</p></div>
+<div type="par" n="8.710"><p> Iapyge ferri: vento qui de Apulia <supplied>fla</supplied>ns optime ad orientem ducit. Iapygia enim Apulia dicta est. </p></div>
+<div type="par" n="8.713"><p> latebrosa: quia Nili origo nescitur. </p></div>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
