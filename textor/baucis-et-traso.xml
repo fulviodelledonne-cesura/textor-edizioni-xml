@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Baucis et Traso</title>
+    <author>Anonimo</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-27">Generato da Textor 3.0.2 il 2026-12-27</date>
+    <idno type="URI">https://www.cesura.info/textor/baucis-et-traso</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="orlandi1980">Baucis et Traso, a cura di G. Orlandi, in Commedie latine del XII e XIII secolo, III, Genova, Istituto di filologia classica e medievale dell’Università, 1980.</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Commedia elegiaca anonima del XII secolo: la mezzana Baucis vende al soldato Traso la finta verginità di Glicerio, con la complicità del servo Davo.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Si riproduce il solo testo latino nell’edizione di G. Orlandi (<em>Commedie latine del XII e XIII secolo</em>, III, Genova, Istituto di filologia classica e medievale dell’Università, 1980); restano fuori l’introduzione, l’apparato, la traduzione italiana a fronte e il commento. Il testo è stato ricavato per riconoscimento ottico dalla copia digitale (cartella «Libri» di F. Delle Donne), confrontando due letture e ricontrollando sulle immagini i punti dubbi; possono restare refusi. La numerazione dei versi segue l’edizione; i numeri di pagina rinviano all’edizione a stampa.</p>
+<p>Edizione di riferimento: <hi rend="italic">Baucis et Traso</hi>, a cura di G. Orlandi, in <hi rend="italic">Commedie latine del XII e XIII secolo</hi>, III, Genova, Istituto di filologia classica e medievale dell’Università, 1980.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="carmen" n="1"><head>Baucis et Traso</head>
+<lg n="1">
+<l n="1"><pb n="270"/>Baucis amica sibi, spe lucri sedula nutrix,</l>
+<l n="2">Glicerium repetit, aptat, honorat, alit;</l>
+<l n="3">Os artat, faciem ducit, formam novat arte,</l>
+<l n="4">Dat frontem, crines luxuriare facit,</l>
+<l n="5">Colla nitere iubet, humeros constringit in artum,</l>
+<l n="6">Producit digitos abbreviatque manus,</l>
+<l n="7">Brachia format acu, zona subtiliat alvurm;</l>
+<l n="8"><pb n="272"/>Cum quibus et quid agat edocet atque modum.</l>
+<l n="9">Itque reditque, vias scrutatur, querit amantes:</l>
+<l n="10">His spem dat verbis, spem sibi fraude sua.</l>
+<l n="11">Admonet, invitat, rogat ut sua limina visant:</l>
+<l n="12">Spondet amicitias, gaudia, vina, cibos,</l>
+<l n="13">Virginis alloquium, contactus, oscula, factum.</l>
+<l n="14">Narrat progeniem virginis esse Lovem;</l>
+<l n="15">Hanc probat, hanc cuivis spondet, dat dantibus huius</l>
+<l n="16">Primos concubitus virgineumque decus —</l>
+<l n="17">Huie primos, illi primos... Quid plura referrem?</l>
+<l n="18">E | Tot spondet primos quot sibi dona ferunt.</l>
+<l n="19">Ne sua fraus pereat, nimphe dat fictile nomen:</l>
+<l n="20">Nunc fit Glicerium, nunc Philomena simul.</l>
+<l n="21">Cum libuit, dat Glicerium, cum vult, Philomenam;</l>
+<l n="22">Nominis hec novitas munera multiplicat.</l>
+<l n="23"><pb n="274"/>Certat enim iuvenum cetus, quis qua potiatur:</l>
+<l n="24">Glicerium petit hic, huic Philomena placet.</l>
+<l n="25">Quam petit, hanc non vult: tantum viget error amore,</l>
+<l n="26">In tantum fallit nominis umbra viros.</l>
+<l n="27">Dum verbis iuvenes pascit, dum spem dat inanem,</l>
+<l n="28">Limina scrutando dum sibi lucera parat,</l>
+<l n="29">Obvius exit ei Traso, cui gloria potus,</l>
+<l n="30">Cui venter deus est, cui Venus apta comes.</l>
+<l n="31">Prospicit hunc Baucis, gaudens hec murmura rodit:</l>
+<l n="32">« Hunc Baucis fallet, si sapit, arte sua ».</l>
+<l n="33">Accedens ait hec: « O miles, Amoris alumpne,</l>
+<l n="34">Miles, honoris honos, tu michi causa vie.</l>
+<l n="35"><pb n="276"/>Quid sibi vult tua mens? Quo tendis? Quos alis ignes?</l>
+<l n="36">Virgine si sit opus, est michi virgo domi:</l>
+<l n="37">Virgo, sed virga, sed flos, sed fructus amoris,</l>
+<l n="38">Lumen virgineum, forma decore nitens ».</l>
+<l n="39">Subridens Traso gaudet rumoribus, urit,</l>
+<l n="40">Vix tempus difert quin sua tecta petat.</l>
+<l n="41">Anxius ut fiat, ut crescat flamma calentis,</l>
+<l n="42">Se vertit Baucis assimulatque gradum.</l>
+<l n="43">Detinet hanc Traso, suspiria ducit et inquit:</l>
+<l n="44">« O Baucis, liceat visere quid sit ea! »</l>
+<l n="45">Baucis ad hec: « Dormit, nec eam licet evigilare:</l>
+<l n="46">Est mollis, mollem sompnia longa fovent.</l>
+<l n="47">Si nimium vigilet, egrotat; si male stertit,</l>
+<l n="48">Languet; si friget, febricitare timet;</l>
+<l n="49">Si nimis invita ieiunet, negligit escas;</l>
+<l n="50">Ni des cum voluit pocula, spernit ea ».</l>
+<l n="51">Ritu femineo terit omnia dente superbo,</l>
+<l n="52">Femina leta malis, femina fraude nocens.</l>
+<l n="53">Trasonem novus urit amor, nova pena cohercet:</l>
+<l n="54">Cogitat et Venerem, dum meditatur, alit;</l>
+<l n="55">Stat rationis inops; premit hunc Venus immoderata,</l>
+<l n="56">Qua solet esse modus velle carere modo.</l>
+<l n="57"><pb n="278"/>Ad mentem rediit rupitque silentia tandem:</l>
+<l n="58">Ingeminat gemitus exiterando preces.</l>
+<l n="59">Arreptum digitis aurum dat munera Bauci:</l>
+<l n="60">Accipit hec Baucis leta dolore viri,</l>
+<l n="61">Hec redit, hic sequitur et amoris inestuat igne:</l>
+<l n="62">Fit via longa sibi, quelibet hora due.</l>
+<l n="63">Per fora transit anus escasque videns emit illas</l>
+<l n="64">Et parcendo suo mutuat es ab eo;</l>
+<l n="65">Traso dat era libens. Anus infert: « Hec sciet illa</l>
+<l n="66">Et facilis fiet his tibi Glicerium ».</l>
+<l n="67">Progreditur Baucis, escas videt et probat illas;</l>
+<l n="68">Quod probat hec, emit hic, empta ministrat ei,</l>
+<l n="69">Orat ut ad nimpham gerat hec, ut eis potiatur,</l>
+<l n="70">Et nova promittit, si sibi displiceant.</l>
+<l n="71">Iamque die medio Baucis, simulata dolorem,</l>
+<l n="72">Se convertit ad hunc, talibus orsa loqui:</l>
+<l n="73">« Uni spondebam me preter eum redituram,</l>
+<l n="74">Traso, quid laudas? Interea quid ages? »</l>
+<l n="75">« Interea moriar, quoniam par hec mora morti.</l>
+<l n="76">Baucis, progredere: fac adeamus eam!</l>
+<l n="77">Nempe domi non est, quem queris: visitat arva;</l>
+<l n="78">Et vidi, memini, preteriitque forum. »</l>
+<l n="79"><pb n="280"/>Baucis ad hec: « Novi, nec me proverbia fallunt:</l>
+<l n="80">Infans qui piger est, esse propheta solet. »</l>
+<l n="81">Munera dans Traso rogat ut non flectat ad illum;</l>
+<l n="82">Munere suscepto gaudet agitque gradum:</l>
+<l n="83">Nec mora, Trasonis oculis erepta latebat.</l>
+<l n="84">Stat Traso, miratur penituitque dati,</l>
+<l n="85">Stans dubitat quid agat, nescit si progrediatur,</l>
+<l n="86">Ignorat quo sit, quo sua tecta petat.</l>
+<l n="87">Contristando redit, tandemque silentia rumpens</l>
+<l n="88">hec ait, hec versat, hec meditando gemit:</l>
+<l n="89">« Femina, flamma nocens, dolor intimus, hostis amico.</l>
+<l n="90">Femina, summa mali, femina digna mori,</l>
+<l n="91">Femina fetoris dat semina, femina mortem;</l>
+<l n="92">Femina — quid feci? — me michi subripuit.</l>
+<l n="93"><pb n="282"/>O meretrix, monstri facies et imago Chimere,</l>
+<l n="94">Cur me decepit fraus tua quove modo? »</l>
+<l n="95">Dum peragrans queritur, stans quadam Davus in ede</l>
+<l n="96">Hec audit, stupet his, obvius exit ei,</l>
+<l n="97">Vultu subtristi querit que causa querele.</l>
+<l n="98">Traso rem recitat et recitando gemit.</l>
+<l n="99">Davus ad hec: « Quid ais? Quo te furor ultimus egit?</l>
+<l n="100">Num Baucim sequeris? Num comitaris eam?</l>
+<l n="101">Transistine fora secum? Loculosne tulisti?</l>
+<l n="102">Admiror sane, ni vacuavit eos.</l>
+<l n="103">Baucis sola nocens dampnis letatur amantis:</l>
+<l n="104">Si noceat, gaudet; si nequit, inde dolet.</l>
+<l n="105">Hec dolor est, hec fraus et origo fraudis amantum;</l>
+<l n="106">Hec, hec, ut credo, fallere nata fuit. »</l>
+<l n="107">Solatur dominum tandem spondens medicinam:</l>
+<l n="108">Dat sibi se medicum consiliisque ducem.</l>
+<l n="109">Traso domum rediens compensat opus famulorum:</l>
+<l n="110">Hec probat, hec culpat, hec male gesta refert;</l>
+<l n="111">Hos scutica cedit, hos punit pena flagelli,</l>
+<l n="112"><pb n="284"/>Verberat hos virgis, hos trahit unca manus.</l>
+<l n="113">Dampna luunt domini famulorum sedula turba,</l>
+<l n="114">Et sic alterius crimine punit eos.</l>
+<l n="115">Iam circa nonam Davum tristis vocat ad se:</l>
+<l n="116">Consulit hunc, querit quam sibi prestet opem,</l>
+<l n="117">Davus subridens: « Et adhuc, miser, ureris igne?</l>
+<l n="118">Neu sis ridiculus, desine dampna queri!</l>
+<l n="119">Si tamen hec placeant, Baucim queram studiose</l>
+<l n="120">Aut, ut agam que vis, huius adibo domum. »</l>
+<l n="121">Approbat hoc miles; surgit Davus, petit illam,</l>
+<l n="122">Ingrediensque domum prospicit hanc et ait:</l>
+<l n="123">« Baucis, si meruit, salvetur et hec sua Virgo. »</l>
+<l n="124">Utraque respondet; hec tamen addit anus:</l>
+<l n="125">« Quid male promerui? Quid commisi tibi, Dave?</l>
+<l n="126">Cur, ut sepe solet, lingua canina sonat? »</l>
+<l n="127">Davus: « Lingua michi dulcis, tibi plena venenis;</l>
+<l n="128">Mens et lingua tibi perfida, vera michi.</l>
+<l n="129">Tu dolus es et origo doli, scelus aut sceleris fons,</l>
+<l n="130">Summa mali nobis omnibus, immo malum.</l>
+<l n="131">Cur dominum vitamque meam tua fraus spoliavit?</l>
+<l n="132">Dii michi dent omen; crimina morte lues. »</l>
+<l n="133"><pb n="286"/>Surgit anus subito {formaque] minax tremit ira;</l>
+<l n="134">Edidit horrificis hec sua verba sonis:</l>
+<l n="135">« Sperabam mores etate tua variari;</l>
+<l n="136">Sed mores pueri sunt tibi, forma senis.</l>
+<l n="137">Etati mores, non moribus imperat etas.</l>
+<l n="138">O miser, o furti filius, immo pater! »</l>
+<l n="139">Davus: « Quid dicis? Videor fur, pessima fallax?</l>
+<l n="140">Sic solet et didicit sic tua lingua loqui.</l>
+<l n="141">Annos quingentos vixisti, nec nisi nugis;</l>
+<l n="142">Os tibi dente caret, falsa remiscet adhuc.</l>
+<l n="143">Tu senii fex es; florent iuvenis quoque mores</l>
+<l n="144">Nec michi lex vite, dum iuvenesco, datur. »</l>
+<l n="145">Baucis: « Adhuc puer es; credo quod sis puer actu.</l>
+<l n="146">Vivendi vitium te negat esse senem:</l>
+<l n="147">Verbo, furtive, vi, decipis, eripis, aufers;</l>
+<l n="148">Nec, nisi committas crimina, letus eris.</l>
+<l n="149">Furcifer, obmutis? Caveas tibi: furca paratur.</l>
+<l n="150"><pb n="288"/>Hercule, sustollam brachia, si sit opus. »</l>
+<l n="151">Davus: « Furca michi? Meretrix annosa, quid inquis?</l>
+<l n="152">Que meruit tua fraus, obicis illa michi?</l>
+<l n="153">Non herbis, ut tu, segetes subvertere novi,</l>
+<l n="154">Uberiora tibi carmine rura dare,</l>
+<l n="155">Hi 155 Non pueris orbare patres, matri dare partum.</l>
+<l n="156">Nuper enim vidi lecta venena tibi. »</l>
+<l n="157">Substitit hic Baucis: vox est compressa dolore.</l>
+<l n="158">Ingemuit tandem talibus orsa loqui:</l>
+<l n="159">« Non utinam segetes, sed te pervertere scirem!</l>
+<l n="160">Per superos, fieret mors tibi dura satis.</l>
+<l n="161">Et discam forsan et sentiet hec tua lingua.</l>
+<l n="162">Non inpune feres hec tua dicta, latro! »</l>
+<l n="163">Prosiliens Davus ait: « Unde mine, furiosa?</l>
+<l n="164">Quod michi promittis, sic prius ipsa lues!»</l>
+<l n="165"><pb n="290"/><pb n="292"/>Impingit dextram male levamque capillis.</l>
+<l n="166">Hic ferit, hec clamat; verberat hic, flet ea;</l>
+<l n="167">Ictibus hec equat voces, hic vocibus ictus.</l>
+<l n="168">Ni taceat, spondet se geminare malum.</l>
+<l n="169">Glicerium thalamis consederat inscia facti;</l>
+<l n="170">Audito strepitu, pressa stupore salit.</l>
+<l n="171">Egrediens videt hec, dolet his pudibunda parumper;</l>
+<l n="172">Arguit hune sceleris multiplicatque minas.</l>
+<l n="173">Hac mediante tamen dant oscula mutua tandem,</l>
+<l n="174">Concordes fiunt hac duce Baucis et hic;</l>
+<l n="175">Exoritur sermo, fit iusticie sonus ingens.</l>
+<l n="176">Ira crevit amor, seditione bonum.</l>
+<l n="177">Hec inter Davus memorat precepta Trasonis,</l>
+<l n="178">Baucim secreto convenit alloquio,</l>
+<l n="179">Narrat Trasonis ignes, quo ferveat estu,</l>
+<l n="180">Quam cupiat, quam sit immoderatus amans;</l>
+<l n="181">Addit, quas penas patitur, que cura cor urat.</l>
+<l n="182">Subridens Baucis non negat auxilium:</l>
+<l n="183">Admonet ut veniat ad se Traso nocte sequenti;</l>
+<l n="184">Hanc spectare dabit colloquioque frui.</l>
+<l n="185">Davus ovans remeat; dat ei tamen hec mora curam:</l>
+<l n="186">Nam domini metuit verbera, dampna fuge.</l>
+<l n="187"><pb n="294"/>Dum redit, hec loquitur, his se solatur eundo,</l>
+<l n="188">Providus hac fraude consulit ante sibi:</l>
+<l n="189">« Quid timeo? Davus dicor nil dans nisi vana:</l>
+<l n="190">Efficiar Davus, nec nisi vana dabo. »</l>
+<l n="191">Ut videt hunc Traso, gaudens dolet, accipiens spem</l>
+<l n="192">Desperat: talis est in amante modus.</l>
+<l n="193">Inquit: « Heheus, Dave, cur te tenuit mora tanta?</l>
+<l n="194">Perfide, men metuis? Furcifer, acta lues!</l>
+<l n="195">Diligis et procus es? Sed quid? Sic, sic solet esse</l>
+<l n="196">Quod servus dominum moribus assimilet. »</l>
+<l n="197">Pallescens Davus veris falsissima miscet:</l>
+<l n="198">Narrat quid fecit, que sibi causa more,</l>
+<l n="199">Verum multiplicat, ignota refert quasi nota;</l>
+<l n="200">Protegit a penis fabula prompta reum.</l>
+<l n="201">Spe Traso derisus tandem Davi miseretur,</l>
+<l n="202">Dat veniam, laudat provida facta viri.</l>
+<l n="203">Noctis principio, dominum comitante ministro,</l>
+<l n="204">Ut Baucim repetant, exit uterque tacens;</l>
+<l n="205">Fert panem Davus, ut temperet ora latrantum:</l>
+<l n="206">Frustrum, dum latrat, proicit ante canem.</l>
+<l n="207">Emensa iam pene via stat Davus et inquit:</l>
+<l n="208">« Previdi mire calliditatis opus:</l>
+<l n="209">Ne te perturbet lenonum turba, videbo;</l>
+<l n="210">Precedam solus, evacuabo domum.</l>
+<l n="211">Si quis adest, fugiet forsan Davo veniente.</l>
+<l n="212">Hic Davus rex est, hic habet imperium.</l>
+<l n="213"><pb n="296"/>Tu fovea lateas. » Favit Traso, Davus abivit;</l>
+<l n="214">Hic latet expectans quid rediturus agat.</l>
+<l n="215">Birria, servorum fex pessima virque malignus,</l>
+<l n="216">Ad Baucis tendens limina vidit eos.</l>
+<l n="217">Ut videat quid agant, sequitur gradiens taciturne:</l>
+<l n="218">Novit enim Davum, cui vetus hostis erat,</l>
+<l n="219">Ut videt hic absente Davo dominum latitantem,</l>
+<l n="220">Hec indignando sepius ingeminat:</l>
+<l n="221">« Birria num dicor quasi vir derisor amantum?</l>
+<l n="222">Servetur proprium nominis ergo mei.</l>
+<l n="223">Deludetur amans: num bello? Non: superaret,</l>
+<l n="224">Et me devictum cederet ense suo.</l>
+<l n="225">Bellum militis est; miles tamen esse solebam,</l>
+<l n="226">sed me depressit debilitatis honus.</l>
+<l n="227">Ergo quid fiet? An stans procul hunc lapidabo?</l>
+<l n="228">Sic menti sedit, sic nocuisse placet. »</l>
+<l n="229">Inventos sumit lapides, sumptosque tenendo</l>
+<l n="230">Librat, quis gravior pondere quisve minor.</l>
+<l n="231">Dum manibus tenet hos, dum sepius inspicit, inquit:</l>
+<l n="232">« Hic nimium levis est, hic gravis immodice.</l>
+<l n="233"><pb n="298"/>Quo feriam subito? Si senserit hunc, morietur;</l>
+<l n="234">Illo si feriam, non nociturus erit.</l>
+<l n="235">Birria, dimittas ergo, ne sis homicida:</l>
+<l n="236">Peccabis, per te si moriatur homo.</l>
+<l n="237">Peccabis? Virtus hoc peccato tibi crescet:</l>
+<l n="238">Si moriatur, erit gloria magna tibi.</l>
+<l n="239">Absque tamen dampno noceas, si vis nocuisse.</l>
+<l n="240">Permingatur; enim sufficit iste pudor. »</l>
+<l n="241">Propositum peragit. Patitur Traso: nescius huius,</l>
+<l n="242">Extulit os antro, si pluat experiens;</l>
+<l n="243">Rivus aque saliens os implet suspicientis:</l>
+<l n="244">Expuit hoc, nec adhuc sensit adesse dolos.</l>
+<l n="245">Admirans pluviam, pallam ne deterioret</l>
+<l n="246">vertit. Quid plura? Luditur hic et ita.</l>
+<l n="247">Tam rediit Davus; blanditur Baucis eunti:</l>
+<l n="248">Spondet dimidium, si sibi lucra paret;</l>
+<l n="249">Si sit opus, rogat ut dominum fallens nova fingat.</l>
+<l n="250">Spe lucri Davus annuit illa libens.</l>
+<l n="251">Extractum videt inguen adhuc Davus remeando;</l>
+<l n="252">Exclamat: « Quid agis, Birria, serve nequam?</l>
+<l n="253">Traso, Traso miser, derisit te miser iste;</l>
+<l n="254">Numquam, per celi numina, miles eras.</l>
+<l n="255">Phi! Perminxit te. Frangamus crura latronis! »</l>
+<l n="256">Hec dicens sumit grandia saxa manu.</l>
+<l n="257">Birria discedit, sequitur Davus fugientem,</l>
+<l n="258"><pb n="300"/>Precurrit, retinet, verberat ob scelus hoc.</l>
+<l n="259">Egrediens antrum Traso clamat: « Gemina! Fer!</l>
+<l n="260">Ingemina. Da meliora sibi! »</l>
+<l n="261">Fuste manu cesus effugit Birria tandem,</l>
+<l n="262">Tecta subit, mallet nunc iacuisse domi,</l>
+<l n="263">Ad dominum Davus remeans audita revelat:</l>
+<l n="264">Auditis urit, dans alimenta malo.</l>
+<l n="265">Baucis tecta petit Traso festinans duce Davo.</l>
+<l n="266">Ut videt hos, tacite gaudia ducit anus;</l>
+<l n="267">Accipit hospitio, dat vina, propinat utrique.</l>
+<l n="268">Egrediens thalamis virgo salutat eos.</l>
+<l n="269">Assurgit Traso venienti, suscipit illam;</l>
+<l n="270">Ore manu donis letus honorat eam;</l>
+<l n="271">Pretemptans aditum verbis insistit amantum.</l>
+<l n="272">Hec velut ignara dissimulanter ait:</l>
+<l n="273">« Sum rudis in Venerem, nec adhuc mea nubilis etas;</l>
+<l n="274">Intemerata manet dos mea virginea.</l>
+<l n="275">Non novi quid amor, quid amoris sentiat ictum;</l>
+<l n="276">Officium Veneris horreo, siste preces,</l>
+<l n="277">Extra limen ames: tua spes hic fiet inanis.</l>
+<l n="278">Quere peregrinas, quas tuus ardor agat. »</l>
+<l n="279"><pb n="302"/>Traso, spe vacuus, animo simul evacuatur;</l>
+<l n="280">Dissimulans hominem, mortis imago sedet.</l>
+<l n="281">Iam visam vidisse pudet, iam nollet amasse.</l>
+<l n="282">Quid faciet? Dubitat an roget ulterius,</l>
+<l n="283">Admonuit revocare preces dos virginitatis;</l>
+<l n="284">Flos forme negat hoc debile principium.</l>
+<l n="285">Assumens animi vires hec sepe volutat:</l>
+<l n="286">« Quid timeo? Tuta prima repulsa michi. »</l>
+<l n="287">En iterum se vertit ad hanc aditusque retemptat;</l>
+<l n="288">Obstitit hec precibus, fallere cauta satis.</l>
+<l n="289">Aspiciens anus hec, nimpham castigat et addit:</l>
+<l n="290">« Quid sit amor discas, nec rudis esse velis.</l>
+<l n="291">Quid gravius, si non +furentis | uritur igne?</l>
+<l n="292">Nil gravius. Quid mors? Nil nisi tale malum.</l>
+<l n="293">Tantalus, inter aquas et fructus, indiget illis:</l>
+<l n="294">Unda negat potum, poma retracta cibos.</l>
+<l n="295">Sic amat, haut aliter, qui semper amat nec amatur;</l>
+<l n="296">Sic fugitiva petit, sic eget inter opes. »</l>
+<l n="297">Gavisus Traso laudat sua dicta frequenter,</l>
+<l n="298">Nummos largitur, cetera spondet ei.</l>
+<l n="299">Hoc viso Davus inquit secum procul astans:</l>
+<l n="300">« Haham! Sic novi fallere, si sit opus.</l>
+<l n="301">Emunxi nasum domini, erescunt mea lucra:</l>
+<l n="302">Fraus michi dat censum, fraus michi lucra parat. »</l>
+<l n="303">Baucis, leta datis, statuit sibi tempus et horam</l>
+<l n="304"><pb n="304"/>Ventura nocte virginitate frui.</l>
+<l n="305">Promissis gaudet, sed promissi mora tristis.</l>
+<l n="306">Sic dolet et gaudet; spe tamen actus abit.</l>
+<l n="307">Baucis, virgineum temptans revocare pudorem,</l>
+<l n="308">Provida proposite colligit apta rei</l>
+<l n="309">Herbas ungenta potus medicamina cantus —</l>
+<l n="310">Que vobis breviter enumerare libet:</l>
+<l n="311">Corvi candorem, fumum, tria flamina venti,</l>
+<l n="312">Ceci cuiusdam lumina, noctis avem,</l>
+<l n="313">A calvi fronte crines, membrumque spadonis,</l>
+<l n="314">Auditum surdi, verba carentis eis,</l>
+<l n="315">Ignivomam glaciem, defunctorumque calorem,</l>
+<l n="316">Insani sensum cum ratione bovis,</l>
+<l n="317">Duri mollitiem lapidis cum murmure stagni,</l>
+<l n="318">Quercus pomiferas, vimina plena piris,</l>
+<l n="319">Preterea rugas pueri, barbas vetularum;</l>
+<l n="320">Virus Cerbereum querit, ut addat eis.</l>
+<l n="321">His sibi confectis, facit ex meretrice puellam.</l>
+<l n="322">Noxque sequens aderat. En Traso letus adest;</l>
+<l n="323">Secum promissa gerit hic et dans ea Bauci</l>
+<l n="324">Glicerio fruitur atque potitus abit.</l>
+</lg></div>
+</body></text>
+</TEI>
+</teiCorpus>
