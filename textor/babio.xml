@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Babio</title>
+    <author>Anonimo</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-27">Generato da Textor 3.0.2 il 2026-12-27</date>
+    <idno type="URI">https://www.cesura.info/textor/babio</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dessifulgheri1980">Babio, a cura di A. Dessì Fulgheri, in Commedie latine del XII e XIII secolo, II, Genova, Istituto di filologia classica e medievale dell’Università, 1980.</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Commedia elegiaca anonima del XII secolo, di ambiente inglese: il prete Babio, beffato dalla moglie Petula e dal servo Fodius e privato della figliastra Viola dal signore Croceus.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Si riproduce il solo testo latino nell’edizione di A. Dessì Fulgheri (<em>Commedie latine del XII e XIII secolo</em>, II, Genova, Istituto di filologia classica e medievale dell’Università, 1980); restano fuori l’introduzione, l’apparato, la traduzione italiana a fronte e il commento. Il testo è stato ricavato dallo strato di testo della copia digitale (cartella «Libri» di F. Delle Donne), con le pagine illeggibili rilette per riconoscimento ottico; possono restare refusi. La numerazione dei versi segue l’edizione; i numeri di pagina rinviano all’edizione a stampa.</p>
+<p>Edizione di riferimento: <hi rend="italic">Babio</hi>, a cura di A. Dessì Fulgheri, in <hi rend="italic">Commedie latine del XII e XIII secolo</hi>, II, Genova, Istituto di filologia classica e medievale dell’Università, 1980.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="carmen" n="1"><head>Babio</head>
+<lg n="1">
+<l n="1"><pb n="244"/>« Me dolor infestat foris, intus, iugiter omnis:</l>
+<l n="2">Ultra si doleam, non ego ferre queam.</l>
+<l n="3">Causa quid est, taceo; sed obesi tacuisse dolorem:</l>
+<l n="4">Que latet, ut referunt, plaga salute caret.</l>
+<l n="5">Cui retegam non est, non est cui fidere possim:</l>
+<l n="6">Alba nec est cornix, fida nec ulla fides.</l>
+<l n="7">Rem retegi timeo, timeo ne fabula fiam:</l>
+<l n="8">In caput hoc malo clava trinodis eat.</l>
+<l n="9">Rem referam mecum: soli michi fidere possum...</l>
+<l n="10">Sed quis hic est? Sonuit vox sua, cerno virum.</l>
+<l n="11">Profuit hic tacuisse michi, tenuisse loquelam.</l>
+<l n="12">Profuit, ut didici, tendere colla grui.</l>
+<l n="13">Sed quis adest? Fallor. Fallit dolor ipse dolentes.</l>
+<l n="14">Accedam propius. Est canis! Ecce latrat!</l>
+<l n="15">Care Melampe, tace; stipis externe memor esto.</l>
+<l n="16"><pb n="246"/>Babio sum: latra, care Melampe, minus!</l>
+<l n="17">Ecce canis transit; sed adhuc dolor ille remansit:</l>
+<l n="18">Est individuus, mobilitate carens.</l>
+<l n="19">De Viola doleo (non alter id audiat ullus!)</l>
+<l n="20">En! Petit hanc Croceus, cor petit ille meum.</l>
+<l n="21">Non dabo, nec dabitur! Croceus petit hancque negabo ».</l>
+<l n="22">« Babio, scito preces principis esse minas ».</l>
+<l n="23">« ‘Hanc dabo’ si dicam, moriar: rapui michi vitam;</l>
+<l n="24">Si data non fuerit, crux michi finis erit.</l>
+<l n="25">En, moriar! Michi fit timor hinc, amor hinc homicida;</l>
+<l n="26">Sed non sum timidus: prestat amore mori! »</l>
+<l n="27">« Sed, Babio, lepus es et iners, si te bene novi:</l>
+<l n="28">Amens, si tibi mus parvus oberret, eris ».</l>
+<l n="29">« Egi mira tamen: fuimus tres, paruit umbra;</l>
+<l n="30">Spes erat esse lupum, mus fuit ille brevis.</l>
+<l n="31"><pb n="248"/>Fit fuga; precurrunt; sequor hos timido pede claudus:</l>
+<l n="32">Laus est, dum fugimus, tardius isse michi.</l>
+<l n="33">Qua ratione queam Viola caruisse sodali,</l>
+<l n="34">Cuius in ore favum mellificatis, apes?</l>
+<l n="35">Sidera sunt oculi; quales fers, Phebe, capilli.</l>
+<l n="36">Phillis inest digitis, in pede pes Thetidis,</l>
+<l n="37">Fert Helene faciem, gracilem precincta Corinnam:</l>
+<l n="38">Meridiem risu, dente coequat ebur.</l>
+<l n="39">Talem cum videat, felix cui tangere fas est!</l>
+<l n="40">Thura die redolet, balsama nocte sapit.</l>
+<l n="41">Tota nitet Viola: niteat si pectore fido.</l>
+<l n="42">Si mecum maneat, si procul ire neget.</l>
+<l n="43"><pb n="250"/>Cum Croceo Viole sunt convenientia nulla:</l>
+<l n="44">Ut color est impar, sic fore corda precor.</l>
+<l n="45">Ibo, loquar, nitar fragilem firmare puellam:</l>
+<l n="46">Sed solidum fragile non erit esse leve! »</l>
+<l n="47">« Flos viole, Viola, floris viror inviolati,</l>
+<l n="48">Effigies veris, meridiane decor,</l>
+<l n="49">Gemma tui generis, felix genitura parentis,</l>
+<l n="50">Si non invideant numina, pene dea;</l>
+<l n="51">Plus viola Viola, plus florens flore recenti,</l>
+<l n="52">Plus pretio prestans, plusque decore decens,</l>
+<l n="53">Et, quem devovi, croceo plus inclita flore,</l>
+<l n="54">Cuius si spernas nomina, salvus ero;</l>
+<l n="55">Cum te non genui, genito michi carior omni,</l>
+<l n="56">Filia cum non sis, filia plusque michi:</l>
+<l n="57">Stabis an abcedes? Si stas tunc vivere possum;</l>
+<l n="58">Si cedis, nequeo: tu mea fata tenes.</l>
+<l n="59">Pulcra licet Croceo, deformis sit michi forma,</l>
+<l n="60">Non Paridem superat, non ego monstra sequor.</l>
+<l n="61"><pb n="252"/>Et piper eligitur et vellera nigra leguntur,</l>
+<l n="62">Et nix, cum niteat, esse molesta solet.</l>
+<l n="63">Esto michi domina, salvo subdar tibi sexu:</l>
+<l n="64">Vult fore rex Croceus, Babio servus erit ».</l>
+<l n="65">« Quid michi cum Croceo? Sibi quam vult eligat ille.</l>
+<l n="66">Vi, prece nec pretio, non ero pignus ei.</l>
+<l n="67">Auro si pascat, Tyrio si me tegat ostro,</l>
+<l n="68">Orbem si michi det, non michi carus erit.</l>
+<l n="69">Occidet ante polus, pelagus siccabitur omne,</l>
+<l n="70">Quam, Babio, Viola desinet esse tua.</l>
+<l n="71">(Vita foret sine te; mors est michi vivere tecum.</l>
+<l n="72">Nunc utinam rapiar! Est mora pena michi) ».</l>
+<l n="73">« Nox mea nunc abiit, michi nunc in mente diescit.</l>
+<l n="74">Iactabar pelago, me modo litus habet.</l>
+<l n="75">Dos michi nulla deest; Cresi sum dives ad instar,</l>
+<l n="76">Liber ut Augustus, plus love pene potens.</l>
+<l n="77">Sum totus felix, si vox est ista fidelis;</l>
+<l n="78">Sum felix totus si tibi par sit opus.</l>
+<l n="79"><pb n="254"/>Oscula multa dabis, data sepius hec iterabis.</l>
+<l n="80">Oris turibulum spargit aroma tui.</l>
+<l n="81">In lare quid sonuit? Michi fit pruritus in aure.</l>
+<l n="82">Rumores aderunt; det Deus esse bonos! »</l>
+<l n="83">« Multa satis numero michi nunc gradiuntur aratra;</l>
+<l n="84">Ad libitum fient amodo secla michi.</l>
+<l n="85">Hostis abit Viola: Petulam securus habebo;</l>
+<l n="86">Post Violam potero liber adesse dolo.</l>
+<l n="87">Hane odi, semper quia nostros comperit actus:</l>
+<l n="88">Iam non insidias qui michi tendat erit.</l>
+<l n="89">Rem referam Petule: ‘Croceo tua subnuba nubet,</l>
+<l n="90">Vi tota sit ut id nitere; nitar ego.</l>
+<l n="91">Hostia retro steti, Violam testudo tenebat;</l>
+<l n="92">Sic Babio Viole, sic ea dixit ei:</l>
+<l n="93">Intulit adversa, latitans audita recepi:</l>
+<l n="94">« Det Deus hinc tollat! Plus gemo morte moram »’.</l>
+<l n="95">Ecce domus tenet hunc; quidnam gerat ibo videre.</l>
+<l n="96">Audio murmur ibi; murmura pondus habent ».</l>
+<l n="97"><pb n="256"/>« Ecce venit Croceus; Violam vult ducere nuptam.</l>
+<l n="98">Ducere vult Violam; me premat ense prius!</l>
+<l n="99">Fide Fodi, propera: bovis hinc procul eice fimum;</l>
+<l n="100">Spargat mundatam rite papyrus humum,</l>
+<l n="101">Ligna struant ignem, circumdent fena coronam;</l>
+<l n="102">Hinc sedem cumula, fulcra deinde loca.</l>
+<l n="103">Accelerato cocos, fac splendida cena paretur:</l>
+<l n="104">Macta gallinam! Sed nimis esse reor:</l>
+<l n="105">Dimidiam serva; Croceo pars altera detur;</l>
+<l n="106">Quale soles, sociis fac olus atque fabas.</l>
+<l n="107">Ecce bonus quadrans: eme panes, pocula, pisces.</l>
+<l n="108">Non opus est totum promere, prome tamen.</l>
+<l n="109">De thalamo Petula fac exeat hosque salutet;</l>
+<l n="110">Fac lateat Viola sitque reclusa sera!</l>
+<l n="111">Occurram vultusque bonos conabor habere:</l>
+<l n="112">Hospitibus vultus quis scit habere bonos? »</l>
+<l n="113">(cc O Babio, bubo bubone perosior omni,</l>
+<l n="114">Cum quadrante tuo feda sub antra fores!</l>
+<l n="115">O quales epule! Brevis ales dimidiatur:</l>
+<l n="116">Caulibus atque fabis quam bene stabit ymen!</l>
+<l n="117"><pb n="258"/>Semper eris quod eras: tribulus numquam feret uvas;</l>
+<l n="118">Cum fueris largus, fiet asellus equus »).</l>
+<l n="119">« En, video Croceum! Preit Entolus huncque sequuntur</l>
+<l n="120">Ventripotens Gulius et Bavo vasa vorans.</l>
+<l n="121">Bis duo! Quis feret hec? Legio fit. Ve Babioni!</l>
+<l n="122">Entolus et Croceus, Gulius atque Bavo.</l>
+<l n="123">Dent digiti numerum ne fallar: et unus et alter,</l>
+<l n="124">Tertius et quartus... vix numerare queo!</l>
+<l n="125">Dompne meus Croceus, valeas valeantque cohortes!</l>
+<l n="126">(Heu michi, dico ‘vale’! Dicere posse velim!</l>
+<l n="127">Os animum sequitur: Satane sinus esse recuso.</l>
+<l n="128">Det Deus emendem sitque faceta salus).</l>
+<l n="129">Pax tibi, paxque tuis! Felix sors vos tulit ad nos.</l>
+<l n="130">(Est bene! Non adeo rusticus est Babio!)</l>
+<l n="131">Non parce doleo vos huc tam raro venire.</l>
+<l n="132">(Trans Alpes vellem vos modo ferre gradus!)</l>
+<l n="133">Intremus. Sedite... male dixi; dico: ‘Sedete’.</l>
+<l n="134">Erro per insolitum gramatizare volens.</l>
+<l n="135"><pb n="260"/>Nosco tamen logicam: bene premeditando probabo</l>
+<l n="136">Quod Socrates Socrates et quod homo sit homo.</l>
+<l n="137">‘Care magister, ades’ ait unus, falsa locutus,</l>
+<l n="138">Dicere quem docui: ‘Care magistre, veni</l>
+<l n="139">Dentur aque manibus, infundite, ponite mensas!</l>
+<l n="140">Dompne, sedeto prior plebsque deinde tua.</l>
+<l n="141">Ferte fabas et olus: sociis sint fercula tanta;</l>
+<l n="142">Galline Croceo crus sit et ala cibus.</l>
+<l n="143">Cum satiatus erit, sibi tota superflua sumant</l>
+<l n="144">Entolus et socii, Gulius atque Bavo.</l>
+<l n="145">Entole, quando bibes? Bavo, non bibis? Ebibe, Guli!</l>
+<l n="146">Quam male vos bibitis! (In mea dampna loquor).</l>
+<l n="147">Dompne meus, comede! (Qui agis? Facito, precor, offas!</l>
+<l n="148">Ultimus, oro, cibus offa sit ista tibi!)</l>
+<l n="149">Tollite, suffecit. Date limpham more faceto;</l>
+<l n="150">Vult medicus lavacrum prandia queque sequi ».</l>
+<l n="151">« Quam petii repeto: Violam volo, nolo negetur!</l>
+<l n="152">Introeat, veniat, cur latet? » « Egra iacet ».</l>
+<l n="153">« Non timor est: veniat! » « Veniat. (Pax est et abibit) »</l>
+<l n="154"><pb n="262"/>« Egra iaces, Viola? Si potes, intro veni ».</l>
+<l n="155">« (Non venias utinaxn! Sis quolibet egrior egro,</l>
+<l n="156">Sed non ibis, habet femina si qua fidem) ».</l>
+<l n="157">Sit Croceo Viola: flos hunc, flos denotat illam;</l>
+<l n="158">Sit simili similis: consona nulla magis.</l>
+<l n="159">Non negat hoc Petula, non hoc nego ». « (Prospera nulla</l>
+<l n="160">Sint vobis, mulier fetida, serve male!)</l>
+<l n="161">Vis Croceum, Viola? » « Volo, si vis ». « Quid michi velle?</l>
+<l n="162">Quod vis ipse volo: hoc michi velie volo...</l>
+<l n="163">Fumus obest oculis nostris: hinc tollite fumum!</l>
+<l n="164">(Has lacrimas, Viola, tu facis esse michi!) »</l>
+<l n="165">« Sur gite! Scandamus. Viole substernite mulum.</l>
+<l n="166">Pax tibi sit, Babio, teque valere precor ».</l>
+<l n="167">( O, mala ‘pax’ nunc est egrumque ‘vale’ Babiom!</l>
+<l n="168">Vix vivo: latis passibus intro necem).</l>
+<l n="169">Hoc pateris, Petula? Soror eripitur tibi. Substas?</l>
+<l n="170">Defer Amazonia fortiter arma manu.</l>
+<l n="171">Curre, Fodi, pugna; funda stans eminus utar.</l>
+<l n="172">Cominus hos premite; saxa rotando sequar...</l>
+<l n="173"><pb n="264"/>Sistite! Non nisi tres sumus hic: mulier male fortis,</l>
+<l n="174">Pene puer Fodius, Babio pene senex».</l>
+<l n="175">« Quam procul a iaculis cornicia sunt Babionis!</l>
+<l n="176">Nunc didici facile vulnus habere minas.</l>
+<l n="177">Hostes si tales sensisses, Troia, maneres</l>
+<l n="178">Nec raperent Danai Tyndaridem Paridi! »</l>
+<l n="179">« Iam Violam violat Croceus ludumque bipertit,</l>
+<l n="180">Abdita iam tractat... Pelle nefanda nephas!</l>
+<l n="181">Vim pateris, Viola; sed vis est facta voluptas.</l>
+<l n="182">Non procul est etiam quod ‘que’ sit inter eos.</l>
+<l n="183">Quod posui tulit hic; sevi, sata messuit alter;</l>
+<l n="184">Excussi dumos, aucupat alter aves.</l>
+<l n="185">Vivo carens anima: tulit hanc, dum tollitur, illa.</l>
+<l n="186">Miror quod vivo non animatus homo.</l>
+<l n="187">Babio sum, non sum. Perii dudum, loquor atqui.</l>
+<l n="188">Babio more novo non ego sum quod ego:</l>
+<l n="189">In nichil ex nichilo redii. Vellem nichil esse.</l>
+<l n="190">Esse queror quicquam, nec querar esse nichil.</l>
+<l n="191">Femina feminei cordis non desinit esse:</l>
+<l n="192"><pb n="266"/>Non cor, at omnis habet femina corda duo.</l>
+<l n="193">Femina queque bicors linguam gerit ore bifurcam:</l>
+<l n="194">Ex Viola duplici talia disco loqui.</l>
+<l n="195">Quis Viole credat, et quis non crederet illi?</l>
+<l n="196">Non credat Croceus, si michi credit, ei.</l>
+<l n="197">Ut lumen tenebris sub noctibus obviat atris</l>
+<l n="198">Sic alie Petulam preposuere sibi.</l>
+<l n="199">Non Violam sequitur: hec fallax, illa fidelis;</l>
+<l n="200">Hec nox, illa dies; hec rubus, illa rosa;</l>
+<l n="201">Hec lupus, illa bidens; hec serpens, illa columba;</l>
+<l n="202">Hec levis, illa gravis; hec dolor, illa decus.</l>
+<l n="203">Sentibus hanc mediis genuit lupus, edidit aspis,</l>
+<l n="204">In medio baratri fovit Erinis eam.</l>
+<l n="205">O quam dissimiles! Hec iunior, illa senescens.</l>
+<l n="206">Trita magisque recens, plus que minusque decens.</l>
+<l n="207">Non genus ut genitrix, oleum sic promit amurcam,</l>
+<l n="208">Vina luem, tineam tela, latex glaciem.</l>
+<l n="209">Penelope Petula, non altera, pene sed ipsa;</l>
+<l n="210">Ipsa Pudicitia peneque maior ea.</l>
+<l n="211">Nil petulans Petula; nil mobile, nil leve sentit,</l>
+<l n="212"><pb n="268"/>Pene vir esse potest femina plena viro.</l>
+<l n="213">Penelope Petula pietate, pudore Sabina:</l>
+<l n="214">Lidia munda situ, Marcia fida fide.</l>
+<l n="215">Hane, Babio, recolas; huic federa debita solvas;</l>
+<l n="216">Totus in hanc pauses, amodo fidus ei ».</l>
+<l n="217">« Plebs, Babio, recitat Fodio Petulam patuisse</l>
+<l n="218">Hosque genu quarto connumerasse genus.</l>
+<l n="219">Pristina si memores, si mente moderna volutes,</l>
+<l n="220">A Fodio Fodium res probat esse procul:</l>
+<l n="221">Pauper erat Fodius, facie tenuis, pede nudus,</l>
+<l n="222">Crine malus, luteus corpore, veste lacer;</l>
+<l n="223">Mutatur subito: facie pinguis, pede comptus,</l>
+<l n="224">Crine decens, mundus corpore, veste nitens;</l>
+<l n="225">Splendidus incedit, humeros levat, ardua spectat;</l>
+<l n="226">Verbis magniloquus, actibus eximius.</l>
+<l n="227">Unde tot huic sumptus, tot symbola, fercula tanta?</l>
+<l n="228">Tot minimo pretio, tanta quis esse facit?</l>
+<l n="229"><pb n="270"/>Hec tua sunt, Babio! Tua non tibi Petula servat.</l>
+<l n="230">Hec, dum servit ei, dona satelles habet.</l>
+<l n="231">Dum sic servitur, male servitur Babioni! »</l>
+<l n="232">« Servitii talis sit maledictus honor!</l>
+<l n="233">Prava nimis Viola, Fodius peiora patravit;</l>
+<l n="234">Nescio quis peior: pravus uterque nimis.</l>
+<l n="235">Implumes alui nondum glutire scientes.</l>
+<l n="236">Nunc michi fit cuculus illa, fit ille Nero.</l>
+<l n="237">Abdita thesauri sic latro remunerat hospes;</l>
+<l n="238">Mus peram, gremium vipera, flamma sinum.</l>
+<l n="239">Sic trux Edippus, sic Iupiter invidus egit:</l>
+<l n="240">Hic gladio secuit, expulit ille patrem.</l>
+<l n="241">Inconcinna michi natalia fata dedisti.</l>
+<l n="242">Nesque michi, Lachesis, pollice fila truci.</l>
+<l n="243">Queque tuenda michi, nec me loca tuta tuentur,</l>
+<l n="244">Dum meus est hostis, quis michi fidus erit?</l>
+<l n="245"><pb n="272"/>O petulans Petula, Fodius fedissimus ille!</l>
+<l n="246">Sic mea consumunt; ultor amarus ero!</l>
+<l n="247">Iudicium sic fit: fur scandet, mecha cremetur;</l>
+<l n="248">Fur cruce, mecha rogis, hic prior, illa sequens.</l>
+<l n="249">Mille patet cubitis michi fraxinus arbor in hortis;</l>
+<l n="250">Antra sedent subtus; intus profunda palus.</l>
+<l n="251">Fune caput vinctus dabit hic spectacula plebi</l>
+<l n="252">Hic avibus discet pendula preda fore.</l>
+<l n="253">Ipse traham sursum: forsan, si traxerit alter,</l>
+<l n="254">Fraus erit et laxo fune perire nequit.</l>
+<l n="255">Si funem linquo, quoniam michi non bene fido...</l>
+<l n="256">(Babio, semper iners virque bovinus eris!)</l>
+<l n="257">Si sic funis abit, antris dabit arbor habendum.</l>
+<l n="258">Syrtibus exceptis, preda Carybdis erit.</l>
+<l n="259">Mitis ero Petule: deerit fraus, fure perempto;</l>
+<l n="260">Verbere corripiens, hanc superesse sinam ».</l>
+<l n="261">« En moriere, Fodi! Substa, funem cape collo! »</l>
+<l n="262">« Cur moriar? » « Causas ira referre vetat.</l>
+<l n="263">Siste, trahi patere! » « Quo sic trahar? » « In cruce pendes! »</l>
+<l n="264"><pb n="274"/>« Causa quid est? Debet causa preire necem ».</l>
+<l n="265">« Mechus es in Petulam ». « Nichil est! » « Vis igne probari? »</l>
+<l n="266">« Igne velis vel aqua, si magis illa placet ».</l>
+<l n="267">« Mechus es! » « Esse nego. Michi da me lege tueri;</l>
+<l n="268">Legem quemque sequi curia nulla vetat ».</l>
+<l n="269">« (Clara fides Fodii; non sic meruisse putabat;</l>
+<l n="270">Sed non fructificat punica mala salix.) »</l>
+<l n="271">« Per Terei planum, Celei per culmina iuro,</l>
+<l n="272">Iuro sacras per aras non fodit hanc Fodius! »</l>
+<l n="273">« Dextra det inde fidem; poterit michi sic satis esse ».</l>
+<l n="274">« Accipe, pande manum: dextra det inde fidem.</l>
+<l n="275">( O Deus, arte levi quam magna pericula vici!</l>
+<l n="276">Scit neque « bu » neque « ba » Babio, lingua bovis.</l>
+<l n="277">Pro luna patinam Fodius tibi, Babio, vendit:</l>
+<l n="278">Non fodit hanc Fodius, fodit eam Fodius!</l>
+<l n="279">Terra nec est Tereus, Celei mons celica nescit;</l>
+<l n="280">Est ara porcorum, respicit ara deos.</l>
+<l n="281"><pb n="276"/>Fallitur affirmans quod non sit fallere virtus:</l>
+<l n="282">Hic virtutis erat fallere scire michi.</l>
+<l n="283">Ut sibi prevideat, Petule loquar, in mala tanta:</l>
+<l n="284">Expectata solent pungere dampna minus).</l>
+<l n="285">Tanta tuli, Petula; vix est periisse remissum.</l>
+<l n="286">Fle, rixare, geme, ne patiaris idem ».</l>
+<l n="287">« Mecha tibi videor: ne des ita pabula farne!</l>
+<l n="288">Forsitan hos et eas, qualis es, esse putas.</l>
+<l n="288a">[De Viola taceo ne fedet numina sermo.</l>
+<l n="288b">Proh facinus! Meus est fedus uterque parens.]</l>
+<l n="289">Thais ego videor, studui magis esse Sabina;</l>
+<l n="290">Me similem similis Thaida, Gnato, putas.</l>
+<l n="291">Aut frenesi premeris, aut te letargus abegit,</l>
+<l n="292">Aut furis, aut Lethes infatuaris aquis.</l>
+<l n="293">Mens tua zelotipa te non sinit esse quietum:</l>
+<l n="294">Nec spem nec requiem suspiciosus habet.</l>
+<l n="295">Fama fide careat, que, cum volet, atra nivescunt,</l>
+<l n="296"><pb n="278"/>Cum volet hee eadem, Memnona vestit olor ».</l>
+<l n="297">« Ledere queso minus: populi loquor istud ab ore.</l>
+<l n="298">Mos est hic multis quod placet esse ratum.</l>
+<l n="299">Non falli doleo: decuit sic fallere famam:</l>
+<l n="300">Non volo non falli, nam bene fallor ego.</l>
+<l n="301">(Ficta ruina mali moneat mala vera caveri.</l>
+<l n="302">Palma fuisse michi non erit absque fore.</l>
+<l n="303">Est rea res venia: multis dedit ausa malorum;</l>
+<l n="304">Ausa dedit Niobe tardior ira dee.</l>
+<l n="305">Non scelus obturat ea que gemit; hic sacra iurat:</l>
+<l n="306">Post sacra postque fidem fur scelus audet idem.</l>
+<l n="307">Fallere quis nolit, redimens discrimina vite?</l>
+<l n="308">Ut vivat, dubitat perdere nemo fidem.</l>
+<l n="309">Nulla veretur amor: amor imperat, error obedit;</l>
+<l n="310">Nil impossibile, nil grave terror ei.</l>
+<l n="311">Non Paridi flammas clades minuere recentes,</l>
+<l n="312">Non patris aut Troie, sive ruina sui.</l>
+<l n="313">Quod iuvat omne libet, nec abit transacta voluptas:</l>
+<l n="314"><pb n="280"/>Stat sibi docta sui semper habere fomen.</l>
+<l n="315">Rem semel expertos nil exterrebit ab illa;</l>
+<l n="316">Quodque magis timeo copia furta facit...</l>
+<l n="317">Que modo luna novat, cum cornua plena coibunt,</l>
+<l n="318">Arte nova functus, criminis ultor ero!)</l>
+<l n="319">Ibo michi Soloen. Sit cura, Fodi, tibi rerum.</l>
+<l n="320">Esto vigil: pascit languida cura lupum.</l>
+<l n="321">Quando queam redeam ». « (Nequeas, rogo, mille per annos!</l>
+<l n="322">Nil nisi nomen eat, Babio, retro tuum!) »</l>
+<l n="323">« (Hic michi sit requies, inter dumeta sub hortis,</l>
+<l n="324">Donec in antipodes sol cadat atque dies.</l>
+<l n="325">Tunc michi surgenti sit iter retro nocte sub atra;</l>
+<l n="326">Tunc opus est solita calliditate frui ».</l>
+<l n="327">« Nox fit. Abest Babio: cessit prope, mane redibit.</l>
+<l n="328">Non sit iners tempus, dum michi cuncta favent.</l>
+<l n="329">Nox iter ingeminet, noctem Titana reducat,</l>
+<l n="330">Quam dedit Almene, dum favet illa Iovi ».</l>
+<l n="331"><pb n="282"/>Noctis adest medium, sunt summa silentia rebus:</l>
+<l n="332">Nunc tuti recubant, nunc michi fata favent.</l>
+<l n="333">Ibo. Foramen erit: speculabor; luna iuvabit.</l>
+<l n="334">En video: loculus non habet eius eum!</l>
+<l n="335">Sunt simul! Et quid erit? Artavum porto fidelem:</l>
+<l n="336">Det Deus ausa michi, prestet acumen ei!</l>
+<l n="337">Captus erit Fodius. Captus non totus abibit:</l>
+<l n="338">Mecum devenient funda petreque simul!</l>
+<l n="339">Omen erit: sternuto semel, negat esse secundo...</l>
+<l n="340">Nunc timeo: levia non leve pondus habent ».</l>
+<l n="341">« Quid foris est, Petula? Strepit. Audi: naribus efflat.</l>
+<l n="342">Numquid adest Babio? Non ego fallor: adest!</l>
+<l n="343">Tuta cuba. Surgam: feret ut parat et minuetur</l>
+<l n="344">Sordida barba pilis atque cruore latus.</l>
+<l n="345">Quis strepit exterius, secus ostia? Currite: fur est!</l>
+<l n="346"><pb n="284"/>Tegula, rumpe moras! Effugit. Olla, prei!</l>
+<l n="347">Furcifer, huc cedes! Vellus michi barba relinquet.</l>
+<l n="348">Istud ‘aveto’ cape! Postera flagra dabunt.</l>
+<l n="349">Clava salutet eum! Lateri servite, flagella!</l>
+<l n="350">Nos turbare volens, ut sitit ipse bibat</l>
+<l n="351">Ultra quam satis est ». « Babio sum; parcite! » « Non es.</l>
+<l n="352">Soloen esse nequit et simul hic et ibi ».</l>
+<l n="353">« Babio sum: redii ». « Cur stas foris? » « Hic requievi</l>
+<l n="354">Vos turbare cavens, et male turbor ego ».</l>
+<l n="355">« Cautus eris numquam. Semper, Babio, sapis eque.</l>
+<l n="356">Posset ab ignaris nunc tibi vita rapi;</l>
+<l n="357">Et nisi cessassem, fieret. Sed parcius egi.</l>
+<l n="358">(Certe quam poteram non minus acer eram).</l>
+<l n="359">Semper cum lacrimis malefacta domum rediere:</l>
+<l n="360">Raro fraus nocuit, postea nulla gemens.</l>
+<l n="361">Surge, subi thalamum. Requiem cape. Credulus esto</l>
+<l n="362">Et, qua nemo viget, suspicione care.</l>
+<l n="363"><pb n="286"/>Frustra venaris: labor est, sed captio nulla;</l>
+<l n="364">Nodus erat cirpi fraus mea ficta tibi.</l>
+<l n="365">Felle columba caret et olor nigredine corvi,</l>
+<l n="366">Et cirpus nodis, et mea facta dolis ».</l>
+<l n="367">« (Non nocuisse libet, dum non nocuisse licebit,</l>
+<l n="368">Res non posse minor, quando licebit, erit.</l>
+<l n="369">Experiere dolos si stas virtutis ad ictus.</l>
+<l n="370">Par virtute puto vincere sive dolo.</l>
+<l n="371">Sive sues ostro, seu testas cinxeris auro,</l>
+<l n="372">Nec sus sorde caret, nec lue testa luti;</l>
+<l n="373">Nec mitis serpens, nec erit vulpecula simplex,</l>
+<l n="374">Nec Fodium credo posse carere dolo.</l>
+<l n="375">Que doleo duo sunt: pudor uxoris, mea dampna;</l>
+<l n="376">Me doleo plagas hanc subiisse nephas.</l>
+<l n="377">Nunc michi more novo placet ultio, mense peracto:</l>
+<l n="378">Nunc volo cum sociis fortis adesse dolis.</l>
+<l n="379">Herent sola metu, sunt agmina tuta viarum;</l>
+<l n="380"><pb n="288"/>Victus eram solus, agmine victor ero).</l>
+<l n="381">Vado, Fodi, Soloen, rediturus ad orgia Bachi;</l>
+<l n="382">Esto vigil: sit agri, sit tibi cura domus ».</l>
+<l n="383">« (Illa quibus redeas tunc fiant orgia Baebi!</l>
+<l n="384">Cum claras fidicen noster asellus erit.</l>
+<l n="385">Curent fata domum, dominam curabo tueri:</l>
+<l n="386">Dum dees, incultus non erit eius ‘ager’) ».</l>
+<l n="387">« (En veniunt socii). Res est ita: ferte iuvamen.</l>
+<l n="388">Verus amor quis sit scire necesse facit.</l>
+<l n="389">Hac iter, hic latebre, loca sunt hee cognita nulli...</l>
+<l n="390">(Sit locus hic melior quam fuit ille michi!</l>
+<l n="391">Ante rui pressusque fui; labor hinc, dolor inde:</l>
+<l n="392">Dum capto capior, predoque preda trahor.</l>
+<l n="393">Repulit ars artem: foveam fecique tulique.</l>
+<l n="394">Dum volo fraudari, corruo fraude pari.</l>
+<l n="395">Nunc Auster Boree succedit et aura procelle</l>
+<l n="396">Et risus lacrimis et bona fata malis.</l>
+<l n="397">Persequar incestum: tibi milito, casta Diana;</l>
+<l n="398"><pb n="290"/>Protege, si qua potes, militis arma tui!</l>
+<l n="399">Cede, potens celo, Styge, silvis, ordine trino,</l>
+<l n="400">Cede, soror Solis, filia cede Iovis!)</l>
+<l n="401">Surgite! Ter cantum galli cecinere perosum.</l>
+<l n="402">Proxima nos mater Memnonis ire monet.</l>
+<l n="403">Iam ludo fessi sompno cubuere repressi:</l>
+<l n="404">Fiam Vulcanus, Mars hio et illa Venus.</l>
+<l n="405">Hinc dolor, hinc plausus: plausus michi sit, dolor illi,</l>
+<l n="406">Cum duo de trinis planget adempta sibi.</l>
+<l n="407">Hic firmate gradus, caute moderabor agendo:</l>
+<l n="408">Incertos casus impetus omnis habet.</l>
+<l n="409">Intima queque notans, oculis scrutabor et aure:</l>
+<l n="410">Insidias oculus quas nequit, auris habet ».</l>
+<l n="411">« Surgo, nimis moror. Hinc eamus: vir adest tuus et plebs.</l>
+<l n="412">Nunc utinam michi sint dolia plena dolis!</l>
+<l n="413">Eger ego moriar. Utinam Babio rediisset!</l>
+<l n="414">Plus gemo morte mori nulla locutus ei.</l>
+<l n="415"><pb n="292"/>Heu heu, quam fragilis est nostre gratia vite!</l>
+<l n="416">Spuma, sopor, fumus, flos, cinis aura sumus!</l>
+<l n="417">Nunc stat et abstat homo; flat et efflat; floret et aret;</l>
+<l n="418">Incipit et teritur: sunt ea pene simul.</l>
+<l n="419">Febre premor nimia, Babio cum cessit oborta;</l>
+<l n="420">Ex tunc usque modo me tenet iste locus ».</l>
+<l n="421">« Ite domum, vici! Subit ultima: nil nisi mors est.</l>
+<l n="422">Venimus ad feretrum. Vicimus. Ite domum! »</l>
+<l n="423">« (Est bonus iste dolus. Evasi: fallitur hostis.</l>
+<l n="424">Ypocrisim decus hic religionis habet) ».</l>
+<l n="425">« Sum felix dives: non rex ita, non ita cives.</l>
+<l n="426">Quem nece plus odi, nunc moriere, Fodi!</l>
+<l n="427">Dum cadis, ascendi; premeris dum morte, revixi;</l>
+<l n="428">Dum raperis, redii; crux tua palma michi.</l>
+<l n="429"><pb n="294"/>Quod volo nunc video: contra spem sumo quod opto;</l>
+<l n="430">Amplector quod amo; quod cupio teneo.</l>
+<l n="431">Nunc risum flebis; tenebras tenebrose fovebis;</l>
+<l n="432">In patria Lethes nunc sata prava metes.</l>
+<l n="433">Vel Titii volucrem, vel ages Ixionis orbem,</l>
+<l n="434">Vel sub aquis sitiens, Tantalus esse feres.</l>
+<l n="435">Babio, nunc intres: sunt omnia tuta deinceps.</l>
+<l n="436">Quicquid ages fas est: insidiator abest.</l>
+<l n="437">Surge, soror! Fodio sudaria fac morienti.</l>
+<l n="438">Surge, morare nichil. Fodius efflat; ades! »</l>
+<l n="439">« (Prestolare parum; non tam cito! Tam prope non est.</l>
+<l n="440">Verbum quod nolles eloquar ante tibi:</l>
+<l n="441">Quo te concludam, dabit entimema sophisma</l>
+<l n="442">Et quod non falles, tale sophisma feres) ».</l>
+<l n="443">«Surge! » « Quis es?» «Babio». « Quis Babio?» «Vir tuus hic est».</l>
+<l n="444">«Quid facis hic? Fur est! Perdor! Adesto, Fodi!»</l>
+<l n="445"><pb n="296"/>«Ecce! Quis hic?» «Fur est». «Babio sum!» «Babio non es.</l>
+<l n="446">Mechus es et Fodio pendula membra dabis».</l>
+<l n="447">« Desine, sum Babio! » « Nondum sunt orgia Bachi;</l>
+<l n="448">Tunc Babio rediet. Mechus es: ausa lues! »</l>
+<l n="449">« Lumine fac videas! » « Non est opus addere lumen:</l>
+<l n="450">Id scio corde tenus, Babio nullus adest.</l>
+<l n="451">Nunc eris eclipsis. Non ludes amodo ternis:</l>
+<l n="452">Cimbala sola dabis, nolo nocere magis ».</l>
+<l n="453">« Ve michi! Nunc morior ». « Fur est. Accendite lumen!</l>
+<l n="454">Proh dolor! Est Babio! Stulte vir, unde venis?</l>
+<l n="455">Quando miser sapies? Nec erit citharedus asellus,</l>
+<l n="456">Nec bos docta loquens, nec Babio sapiens.</l>
+<l n="457">Fortunatus eras, quod te non lesimus ultra ».</l>
+<l n="458">« Ultra quis ledat? Est nimis ista queri ».</l>
+<l n="459">« Tantula dampna gemis! Medica sum doctus in arte:</l>
+<l n="460">Sanatum leviter tam leve vulnus erit ».</l>
+<l n="461">« Est leve queque loqui, sed non hoc lege probatur:</l>
+<l n="462"><pb n="298"/>Non sapit incolumis, triste quod egei- habet.</l>
+<l n="463">( O rea res meretrix! Res rerum pessima leno!</l>
+<l n="464">Non est quo careat ullus in orbe dolus!</l>
+<l n="465">Tam mala nulla mala, quam copia longa malorum.</l>
+<l n="466">Angue diu socio nemo pericla cavet.</l>
+<l n="467">Predo michi coniunx, lictor meus est michi servus;</l>
+<l n="468">Hec dolor, ille dolus; hec lupus, ille leo;</l>
+<l n="469">Hee tenet, ille ligat; hec deicit, ille coartat;</l>
+<l n="470">Hec premit, ille ferit; hec necat, ille terit).</l>
+<l n="471">Currus et auriga michi. Sic ferar ad loca sancta:</l>
+<l n="472">Facta priora volo claudere fine bono ».</l>
+<l n="473">« Tam cito nos linques?» « Doleo vos sero relinqui.</l>
+<l n="474">Nam modo malo fugam quam magis arta pati ».</l>
+<l n="475">« Fle domus et Petula! Monachus fit Babio: flete!</l>
+<l n="476">(Donec eum revocem, non rediturus eat.)</l>
+<l n="477">O frater Babio, quantum michi flendus abibis!</l>
+<l n="478">(Hi fletus faciunt gaudia magna michi) ».</l>
+<l n="479"><pb n="300"/>« Ecce, Fodi, Petulam tibi do. Nunc utere votis.</l>
+<l n="480">Experto crede nostraque fata time.</l>
+<l n="481">Croceus et Viola valeant et vos valeatis,</l>
+<l n="482">Felices evo, germine, divitiis.</l>
+<l n="483">Babio testis adest; hec ultima verba tenete:</l>
+<l n="484">Sunt incredibiles uxor, alumpna, cliens ».</l>
+</lg></div>
+</body></text>
+</TEI>
+</teiCorpus>
