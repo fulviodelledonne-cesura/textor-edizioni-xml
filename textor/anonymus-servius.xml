@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Servius,</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-27">Generato da Textor 3.0.2 il 2026-12-27</date>
+    <idno type="URI">https://www.cesura.info/textor/anonymus-servius</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000470">Marii Servi Honorati, Centimeter, a cura di M. Elice, Hildesheim 2013 (CGL 9).</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Servius,: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-877, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); transcodifica di base da rtf a xml-tei: Piero Colombo - Step srl; Testo: Marinone, GL-CD adeguato su edizione Elice; Adeguamento testo su nuova edizione: Alice Borgna; Controllo marcatura XML-TEI: Alice Borgna. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: Marii Servi Honorati, Centimeter, a cura di M. Elice, Hildesheim 2013 (CGL 9).</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1">
+   <head>Marii Servii Honorati Grammatici <lb/> CENTIMETER</head>
+   <div type="section">
+    <p>
+     <milestone unit="page" n="p. 456 vol. IV Keil"/>
+     <milestone unit="row" n="riga 3 vol. IV Keil"/> Clarissimo Albino Seruius grammaticus. </p>
+    <p> Tibi hunc libellum, praetextatorum decus Albine, deuoui. Nam licet patris auique, quibus
+     maximam reuerentiam litterae debent, cottidie urgearis exemplo ibique pubescas, quo uelut ad
+     Musarum sacraria uenitur, non tamen caelo suo tantum numina perfruuntur, saepe humiles lucos ac
+     uilia pauperum tecta subierunt. Quare laboris mei uelim faueas uoto, indulgeas audaciae. Quod
+     si secus cesserit, in cupiditatem deuotionis interpretabor euentum placendi. Vale.<milestone unit="page" n="p. 457 vol. IV Keil"/>
+    </p>
+   </div>
+   <div type="section">
+    <p>
+     <label>1</label> Licet audacter, non tamen ineleganter, hunc libellum qui uolet
+     centimetrum nominabit. Tot enim metrorum digessi quanta potui breuitate, rationem omittens, quo
+     quidque nascatur ex genere, qua scansionum diuersitate caedatur, quae res plus confusionis quam
+     utilitatis habet. sed lecturo haec fere generaliter scienda sunt: <lb/>
+     <label>2</label> finalem syllabam in omnibus metris indifferenter accipi;
+      <label>3</label> solutionem esse, cum pro longa syllaba duae breues ponuntur; <lb/>
+     <label>4</label> loca inparia dici primum, tertium, quintum et deinde, paria uero
+     secundum, quartum, sextum et deinde; <lb/>
+     <label>5</label> penthemimeren esse, cum duos pedes sequitur syllaba quae partem
+     terminat orationis; hephthemimeren uero, cum tres pedes similiter sequitur syllaba; <lb/>
+     <label>6</label> catalecticum uersum dici, cui syllaba una deest; brachycatalectum,
+     cui duae; hypercatalectum, cui una superest; acatalectum, qui legitimo fine concluditur;<lb/>
+     <label>7</label> monometrum uel dimetrum uel trimetrum uersum in iambicis,
+     trochaicis,, anapaesticis metris per pedes duplices conputari, in ceteris per simplices; <lb/>
+     <label>8</label> metra uel a pedibus nomen accipere, uel a rebus quae
+     describuntur, uel ab inuentoribus, uel a frequentatoribus, uel a numero syllabarum;
+      <lb/><label>9</label> eaque esse octo principalia, iambicum, trochaicum,
+     dactylicum, anapaesticum, choriambicum, antispasticum, ionicum a maiore, ionicum a minore, de
+     quibus carptim tractabimus, eligentes ea quae ad palmam lyrae perducit uoluptas. </p>
+   </div>
+   <div type="section">
+    <head><hi rend="bold"> De iambicis</hi></head>
+    <p> Metra iambica locis inparibus quinque recipere possunt pedes, <milestone unit="page" n="p. 458 vol. IV Keil"/> iambum tribrachum spondeum dactylum anapaestum, locis autem paribus
+     tantum iambum uel tribrachum, et apud comicos frequenter anapaestum, ita tamen ut multarum
+     breuium iunctura uitetur. Sed ex multis tredecim usui tradenda subieci. </p>
+    <p>
+     <label>1</label> De aristophanio. Aristophanium constat monometro hypercatalecto,
+     ut est hoc: <lb/> ‛ualles per imas’. <lb/>
+    </p>
+    <p>
+     <label>2</label> De euripidio. Euripidium constat dimetro brachycatalecto, ut est
+     hoc:<lb/> ‛Aiax furit dolens’. </p>
+    <p>
+     <label>3</label> De anacreontio. Anacreontium constat dimetro catalectico, ut est
+     hoc:<lb/> ‛dissolue Baccha crines’. </p>
+    <p>
+     <label>4</label> De archilochio. Archilochium constat dimetro acatalecto, ut est
+     hoc: <lb/> ‛serena lux micat polo’. </p>
+    <p>
+     <label>5</label> De alcaico. Alcaicum constat dimetro hypercatalecto, ut est hoc:
+     <lb/> ‛amant uenena parricidae’. </p>
+    <p>
+     <label>6</label> De alcmanio. Alcmanium constat trimetro brachycatalecto, ut est
+     hoc:<lb/> ‛spernis decorae uirginis torum’. </p>
+    <p>
+     <label>7</label> De hipponactio. Hipponactium constat trimetro catalectico, ut est
+     hoc:<lb/> ‛doctis Thalia uatibus fauebit’. </p>
+    <p>
+     <label>8</label> De archilochio. Archilochium constat trimetro acatalecto, ut est
+     hoc:<lb/> ‛Martem fatigat prodigus uitae furor’. </p>
+    <p>
+     <label>9</label> De hipponactio. Hipponactium constat trimetro acatalecto claudo,
+     ut est hoc:<lb/> ‛pauper poeta nescit antra Musarum’. </p>
+    <p>
+     <label>10</label> De anacreontio. Anacreontium constat trimetro hypercatalecto, ut
+     est hoc:<lb/> ‛amor puellae pectus inprobe fatigat’. </p>
+    <p>
+     <label>11</label> De aristophanio. Aristophanium constat tetrametro
+     brachycatalecto, ut est hoc: <lb/> ‛marcent lucernae, sol propinquat, non tamen uacas’. </p>
+    <p>
+     <label>12</label> De aristophanio. Aristophanium constat tetrametro catalectico,
+     ut est hoc: <milestone unit="page" n="p. 459 vol. IV Keil"/>
+     <lb/>‛portum petamus, aura lassat, uela solue malo’. </p>
+    <p>
+     <label>13</label> De anacreontio. Anacreontium constat tetrametro acatalecto, ut
+     est hoc:<lb/> ‛hic finis est, iambe, salue, uindicis doctor meli’. </p>
+   </div>
+   <div type="section">
+    <head>
+     <hi rend="bold"> De trochaicis</hi>
+    </head>
+    <p> Metra trochaica locis inparibus hos recipiunt pedes, trochaeum tribrachum et non numquam
+     dactylum, locis uero paribus cum his quos memoraui spondeum et anapaestum. Sed ex plurimis
+     tredecim usui tradenda subieci. </p>
+    <p>
+     <label>1</label> De pancratio. Pancratium constat monometro hypercatalecto, ut est
+     hoc:<lb/> ‛auctor optimus’. </p>
+    <p>
+     <label>2</label> De ithyphallico. Ithyphallicum constat dimetro brachycatalecto,
+     ut est hoc:<lb/> ‛Bacche iunge tigres’. </p>
+    <p>
+     <label>3</label> De euripidio. Euripidium constat dimetro catalectico, ut est
+     hoc:<lb/> ‛uultur altius uolat’. </p>
+    <p>
+     <label>4</label> De alcmanio. Alcmanium constat dimetro acatalecto, ut est
+     hoc:<lb/> ‛fistula canit subulcus’. </p>
+    <p>
+     <label>5</label> De bacchylidio. Bacchylidium constat dimetro hypercatalecto, ut
+     est hoc: <lb/> ‛floribus corona texitur’. </p>
+    <p>
+     <label>6</label> De sapphico. Sapphicum constat trimetro brachycatalecto, ut est
+     hoc: <lb/> ‛rex paterque Iuppiter deorum’. </p>
+    <p><label>7</label> De archilochio. Archilochium constat trimetro catalectico, ut
+     est hoc:<lb/> ‛nox amoris et quietis conscia’. </p>
+    <p>
+     <label>8</label> De sotadico. Sotadicum constat trimetro acatalecto, ut est
+     hoc:<lb/> ‛arua sicca Nilus intrat, ite laeti’. </p>
+    <p>
+     <label>9</label> De sapphico. Sapphicum constat trimetro hypercatalecto, ut est
+     hoc:<lb/> ‛splendet aurum, gemma fulget, forma sed placet’. </p>
+    <p>
+     <label>10</label> De sotadico. Sotadicum constat tetrametro brachycatalecto, ut
+     est hoc:<lb/> ‛Thracium nefas renarrat cantitans hirundo’.<milestone unit="page" n="p. 460 vol. IV Keil"/>
+    </p>
+    <p>
+     <label>11</label> De archilochio. Archilochium constat tetrametro catalectico, ut
+     est hoc:<lb/> ‛tolle thyrsos, aera pulsa, iam Lyaeus aduenit’. </p>
+    <p><label>12</label> De hipponactio. Hipponactium constat tetrametro catalectico
+     claudo, ut est hoc:<lb/> ‛pelle tonsis terga ponti, uela tende, pergamus’. </p>
+    <p>
+     <label>13</label> De anacreontio. Anacreontium constat tetrametro acatalecto, ut
+     est hoc:<lb/> ‛parce iam Camena uati, parce iam sacro furori’. </p>
+   </div>
+   <div type="section">
+    <head>
+     <hi rend="bold"> De dactylicis</hi>
+    </head>
+    <p> Metra dactylica principaliter constant dactylo, recipiunt tamen et spondeum. Sed ex plurimis
+     haec decem et nouem usui tradenda, subieci. </p>
+    <p>
+     <label>1</label> De adonio. Adonium constat dimetro catalectico, ut est hoc:<lb/>
+     ‛fundite fletus’. </p>
+    <p>
+     <label>2</label> De hymenaico. Hymenaicum constat dimetro acatalecto, ut est
+     hoc:<lb/> ‛tibia personet’. </p>
+    <p>
+     <label>3</label> De archilochio. Archilochium constat dimetro hypercatalecto, ut
+     est hoc:<lb/> ‛garrula uenit auis’. </p>
+    <p>
+     <label>4</label> De alcmanio. Alcmanium constat trimetro catalectico, ut est
+     hoc:<lb/> ‛tundite pectora palmis’. </p>
+    <p>
+     <label>5</label> De simonidio. Simonidium constat trimetro acatalecto, ut est
+     hoc:<lb/> ‛indue pallia Serica’. </p>
+    <p>
+     <label>6</label> De alcmanio. Alcmanium constat trimetro hypercatalecto, ut est
+     hoc:<lb/> ‛lurida brachia cur retegis?’ </p>
+    <p>
+     <label>7</label> De archilochio. Archilochium constat tetrametro catalectico, ut
+     est hoc:<lb/> ‛arent solstitio sola terrae’. </p>
+    <p>
+     <label>8</label> De alcmanio. Alcmanium constat tetrametro acatalecto, ut est
+     hoc:<lb/> ‛uirgo decens comulas religa tibi’. </p>
+    <p>
+     <label>9</label> De alcmanio. Alcmanium constat tetrametro hypercatalecto, ut est
+     hoc: <milestone unit="page" n="p. 461 vol. IV Keil"/>
+     <lb/> ‛uita quieta nimis caret ingenio’. </p>
+    <p>
+     <label>10</label> De stesichorio. Stesichorium constat pentametro catalectico, ut
+     est hoc:<lb/> ‛Marsya cede deo, tua carmina flebis’. </p>
+    <p>
+     <label>11</label> De simonidio. Simonidium constat pentametro acatalecto, ut est
+     hoc:<lb/> ‛Parthenopaeus erat puer Arcadiae decus’. </p>
+    <p>
+     <label>12</label> De choerilio. Choerilium constat pentametro hypercatalecto, ut
+     est hoc:<lb/> ‛pulchra puella comas ambit sibi palmitibus’. </p>
+    <p><label>13</label> De heroico. Heroicum constat hexametro catalectico, ut est
+     hoc:<lb/> ‛uulnera bella tubae numero donantur Homeri’. </p>
+    <p>
+     <label>14</label> De bucolico. Bucolicum constat hexametro catalectico, ita ut
+     quartus dactylus partem determinet orationis, ut est hoc:<lb/> ‛rustica siluestres resonat bene
+     fistula cantus’. </p>
+    <p>
+     <label>15</label> De ibycio. Ibycium constat hexametro acatalecto, ut est
+     hoc:<lb/> ‛sidera pallida diffugiunt face territa luminis’. </p>
+    <p>
+     <label>16</label> De alcmanio. Alcmanium constat hexametro hypercatalecto, ut est
+     hoc:<lb/> ‛alma Venus Paphon ingreditur, rosa luceat ex adytis’. </p>
+    <p>
+     <label>17</label> De stesichorio. Stesichorium constat heptametro catalectico, ut
+     est hoc:<lb/> ‛Aeacides iuuenis trahit Hectora, plangite Pergama Troes’. </p>
+    <p>
+     <label>18</label> De ibycio. Ibycium constat heptametro acatalecto, ut est
+     hoc:<lb/> ‛carmina docta Thalia canit, properantius huc ades, o puer’. </p>
+    <p>
+     <label>19</label> De ibycio. Ibycium constat heptametro hypercatalecto, ut est
+     hoc:<lb/> ‛uersiculos tibi dactylicos cecini, puer optime, quos facias’. </p>
+   </div>
+   <div type="section">
+    <head>
+     <hi rend="bold"> De anapaesticis</hi>
+    </head>
+    <p> Metra anapaestica principaliter constant anapaesto; recipiunt tamen frequenter spondeum,
+     raro proceleumaticum, apud comicos autem etiam dactylum, saepiusque ultima cum superest
+     syllaba, in duas soluitur breues. Sed ex plurimis haec tredecim usui tradenda subieci. </p>
+    <p>
+     <label>1</label> De threnico. Threnicum constat monometro acatalecto, ut est
+     hoc:<lb/> ‛calidum iubar est’. <milestone unit="page" n="p. 462 vol. IV Keil"/></p>
+    <p>
+     <label>2</label> De chorico. Choricum constat monometro hypercatalecto, ut est
+     hoc: ‛animus male fortis’. </p>
+    <p>
+     <label>3</label> De aristophanio. Aristophanium constat dimetro brachycatalecto,
+     ut est hoc: ‛uenit optima Calliope’. </p>
+    <p>
+     <label>4</label> De paroemiaco. Paroemiacum constat dimetro catalectico, ut est
+     hoc:<lb/> ‛aditum Veneris fuge uirgo’. </p>
+    <p>
+     <label>5</label> De pindarico. Pindaricum constat dimetro acatalecto, ut est
+     hoc:<lb/> ‛fuge moenia iam Telamoniade’. </p>
+    <p>
+     <label>6</label> De alcmanio. Alcmanium constat dimetro hypercatalecto, ut est
+     hoc:<lb/> ‛tremulum mare molliflua nitet aura’. </p>
+    <p>
+     <label>7</label> De archebulio. Archebulium constat dimetro acatalecto et
+     palimbacchio, ut est hoc:<lb/> ‛dea somnifero uaga curriculo relucet’. </p>
+    <p>
+     <label>8</label> De pindarico. Pindaricum constat trimetro brachycatalecto, ut est
+     hoc:<lb/> ‛medium rapido mare Thybris adit fluuio’. </p>
+    <p>
+     <label>9</label> De alcmanio. Alcmanium constat trimetro catalectico, ut est
+     hoc:<lb/> ‛date Pierides mihi carmina doctiloquorum’. </p>
+    <p>
+     <label>10</label> De stesichorio. Stesichorium constat trimetro acatalecto, ut est
+     hoc:<lb/> ‛iacet in thalamo tibi uirgo decens Veneris specie’. </p>
+    <p>
+     <label>11</label> De simonidio. Simonidium constat trimetro hypercatalecto, ut est
+     hoc:<lb/> ‛tuba terribili procul aere sonat, clipeum quate miles’. </p>
+    <p>
+     <label>12</label> De alcmanio. Alcmanium constat tetrametro brachycatalecto, ut
+     est hoc:<lb/> ‛sua munera fert Venus alma rosas iuueni Cinyreiadae’. </p>
+    <p>
+     <label>13</label> De aristophanio. Aristophanium constat tetrametro catalectico,
+     ut est hoc:<lb/> ‛date uina mihi, date serta, iuuat dare tempora tota Lyaeo’. <milestone unit="page" n="p. 463 vol. IV Keil"/></p>
+   </div>
+   <div type="section">
+    <head>
+     <hi rend="bold"> De choriambicis</hi>
+    </head>
+    <p> Metra choriambica principaliter constant choriambo; uerum quod durius suo pede claudantur,
+     accipiunt in fine antibacchum. Sed ex multis haec quattuor usui tradenda subieci. </p>
+    <p>
+     <label>1</label> De aristophanio. Aristophanium constat monometro et antibaccho,
+     ut est hoc:<lb/> ‛purpureos tyrannos’. </p>
+    <p>
+     <label>2</label> De anacreontio. Anacreontium constat dimetro et antibaccho, ut
+     est hoc:<lb/> ‛Vergilius Mantua quem creauit’. </p>
+    <p>
+     <label>3</label> De sapphico. Sapphicum constat trimetro et antibaccho, ut est
+     hoc:<lb/> ‛dulcisonae Pierides uersifico fauete’. </p>
+    <p>
+     <label>4</label> De callimachio. Callimachium constat tetrametro et antibaccho, ut
+     est hoc: ‛armipotens Mars genitor Romulidarum uenias precamur’. </p>
+   </div>
+   <div type="section">
+    <head>
+     <hi rend="bold"> De antispasticis</hi>
+    </head>
+    <p> Metra antispastica principaliter constant antispasto; uerum saepe prima parte, qua iambum
+     tenent, spondeum libenter accipiunt. Sed ex plurimis quattuor usui tradenda subieci. </p>
+    <p>
+     <label>1</label> De panico. Panicum constat trimetro brachycatalecto, ut est
+     hoc:<lb/> ‛Fauni semideum numen adest’. </p>
+    <p>
+     <label>2</label> De anacreontio. Anacreontium constat trimetro catalectico, ut est
+     hoc:<lb/> ‛curas mitificant dona Lyaei’. </p>
+    <p>
+     <label>3</label> De alcaico. Alcaicum constat tetrametro brachycatalecto, ut est
+     hoc: ‛Maecenas atauis Lydia quos fert genite’. </p>
+    <p>
+     <label>4</label> De anacreontio. Anacreontium constat tetrametro catalectico, ut
+     est hoc: ‛infandum tetigit sidera carmen magicorum’.<milestone unit="page" n="p. 464 vol. IV Keil"/>
+    </p>
+   </div>
+   <div type="section">
+    <head>
+     <hi rend="bold"> De ionicis a maiore</hi>
+    </head>
+    <p> Metra ionica a maiore principaliter constant ionico suo; uerum tamen et diiambum et
+     ditrochaeum non recusant solutionemque patienter admittunt. Sed ex plurimis tria usui tradenda
+     subieci. <lb/>
+     <label>1</label> De hipponactio. Hipponactium constat dimetro brachycatalecto, ut
+     est hoc:<lb/> ‛palmam cape uictor’. </p>
+    <p>
+     <label>2</label> De praxillio. Praxillium constat trimetro brachycatalecto, ut est
+     hoc:<lb/> ‛fortis iuuenis sume coronam’. </p>
+    <p>
+     <label>3</label> De sotadico. Sotadicum constat tetrametro brachycatalecto, ut est
+     hoc:<lb/> ‛salpinx cane, tempus fugit, intende laborem’. </p>
+   </div>
+   <div type="section">
+    <head>
+     <hi rend="bold">De ionicis a minore</hi>
+    </head>
+    <p> Metra ionica a minore principaliter gaudent ionico suo ac raro alterius pedis patiuntur
+     accessum. Sed ex plurimis sex usui tradenda subieci. <lb/><label>1</label> De
+     timocreontio. Timocreontium constat dimetro catalectico, ut est hoc:<lb/> ‛rosa ueris
+     specimen’. </p>
+    <p>
+     <label>2</label> De anacreontio. Anacreontium constat dimetro acatalecto, ut est
+     hoc: ‛sapientes Amor odit’. </p>
+    <p>
+     <label>3</label> De anacreontio. Anacreontium constat trimetro catalectico, ut est
+     hoc: ‛fuge, uirgo, fuge munus Veneris’. </p>
+    <p>
+     <label>4</label> De Sapphico. Sapphicum constat trimetro acatalecto, ut est
+     hoc:<lb/> ‛sonat alta trabe fixus tibi nidus’. </p>
+    <p>
+     <label>5</label> De phrynichio. Phrynichium constat tetrametro catalectico, ut est
+     hoc: ‛tibi ueris fero donum, sola quod dant Veneri’. </p>
+    <p><label>6</label> De alcmanio. Alcmanium constat tetrametro acatalecto, ut est
+     hoc: ‛timor omnis docet artis, timor auget bona mentis’. <milestone unit="page" n="p. 465 vol. IV Keil"/></p>
+   </div>
+   <div type="section">
+    <head>
+     <hi rend="bold">De dispersis</hi>
+    </head>
+    <p> Reliqua deinceps metra non ea lege qua superiora referemus. Illa enim uelut confusa digessi,
+     haec uelut dispersa collegi. Sed ex plurimis quinque et uiginti usui tradenda subieci. </p>
+    <p>
+     <label>1</label> De falisco. Faliscum constat tribus dactylis et pyrrichio, ut est
+     hoc:<lb/> ‛docta falisca, Serene, reparas’. </p>
+    <p>
+     <label>2</label> De pherecratio. Pherecratium constat spondeo, dactylo, spondeo, ut
+     est hoc:<lb/> ‛reges purpura monstrat’. </p>
+    <p>
+     <label>3</label> De glyconio. Glyconium constat spondeo, choriambo, pyrrichio, ut
+     est hoc:<lb/> ‛odi Parthenium nemus’. </p>
+    <p>
+     <label>4</label> De asclepiadio. Asclepiadium constat spondeo, duobus choriambis,
+     pyrrichio, ut est hoc:<lb/> ‛uitae pars melior quam cito labitur’. </p>
+    <p>
+     <label>5</label> De alcaico. Alcaicum constat spondeo, tribus choriambis,
+     pyrrichio, ut est hoc:<lb/> ‛pro fas Aeacides procubuit sub Paridis manu’. </p>
+    <p>
+     <label>6</label> De elegiaco. Elegiacum constat de penthemimere prima heroica,
+     secunda dactylica, ut est hoc: ‛maeret diffusis flens elegia comis’. </p>
+    <p>
+     <label>7</label> De aeolico. Aeolicum constat primo pede disyllabo quolibet et
+     quattuor dactylis, ut est hoc: ‛Sappho conposuit male casta poemata’. </p>
+    <p>
+     <label>8</label> De miuro. Miurum constat ita ut heroicum, sed pyrrichio clauditur,
+     ut est hoc: ‛mortem contemnunt laudato uulnere Getae’. </p>
+    <p>
+     <label>9</label> De priapeio. Priapeium constat de glyconio et pherecratio, ut est
+     hoc:<lb/> ‛Hellespontiacos tuum numen protegit hortos’. </p>
+    <p>
+     <label>10</label> De phalaecio. Phalaecium constat spondeo, dactylo, tribus
+     trochaeis, ut est hoc: <milestone unit="page" n="p. 466 vol. IV Keil"/>
+     <lb/> ‛Hermus diuitibus superbit undis’. </p>
+    <p>
+     <label>11</label> De sapphico. Sapphicum constat trochaeo, spondeo, dactylo, duobus
+     trochaeis, ut est hoc:<lb/> ‛Faune, nympharum metus et uoluptas’. </p>
+    <p>
+     <label>12</label> De saturnio. Saturnium constat dimetro iambico catalectico et
+     ithyphallico, ut est hoc:<lb/> ‛Isis pererrat orbem crinibus profusis’. </p>
+    <p>
+     <label>13</label> De archilochio. Archilochium constat paroemiaco et ithyphallico,
+     ut est hoc:<lb/> ‛remeauit ab arce tyrannus uultibus cruentis’. </p>
+    <p>
+     <label>14</label> De encomiologico. Encomiologicum constat dactylica et iambica
+     penthemimere, ut est hoc:<lb/> ‛carmina bella magis uelim sonare’. </p>
+    <p>
+     <label>15</label> De iambelego. Iambelegum constat penthemimere iambica et
+     dactylica, ut est hoc:<lb/> ‛fontes ligabant gramina laetificos’. </p>
+    <p>
+     <label>16</label> De alcaico. Alcaicum constat penthemimere iambica et duobus
+     dactylis, ut est hoc:<lb/> ‛carmen relaxat taedia pectoris’. </p>
+    <p>
+     <label>17</label> De alcaico. Alcaicum constat duobus dactylis et duobus trochaeis,
+     ut est hoc:<lb/> ‛luna rubens zephyros minatur’. </p>
+    <p>
+     <label>18</label> De archilochio. Archilochium constat tetrametro bucolico et
+     tribus trochaeis, ut est hoc: <lb/> ‛linea piscator tibi concidit in profunda ponti’. </p>
+    <p><label>19</label> De galliambico. Galliambicum constat dimetro iambico
+     catalectico et anapaesto uel spondeo cum duobus iambis, ut est hoc:<lb/> ‛tenera recrispat aura
+     tremulos sinus freti’. </p>
+    <p>
+     <label>20</label> De archilochio. Archilochium constat penthemimere dactylica et
+     dimetro iambico acatalecto, ut est hoc:<lb/> ‛sidera cuncta micant decore lucis aureo’.
+      <milestone unit="page" n="p. 467 vol. IV Keil"/></p>
+    <p>
+     <label>21</label> De archilochio. Archilochium constat dimetro iambico
+      <supplied>acatalecto</supplied> et penthemimere dactylica, ut est hoc:<lb/> ‛Indi Lyaeo dediti
+     tympana iam quatiunt’</p>
+    <p>
+     <label>22</label> De echoico. Echoicum est, quotiens sonus ultimae syllabae
+     paenultimae congruit, ut est hoc:<lb/> ‛exercet mentes fraternas grata malis lis’. </p>
+    <p>
+     <label>23</label> De reciproco heroo. Reciprocum heroum in sotadicum est, quotiens
+     a fine scansus sotadicum facit, ut est hoc:<lb/> ‛ire cupis si rus, mala uites omnia quaeso.
+     <lb/> quaeso omnia uites mala, si rus cupis ire’. </p>
+    <p>
+     <label>24</label> De reciproco iambico. Reciprocum iambicum in elegiacum est,
+     quotiens a fine scansus elegiacum facit, ut est hoc:<lb/> ‛micant nitore tecta sublimi aurea.
+     <lb/> aurea sublimi tecta nitore micant’. </p>
+    <p>
+     <label>25</label> De ropalico. Ropalicus uersus est, cum uerba, prout secuntur, per
+     syllabas crescunt, ut est hoc:<lb/> ‛rem tibi confeci, doctissime, dulcisonoram’. </p>
+   </div>
+   <div type="section">
+    <p> Habes, lector, in conpendio discendi manualem libellum, quem magis probabis, si tibi usus
+     scribendi pretium uoluptatis exsoluat. <milestone unit="page" n="p. 468 vol. IV Keil"/>
+    </p>
+   </div>
+  </div>
+</body></text>
+</TEI>
+</teiCorpus>
