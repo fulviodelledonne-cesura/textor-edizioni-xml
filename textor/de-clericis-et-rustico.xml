@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>De clericis et rustico</title>
+    <author>Anonimo</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-27">Generato da Textor 3.0.2 il 2026-12-27</date>
+    <idno type="URI">https://www.cesura.info/textor/de-clericis-et-rustico</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="cadoni1980b">De clericis et rustico, a cura di E. Cadoni, in Commedie latine del XII e XIII secolo, II, Genova, Istituto di filologia classica e medievale dell’Università, 1980.</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Breve commedia elegiaca anonima: due chierici e un contadino in pellegrinaggio si contendono il pane con la gara dei sogni.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Si riproduce il solo testo latino nell’edizione di E. Cadoni (<em>Commedie latine del XII e XIII secolo</em>, II, Genova, Istituto di filologia classica e medievale dell’Università, 1980); restano fuori l’introduzione, l’apparato, la traduzione italiana a fronte e il commento. Il testo è stato ricavato dallo strato di testo della copia digitale (cartella «Libri» di F. Delle Donne), con le pagine illeggibili rilette per riconoscimento ottico; possono restare refusi. La numerazione dei versi segue l’edizione; i numeri di pagina rinviano all’edizione a stampa.</p>
+<p>Edizione di riferimento: <hi rend="italic">De clericis et rustico</hi>, a cura di E. Cadoni, in <hi rend="italic">Commedie latine del XII e XIII secolo</hi>, II, Genova, Istituto di filologia classica e medievale dell’Università, 1980.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="carmen" n="1"><head>De clericis et rustico</head>
+<lg n="1">
+<l n="1"><pb n="370"/>«Consocii!» «Quid?» «Iter rapiamus.» «Quid placet?» «Ire</l>
+<l n="2">Ad sacra.» «Quando?» «Modo.» «Quo?» « Prope.» «Fiat ita.»</l>
+<l n="3">« Addatis peram lateri. » « Ecce. » « Crucem scapule. » « Ecce. »</l>
+<l n="4">« Et baculum manibus. » « Ecce. » « Venite! » « Bene est. »</l>
+<l n="5">«Immo male est!» «Quid obest?» «Quod abest expensa.» «Quid ergo</l>
+<l n="6">In gremio portas? » « Ecce, tot. » « Hoc nichil est! »</l>
+<l n="7">« Ecce, moram facimus. » « Sol iam declinat, eundum est</l>
+<l n="8">Quam citius! » « Procul est urbs. » « Stimulate gradus. »</l>
+<l n="9">« Sed quis ad hospitium prior ibit? » « Si placet, ibo. »</l>
+<l n="10">« Sed placet; ergo prei: plus pede namque potes. »</l>
+<l n="11">« Est bene. » Precedit solus, soli remanemus</l>
+<l n="12">Iamque referre licet quidquid utrique libet.</l>
+<l n="13">« Est nobis libum commune, satisque duobus</l>
+<l n="14"><pb n="372"/>Exiguumque tribus: quid faciemus in hoc?</l>
+<l n="15">Rusticus ille vorax totum consumeret uno</l>
+<l n="16">Morsu; sic nobis portio nulla foret. »</l>
+<l n="17">« Rusticus est Corydon et magne simplicitatis,</l>
+<l n="18">Inscius ille doli fallibilisque dolo.</l>
+<l n="19">Est in eo nimiumque gule minimumque dolorum:</l>
+<l n="20">Si vis ergo gulam fallere, finge dolos. »</l>
+<l n="21">« Quam bene dixisti! non amplius exigo verbum.</l>
+<l n="22">Conveniamus eum dissimulesque dolum. »</l>
+<l n="23">« Rustice, rustice! » « Quid, domini? » « Sunt omnia presto? »</l>
+<l n="24">«Sunt.» «Quid edatur habes?» «Ecce.» «Magisne?» «Nichil.»</l>
+<l n="25">« Que res inter tot tantilla? » « Fere nichil. » « Ergo</l>
+<l n="26">Evincat pactum cuius erit. » « Sit ita. »</l>
+<l n="27">« Hoc igitur pacto stemus: cui sompnia sompnus</l>
+<l n="28">Plura videre dabit mira, videntis erit. »</l>
+<l n="29">« Hocne probatis? » « Ita. » « Placet hoc vobis? » « Ita. » « Lecti</l>
+<l n="30">Presto sunt? » « Ita. » « Mox ingrediemur? » « Ita. »</l>
+<l n="31">« Nescio quid mentem curis mordacibus angit,</l>
+<l n="32">Nescio quid quadam suspicione trahit:</l>
+<l n="33">Cum sint urbani, cum semper in urbe dolosi,</l>
+<l n="34">Suspicor in sociis non nichil esse doli.</l>
+<l n="35"><pb n="374"/>Primo iusserunt precedere, post revocarant,</l>
+<l n="36">Extremo pactum constituere michi.</l>
+<l n="37">Quicquid id est, coniecto dolos timeoque dolosos;</l>
+<l n="38">Utque reor, pacti causa fuere mali.</l>
+<l n="39">Qui premunitur non fallitur et capientem</l>
+<l n="40">Primo piget raro: me capere ergo bonum est.</l>
+<l n="41">Tutius est etenim ventris sedare furorem</l>
+<l n="42">Et removere famem quam retinere fidem.</l>
+<l n="43">Et magis expediet libum libasse latendo</l>
+<l n="44">Hu&lt;n&gt;cque dedisse dolum quam caruisse dolo.</l>
+<l n="45">Quicquid de sompno post hec evenerit, istud</l>
+<l n="46">Expedit: ut faciam ne michi fiat idem. »</l>
+<l n="47">« Hocque quid est? ubi sum? quis sompnia casus ademit?</l>
+<l n="48">Quis modo surripuit gaudia tanta michi?</l>
+<l n="49">Sese pretulerant michi spera, poli, paralelli,</l>
+<l n="50">Lactea, zodiacus, signa, minuta, gradus.</l>
+<l n="51">Mirabar motus primos motusque secundos,</l>
+<l n="52">Alterutros axes alterutrosque polos.</l>
+<l n="53">Mirabar motus varios, cyclos, epicyclos</l>
+<l n="54">Et quod ab egregia cuspide nomen habet.</l>
+<l n="55"><pb n="376"/>Mirabar lunam sibi mendicasse nitorem,</l>
+<l n="56">Cum foret in reliquis non aliunde nitor.</l>
+<l n="57">Singula quid numerem? sed singula quis numeraret?</l>
+<l n="58">Ut breviter dicam, non rediturus eram. »</l>
+<l n="59">« Ha deus! a quantis redii languoribus et quot</l>
+<l n="60">Sompnia sopitis supposuere malis!</l>
+<l n="61">Quot mala, quot misera, quot monstra, quot horrida, quot res</l>
+<l n="62">Pravas reppererim longa referre mora est:</l>
+<l n="63">Vulture consumptus Titius, Stige Tantalus, axe</l>
+<l n="64">Ixion, saxo Sisiphus ante stetit.</l>
+<l n="65">Quattuor aspexi Furias, Allecto, Megeram,</l>
+<l n="66">Tesiphonem, quarte nomen Erinis erat.</l>
+<l n="67">Vidi quam multos — vidi, puduitque videre —</l>
+<l n="68">Claustrales pueros femineosque viros.</l>
+<l n="69">Singula quid numerem? sed singula quis numeraret?</l>
+<l n="70">Ut breviter dicam, non rediturus eram. »</l>
+<l n="71">« Hec vidi et libum, quia neuter erat rediturus,</l>
+<l n="72">Feci individuum quod fuit ante genus. »</l>
+</lg></div>
+</body></text>
+</TEI>
+</teiCorpus>
