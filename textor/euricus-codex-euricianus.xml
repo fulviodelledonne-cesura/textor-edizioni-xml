@@ -1,0 +1,517 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Codex Euricianus</title>
+    <author>Euricus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-27">Generato da Textor 3.0.2 il 2026-12-27</date>
+    <idno type="URI">https://www.cesura.info/textor/euricus-codex-euricianus</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000612">A. D’Ors, El Codigo de Eurico. Edicion, palingenesia, indices, in Estud. Visig. II, Roma-Madrid 1960.</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Codex Euricianus: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-820, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Alice Borgna; Codifica XML: Alice Borgna. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: A. D’Ors, El Codigo de Eurico. Edicion, palingenesia, indices, in Estud. Visig. II, Roma-Madrid 1960.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="section" n="1">
+    <div type="cap" n="276">
+     <p> CCLXXVI. <supplied><gap/></supplied>
+      <label>3</label> <supplied>
+       <gap/> Si vero fundorum termini in tertiis quas</supplied> habent Romani fuerint, tunc Gothi
+      ingrediantur in loco hospitum et ducant terminum <supplied> ubi </supplied> fuerat ostensus.
+       <label>4</label> Tunc iudex, quos certiores agnoverit, faciat eos sacramenta
+      praebere quod terminum sine ulla fraude monstraverint. <label>5</label> Nullus
+      novum terminum sine consorte partis alterius aut sine <supplied>in</supplied> spectore
+      constituat. <label>6</label> Quod si forsitan liber hoc fecerit, damnum
+      pervasoris excipiat quod legibus continetur. <label>7</label> Si vero hoc servus
+      admiserit domino nesciente, CC flagella publice extensus accipiat, et nullum ex hoc
+      praeiudicium domino conparetur. </p>
+    </div>
+    <div type="cap" n="277">
+     <p> CCLXXVII. <label>1</label> Sortes Gothicas et tertiam Romanorum quae intra L
+      annis non fuerint revocate nullo modo repetantur. <label>2</label> Similiter de
+      fugitivis qui intra L annis inventi non fuerint, non liceat eos ad servilium revocare.
+       <label>3</label> Antiquos vero terminos sic stare iubemus sicut et bonae
+      memoriae pater noster in alia lege praecepit. <label>4</label> Et alias omnes
+      causas seu bona<supplied>s</supplied> seu <supplied>malas aut etiam</supplied> criminales
+      quae intra XXX annis definitae non fuerint, vel mancipia quae in contemptione posita fuerant,
+      sibe debita quae exacta non fuerint, nullo modo repetantur. <label>5</label> Et
+      si quis post hunc XXX annorum numerum causam movere temptaverit, iste numerus ei resistat, et
+      libram auri cui rex iusserit coactus exsolvat. <label>6</label> Omnes autem
+      causas quae in regno bonae memoriae patris nostri, seu bonae se malae, actae sunt non
+      permittimus penitus conmoveri; sed hi qui iudicaverunt cum Deo habeant rationes. <label>7</label> De illis vero causis unde duo iudicia proferuntur, nobis iubemus offerri,
+      ut quae cum lege videremus emissa nobis praecipientibus dibeat probari. </p>
+    </div>
+   </div>
+   <div type="section" n="2">
+    <head>TIT. DE COMMENDATIS VEL COMMODATIS</head>
+    <div type="cap" n="278">
+     <p> CCLXXVIII. <label>1</label> Qui cavallum aut quodlibet animalium genus ad
+      custodiendum mercede placita commendaverit, si perierit id, aliud eiusdem meriti ille qui
+      commendata suscepit exsolvat; si tamen mercedem fuerit pro custodia consecutus. <label>2</label> Quod si etiam qui nulla placita mercede susceperat ea mortua esse
+      probaverit, nec ille mercedem requirat, nec ab illo aliquid requiratur; ea tamen ratione ut
+      praebeat sacramentum qui commendata susceperat quod non per suam culpam nec per negligentiam
+      morte consumpta sint. <label>3</label> Eadem et de conmmodatis forma servetur.
+     </p>
+    </div>
+    <div type="cap" n="279">
+     <p> CCLXXVIIII. <label>1</label> Si quis alicui iumentum praestiterit, et illud
+      per aliquam infirmitatem apud eum moritur, sacramentum primitus praebere debet quod non per
+      suam culpam morte consumptum sit, et nihil cogatur exsolvere. <label>2</label> Sin autem nimium sedendo vel fasces carricando mortuum fuerit, eiusdem meriti caballum reddat.
+       <label>3</label> Si vero idem praestitus alicui aliquid debilitatis int<supplied>
+       <gap/> ulerit vel damni, ille conponat qui eum aput se susceptum habuisse dinoscitur.
+      </supplied>
+     </p>
+    </div>
+    <div type="cap" n="280">
+     <p> CCLXXX. <supplied>
+       <gap/> Si cui aurum, argentum vel ornamenta vel species fuerint commendatae, sive
+       custodiendae traditae sive vendendae, et in domo ipsius cum rebus eius fuerint incendio
+       concrematae una cu</supplied>m testibus qui commendata susceperat praebeat sacramentum nihil
+      exinde <supplied>suis</supplied> profuisse conpendi<supplied>i</supplied>s, et nihil
+       cogat<supplied>ur</supplied> exsolvere, excepto auro et argento quod ardere non potuit.
+       <label>2</label> Si quis, dum domum flamma consumit, se quasi auxilium
+      praebiturus ingresserit et aliquid forte rapuerit, dominus domus diligenter inquirat, et si
+      eum potuerit invenire, ille qui rapuerit in quadruplum rapta restituat. <label>3</label> Et si de commendatis rebus aput susceptorem aliquid forte repperierit, domino
+      restituere non moretur. <label>4</label> Si vero quae commendata fuerant furto
+      probantur ablata, ei qui commendata susceperat spatium tribuatur donec furem sua
+      investigatione perquirat. Et si eum invenerit, commen<supplied><gap/> datori res proprias
+       tantummodo reformare procuret; conpositio vero furti ad eum qui habuit commendata pertineat.
+       Et si fur non fuerit infra statutum tempus inventus, medietas rerum commendatarum domino a
+       suscipiente reddatur</supplied> : damnum vero ex medio uterque susteneant. <label>6</label> Et si postmodum dominus rerum apud eum cui commendaverat quae fuerint
+      suppressa repperierit, cum haec ille se prius dixerit perdedisse vel furto fuisse sublata,
+      sicut fur ea quae celavit, ut legum statuta praecipiunt, conpositione inplere cogatur. </p>
+    </div>
+    <div type="cap" n="281">
+     <p>CCLXXXI. <label>1</label> Si quis pecuniam sub cautione suscepit, daturus
+      usuras, si per casum pecunia periit, non culpa aut negligentia debitoris, ille qui commodavit
+      solam pecuniae summam recipiat et non requirat usuras. <label>2</label> Sin vero
+      per ipsius fraudem vel culpam factum est, et pecuniam et usuras solvat. <label>3</label> Et si aliqua lucra est ex ea pecunia consecutus, et postmodum contigit ut pecunia
+      pereat, extra summam quod acceperat mediam <supplied>
+       <gap/>usurarum partem restituat.</supplied>
+     </p>
+    </div>
+    <div type="cap" n="282">
+     <p>
+      <supplied>
+       <gap/> CCLXXXII. <label>1</label> Qui commendata vel commodata susceperit et de ruina aut incendio vel
+       hostilitate vel naufragio, seu quolibet simili casu sua omnia liberaverit et aliena
+       perdiderit, quod accepit sine aliqua excusatione exsolvere</supplied> cogatur. <label>2</label> Si vero partem aliquam de rebus propriis liberasse cognoscitur, illi cuius
+      res secum habuerat, iuxta modum perditae rei vel liberatae, restituat quam iudex ratione
+      deducta estimaverit portionem. <label>3</label> Sin autem sua omnia perdedit, cum
+      liberaret alienam, similis de liberatis et de perditis rebus ratio deducatur, ut partem
+      arbitrio iudicantis qui liberavit accipiat. Iustum est enim ut simili casu non damnum solus
+      excipiat qui se gravibus periculis, dum sua maiora perdedit et aliena minora liberare conatur,
+      obiecerit.</p>
+    </div>
+    <div type="cap" n="283">
+     <p> CCLXXXIII. <label>1</label> Quod nesciente domino servis fuerit commendatum,
+      si id perierit, dominus servi nullum damnum incurrat. Suae enim inpotet culpae qui servo
+       ali<supplied>eno res suas commendaverit domino nesciente. <label>2</label> Similis et de commodatis forma servetur. </supplied>
+     </p>
+    </div>
+    <div type="cap" n="284">
+     <p>
+      <supplied>
+       <gap/>CCLXXXIIII. <label>1</label> Si dominus per servum suum quodcumque sibi petierit commodandum, et servus
+       cum rebus commodatis in fuga fuerit elapsus</supplied> tunc dominus obligetur ut commodata
+      restituat. <label>2</label> Si vero servus petisse dominum mentiatur et sic
+      deportanda ad dominum susceperit, sed ea quae susceperit everterit aut forte perdederit, et
+      fugitivus non potuerit inveniri, dominus servi praebeat sacramentum se eum ut susciperet non
+      misisse, et cum id peteret ignorasse, et nihil calumniae pertimescat. <label>3</label> Haec eadem de commendatis praecipimus. </p>
+    </div>
+    <div type="cap" n="285">
+     <p>CCLXXXV. <label>1</label> Nullus qui pecuniam commodavit ad usuram, per annum
+      plus quam tres siliquas de unius solidi poscat usuras, ita ut de solidis octo nonum solidum
+      creditori qui pecuniam ad usuram suscepit exsolvat. <label>2</label> Quod si
+      cautionem ultra modum superius conprehensum per necessitatem suscipientis creditor extorserit,
+      condicio contra leges inserta non valeat. Qui contra hoc fecerit, rem quam commodaverat
+      recipiat et nullam usuram. <label>3</label> Quae vero cautae non fuerant non
+      solvantur usure. </p>
+    </div>
+   </div>
+   <div type="section" n="3">
+    <head> TIT. DE VENDITIONIBVS </head>
+    <div type="cap" n="286">
+     <p> CCLXXXVI. <label>1</label> Venditio per scripturam facta plenam habeat
+      firmitatem. <label>2</label> Si etiam scriptura facta non fuerit, datum praetium
+      testibus conprobatur, et emptio habeat firmitatem. <label>3</label> Venditio si
+      fuerit violenter extorta, id est per metum mortis aut per custodiam, nulla valeat ratione.
+     </p>
+    </div>
+    <div type="cap" n="287">
+     <p> CCLXXXVII. <label>1</label> Si quid a servo fuerit conparatum domino
+      nesciente, si dominus firma(m) esse noluerit emptionem, praetium reddat emptori, et emptio
+      nihil habeat firmitatis. </p>
+    </div>
+    <div type="cap" n="288">
+     <p> CCLXXXVIII. <label>1</label> Si quis servum suum vendederit, et servus priori
+      domino aliquod crimen obiecerit, ille qui vendedit recipiat quem vindedit, praetium redditurus
+      emptori, ut ille in servo suo requirat crimen quod obiecerat. <label>2</label> Idem de ancillis praecipimus custodiri. </p>
+    </div>
+    <div type="cap" n="289">
+     <p>CCLXXXVIIII. <label>1</label> Quoties de vindita re contentio commovetur, si
+      alienam fuisse constiterit, nullum domino praeiudicium conparetur. <label>2</label> Et domino qui vendere aliena praesumserit duplum cogatur exsolvere, nihilominus emptori
+      quod accepit praetium redditurus; <label>3</label> et quidquid ad
+       <supplied>con</supplied>parate rei profectum studio suae utilitatis emptor adiecerit, a
+      locorum iudicibus estimetur, et ei qui laborasse cognoscitur a venditore iuris alieni
+      satisfactio iusta reddatur. </p>
+    </div>
+    <div type="cap" n="290">
+     <p>CCLXL. <label>1</label> Si quis ingenuum vendiderit, cum ille suam probaverit
+      libertatem, servum aut praetium servi ab illo qui vendedit accipiat ille sibi quem vinditum
+      fuisse constiterit, excepto quod emptori in duplum praetium quod accepit cogatur exsolvere.
+       <label>2</label> Haec et de mulieribus forma servetur. </p>
+    </div>
+    <div type="cap" n="291">
+     <p> CCLXLI. <label>1</label> Si quis servum suum vendederit forsitan eius nesciens
+      facultates, habeat inquiren<supplied>di</supplied> liberam potestatem, et sibi vindicet ille
+      qui vendidit, cum potuerit invenire. </p>
+    </div>
+    <div type="cap" n="292">
+     <p> CCLXLII. <label>1</label> Si servus de peculio suo fuerit emptus, et hoc
+      dominus eius forte nescierit, de domini potestate non exeat; quia non praetium sed res servi
+      sui, dum ignorat, accepit. </p>
+    </div>
+    <div type="cap" n="293">
+     <p>CCLXLIII. <label>1</label> Conmutatio talem qualem emptio habeat firmitatem.
+     </p>
+    </div>
+    <div type="cap" n="294">
+     <p> CCLXLIIII. <label>1</label> Venditionis haec forma servetur ut <supplied>seu
+       res</supplied> seu mancipia seu quodlibet animalium genus venditur, nemo propterea firmitatem
+      venditionis inrumpat quod dicat rem vili praetio vendidisse. </p>
+    </div>
+    <div type="cap" n="295">
+     <p> CCLXLV. <label>1</label> Si venditor non fuerit idoneus, fideiussorem dare
+      debet emptori. </p>
+    </div>
+    <div type="cap" n="296">
+     <p>CCLXLVI. <label>1</label> Si pars praetii data est, pars promissa, non propter
+      hoc venditio facta rumpatur; <label>2</label> sed si emptor ad placitum tempus
+      non solverit praetii reliquam portionem, pro parte quam debet solvat usuras; nisi hoc forte
+      convenerit ut res vendita reformetur. </p>
+    </div>
+    <div type="cap" n="297">
+     <p> CCLXLVII. <label>1</label> Qui arras pro quacumque dederit re, praetium
+      cogatur implere quod placuit. <label>2</label> Emptor vero, si non
+       ocurr<supplied>er</supplied>it ad diem constitutum, arras tantummodo recipiat quas dedit et
+      res definita non valeat. </p>
+    </div>
+    <div type="cap" n="298">
+     <p> CCLXLVIII. <label>1</label> Rem in contemptione positam non liceat donare nec
+      vindere. </p>
+    </div>
+    <div type="cap" n="299">
+     <p> CCLXLVIIII. <label>1</label> Parentibus filios suos vendere aut donare
+       <supplied>non liceat </supplied> nec obpignerare; nec aliquid suo iure vendicabit qui
+      acceperit sed magis praetium quod dedit perdat qui a parentibus filium comparavit. </p>
+    </div>
+    <div type="cap" n="300">
+     <p>CCC. <label>1</label> Quicumque ingenuus post annum vicisimum se vindi
+      permiserit et praetium cum venditore partitus est ut circumveniret emptorem, proclamans postea
+      nullatenus audiatur, sed ea qua voluit servitute permaneat; quoniam non est dignus ut liber
+      sit qui se volens subdidit servituti. </p>
+    </div>
+    <div type="cap" n="301">
+     <p> CCCI. <label>1</label> Nullo <supplied><gap/></supplied>ro cuius
+       <supplied><gap/></supplied> ut in Roman<supplied><gap/></supplied> et
+       facultat<supplied><gap/></supplied> qui proclama<supplied><gap/></supplied>
+     </p>
+    </div>
+    <div type="cap" n="302">
+     <p> CCCII. <label>1</label> Nullus <supplied><gap/></supplied> regis aut iudicis
+       <supplied><gap/></supplied>us audeat <supplied><gap/></supplied> verborum placit <supplied><gap/>
+       <hi rend="italic">Desunt 6 versus </hi></supplied>
+     </p>
+    </div>
+    <div type="cap" n="303">
+     <p> CCCIII. <label>1</label> <supplied><gap/></supplied>onis null<supplied><gap/></supplied> aut pro
+       <supplied><gap/></supplied> mum quod <supplied><gap/></supplied>nt in
+       qua<supplied><gap/></supplied> mora exi<supplied><gap/></supplied> quamdiu <supplied><gap/>
+       <hi rend="italic">Vacat </hi></supplied></p>
+    </div>
+    <div type="cap" n="304">
+     <p> CCCIIII. <label>1</label> <supplied><gap/></supplied>s terras <supplied><gap/></supplied> transferre
+       <supplied><gap/></supplied> terras suarum ut forte <supplied><gap/></supplied> Romanus
+       <supplied><gap/></supplied> Gothus qui <supplied><gap/></supplied>re cogatur
+       <supplied><gap/></supplied> territorio civitatis <supplied><gap/></supplied> addatur
+      augmentum <supplied><gap/></supplied> merito sibi <supplied><gap/>
+       <hi rend="italic"> desunt 6 versus</hi></supplied>
+     </p>
+    </div>
+   </div>
+
+   <div type="section" n="4">
+    <head> TIT. DE DONATIONIBVS </head>
+
+    <div type="cap" n="305">
+     <p>CCCV. <label>1</label> De his donationibus quae a regibus ad ingenuos
+      conferuntur sive antea conlate sunt, hoc observandum esse iubemus quod gloriosae memoriae
+      patris nostri vel decessorum nostrorum constituit mansuetudo; quia iniquum esset res donatas
+       <supplied><gap/></supplied> convelli. </p>
+    </div>
+    <div type="cap" n="306">
+     <p> CCCVI. <label>1</label> Si quis ep(iscopu)s vel presbyter aliquid praeter
+      consensu omnium clericorum de rebus aeclesiae facere crediderit, hoc firmum non esse
+      precipimus; nisi praebeat omnis clericus consensum suum, seu de fundo seu de hereditate.
+       <label>2</label> Item filii clericorum qui terras vel aliquid ex munificentia
+      aeclisiae possident, si in laicos conversi fuerint vel de servitio aeclesiae discesserint vel
+      amittant <supplied><gap/></supplied>iuste rebus lat<supplied><gap/></supplied> vel
+       <supplied><gap/>
+        <hi rend="italic">desunt 6 versus</hi> </supplied>
+     </p>
+    </div>
+    <div type="cap" n="307">
+     <p> CCCVII. <label>1</label> Maritus si uxori suae aliquid donaverit, de hoc quod
+      voluerit scriptura sua manu signo sive subscriptione confirmet ita ut duo aut tres testes
+      ingenui subscriptores accedant; et sic voluntas ipsius habeat firmitatem. <label>2</label> Testes vero si ad scripturam non fuerint praesentes
+       <supplied><gap/></supplied> us testium, voluntas non valeat. <label>3</label> Voluntas autem si necessitas est, coram duobus aut tribus testibus ore tantum ordinari potest.
+       <label>4</label> Similis de uxoris voluntate que in maritum conferre voluerit
+      donationis forma servetur. </p>
+    </div>
+    <div type="cap" n="308">
+     <p> CCCVIII. <label>1</label> Res donata, si in praesenti traditur, nullo modo a
+      donatore repetatur, nisi causis certis et probatis. <label>2</label> Qui vero sub
+      hac occasione largitur ut post eius mortem <supplied> ad illum cui donaverit res donata
+       pertineat, quia similitudo est testamenti, habebit licentiam inmutandi voluntatem suam quando
+       voluerit, etiam si in nullo laesum fuisse se dixerit. <label>3</label> Ille vero
+       qui falsa donatione circumventus aliquid in utilitate donatoris expendit </supplied> aut ab
+      ipso donatore recipiat vel ab eius heredib(us), ne iniuste damna sustineat qui honestum lucrum
+      de inani promissione speraverat. </p>
+    </div>
+    <div type="cap" n="309">
+     <p>CCCVIIII. <label>1</label> Donatio que per vim et metum probatur extorta,
+      nullam habeat firmitatem. </p>
+    </div>
+    <div type="cap" n="310">
+     <p>CCCX. <label>1</label> Si quis buccellario arma dederit vel aliquid donaverit,
+      si in patroni sui manserit obsequio, aput ipsum quae sunt donata permaneant. <label>2</label> Si vero alium sibi patronum elegerit, habeat licentiam cui se voluerit
+      commendare, quoniam ingenuus homo non potest prohiberi, quia in sua potestate consistit; sed
+      reddat omnia patrono quem deseruit. <label>3</label> Similis et de circa filios
+      patroni <supplied>vel</supplied> buccellarii forma servetur: ut si ipsi quidem eis obsequi
+       volueri<supplied>n</supplied>t, donata possideant; si vero patroni filios vel nepotes
+      crediderint relinquendos, reddant universa quae parentibus eorum a patrono donata sunt.
+       <label>4</label> Et si aliquid buccellarius sub patrono adquesierit, medietas ex
+      omnibus in patroni vel filiorum eius potestate consistat, aliam mediaetatem buccellarius qui
+      adquaesivit obtineat; <label>5</label> et si filiam reliquirit, ipsam in patroni
+      potestate manere iubemus; sic tamen ut ipse patronus aequalem ei provideat qui eam sibi possit
+      in matrimonium sociare. <label>6</label> Quod si ipsa sibi contra voluntatem
+      patroni alium forte elegerit, quidquid patri eius a patrono fuerit donatum vel a parentibus
+      patroni, omnia patrono vel heredibus eius <supplied>restituat</supplied>.</p>
+    </div>
+    <div type="cap" n="311">
+     <p> CCCXI. <label>1</label> Arma quae saionibus pro obsequio
+       da<supplied>n</supplied>tur, nulla ratione repetantur; <label>2</label> sed illa
+      que, dum saius est, adquisivit, in patroni potestate consistant. </p>
+    </div>
+    <div type="cap" n="312">
+     <p> CCCXII. <label>1</label> Romanus qui Gotho donaverit rem que est iudicio
+      repetenda, aut tradederit occupandam priusquam adversarium iudicio superarit, si etiam eam
+      Gothus invaserit, tum possessor rem suam per executionem iudicis quae occupata fuerit statim
+      recipiat, nec de eius postmodum repetitione pulsetur, etiam si bona sit causa repetentis;
+       <label>2</label> sed Romanus Gotho eiusdem meriti rem aut pretium repensare
+      cogatur <supplied><gap/>
+       <hi rend="italic"> Desunt 2 paginae (cap. 313-318) </hi></supplied>
+      <lb/>
+      <supplied>CCCXVIII </supplied><supplied><gap/></supplied> so <supplied><gap/></supplied> t
+       <supplied><gap/></supplied> nihil potestate <supplied><gap/></supplied> a
+       <supplied><gap/></supplied> u <supplied><gap/></supplied> mi <supplied><gap/></supplied>
+     </p>
+    </div>
+    <div type="cap" n="319">
+     <p>CCCXVIIII. <label>1</label> Maritus si uxori suae aliquid donaverit, et ipsa
+      post obitum mariti sui in nullo scelere adulterii fuerit conversata sed in pudicitia
+      permanserit, aut si certe ad alium maritum honesta coniunctione pervenerit, de re(bus) sibi a
+      marito donatis possidendi et post obitum suum relinquendi cui voluerit habeat potestatem.
+       <label>2</label> Sin autem per adulteriu(m) seu inhonestam coniunctionem se
+      miscuisse convincitur, quidquid de facultate mariti sui fuerat consecuta, totum incunctanter
+      amittat, et ad heredes donatoris legitimos revertatur. </p>
+    </div>
+   </div>
+
+   <div type="section" n="5">
+    <head> TIT. DE SVCCESSIONIBVS </head>
+
+    <div type="cap" n="320">
+     <p> CCCXX. <label>1</label> Si parentes testati decesserint <supplied><gap/>
+       <hi rend="italic">sequuntur 4 versus in quibus singulae tantum litterae legi possunt
+       </hi></supplied> de ea <supplied><gap/></supplied> eas ad facu<supplied>l</supplied>tates
+       <supplied><gap/></supplied> sorores <supplied><gap/></supplied>ccipient
+       <supplied><gap/></supplied> cum fratribus suis in terris vel in aliis rebus aequalem habeant
+      portionem. <label>2</label> Quod si aliqua sine viro fuerit relicta, et ad
+      coniugium expetens sponte transierit, totam portionem quam acceperat suis fratribus vd eorum
+      heredibus relinquat. <label>3</label> Quod si ipsa virgo permanserit, quamdiu
+      advixerit in rebus vel in culturis cum fratribus habeat portionem; post obitum vero eius
+      terras ad heredes superius conprehensos sine mora revertantur, reliquas facultates cui
+      voluerit donatura. <label>4</label> Circa sanctimonialem autem quae in castitate
+      permanserit voluntate parentum, praecipimus permanere. <label>5</label> Quod si
+      parentes sic transierint ut nullum fuerit testamentum, ea puella inter fratres aequalem in
+      omnibus habeat portionem, quam usque ad tempus vitae suae usufructuario iure possideat, post
+      obitum vero suum terras suis heredibus relinquat; de reliqua facultate faciendi quod voluerit
+      in ei<supplied>u</supplied>s potestate consistat. </p>
+    </div>
+    <div type="cap" n="321">
+     <p> CCCXXI. <label>1</label> Si marito superstite uxor forsitan moriatur, filii
+      qui sunt eodem coniugio procreati in patris potestate consistant, et res eorum, si novercam
+      non superduxerit, ea conditione possideat ut nihil exinde aut vendere aut evertere aut
+      quocumque pacto alienare praesumat, sed omnia filiis suis integra et intemerata conservet.
+       <label>2</label> Fructos tamen omnes pro suo iure percipiat
+       <supplied>et</supplied> una cum filiis communibus consumat expensis. <label>3</label> Cum vero filius duxerit uxorem aut filia maritum acceperit, statim a patre de rebus
+      maternis suam recipiat portionem, ita ut usufructuaria patri tertia derelinquatur. <label>4</label> Pater autem tam filio quam filiae, cum XX annos aetatis impleverit, mediam
+      ex eadem quam unumquemque contigit <supplied>
+       <gap/> de rebus maternis restituat portionem, etiam si nullis fuerint nuptiis copulati;
+       medietatem vero dum advixerit pater sibi vindicet filiis post obitum relinquendam. <label>5</label> Qui autem novercam superduxerit, omnes facultates maternas filiis mox
+       reformet, </supplied> ne, dum filii cum rebus ad domum transeunt alienam, novercae suae
+      vexentur iniuriis. <label>6</label> Eadem quoque de nepotibus forma servetur.
+     </p>
+    </div>
+    <div type="cap" n="322">
+     <p> CCCXXII. <label>1</label> Mater, si in viduitate permansit, aequalem inter
+      filios, id est qualem unus ex filiis, usufructuariam habeat portionem; qua(m) usque ad tempus
+      vitae suae usufructuario iure possideat, ceterum nec donare nec vindere nec uni ex filiis
+       <supplied><gap/></supplied> e conferre praesumat. <label>2</label> Quod si eam
+      filii hanc portionem matris <supplied>evertere</supplied> sive per neglegentiam sive per
+      odiu(m) eorum forte prospexerint, ad millenarium vel ad comitem civitatis aut iudicem referre
+      non differant, ut matrem suam contestatione commoneant ne res quas ad usu(m)fructum accepit
+      evertat. <label>3</label> Nam usumfructu(m) quem ipsa fuerat perceptura dare cui
+       volu<supplied>erit, filio vel filiae, non vetetur. <label>4</label> Verum si ex
+       usufructuaria portione aliquid probatur eversum, filiis post mortem matris de eius
+       facultatibus sarciatur. <label>5</label> Post obitum vero matris, portio quam
+       acceperat ad filios equaliter revertatur, quia non possunt de paterna hereditate fraudari.
+        <label>6</label> Quod si mater </supplied> ad alias nuptias forte transierit,
+      ex ea die usufrucfuariam portionem, quam de bonis mariti fuerat consecuta, filii inter
+      reliquas res paternas, qui ex eo nati sunt coniugio, vindicabunt. </p>
+    </div>
+    <div type="cap" n="323">
+     <p> CCCXXIII. <label>1</label> Maritus si cum servís uxoris vel suis in
+      expeditione aliquid lucri fuerit consecutus, nihil exinde uxor a viro suo praesumat repetere,
+      nec ipso vivente nec post eius obitum; sed vir, qui uxorem suam secundum Sanctam Scriptura(m)
+      in potestate habet, similiter et in servis eius potestatem habebit, et omnia quae cum servis
+      uxoris vel suis in expeditionem adquisivit in sua potestate permaneant; pro <supplied>eadem
+       scilicet ralione quia si servi, dum cum domino suo in expeditione conversabantur, aliquid
+       admisissent forte damnosum, ille qui eos secum duxerat ipse pro eis daturus esset
+       conpositionem, ut sicut lucrum ita et damnum ad se dominus noverit pertinendum.</supplied>
+     </p>
+    </div>
+    <div type="cap" n="324">
+     <p>
+      <supplied>CCCXXIIII</supplied>
+      <supplied><gap/></supplied>... llam ad <supplied><gap/></supplied>it usus inter
+       <supplied><gap/></supplied> tatem pa<supplied><gap/></supplied>ns que de
+       <supplied><gap/></supplied>
+     </p>
+    </div>
+    <div type="cap" n="325">
+     <p>
+      <supplied> CCCXXV </supplied>
+      <supplied><gap/></supplied> si <supplied><gap/></supplied> l la cipiis
+       <supplied><gap/></supplied> au <supplied><gap/></supplied> et ipsum
+       <supplied><gap/></supplied> filium post mortem <supplied><gap/></supplied> um con
+       <supplied><gap/></supplied> re marito <supplied><gap/></supplied> tatum fi
+       <supplied><gap/></supplied> s relin <supplied><gap/></supplied>
+      <supplied><gap/>
+       <hi rend="italic">Desunt 6 versus (cap. 326) </hi></supplied>
+     </p>
+    </div>
+    <div type="cap" n="327">
+     <p> CCCXXVII. <label>1</label> In priori lege fuerat constitutum ut si patruus aut
+      patrui filii cum matre <supplied><gap/></supplied> vindicarentur. <label>2</label> Nos modo meliori ordinatione censuimus ut patre defuncto, si filius decesserit, omnem
+      facultatem eius sibi mater dibeat vindicare, quae tamen sit post obitum vidua. <label>3</label> Si vero qui moritur filios, nepotes et pronepotes relinquerit, ipsi omnes
+      habeant facultates, ea condicione servata ut nepotes ex eo filio qui patre superstite mortuus
+      fuerit integram de avi bonis quam fuerat pater eorum, si vixisset, habiturus
+       percipia<supplied>n</supplied>t portionem; <label>4</label> nam nepotes ex ea
+      filia quae ante patre(m) mortua est de ea portione quam mater fuerat habitura tertia(m)
+      portionem perdant. <supplied><gap/>
+       <hi rend="italic"> Desunt 6 versus. / In primis 10 versibus singulae tantum litterae legi
+        possunt. </hi></supplied></p>
+    </div>
+    <div type="cap" n="328">
+     <p> CCCXXVIII. <label>1</label> Qui moritur, si avum paternum et maternum
+      relinquit, ad avum paternum hereditas mortui universa pertineat. <label>2</label> Si autem avum paternum et aviam maternam reliquerit, aequales capiant portiones. </p>
+    </div>
+    <div type="cap" n="329">
+     <p> CCCXXVIIII. <label>1</label> Qui moritur, si tantummodo amitam, hoc est patris
+      sororem, et materteram, hoc <supplied>est matris sororem, relinquit, aequali iure succedant in
+       hereditale defuncti.</supplied>
+      <supplied><gap/>
+       <hi rend="italic">Desunt alii 4 versus (cap. 330) </hi>
+      </supplied>
+     </p>
+    </div>
+    <div type="cap" n="331">
+     <p> CCCXXXI. <label>1</label> Qui moritur, <supplied>si fratres et sorores
+       non</supplied> reliquerit <supplied>et filios fratrum vel sororum </supplied>reliquerit et
+       f<supplied><gap/></supplied> universa praes<supplied><gap/></supplied> hac heredi
+       <supplied><gap/></supplied> vero ceterorum <supplied><gap/></supplied> et der
+       <supplied><gap/></supplied> memoriae <supplied><gap/></supplied></p>
+    </div>
+    <div type="cap" n="332">
+     <p> CCCXXXII. <label>1</label> Femina ad hereditatem patris aut matris, avorum vel aviarum tam paternorum quam
+      maternorum <supplied><gap/></supplied> femina et <supplied><gap/></supplied> sive ad
+       <supplied><gap/></supplied>
+      <supplied><gap/>
+       <hi rend="italic"> Desunt 6 versus. (cap. 333) </hi>
+      </supplied></p>
+    </div>
+    <div type="cap" n="334">
+     <p> CCCXXXIIII. <label>1</label> Maritus et uxor tunc sibi hereditario iure
+      succedant quando nullus usque ad septimum gradum de propinquis aut quibuscumque parentibus
+      invenitur. </p>
+    </div>
+    <div type="cap" n="335">
+     <p> CCCXXXV. <label>1</label> Clerici, monaci vel sanctimoniales qui usque ad
+      septimum gradum non reliquerint heredes propinquos parentesve, si nihil de suis facultatibus
+      ordinaverint, totam sibi ecclesia cui servierunt eorum substantiam vindicabit. </p>
+    </div>
+    <div type="cap" n="336">
+     <p> CCCXXXVI. <label>1</label> In hereditate illius qui moritur intestatus, si
+      filii desunt, nepotibus debetur hereditas. Si nec nepotes fuerint, pronepotes vocantur ad
+      hereditatem. <label>2</label> Si vero qui moritur nec filios nec nepotes nec
+      pronepotes reliquerit, pater aut mater hereditatem sibi vindicabit. <label>3</label> Si personae desunt <supplied><gap/></supplied>
+     </p>
+    </div>
+   </div>
+</body></text>
+</TEI>
+</teiCorpus>
