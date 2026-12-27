@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>De tribus sociis</title>
+    <author>Gaufridus de Vino Salvo (attribuito)</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-27">Generato da Textor 3.0.2 il 2026-12-27</date>
+    <idno type="URI">https://www.cesura.info/textor/gaufridus-de-vino-salvo-de-tribus-sociis</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="cadoni1980a">De tribus sociis, a cura di E. Cadoni, in Commedie latine del XII e XIII secolo, II, Genova, Istituto di filologia classica e medievale dell’Università, 1980.</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Breve commedia elegiaca attribuita a Goffredo di Vinsauf: tre compagni e la beffa del pranzo. Si danno il testo critico e le due redazioni dei codici Vaticano Reginense 344 e Vindobonense 312 stampate dall’editore.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Si riproduce il solo testo latino nell’edizione di E. Cadoni (<em>Commedie latine del XII e XIII secolo</em>, II, Genova, Istituto di filologia classica e medievale dell’Università, 1980); restano fuori l’introduzione, l’apparato, la traduzione italiana a fronte e il commento. Il testo è stato ricavato dallo strato di testo della copia digitale (cartella «Libri» di F. Delle Donne), con le pagine illeggibili rilette per riconoscimento ottico; possono restare refusi. La numerazione dei versi segue l’edizione; i numeri di pagina rinviano all’edizione a stampa.</p>
+<p>Edizione di riferimento: <hi rend="italic">De tribus sociis</hi>, a cura di E. Cadoni, in <hi rend="italic">Commedie latine del XII e XIII secolo</hi>, II, Genova, Istituto di filologia classica e medievale dell’Università, 1980.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="carmen" n="1"><head>De tribus sociis</head>
+<lg n="1">
+<l n="1"><pb n="340"/>Tres sumus expense socii pueroque caremus:</l>
+<l n="2">Hoc pro lege damus, ut prandia nostra paremus</l>
+<l n="3">Tempore quisque suo. Famulantibus ante duobus,</l>
+<l n="4">Tertius ecce dies et me vocat hora coquine.</l>
+<l n="5">Ignem facturus flatu pro follibus utor.</l>
+<l n="6">Poscit opem defectus aque; manus arripit urnam,</l>
+<l n="7">Fons petitur, lapis obicitur, pes labitur, urna</l>
+<l n="8">Frangitur; ecce duplex dampni proventus: et urne</l>
+<l n="9">Et defectus aque. Quid agam? Dum consulo mentem,</l>
+<l n="10">Intro forum. Sedet unus ibi circumdatus urnis.</l>
+<l n="11">Assumptas dum verto manu, dum pernoto visu,</l>
+<l n="12"><pb n="342"/>Ille, videns inopem, furtum timet et michi verbis</l>
+<l n="13">Turpibus insultat. Confusus ab illo revertor.</l>
+<l n="14">Invenio socium, rem narro. « Revertar ad illum »,</l>
+<l n="15">Inquio, « tuque sequens proclama funera patris ».</l>
+<l n="16">Dissimulo repetoque locum: manus hec capit urnam,</l>
+<l n="17">Hec aliam. Socius proclamans « Quid facis? », inquit,</l>
+<l n="18">« Quid facis hic, miserande? Pater qui languit, ecce</l>
+<l n="19">Mortuus est et adhuc, insane, moraris? » Ad istud</l>
+<l n="20">« Mortuus est » manibus concussis conterit urnas</l>
+<l n="21">Nostra manus. Fugio. Qui me confudit, agrestem</l>
+<l n="22">Confundo talique modo probra dicta refello.</l>
+</lg></div>
+<div type="carmen" n="2"><head>De tribus sociis (redazione del codice Vaticano Reginense 344)</head>
+<lg n="1">
+<l n="1"><pb n="344"/>Lex fuerat sociis ut eorum quisque pararet</l>
+<l n="2">Unoquoque die prandia quisque suo.</l>
+<l n="3">Mane mea, veniente die, somnum fugo, lectum</l>
+<l n="4">Linquo, focum facio, prandia nostra paro.</l>
+<l n="5">Dest aqua: stangna peto, manui datur urna, teritque</l>
+<l n="6">Terram terra, pedem petra manusque tremor.</l>
+<l n="7">Obprobrium vitare volens, incurro parare</l>
+<l n="8">Sollicitus nobis prandia, nulla paro.</l>
+<l n="9">Intro forum: sedet unus ibi circumdatus urnis;</l>
+<l n="10">Urnas cerno, manu sumo, sed ille michi</l>
+<l n="11">« Desine, derisor! » Ego sic derisus ab illo</l>
+<l n="12">Discedo. Quid agam cogito quove dolo.</l>
+<l n="13">Vado, voco, video socium cui taliter: « Urnas</l>
+<l n="14">Iam michi taxanti, dic obiisse patrem ».</l>
+<l n="15">Dissimulo repetoque locum: manus hec capit urnam,</l>
+<l n="16">Hec aliam, socius deinde secutus ait:</l>
+<l n="17">« Quid facis, o demens? Que te dementia vexat?</l>
+<l n="18">Mortuus est genitor atque moraris adhuc? »</l>
+<l n="19">« Mortuus? » et manibus concussis concutit urnas</l>
+<l n="20">Nostra manus. Fugio, rideo, letus eo.</l>
+</lg></div>
+<div type="carmen" n="3"><head>De tribus sociis (redazione del codice di Vienna 312)</head>
+<lg n="1">
+<l n="1"><pb n="346"/>Tres sumus inpense socii pueroque caremus:</l>
+<l n="2">Hoc pro lege damus, quod prandia nostra paremus</l>
+<l n="3">Tempore quisque suo. Famulantibus ante duobus,</l>
+<l n="4">Tertius ecce dies et me vocat hora coquine.</l>
+<l n="5">Sedulus infirmam stipulis et vimine flammam</l>
+<l n="6">Exhilarando diu, flatu pro follibus utor.</l>
+<l n="7">Poscit opem defectus aque; manus arripit urnam,</l>
+<l n="8">Fons petitur, lapis obicitur, pes labitur, urna</l>
+<l n="9">Frangitur; ecce duplex dampni proventus: et urne</l>
+<l n="10">Et defectus aque. Quid agam? dum consulo mentem</l>
+<l n="11">Intro forum; sedet unus ibi circumdatus urnis.</l>
+<l n="12">Hunc ego dum lustro, furtum timet et michi longe</l>
+<l n="13">« Vade — refert — quia te cupio magis esse remotum! »</l>
+<l n="14">Sic miser abscedo tacitus salusque doloris</l>
+<l n="15"><pb n="348"/>Vindicat obiecta stimulus gemitusque coegit</l>
+<l n="16">In lacrimas oculos, dum probra recenseo mecum.</l>
+<l n="17">Invenio socium, rem narro: « Revertar ad illum,</l>
+<l n="18">Inquit, tuque sequens proclames funera patris ».</l>
+<l n="19">Dicta placent, rediit; manus hec cito sustulit urnam,</l>
+<l n="20">Hec aliam, si sint solide lustrando. Cucurri</l>
+<l n="21">Per medium clamans: « Insane, tuus pater, ecce,</l>
+<l n="22">Mortuus est et adhuc, nimium miserande, moraris? »</l>
+<l n="23">Obstupet his socius « Heu me! » clamans et ad istud</l>
+<l n="24">« Mortuus est », manibus concussis, concutit urnas.</l>
+<l n="25">Insequitur, fugio, dampno probra dicta refello.</l>
+</lg></div>
+</body></text>
+</TEI>
+</teiCorpus>
