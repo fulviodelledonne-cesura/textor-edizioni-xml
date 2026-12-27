@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Versus de Verona (Veronae rythmica descriptio)</title>
+    <author>Anonimo veronese</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-27">Generato da Textor 3.0.2 il 2026-12-27</date>
+    <idno type="URI">https://www.cesura.info/textor/versus-de-verona</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="simeoni1919">Veronae rythmica descriptio, a cura di L. Simeoni, Bologna, Zanichelli, 1919 (Rerum Italicarum Scriptores², II/1).</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Componimento ritmico anonimo in lode di Verona, composto all’epoca del re Pipino d’Italia (fine VIII - inizio IX secolo): descrive le mura, il labirinto, il foro, i templi e i ponti della città, poi la sua cristianizzazione, i vescovi e i santi, e chiude con l’elogio di Pipino e l’invocazione a san Zeno.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Si riproduce la ricostituzione del testo pubblicata da L. Simeoni (<em>Veronae rythmica descriptio</em>, a cura di L. Simeoni, Bologna, Zanichelli, 1919 (Rerum Italicarum Scriptores², II/1)), con le cesure segnate dall’editore; restano fuori la trascrizione diplomatica del codice di Lobbes stampata a fronte, la prefazione, l’apparato e gli indici. La numerazione dei versi è progressiva e può scostarsi di qualche unità da quella dell’edizione. Il testo è stato ricavato per riconoscimento ottico dalla copia digitale del volume; gli errori di lettura sono stati corretti in modo sistematico, ma possono restare refusi.</p>
+<p>Edizione di riferimento: <hi rend="italic">Veronae rythmica descriptio</hi>, a cura di L. Simeoni, Bologna, Zanichelli, 1919 (Rerum Italicarum Scriptores², II/1).</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<div type="carmen" n="1"><head><pb n="4"/><pb n="5"/>Versus de Verona</head>
+<lg n="1"><l n="1">Magna et praeclara pollet — urbs in Italia,</l>
+<l n="2">In partibus Venetiarum, — ut docet Isidorus,</l>
+<l n="3">Quae Verona vocitatur — olim [ab] antiquitus.</l>
+<l n="4">Per quadrum est compaginata — murificata firmiter,</l>
+<l n="5">Quadraginta et octo turres — fulgent per circuitum,</l>
+<l n="6">Ex quibus octo sunt excelsae — quae eminent omnibus.</l>
+<l n="7">Habet altum laberintum — magnum per circuitum,</l>
+<l n="8">In quo nescius ingressus — non valet egredere</l>
+<l n="9">Nisi ab igne lucernae — vel a fili glomere.</l>
+<l n="10">Foro lato spatioso — sternato lapidibus</l>
+<l n="11">Ubi in quatuor cantus — magni instant fornices;</l>
+<l n="12"><pb n="6"/><pb n="7"/>Plateas mire sternatas — de sectis silicibus</l>
+<l n="13">l'ana et templa constructa ad deorum nomina,</l>
+<l n="14">Lunae, Martis et Minervae Iovis atque Veneris</l>
+<l n="15">It Saturni sive Solis — qui praefulget omnibus.</l>
+<l n="16">Lingua dicere non valet. — huius urbis scemata,</l>
+<l n="17">Intus nitet, foris candet —— circumsepta lumine;</l>
+<l n="18">In aere pondos deauratos — metalla communia.</l>
+<l n="19">Castro magno et excelso — et firma pugrnacula,</l>
+<l n="20">Pontes lapidis fundatos — super flumen Athesis,</l>
+<l n="21">Quorum capita pertingunt —— in urbem et in oppidum.</l>
+<l n="22">Ecce quam bene est fundata -- a malis hominibus.</l>
+<l n="23">Qui nesciebant legem dei — nostri atque vetera</l>
+<l n="24">Simulacra venerabant — ligrea, lapidea.</l>
+<l n="25">;5 sed postquam venit sacra — plenitudo temporum,</l>
+<l n="26">Incarnavit divinitatem — nascendo ex virgine</l>
+<l n="27">Exinanivit se(met)ipsum — ascendit patibulum.</l>
+<l n="28">Unde positus a plebe — Iudaeorum pessima,</l>
+<l n="29">Monumento conlocatus — ibi mansit triduo,</l>
+<l n="30">Inde surgens cum triumpho — sedit patris dextera.</l>
+<l n="31">Gentilitas hoc dum cognovit — festinavit credere,</l>
+<l n="32">Quia ipse [erat] Deus — coeli et terrae conditor,</l>
+<l n="33"><pb n="8"/><pb n="9"/>Qui apparuit in mundo — per Mariae uterum.</l>
+<l n="34">Ex qua stirpe processerunt — martyres, apostoli,</l>
+<l n="35">Confessores et doctores — ct vates sanctissimi,</l>
+<l n="36">Qui concordaverunt mundum — ad fidem catholicam.</l>
+<l n="37">Sic factus adimpletus — est sermo daviticus,</l>
+<l n="38">Quod coeli clare enarrant — gloriam altissimi</l>
+<l n="39">À summo [orbe] coelorum — usque terrae terminum.</l>
+<l n="40">Primum Verona predicavit — IEuprepus Episcopus,</l>
+<l n="41">Secundus Dimidrianus, — tertius Simplicius,</l>
+<l n="42">Quartus Proculus confessor — pastor et egregius.</l>
+<l n="43">Quintus fuit Saturninus — et sextus Lucilius,</l>
+<l n="44">Fuit septimus Gricinus — doctor et episcopus,</l>
+<l n="45">Octavus pastor et confessor — Zeno martyr inclitus,</l>
+<l n="46">Qui Veronam predicando — reduxit ad baptismum,</l>
+<l n="47">A malo spiritu sanavit — Galieni filiam,</l>
+<l n="48">Boves cum homine mergente — reduxit a pelaj'v.</l>
+<l n="49">Etiam multos liberavit — ab hoste pestifero,</l>
+<l n="50">Mortuum resuscitavit — ereptum cx fluvio,</l>
+<l n="51">Idola multa destruxit — per crebra ieiunia.</l>
+<l n="52">Non queo multa narrare — bhuius sancti opera,</l>
+<l n="53">Quae a Syria veniendo — usque in [taliam</l>
+<l n="54">Per ipsum omnipotens Deus — ostendit mirabilia.</l>
+<l n="55">O <pb n="10"/><pb n="11"/>felicem te, Verona [sic] ditata et inclita,</l>
+<l n="56">Qualis es circumvallata — custodibus sanctissimis,</l>
+<l n="57">Qui defendunt te et expugnant ab hoste iniquissimo.</l>
+<l n="58">Ab oriente habes primum martyrem Stephanum</l>
+<l n="59">l'lorentium Vindemiilem — et Maurum lI?piscopos</l>
+<l n="60">Mammam, Andronicum, Probum — et quadraginta martyres.</l>
+<l n="61">Deinde Petrum et Paulum — Iacobum apostolos,</l>
+<l n="62">Praecursorem et Baptistam — Iohannem et martyrem</l>
+<l n="63">Nazarium una cum Celso — Victore, Ambrosio;</l>
+<l n="64">Inclytos martyres Christi — Gervasium et Protasium,</l>
+<l n="65">Faustinum atque Jovittam -- Eupolum, Calocerum.</l>
+<l n="66">Domini matrem Mariam — Vitalem, Agricolam.</l>
+<l n="67">ln partibus meridianis -- Firmum [atque] IRusticum,</l>
+<l n="68">Qui in te olim susceperunt — coronas martyrii,</l>
+<l n="69">Quorum corpora ablata — sunt in maris insulis.</l>
+<l n="70">Quando complacuit Deo — regi invisibili</l>
+<l n="71">In te sunt facta renovata —— per Àunonem praesulem</l>
+<l n="72">'lempore principum regum — Desiderii et Adelchis</l>
+<l n="73">Qui diu moraverunt — sancti tunc reversi sunt</l>
+<l n="74">Quorum corpora insimul — condidit Episcopus</l>
+<l n="75">Aromate et galbanen — stacten ct argoido</l>
+<l n="76">Myrra, gutta et cassia — thure lucidissimo.</l>
+<l n="77">'l'umuli <pb n="12"/><pb n="13"/>aureum coopertum — circundat preconibus,</l>
+<l n="78">Color sericus [staminis] — mulcet sensus hominum,</l>
+<l n="79">Modo albus, modo niger — inter duos purpureos.</l>
+<l n="80">Haec ut valuit paravit — Anno praesul inclitus,</l>
+<l n="81">[Sem]per cuius fama claret — de bonis operibus</l>
+<l n="82">Ab Austriae finibus terrae — usque Neustriae termirnos,</l>
+<l n="83">$; Ab occidente custodit — Systus et Laurentius</l>
+<l n="84">Ypolitus, Apollinaris — duodecim apostoli</l>
+<l n="85">Domini, magnus confessor — Martinus sanctissimus.</l>
+<l n="86">Iam laudanda non est tibi — urbs in Auxonia</l>
+<l n="87">Splendens pollens et redolens — per sanctorum corpora,</l>
+<l n="88">Opulenta inter centum — sola in Ttalia.</l>
+<l n="89">Nam te laudat Aquilegia — te conlaudant Mantua</l>
+<l n="90">Drixia, Papia, Roma — f[et in]simul Ravenna;</l>
+<l n="91">Per te portus est undique — in fines Liguriae.</l>
+<l n="92">Magnus habitat in te rex — Pipinus piissimus,</l>
+<l n="93">Non oblitus pietatem — aut rectum iudicium.</l>
+<l n="94">Qui [cum] bonis agens semper — cunctis facit prospera.</l>
+<l n="95">Gloriam canamus deo — regi invisibili</l>
+<l n="96">Qui talibus adornavit — te floribus mysticis,</l>
+<l n="97">In quantis es resplendens — sicut sol irradians.</l>
+</lg>
+</div>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
