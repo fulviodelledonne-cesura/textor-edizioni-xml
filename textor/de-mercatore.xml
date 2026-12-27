@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>De mercatore</title>
+    <author>Anonimo</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-27">Generato da Textor 3.0.2 il 2026-12-27</date>
+    <idno type="URI">https://www.cesura.info/textor/de-mercatore</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="busdraghi1980">De mercatore, a cura di P. Busdraghi, in Commedie latine del XII e XIII secolo, III, Genova, Istituto di filologia classica e medievale dell’Università, 1980.</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Breve commedia elegiaca anonima sul tema del «bambino di neve»: il mercante tradito si vendica della moglie infedele. Si omettono le redazioni ritmiche stampate in appendice.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Si riproduce il solo testo latino nell’edizione di P. Busdraghi (<em>Commedie latine del XII e XIII secolo</em>, III, Genova, Istituto di filologia classica e medievale dell’Università, 1980); restano fuori l’introduzione, l’apparato, la traduzione italiana a fronte e il commento. Il testo è stato ricavato per riconoscimento ottico dalla copia digitale (cartella «Libri» di F. Delle Donne), confrontando due letture e ricontrollando sulle immagini i punti dubbi; possono restare refusi. La numerazione dei versi segue l’edizione (che stampa i vv. 99-100 prima dei vv. 97-98); i numeri di pagina rinviano all’edizione a stampa.</p>
+<p>Edizione di riferimento: <hi rend="italic">De mercatore</hi>, a cura di P. Busdraghi, in <hi rend="italic">Commedie latine del XII e XIII secolo</hi>, III, Genova, Istituto di filologia classica e medievale dell’Università, 1980.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="carmen" n="1"><head>De mercatore</head>
+<lg n="1">
+<l n="1"><pb n="322"/>Institor, intentus augendis rebus in orbem,</l>
+<l n="2">Pontum conscendit ut cumularet opes.</l>
+<l n="3">Pulcra sui coniux, et adhuc immunis ab omni</l>
+<l n="4">Prole, relicta fuit et sine teste domi.</l>
+<l n="5">Quid faciet? Poteritne suos compescere motus</l>
+<l n="6">In fragili sexu femina, pulcra, potens?</l>
+<l n="7">In somnum poterit longas deducere noctes,</l>
+<l n="8">Quas solet insomnes reddere promtus amor?</l>
+<l n="9">Feminee levitatis opus gravitate pudoris</l>
+<l n="10">Castigare potest sollicitata procis?</l>
+<l n="11">Cum vir abest, servare potest, custode pudore,</l>
+<l n="12">Uxor inaccessum sola cubile suum?</l>
+<l n="13">Si presente viro placuit sibi gloria noctis,</l>
+<l n="14">Vix absente potest esse pudica diu.</l>
+<l n="15"><pb n="324"/>Incestare solet quandoque licentia maior,</l>
+<l n="16">Que, si non animo, corpore casta foret.</l>
+<l n="17">Nescit ab excessu sua femina facta tueri,</l>
+<l n="18">Semper in illicitum luxuriosa ruit.</l>
+<l n="19">Tam procul ergo viro, libertas vota sequendi</l>
+<l n="20">Quo minus ista queat esse pudica facit.</l>
+<l n="21">Ad Veneris mores ususque libidinis urgent</l>
+<l n="22">Cuncta quibus fieret casta remissa sui:</l>
+<l n="23">Absens vir, sine teste locus, caro prodiga luxus,</l>
+<l n="24">Instantes proceres et sua forma placens.</l>
+<l n="25">Talibus ad crimen animata, pudoris honorem</l>
+<l n="26">Deserit et fedat federa sacra thori.</l>
+<l n="27">His Judis delusa suis, concepit, et alvum</l>
+<l n="28">Criminis immensi culpa latere nequit.</l>
+<l n="29">Crescit onus ventris, decrescit honos mulieris,</l>
+<l n="30">Inque ream tanti criminis alvus agit.</l>
+<l n="31">Iam demum numeri decurso tempore certi</l>
+<l n="32"><pb n="326"/>Edidit indicium criminis ipsa sui.</l>
+<l n="33">Facta parens puero, pariter fit adultera nato,</l>
+<l n="34">Et potuit fieri leta dolensque simul.</l>
+<l n="35">Leta parens, sed mecha dolens, cum prole reatu</l>
+<l n="36">Contendente suo, leta, molesta fuit.</l>
+<l n="37">Crimen enim matrem condempnat, adultera prolem;</l>
+<l n="38">Prolem mecha parens odit amatque suam.</l>
+<l n="39">Aggreditur vitium meche matris pietatem,</l>
+<l n="40">Et pariter superat et superatur ea:</l>
+<l n="41">Crimine perpesso, pietas materna recedit;</l>
+<l n="42">Visa prole, locum crimen habere nequit.</l>
+<l n="43">Sie mater, sic mecha manet, sic pene noverca.</l>
+<l n="44">Alternis vicibus mecha, noverca, parens.</l>
+<l n="45">Iam puero crescente redit vir rebus abundans,</l>
+<l n="46">Fortuna sortem multiplicante suam.</l>
+<l n="47">Di Currit in amplexum tamquam genitoris, at hostis</l>
+<l n="48">More salute data, matre iubente, puer.</l>
+<l n="49">Miratur sponsus sponsam se non patre matrem</l>
+<l n="50">Esse moreque sue tempora certa notat.</l>
+<l n="51">Monstrat certificans septeni circulus anni,</l>
+<l n="52">Se non esse patrem, « Quis pater? » ille rogat.</l>
+<l n="53">Illa rogata refert cum vult indigna rogari,</l>
+<l n="54"><pb n="328"/>Possit ut urbana fallere fraude virum:</l>
+<l n="55">« Queris quis pater est? Nescis me matre parentem</l>
+<l n="56">Te fore? Forte fores te faciente fidem:</l>
+<l n="57">Lege maritali si sum tibi iuncta, parens es;</l>
+<l n="58">Hoc probat ipsa caro qua sumus una duo,</l>
+<l n="59">Concepi, non passa virum, neque federe leso:</l>
+<l n="60">Degustata dedit nix michi ventris onus.</l>
+<l n="61">Si peperi materque fui sic, sic puer iste</l>
+<l n="62">Te de iure suum vindicat esse patrem ».</l>
+<l n="63">Non sic ille putans, simulans tamen esse, parentem</l>
+<l n="64">Induit et falsa sub pietate latet.</l>
+<l n="65">Vir sic delusus, et sic pater esse coactus,</l>
+<l n="66">Ad fraudem magna sedulitate studet.</l>
+<l n="67">Sed sub iactura iam vindice fraude reperta,</l>
+<l n="68">Ditat et exornat mercibus ille rates.</l>
+<l n="69">Rebus in augendis simulans iterare laborem,</l>
+<l n="70">Ingreditur; puer est iussus adesse comes.</l>
+<l n="71">Ecce reversurus abit institor, haut rediturus</l>
+<l n="72">It puer; hac matris luditur arte dolus:</l>
+<l n="73">Distractus puer est; pretioque viroque meante,</l>
+<l n="74">In patriam revehii aura secunda rates.</l>
+<l n="75"><pb n="330"/>Sponsa virum sine prole sua mirata reversum</l>
+<l n="76">Querit et instat, ubi sit puer; ille refert:</l>
+<l n="77">« Queris ubi puer est? Ego si tibi dixero, flebis.</l>
+<l n="78">Res experta tibi plena doloris erit.</l>
+<l n="79">Non poterit maternus amor signare dolorem,</l>
+<l n="80">Quem tua, care puer, mors sibi nota parit.</l>
+<l n="81">Ecce tibi dicam, pariter confossus eodem</l>
+<l n="82">Quo percussa parens ense doloris eris.</l>
+<l n="83">Sed res miranda, mira novitate stupenda;</l>
+<l n="84">Vix ulli poterit conciliare fidem.</l>
+<l n="85">Sit res vera licet, fit ei tua mens aliena:</l>
+<l n="86">Incontingentis verius instar habet.</l>
+<l n="87">Desiit esse puer, primordia fine secuto.</l>
+<l n="88">Ortus lege sui finis habendus erat.</l>
+<l n="89">Partibus his habitans ubi sol ferventius urget,</l>
+<l n="90">Cereus ad solem sole solutus erat.</l>
+<l n="91">De nive conceptus, nivis instar sole solutus,</l>
+<l n="92">In liquidam fluxit nix homo totus aquam.</l>
+<l n="93">Est natura nivis non ferre valere calorem,</l>
+<l n="94">Sic nec ferre potest de nive factus homo.</l>
+<l n="95">Ecce quid est actum: puer est conversus in illam</l>
+<l n="96">Materiam de qua primitiatus erat. »</l>
+<l n="99">Hec ait et lacrimis falsa pietate redemtis</l>
+<l n="100">Solvit ei vana credulitate fidem.</l>
+<l n="97">Ultima sic primis bene conveniunt: prius ipsa</l>
+<l n="98">Sponsum delusit, postea lusa fuit.</l>
+</lg></div>
+</body></text>
+</TEI>
+</teiCorpus>
