@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Prouinciarum laterculus Veronensis</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-27">Generato da Textor 3.0.2 il 2026-12-27</date>
+    <idno type="URI">https://www.cesura.info/textor/anonymus-prouinciarum-laterculus-veronensis</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dlt000431">Geographi latini minores, collegit, recensuit, prolegomenis instruxit A. Riese, Heilbronne 1878, 127-129..</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Prouinciarum laterculus Veronensis: testo latino tardoantico.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Edizione digitale della biblioteca digilibLT (Università del Piemonte Orientale), http://hdl.handle.net/20.500.11752/OPEN-852, licenza Creative Commons - Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0); Correzione linguistica: Beatrice Strona; Codifica XML: Nadia Rosso. Testo dell’edizione di riferimento, senza apparato.</p>
+<p>Edizione di riferimento: Geographi latini minores, collegit, recensuit, prolegomenis instruxit A. Riese, Heilbronne 1878, 127-129..</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div n="1"><head>NOMINA PROVINCIARVM OMNIVM.</head>
+    
+    <div type="cap" n="1"><p> Dioecesis Orientis habet provincias numero XVIII: Libya superior | Libya inferior | Thebais | Aegyptus Iovia | Aegyptus Herculea | Arabia | <del>item Arabia Augusta Libanensis</del> | Palaestina | Foenice | Syria Coele | <del>Augusta Euphratensis</del> | Cilicia | Isauria | Cyprus | Mesopotamia | <del>Osroena</del>.</p></div>
+    <div type="cap" n="2"><p> Dioecesis Pontica habet provincias numero VII: Bithynia | Cappadocia | Galatia | Paphlagonia (nunc in duas divisa) | Diospontus | Pontus Polemoniacus | Armenia minor (nunc et maior addita). </p></div>
+    <div type="cap" n="3"><p> Dioecesis Asiana habet provincias numero VIIII: Pamphylia | Frygia <del>prima | Frygia secunda</del> | Asia | Lydia | Caria | Insulae | Pisidia | <del>Hellespontus</del>.</p></div>
+    <div type="cap" n="4"><p> Dioecesis Thraciae habet provincias numero VI: Europa | Rhodope | Thracia | Haemimontus | Scythia | Moesia inferior. </p></div>
+    <div type="cap" n="5"><p> Dioecesis Moesiarum habet provincias numero XI: Dacia | Moesia superior Margensis | Dardania | Macedonia | Thessalia | <supplied>Achaia</supplied> | <unclear/> priantina | Praevalitana | Epiros nova | Epiros vetus | Creta. </p></div>
+    <div type="cap" n="6"><p> Dioecesis Pannoniarum habet provincias numero VII: Pannonia inferior | Savensis | Dalmatia | Valeria | Pannonia superior | Noricus ripariensis | Noricus mediterranea. </p></div>
+    <div type="cap" n="7"><p> Dioecesis Britanniarum habet provincias numero VI: Prima | Secunda | Maxima Caesariensis | Flavia Caesariensis. </p></div>
+    <div type="cap" n="8"><p> Dioecesis Galliarum habet provincias numero VIII: Belgica prima | Belgica secunda | Germania prima | Germania secunda | Sequania | Lugdunensis prima | Lugdunensis secunda | Alpes Graiae et Poeninae. </p></div>
+    <div type="cap" n="9"><p> Dioecesis Viennensis habet provincias numero VII: Viennensis | Narbonensis <del>prima | Narbonensis secunda</del> | Novem populi | Aquitanica <del>prima | Aquitanica secunda</del> | Alpes maritimae. </p></div>
+    <div type="cap" n="10"><p> Dioecesis Italiaciana habet provincias numero XVI: Venetia Histria | Flaminia | Picenum | Tuscia Vmbria | Apulia Calabria | Lucania | <supplied><gap/></supplied> Corsica | Alpes Cottiae | Raetia. </p></div>
+    <div type="cap" n="11"><p> Dioecesis Hispaniarum habet provincias numero VII: Baetica | Lustiania | Karthaginiensis | Gallaecia | Tarraconensis | Mauritania Tingitana. </p></div>
+    <div type="cap" n="12"><p> Dioecesis Africae habet provincias numero VII: Proconsularis Zeugitana | Byzacena | Numidia Cirtensis | Numidia miliciana | Mauritania Caesariensis | Mauritania <unclear/> tabia insidiana. </p>
+     <p>Felix saeculum.</p></div>
+    <div type="cap" n="13"><p> Gentes barbarae quae pullulaverunt sub imperatoribus.</p>
+     <p>Scoti | Picti | Caledonii | Rugi | Heruli | Saxones | Franci | Chattovari | Chamavi | Frisiavi | Amsivari | Angrivari | Flevi | Bructeri | Chatti | Burgundiones | Alamanni | Suebi | Iuthungi | Armilausini | Marcomanni | Quadi | Taifali | Hermunduri | Vandali | Sarmatae | Sciri | Carpi | Scythae | Gothi | <unclear> Indii | Armenii | Osrhoeni | Palmyreni | </unclear> Morositae | <hi rend="italic">Naba</hi>thei | Isauri | Fryges | Persae | Marmaridae.</p>
+     <p>Item gentes quae in Mauretania sunt: Mauri <hi rend="italic">Quinque</hi>gentiani | Mauri Mazices | Mauri Barbares | Mauri Bacuates <supplied><gap/></supplied> Celtiberi | Turduli | Ausetani | Carpetani | Cantabri | <unclear/> Enantes. </p></div>
+    <div type="cap" n="14"><p> Nomina civitatum trans rhenum fluvium quae sunt.</p>
+     <p>Vsiporum. Tubantum. Victoriensium <unclear/> Novariseari. Casuariorum. Istae omnes civitates trans Rhenum in formulam Belgicae primae redactae. Trans castellum Mogontiacensium LXXX leugas trans Rhenum Romani possederunt. Istae civitates sub Gallieno imperatore a barbaris occupatae sunt. <del>Leuga una habet mille quingentos passus</del> Explicit. </p></div>
+   </div>
+</body></text>
+</TEI>
+</teiCorpus>
