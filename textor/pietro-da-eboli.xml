@@ -11,7 +11,7 @@
    </titleStmt>
    <publicationStmt>
     <publisher>CESURA</publisher>
-    <date when="2026-12-24">Generato da Textor 3.0.0 il 2026-12-24</date>
+    <date when="2026-12-27">Generato da Textor 3.0.2 il 2026-12-27</date>
     <idno type="URI">https://www.cesura.info/textor/pietro-da-eboli</idno>
     <idno type="DOI">10.5281/zenodo.24484017</idno>
     <idno type="ISBN">978-88-6887-468-1</idno>
@@ -463,7 +463,7 @@
    </person>
    <person xml:id="Giov">
     <persName>Giovanna d’Inghilterra</persName>
-    <idno type="URI">https://www.wikidata.org/wiki/Q116272430</idno>
+    <idno type="URI">https://www.wikidata.org/wiki/Q235418</idno>
     <note>moglie di Guglielmo II</note>
    </person>
    <person xml:id="GiovAie">
@@ -818,7 +818,7 @@
    </place>
    <place xml:id="Anglia">
     <placeName>Anglia</placeName>
-    <idno type="URI">https://www.wikidata.org/wiki/Q21</idno>
+    <idno type="URI">https://www.wikidata.org/wiki/Q179876</idno>
     <note>Inghilterra</note>
    </place>
    <place xml:id="Apulia">
