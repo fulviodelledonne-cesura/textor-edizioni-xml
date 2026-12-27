@@ -1,0 +1,841 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Pamphilus</title>
+    <author>Anonimo</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-27">Generato da Textor 3.0.2 il 2026-12-27</date>
+    <idno type="URI">https://www.cesura.info/textor/pamphilus</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="pittaluga1980">Pamphilus, a cura di S. Pittaluga, in Commedie latine del XII e XIII secolo, III, Genova, Istituto di filologia classica e medievale dell’Università, 1980.</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Commedia elegiaca anonima del XII secolo: il giovane Pamfilo, con l’aiuto di Venere e di una vecchia mezzana, conquista Galatea. È la più diffusa delle commedie elegiache.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Si riproduce il solo testo latino nell’edizione di S. Pittaluga (<em>Commedie latine del XII e XIII secolo</em>, III, Genova, Istituto di filologia classica e medievale dell’Università, 1980); restano fuori l’introduzione, l’apparato, la traduzione italiana a fronte e il commento. Il testo è stato ricavato per riconoscimento ottico dalla copia digitale (cartella «Libri» di F. Delle Donne), confrontando due letture e ricontrollando sulle immagini i punti dubbi; possono restare refusi. La numerazione dei versi segue l’edizione; i numeri di pagina rinviano all’edizione a stampa.</p>
+<p>Edizione di riferimento: <hi rend="italic">Pamphilus</hi>, a cura di S. Pittaluga, in <hi rend="italic">Commedie latine del XII e XIII secolo</hi>, III, Genova, Istituto di filologia classica e medievale dell’Università, 1980.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="carmen" n="1"><head>Pamphilus</head>
+<lg n="1">
+<l n="1"><pb n="60"/>« Vulneror et clausum porto sub pectore telum;</l>
+<l n="2">Crescit et assidue plaga dolorque michi.</l>
+<l n="3">Et ferientis adhuc non audeo dicere nomen,</l>
+<l n="4">Nec sinit aspectus plaga videre suos;</l>
+<l n="5">Unde futura meis maiora pericula dampnis</l>
+<l n="6">Spero; salutis opem nec medicina dabit.</l>
+<l n="7">Quam prius ipse viam meliorem carpere possum?</l>
+<l n="8">Heu michi! Quid faciam? Non bene certus eo.</l>
+<l n="9">Conqueror estque mee iustissima causa querele,</l>
+<l n="10">Cum sit consilii copia nulla michi.</l>
+<l n="11">Sed quia multa nocent, opus est michi querere multa:</l>
+<l n="12">Nam solet ars dominum sepe iuvare suum.</l>
+<l n="13">Si mea plaga suos denudet in ordine vultus,</l>
+<l n="14">Que sit et unde venit armaque quis posuit,</l>
+<l n="15">Perdet ipsa sue fortassis spem medicine:</l>
+<l n="16">Spes reficit dominum fallit et ipsa suum.</l>
+<l n="17">Si tegat ex toto faciem motusque doloris</l>
+<l n="18">Et numquam querat plaga salutis opem,</l>
+<l n="19">Forsitan evenient peiora prioribus illis</l>
+<l n="20"><pb n="62"/>Et me continget protinus inde mori.</l>
+<l n="21">Estimo monstrari melius, nam conditus ignis</l>
+<l n="22">Acrior, effusus parcior esse solet.</l>
+<l n="23">Ergo loquar Veneri: Venus est mors vitaque nostra</l>
+<l n="24">Ducenturque suis omnia consiliis.</l>
+<l n="25">Unica spes vite nostre, Venus inclita, salve!</l>
+<l n="26">Que facis imperio cuncta subire tuo,</l>
+<l n="27">Quam timet aula ducum servitque potentia regum,</l>
+<l n="28">Supplicibus votis, tu pia, parce meis!</l>
+<l n="29">Ne sis dura michi precibusque resistere noli,</l>
+<l n="30">Sed fac quod posco; non ego magna peto.</l>
+<l n="31">Dixi ‘non magna: misero michi magna videntur,</l>
+<l n="32">Sed tamen ista dare non tibi difficile est.</l>
+<l n="33">« Annuo » dic tantum, iam iamque beatus habebor</l>
+<l n="34">Et sic evenient prospera euncta michi.</l>
+<l n="35">Est michi vicina, vellem non esse, puella,</l>
+<l n="36">Si non subveniat gratia vestra michi;</l>
+<l n="37">Nam solet amoto plus ledere proximus ignis:</l>
+<l n="38">Me, si mota foret, lederet ipsa minus.</l>
+<l n="39">Fertur vicinis formosior omnibus illa:</l>
+<l n="40">Aut me fallit amor, omnibus aut superest.</l>
+<l n="41">Hec mea transiecit certis precordia telis,</l>
+<l n="42"><pb n="64"/>Tela nec inde queo vi removere mea.</l>
+<l n="43">Vulneris inde mei crescit dolor omnibus horis</l>
+<l n="44">Decrescitque color visque decorque meus.</l>
+<l n="45">Hec nulli dixi nec que michi vulnera fecit,</l>
+<l n="46">Iustaque causa fuit, dicere que vetuit:</l>
+<l n="47">Dicitur — et fateor — me nobilioribus orta,</l>
+<l n="48">Huic ideo metuo dicere velle meum;</l>
+<l n="49">Fertur — et est verum — quod me sit ditior illa:</l>
+<l n="50">Et decus et dotes copia sepe rogat:</l>
+<l n="51">Nec michi sunt dotes, decus ingens, copia grandis,</l>
+<l n="52">Sed quod habere queo, quero labore meo,</l>
+<l n="53">Dummodo sit dives cuiusdam nata bubulci</l>
+<l n="54">Eligit e mille quemlibet illa virum.</l>
+<l n="55">Illius in forma nostros tremor occupat artus</l>
+<l n="56">Et magis hec votum dicere causa vetat.</l>
+<l n="57">Concipit ingentes animos fiducia forme</l>
+<l n="58">Inque modo dominam non sinit esse suam.</l>
+<l n="59">Has de corde meo temptavi demere curas,</l>
+<l n="60">Sepius obstanti tunc magis arsit amor.</l>
+<l n="61">En mala nostra vides, en nostra pericula nosti,</l>
+<l n="62">Unde, precor, precibus mitis adesto meis.</l>
+<l n="63">Non michi respondes nec dictis porrigis aures,</l>
+<l n="64">Nec tua clara meum lumina lumen habent.</l>
+<l n="65"><pb n="66"/>Auttu tuas nostro de corde sagittas,</l>
+<l n="66">Aut tu seva tuis vulnera pasce iocis!</l>
+<l n="67">Quis posset tanti curam tolerare laboris?</l>
+<l n="68">Que domino flenti premia nulla daret?</l>
+<l n="69">Insto precando tibi, michi nam dolor anxius instat</l>
+<l n="70">Assiduasque preces concipit ipse dolor.’</l>
+<l n="71">Tunc Venus hec inquit: ‘Labor improbus omnia vincit</l>
+<l n="72">Qualibet et poteris ipse labore frui.</l>
+<l n="73">Et monstrare tuos animos nulli verearis:</l>
+<l n="74">Vix erit e mille que neget una tibi.</l>
+<l n="75">Quamque precando petes, prius aspera forte negabit,</l>
+<l n="76">Sed leve pondus habet illius asperitas.</l>
+<l n="77">Nam iurando prius quos venditor ipse negabat</l>
+<l n="78">Venales, census improbus emptor habet.</l>
+<l n="79">Nec mare transisset, pavidus si nauta fuisset</l>
+<l n="80">Turgida cum primum restit unda rati.</l>
+<l n="81">Ergo tuis primum si non favet illa loquelis,</l>
+<l n="82">Arte vel officio fac tamen ut faveat.</l>
+<l n="83">Ars animos frangit et firmas diruit urbes;</l>
+<l n="84">Arte cadunt turres; arte levatur onus;</l>
+<l n="85"><pb n="68"/>Et piscis liquidis deprenditur arte sub undis</l>
+<l n="86">Et pedibus siccis per mare currit homo.</l>
+<l n="87">Rebus et in multis ars adiuvat officiumque:</l>
+<l n="88">Pauper sepe suo pascitur officio;</l>
+<l n="89">Et, quamvis iusta, sedatur principis ira,</l>
+<l n="90">Servat et illesum corpus opesque reus;</l>
+<l n="91">Et gaudet locuples qui flere solebat egenus;</l>
+<l n="92">Et modo vadit eques qui solet ire pedes.</l>
+<l n="93">Quod donare sibi minime potuere parentes</l>
+<l n="94">Hoc exercenti iam dabit officium.</l>
+<l n="95">Officiumque tuum primum si forte recusat.</l>
+<l n="96">Tu servire tamen esto paratus ei.</l>
+<l n="97">His poteris superare minas causantis amice,</l>
+<l n="98">Fiet amica tibi que prius hostis erat.</l>
+<l n="99">In quibus esse solet loca sepius illa frequenta,</l>
+<l n="100">Sive potes pulchris pascere pasce iocis;</l>
+<l n="101">Gaudia semper amat et ludicra verba iuventus</l>
+<l n="102">Et iuvenum mentes hec in amore movent.</l>
+<l n="103">Necnon semper ei te letis vultibus offer:</l>
+<l n="104">Est cum letitia pulchrior omnis homo.</l>
+<l n="105">Nec nimium taceas nec verba superflua dicas;</l>
+<l n="106">Despicit e minimo sepe puella virum.</l>
+<l n="107"><pb n="70"/>Excitat et nutrit facundia dulcis amorem</l>
+<l n="108">Et mulcens animos mitigat ipsa feros.</l>
+<l n="109">Si locus est, illi iocundis viribus insta:</l>
+<l n="110">Quod vix sperasti, mox dabit ipsa tibi.</l>
+<l n="111">Non sinit interdum pudor illi promere votum,</l>
+<l n="112">Sed quod habere cupit hoc magis ipsa negat.</l>
+<l n="113">Pulchrius esse putat vi perdere virginitatem</l>
+<l n="114">Quam dicat: « De me fac modo velle tuum ».</l>
+<l n="115">Hoc nimium caveas, si sit tibi parva supellex,</l>
+<l n="116">Ne sciat esse tuum pauperiemque tuam;</l>
+<l n="117">Exiguo pulchram ducit sollertia vitam</l>
+<l n="118">Iocundoque suas ore tegit lacrimas.</l>
+<l n="119">Quod non es simulare potes dictis habituque;</l>
+<l n="120">Maxima sors parvo contigit ingenio.</l>
+<l n="121">Plurima mundus habet sua que vicinia nescit,</l>
+<l n="122">De quibus apta sibi plura referre potes.</l>
+<l n="123">Crede quod interdum multis mendacia prosunt,</l>
+<l n="124">Et quandoque nocet omnia vera loqui.</l>
+<l n="125">Et famulos famulasque domus sibi sepe loquentes</l>
+<l n="126">Allice colloquiis muneribusque tuis,</l>
+<l n="127">Ut semper referant de te bona verba vicissim</l>
+<l n="128">Et pascant dominam laudibus usque tuis.</l>
+<l n="129"><pb n="72"/>Dum dubio dubias mentes in pectore versat,</l>
+<l n="130">An faciat vel non, nescia, velle tuum,</l>
+<l n="131">Tunc illam multo temptamine sepe fatiga,</l>
+<l n="132">Ut citius possis victor amore frui.</l>
+<l n="133">Pellitur huc animus hominum vel pellitur illuc</l>
+<l n="134">Sepe labore brevi, dum manet in dubio.</l>
+<l n="135">Et placeat vobis interpres semper utrisque,</l>
+<l n="136">Qui caute referat hoc quod uterque cupit,</l>
+<l n="137">Emula nam iuvenum diiudicat acta senectus</l>
+<l n="138">Et simul hos prohibet litigiosa loqui.</l>
+<l n="139">Incipe: spe melius dedit et dabit omnia tempus,</l>
+<l n="140">Nec timor ullus erit in quibus esse times.</l>
+<l n="141">Non tibi plus dicam; vinces studiosus amicam</l>
+<l n="142">Inceptumque viis mille patebit opus.”</l>
+<l n="143">Incolumis leviter egro solacia prebet</l>
+<l n="144">Nec minus infirmus sentit adesse malum.</l>
+<l n="145">Consilio Veneris michi non dolor alleviatur,</l>
+<l n="146">Sed magis in tristi pectore regnat amor.</l>
+<l n="147">Hactenus auxilii michi spes fuit omnis in illa:</l>
+<l n="148">Spes modo discessit et manet ipse dolor.</l>
+<l n="149">Non miser evadam: me nauta reliquit in undis,</l>
+<l n="150">Et portum quero nec reperire queo.</l>
+<l n="151"><pb n="74"/>Sed modo quid faciam? Mea mens modo spectat ad illam:</l>
+<l n="152">Illi me noviter convenit ire loqui ».</l>
+<l n="153">« Quam formosa, Deus, nudis venit illa capillis!</l>
+<l n="154">Quantus et esset ei nunc locus inde loqui!</l>
+<l n="155">Sed subito tanti michi nunc venere timores!</l>
+<l n="156">Nec mea mens mecum, nec mea verba manent,</l>
+<l n="157">Nec michi sunt vires trepidantque manusque pedesque;</l>
+<l n="158">Attonito nullus congruus est habitus.</l>
+<l n="159">Mentis in affectu sibi dicere plura paravi,</l>
+<l n="160">Sed timor excussit dicere que volui.</l>
+<l n="161">Non sum qui fueram, vix me cognoscere possum,</l>
+<l n="162">Nec bene vox sequitur; sed tamen inde loquar.</l>
+<l n="163">Alterius ville mea neptis mille salutes</l>
+<l n="164">Per me mandavit officiumque tibi;</l>
+<l n="165">Hec te cognoscit dictis et nomine tantum,</l>
+<l n="166">Sed te, si locus est, ipsa videre cupit.</l>
+<l n="167">Illic me voluere mei retinere parentes</l>
+<l n="168">De quibus electis villa redundat ibi;</l>
+<l n="169">Hi michi spondebant cum summa dote puellam</l>
+<l n="170"><pb n="76"/>Pluraque que non est cura referre modo.</l>
+<l n="171">Omnia postposui: tu sola michi placuisti;</l>
+<l n="172">Respuerem pro te quicquid in orbe manet ».</l>
+<l n="173">« Ludendo loquimur. Loquitur sic sepe iuventus;</l>
+<l n="174">Verbula mixta iocis iurgia nulla movent ».</l>
+<l n="175">« Sed modo dicamus cordis secreta vicissim</l>
+<l n="176">Dictaque, preter nos, nesciat alter homo.</l>
+<l n="177">Demus et inde fidem fieri sic, postea dicam.</l>
+<l n="178">Primitus incepi: primitus inde loquar.</l>
+<l n="179">Nos modo concordes debemus vera fateri.</l>
+<l n="180">Gratior in mundo te michi nulla manet:</l>
+<l n="181">Ut te dilexi, iam ter pertransiit annus.</l>
+<l n="182">Nostra nec ausus eram vota referre tibi,</l>
+<l n="183">Tempore non longo loquitur sapientia surdo</l>
+<l n="184">Nosque diu frustra non decet inde loqui.</l>
+<l n="185">Te constanter amo, modo plus tibi dicere nolo,</l>
+<l n="186">Donec tu dicas quid placet inde tibi ».</l>
+<l n="187">« Sic multi multas multo temptamine temptant,</l>
+<l n="188">Sic multas fallit ingeniosus amor.</l>
+<l n="189">Infatuare tuo sermone vel arte putasti</l>
+<l n="190">Quam falli vestro non decet ingenio,</l>
+<l n="191">Quere tuis alias incestis moribus aptas</l>
+<l n="192"><pb n="78"/>Quas tua falsa fides et dolus infatuet! »</l>
+<l n="193">« Sepius impediunt iustos peccata malorum;</l>
+<l n="194">Hic nocet alterius, non mea culpa michi.</l>
+<l n="195">Sed tamen auscultet me gratia vestra benigne,</l>
+<l n="196">Et liceat domine pauca referre mee.</l>
+<l n="197">Inde Deum celi, testor quoque numina terre:</l>
+<l n="198">Non loquor ista tibi fraude vel ingenio.</l>
+<l n="199">Hoc manet in mundo te non michi gratior ulla,</l>
+<l n="200">Carius et nullam mens animusque videt.</l>
+<l n="201">Sed loquor incassum: tua mens puerilis et etas</l>
+<l n="202">Quid nocet aut prodest noscere nescit adhuc,</l>
+<l n="203">Iunior antiqua quamvis sit acutior etas;</l>
+<l n="204">Nam cum multa senes, plura vident iuvenes.</l>
+<l n="205">Et quamvis iuvenis, fac ut cognoscere possis</l>
+<l n="206">Quis sim, que mea res quisve meus sit amor.</l>
+<l n="207">Cunctarum rerum prudentia discitur usu:</l>
+<l n="208">Usus et ars docuit quod sapit omnis homo.</l>
+<l n="209">Ire, venire, loqui necnon dare verba vicissim,</l>
+<l n="210">Esse simul tantum deprecor ut liceat:</l>
+<l n="211">Non nisi colloquio cognoscimus intima cordis.</l>
+<l n="212"><pb n="80"/>Tpsa referre potes quid placet inde tibi ».</l>
+<l n="213">« Ire, venire tibi vel cuiquam non prohibebo.</l>
+<l n="214">Quisquis ubique vias iure viator habet.</l>
+<l n="215">Convenit est et honor ut det responsa petenti</l>
+<l n="216">Et quoscumque videt queque puella vocet.</l>
+<l n="217">Hoc concedo satis, vel tu vel quilibet alter</l>
+<l n="218">Ut venias, salvo semper honore meo.</l>
+<l n="219">Auscultare licet et reddere verba puellis:</l>
+<l n="220">Convenit ista tamen ut moderanter agant.</l>
+<l n="221">Verbula si dederis ludendo, verbula reddam;</l>
+<l n="222">Sed si forte nocent, hec tibi non patiar.</l>
+<l n="223">Nos simul esse petis, solos simul esse recuso:</l>
+<l n="224">Non decet in solo nos habitare loco,</l>
+<l n="225">Nam loca sola nocent: infamia nascitur inde.</l>
+<l n="226">Tutius inde loquar plebe vidente tibi ».</l>
+<l n="227">« Non michi parva modo, sed munera magna dedisti!</l>
+<l n="228">Nempe michi tantum sufficit alloquium.</l>
+<l n="229">His meritis dignas nequeo tibi reddere grates:</l>
+<l n="230"><pb n="82"/>Equari verbis non valet hoc meritum,</l>
+<l n="231">Sed fortassis adhuc veniet tempusque diesque</l>
+<l n="232">Quo se monstrabit si quis amicus erit.</l>
+<l n="233">Ne tibi displiceat, non audeo dicere quicquam...</l>
+<l n="234">Quamvis te peterem pauca libenter adhuc:</l>
+<l n="235">Nos alternatim complexus, basia, tactus,</l>
+<l n="236">Ut dare possimus, cum locus affuerit... »</l>
+<l n="237">« Quamvis illicitum complexus nutrit amorem</l>
+<l n="238">Et fallunt dominam basia sepe suam,</l>
+<l n="239">Hoc solum patiar, sed tu nil amplius addas;</l>
+<l n="240">Nam cuiquam, sine te, talia non paterer.</l>
+<l n="241">Sed modo de templo veniunt utrique parentes</l>
+<l n="242">Et michi, ne causer, convenit ire domum.</l>
+<l n="243">Tempora sat venient pariter quibus ambo loquamur</l>
+<l n="244">Et memor interea quisque sit alterius.</l>
+<l n="245">Letior in toto me non est nec fuit orbe!</l>
+<l n="246">Figitur in ripis anchora nostra suis!</l>
+<l n="247">Me subito nimium Deus et Fortuna beavit,</l>
+<l n="248"><pb n="84"/>Nam dives redeo qui miser ante fui.</l>
+<l n="249">Illius hic — frustra — quod sim memor illa rogavit,</l>
+<l n="250">Quam de mente mea non labor excuteret!</l>
+<l n="251">Non mecum sentit, ut eam desidero nescit:</l>
+<l n="252">Sum velut ipse sui, sit memor ipsa mei!</l>
+<l n="253">Pluribus expedior, et adhuc me plura cohercent</l>
+<l n="254">De quibus ipse mecum nescio consilium:</l>
+<l n="255">Si studiosus eam verbisque iocisque frequentem,</l>
+<l n="256">Auferet assuetas garrula fama vias;</l>
+<l n="257">Firmet amicitiam si nulla frequentia nostram,</l>
+<l n="258">Non bene firmus adhuc, forsan abibit amor.</l>
+<l n="259">Usu erescit amor omnis, decrescit abusu,</l>
+<l n="260">Omnis et impastus attenuatur amor.</l>
+<l n="261">Perpetuo lignis crescit crescentibus ignis:</l>
+<l n="262">Detrahe ligna foco, protinus ignis abest.</l>
+<l n="263">Sollicitus tantis curis tantisque periclis,</l>
+<l n="264">Detrahor in quantis nescio mente modis,</l>
+<l n="265">Hae in re nullam video michi prosperitatem</l>
+<l n="266">Non habet et tutum mens mea propositum.</l>
+<l n="267">Obstitit interdum factis Fortuna virorum</l>
+<l n="268"><pb n="86"/>Propositumque suo non sinit esse loco;</l>
+<l n="269">Sic multis nocuit, multos tamen illa beavit:</l>
+<l n="270">Vivit in hoc mundo taliter omnis homo.</l>
+<l n="271">Providet et tribuit Deus et labor omnia nobis;</l>
+<l n="272">Proficit absque Deo nullus in orbe labor.</l>
+<l n="273">Sit Deus ergo mei custos rectorque laboris,</l>
+<l n="274">Omne gubernet opus propositumque meum.</l>
+<l n="275">Non meus interpres fuerit fraterque neposque</l>
+<l n="276">Nam nullus leviter invenit inde fidem:</l>
+<l n="277">Tura fidemque nepos nescit servare nepoti,</l>
+<l n="278">Nec frater fratri, cum furor ille venit.</l>
+<l n="279">Causa pusilla nocet sapiensque nocentia vitat;</l>
+<l n="280">Ergo nos aliam convenit ire viam,</l>
+<l n="281">Hic prope degit anus subtilis et ingeniosa</l>
+<l n="282">Artibus et Veneris apta ministra satis.</l>
+<l n="283">Postpositis curis ad eam vestigia vertam</l>
+<l n="284">Et sibi consilium notificabo meum ».</l>
+<l n="285">« Fama tue laudis nomenque tue bonitatis</l>
+<l n="286">Causa miserunt me tibi consilii.</l>
+<l n="287">Que loquor auscultet pietas et gratia vestra,</l>
+<l n="288">Alter et assensu nesciat absque meo.</l>
+<l n="289">Diligo vicinam michi quam noscis, Galatheam;</l>
+<l n="290">Ipsa suis dictis me, nisi fallor, amat.</l>
+<l n="291"><pb n="88"/>Non loquor ut vellem, nam mille pericula vito,</l>
+<l n="292">Quicquid in orbe nocet sollicitus timeo.</l>
+<l n="293">E minimo crescit, sed non cito fama quiescit:</l>
+<l n="294">Quamvis mentitur, crescit eundo tamen.</l>
+<l n="295">Parva nocent miseris, miseros mala mille sequuntur;</l>
+<l n="296">Resque laborque suus spe manet in dubia.</l>
+<l n="297">Tu mala nostra vides: tua vox eat inter utrumque,</l>
+<l n="298">Deprecor ut nostrum crimen eundo tegas ».</l>
+<l n="299">« Alter amat quod amas et quod petis hoc petit alter,</l>
+<l n="300">Sed tamen assensum non habet inde meum.</l>
+<l n="301">Est nimis ille probus et honesta coniuge dignus,</l>
+<l n="302">Sed michi displicuit quod dare disposuit:</l>
+<l n="303">Promisit veteres cum pellicio michi pelles.</l>
+<l n="304">Sic sibi vile meam munus ademit opem.</l>
+<l n="305">Si datur ad tempus, dat et affert commoda munus;</l>
+<l n="306">Tus legesque suo destruit ingenio.</l>
+<l n="307">Quam petis, ut credo, nisi per me nullus habebit,</l>
+<l n="308">Nam nimis illa meo subiacet imperio;</l>
+<l n="309">Insuper ipsa sui sum dux et conscia facti,</l>
+<l n="310">Et facit illa meis omnia consiliis.</l>
+<l n="311"><pb n="90"/>Non loquar ipsa diu tibi; me premit altera cura;</l>
+<l n="312">Carpat quisque vias et sibi querat opem ».</l>
+<l n="313">« Hoc michi prestat opus nec me premit altera cura:</l>
+<l n="314">Hanc michi si dederis, omnia prestiteris.</l>
+<l n="315">Convenit externos mercari sepe labores,</l>
+<l n="316">Emptus et ut capiat premia digna labor.</l>
+<l n="317">Nulla parte tuum frustrabor, crede, laborem,</l>
+<l n="318">Nunc quibus indigeo si michi provideas.</l>
+<l n="319">Deprecor hoc unum: mercedis dic michi nomen,</l>
+<l n="320">Et quodeumque michi dixeris, ipse dabo ».</l>
+<l n="321">D « Plura volunt et plura petunt, quibus instat egestas:</l>
+<l n="322">Quantis indigeo tanta referre pudet.</l>
+<l n="323">Divitias multas habui dum floruit etas;</l>
+<l n="324">Copia discessit, pluribus indigeo.</l>
+<l n="325">Me mea debilitas nimis exspoliavit et etas;</l>
+<l n="326">Commoda nulla facit arsque laborque meus.</l>
+<l n="327">Si modo nostra tibi prodesse iuvamina sentis,</l>
+<l n="328">Deprecor ut pateat hinc michi vestra domus ».</l>
+<l n="329"><pb n="92"/>« Hinc tibi nostra domus et cetera nostra patebunt,</l>
+<l n="330">Sitque sub imperio copia nostra tuo!</l>
+<l n="331">Multum grata michi modo nos concordia iunxit</l>
+<l n="332">Pactaque sollicitent inter utrumque fidem.</l>
+<l n="333">Hinc precor ut vigilet sollertia vestra laborque</l>
+<l n="334">Et ratione sua rem bene provideat.</l>
+<l n="335">Principium finemque simul prudentia spectat;</l>
+<l n="336">Rerum finis habet crimen et orane decus.</l>
+<l n="337">Verbi principium, finem quoque conspice verbi,</l>
+<l n="338">Ut melius possis premeditata loqui ».</l>
+<l n="339">« Hac manet in villa nimium formosa iuventus,</l>
+<l n="340">Crescit et in cunctis moribus ipsa bonis!</l>
+<l n="341">Non fuit in nostro melior nec dulcior evo,</l>
+<l n="342">Suscipit ipse meam tam bene pauperiem!</l>
+<l n="343">Precellit cunctos omni bonitate coevos</l>
+<l n="344">Pamphilus et socios laudibus exsuperat.</l>
+<l n="345">Est stulto stultus, et miti mitis ut agnus:</l>
+<l n="346">Stultitie sapiens iure resistit homo.</l>
+<l n="347">Non manet hac tante pubes probitatis in urbe;</l>
+<l n="348">Quas acquirit opes non vorat ingluvies.</l>
+<l n="349">Est nimis ille probus, bona nam fuit eius origo:</l>
+<l n="350"><pb n="94"/>Arbore de dulci dulcia poma cadunt.</l>
+<l n="351">Premonstrat signis prolem natura frequenter;</l>
+<l n="352">Sepe solet similis filius esse patri...</l>
+<l n="353">En iuxta portam video stantem Galatheam!</l>
+<l n="354">Queque locuta fui forsitan audierit?</l>
+<l n="355">Hic non esse modo quemquam, Galathea, putabam,</l>
+<l n="356">Sed tamen ipsa nimis vera locuta fui.</l>
+<l n="357">Pamphilus hac certe pre cunctis pollet in urbe;</l>
+<l n="358">Egregie vitam providet ipse suam.</l>
+<l n="359">Illi semper honor et laus et gloria crescit,</l>
+<l n="360">Et merito nullus invidet inde sibi.</l>
+<l n="361">Est nimium locuples, sed non tamen inde superbit,</l>
+<l n="362">Illius et nullum copia crimen habet.</l>
+<l n="363">Esset ut ille tuus vellem, Galathea, maritus!</l>
+<l n="364">Hec eadem velles, rem bene si saperes!</l>
+<l n="365">Velle meum dixi, sed non tamen ille rogavit;</l>
+<l n="366">Vos simul esse meum iudicat arbitrium.</l>
+<l n="367">Et genus et probitas et forma decens utriusque</l>
+<l n="368">Mecum concedunt vos simul esse duos.</l>
+<l n="369">Nostra modo vacuis deducimus otia verbis.</l>
+<l n="370"><pb n="96"/>Res tamen interdum grandia parva movet:</l>
+<l n="371">E minima magnus scintilla nascitur ignis,</l>
+<l n="372">Et generat parvum grandia principium.</l>
+<l n="373">Mens mea concepit harum primordia rerum,</l>
+<l n="374">Atque loqui nostris cepimus inde iocis.</l>
+<l n="375">Sed rebus in his tua mens animusque movetur,</l>
+<l n="376">Si placet an potius displicet inde loqui,</l>
+<l n="377">Deprecor ut dicas; quod dixeris, ipsa tacebo,</l>
+<l n="378">Si celare velis, sive referre, loquar.</l>
+<l n="379">Dic michi, ne dubita; stultum depone pudorem;</l>
+<l n="380">Hic venit a sola rusticitate pudor ».</l>
+<l n="381">« Non michi rusticitas, stultus michi nec pudor obstat;</l>
+<l n="382">Sermo sed admiror quo venit iste tuus.</l>
+<l n="383">Huc miror si te casus transmisit an ille</l>
+<l n="384">Pamphilus... an querit premia sermo tuus? »</l>
+<l n="385">« Semper iniquorum scelus impedit acta bonorum,</l>
+<l n="386">Penas sepe luit quas homo non meruit.</l>
+<l n="387">Quamvis pauper ego, non sic michi premia quero,</l>
+<l n="388">Nam michi sufficiens est mea pauperies.</l>
+<l n="389">Primitus ut dixi, mea mens conceperat istud</l>
+<l n="390"><pb n="98"/>Altera tu nosti, conscius omnis abest —</l>
+<l n="391">Hoc satis esse potest, si vos simul ambo velitis,</l>
+<l n="392">Hoc et uterque potest absque pudore pati:</l>
+<l n="393">Nobilis ille quidem, nec nobilis es minus ipsa:</l>
+<l n="394">Est utriusque satis nota propago michi.</l>
+<l n="395">Pulchrior hic sociis; sociabus pulchrior ipsa.</l>
+<l n="396">Cum specie species convenit atque placet.</l>
+<l n="397">Hoc utriusque probat par copia parque iuventus;</l>
+<l n="398">Famaque si sciret, ipsa probaret idem.</l>
+<l n="399">Quando pares estis, sociari iure potestis:</l>
+<l n="400">Deficit in vobis nil, nisi solus amor ».</l>
+<l n="401">« Quod michi nunc dicis, dici deberet amicis,</l>
+<l n="402">Assensu quorum coniugis opto thorum.</l>
+<l n="403">Hoc prius alloquere vel tu vel Pamphilus ille;</l>
+<l n="404">Res erit ad libitum pulchrior ista suum ».</l>
+<l n="405">« Convenit ut tua sit consensu teda parentum,</l>
+<l n="406">Sed tuus interea militet ignis ei!</l>
+<l n="407">Exercet corda iuvenum Venus ingeniosa;</l>
+<l n="408">Quisque per hoc studium colligit ingenium.</l>
+<l n="409">Incitat hec animos, dat largis, odit avaros,</l>
+<l n="410">Letitiam sequitur tristitiamque fugit.</l>
+<l n="411">Narraret nullus Veneris quantum valet usus;</l>
+<l n="412"><pb n="100"/>Huic nisi parueris, rustica semper eris ».</l>
+<l n="413">« Per Veneris morem virgo cito perdit honorem:</l>
+<l n="414">Igneus ille furor nescit habere modum.</l>
+<l n="415">Non leve vulnus habent violenta Cupidinis arma,</l>
+<l n="416">His male seduci queque puella timet.</l>
+<l n="417">Sepius immeritas incusat fama puellas,</l>
+<l n="418">Omnia nec cessat carpere livor edax.</l>
+<l n="419">Quod petis annuerem, fame nisi verba timerem,</l>
+<l n="420">Que magis in tali crimine lumen habet ».</l>
+<l n="421">« Rebus in his maior nimis est infamia vero,</l>
+<l n="422">Sed prestat verum rumor et ipse cadit.</l>
+<l n="423">Murmura, rumores curasque levabo timoris;</l>
+<l n="424">Vos vestrosque iocos calliditate tegam,</l>
+<l n="425">Nam Veneris mores cognoscimus eius et artes,</l>
+<l n="426">Et sic tuta meo res erit ingenio.</l>
+<l n="427">Illum cum videam, michi consule quid sibi dicam:</l>
+<l n="428">Que michi predices tutius ipsa loquar ».</l>
+<l n="429">« Hesito velle meum tibi secretumque fateri,</l>
+<l n="430">Nam dolus insidias tendit ubique suas;</l>
+<l n="431">Sed tamen experiar que sit tua lingua fidesque</l>
+<l n="432">Et qua parte tuum me trahat ingenium.</l>
+<l n="433">Pamphilus ipse meum petiit sibi nuper amorem,</l>
+<l n="434"><pb n="102"/>Nos simul et vera iunxit amicitia.</l>
+<l n="435">Sed nimis hoc cela; soli sibi, posco, revela,</l>
+<l n="436">Non tamen incipies hac ratione loqui;</l>
+<l n="437">Illum sepe prius multo temptamine tempta:</l>
+<l n="438">Quod dixi, dicet forsitan ipse tibi.</l>
+<l n="439">Hinc modo discede, fac et precor omnia cante,</l>
+<l n="440">Et tibi que dicet, eras michi cuncta refer ».</l>
+<l n="441">« Multotiens homines frustratur spesque laborque.</l>
+<l n="442">Non res ut volumus, Pamphile, nostra venit.</l>
+<l n="443">Tardius ad vestrum nimis advocor ipsa iuvamen,</l>
+<l n="444">Nam prodesse nequit arsque laborque tibi.</l>
+<l n="445">Res ut testatur, Galathee teda paratur,</l>
+<l n="446">Miror enim cultus quos parat illa domus.</l>
+<l n="447">Sunt centum cause quibus illud suspicor esse,</l>
+<l n="448">Sed suus ista tamen celat uterque parens.</l>
+<l n="449">Hoc tibi quod dico sapientius accipe, posco:</l>
+<l n="450"><pb n="104"/>Mitte quod esse nequit, quere quod esse potest ».</l>
+<l n="451">« Heu michi! Quo fugiunt vires et corporis usus?</l>
+<l n="452">Mens mea non servit, nec mea lingua michi!</l>
+<l n="453">Heu miser! In nostris est nulla potentia membris,</l>
+<l n="454">Horum quodque suum denegat officium.</l>
+<l n="455">Spes mea me lesit, per spem Venus ossibus hesit;</l>
+<l n="456">Spes procul abscessit nec tamen ignis abest!</l>
+<l n="457">Nulla parte suos cernunt mea carbasa portus</l>
+<l n="458">Nec sentire potest anchora nostra solum.</l>
+<l n="459">Nescit nostra suam quo querat cura salutem;</l>
+<l n="460">Fert Galathea mei sola doloris opem.</l>
+<l n="461">Causa mee mortis hec est et causa salutis.</l>
+<l n="462">Qua si non potiar, tunc placet ut moriar! »</l>
+<l n="463">« Stulte! Quid insanis? Cur te dolor urget inanis?</l>
+<l n="464">Acquirit gemitus premia nulla tuus.</l>
+<l n="465">Temperet ergo tuum modus et prudentia fletum;</l>
+<l n="466">Terge tuas lacrimas, prospice quid facias.</l>
+<l n="467">Concipit ingentes animos immanis egestas</l>
+<l n="468">Et facit artificem sepius hec hominem.</l>
+<l n="469">Ars hominis magnum superat studiosa periclum:</l>
+<l n="470"><pb n="106"/>Te labor arsque vigil forte iuvabit adhuc ».</l>
+<l n="471">« Quis labor heu tantum posset superare periclum?</l>
+<l n="472">E Spes mea tota perit, imminet hora thori.</l>
+<l n="473">Nec vivente suo michi nuberet illa marito:</l>
+<l n="474">Crimen legitimos est violare thoros.</l>
+<l n="475">Ad nichilum prorsus meus est labor iste redactus!</l>
+<l n="476">Et mea cura sue perdidit artis opem!</l>
+<l n="477">Nulla dies mitem dabit et nox nulla quietem,</l>
+<l n="478">Semper me miserum carpet inanis amor ».</l>
+<l n="479">« Sepius exigua dolor ingens labitur hora;</l>
+<l n="480">Ingens ex parvis imbribus aura cadit;</l>
+<l n="481">Estque serena dies post longos gratior imbres</l>
+<l n="482">Et post triste malum gratior ipsa salus.</l>
+<l n="483">Tu modo respira, dolor absit, fletus et ira!</l>
+<l n="484">Sunt prope magna tue gaudia tristitie.</l>
+<l n="485">Nostrum velle tua nobis faciet Galathea:</l>
+<l n="486">Omnino nostris se dedit imperiis ».</l>
+<l n="487">« Ut pia promissis matrum solertia vanis</l>
+<l n="488">Plorantes pueros admonet ut taceant,</l>
+<l n="489">Sic me fortassis falso solamine pascis,</l>
+<l n="490">Ut dolor a tristi pectore tristis eat ».</l>
+<l n="491">« Accipitris volucer elapsus ab ungue feroci,</l>
+<l n="492"><pb n="108"/>Anceps, in cunctis hunc timet esse locis.</l>
+<l n="493">Hic me nulla tibi mentiri causa coegit,</l>
+<l n="494">Omnia que dixi vera sed invenies ».</l>
+<l n="495">« Si michi vera refers et verum rettulit illa,</l>
+<l n="496">Tunc dolor a nostris cordibus omnis abest.</l>
+<l n="497">Sed sua non semper sequitur primordia finis;</l>
+<l n="498">Inceptum casus sepe retardat opus ».</l>
+<l n="499">« Cursus fatorum nescit mens ulla virorum;</l>
+<l n="500">Solius est proprium scire futura Dei.</l>
+<l n="501">Desperare nocet, votum labor improbus implet</l>
+<l n="502">Arsque vigil magnas sepe ministrat opes.</l>
+<l n="503">Sorte sub ambigua spes et labor omnis habetur,</l>
+<l n="504">Crescit principio spes tamen ipsa bono ».</l>
+<l n="505">« Noscere nonne potes hec si me diligit an non?</l>
+<l n="506">Vix celare potest intima cordis amor »,</l>
+<l n="507">« Dum loquor eius adest michi mens animusque loquenti,</l>
+<l n="508">Dulciter omne meum suscipit alloquium;</l>
+<l n="509">Curvat et ipsa suos circum mea colla lacertos,</l>
+<l n="510">A te missa sibi dicere verba rogat.</l>
+<l n="511">Dumque tuum nomen rationis nominat ordo,</l>
+<l n="512">Nominis ammonitu fit stupefacta tui.</l>
+<l n="513">Dum verbis fruimur, palletque rubetque frequenter</l>
+<l n="514">Fessaque si taceo, me monet ipsa loqui.</l>
+<l n="515"><pb n="110"/>His aliisque modis cognoscimus eius amorem</l>
+<l n="516">Nec negat ipsa michi quin sit amica tibi ».</l>
+<l n="517">« Nunc mea spes per te successus sentit adesse</l>
+<l n="518">Crescit et auxilio gloria nostra tuo.</l>
+<l n="519">Improbus interdum dubios labor expedit actus</l>
+<l n="520">Magnaque tollit iners commoda segnities.</l>
+<l n="521">Quantumcumque potes ceptum properato laborem,</l>
+<l n="522">Nec mora segnis opus differat ulla tuum ».</l>
+<l n="523">« Ut reor, ecce tibi per me tua vota parantur,</l>
+<l n="524">Sed promissa michi res manet in dubio.</l>
+<l n="525">Est mens nostra suis contraria sepe loquelis</l>
+<l n="526">Nec factis sequimur omnia que loquimur.</l>
+<l n="527">Irrita venales fallunt promissa labores:</l>
+<l n="528">Cum fueris felix nil michi forte dabis ».</l>
+<l n="529">« Est scelus immensum si dives fallit egenum;</l>
+<l n="530">Te quoque si fallam, gloria nulla michi.</l>
+<l n="531">Nec te nec quemquam mea fraus sic prodidit unquam</l>
+<l n="532">Famaque, si queras, crimine nostra vacat.</l>
+<l n="533">Estque fides nostri constans fiducia verbi,</l>
+<l n="534">Que tibi tuta facit omnia que metuis ».</l>
+<l n="535"><pb n="112"/>« Plebs timet ingenio superari parva potentum;</l>
+<l n="536">Iura cadunt causa pauperis exigua;</l>
+<l n="537">Est et ubique fides prisco spoliata colore,</l>
+<l n="538">Que tegitur sceleris artibus innumeris.</l>
+<l n="539">Nulla tamen Fortuna potest obsistere fatis:</l>
+<l n="540">Dat mare sepe metus, nulla pericla tamen.</l>
+<l n="541">Que promisisti Fortune munera mando,</l>
+<l n="542">Sed que promisi dona tamen capies ».</l>
+<l n="543">« Convenit ut vadam nunc exorare puellam,</l>
+<l n="544">Si placet, ut veniat huc tibi sola loqui.</l>
+<l n="545">Si vos nostra simul solertia collocat ambos</l>
+<l n="546">Et locus affuerit, te precor esse virum.</l>
+<l n="547">Mens animusque manet inconstans semper amantis:</l>
+<l n="548">Parvaque forte tibi quod petis hora dabit ».</l>
+<l n="549">« Occultare nequit sua lumina maximus ignis,</l>
+<l n="550">Occultare potest nec sua vota Venus,</l>
+<l n="551">Omnis vestrarum rerum michi panditur ordo,</l>
+<l n="552">Quarum mente memor vix teneo lacrimas;</l>
+<l n="553">Nam cognosco satis quod non sapienter amatis,</l>
+<l n="554">Res est ipsa sue nuntia stultitie;</l>
+<l n="555">Pallida furtivum facies manifestat amorem</l>
+<l n="556">Atque dolore gravi tabida facta cutis.</l>
+<l n="557">Pamphilus ille miser miser est nimis omnibus horis:</l>
+<l n="558"><pb n="114"/>Quam male duritiam comperit usque tuam!</l>
+<l n="559">Nocte dieque satis pueriliter ille laborat,</l>
+<l n="560">Nam sibi nulla refert semina durus ager.</l>
+<l n="561">Quis nisi mentis inops sua semina mandat arene?</l>
+<l n="562">Cum mercede labor gratior esse solet.</l>
+<l n="563">Hune tua forma prius et post tua lingua fefellit</l>
+<l n="564">Hisque duobus eum vulnerat acer amor.</l>
+<l n="565">Ut promisisti, sibi non medicina fuisti</l>
+<l n="566">Speque sibi gravior affuit ipse dolor;</l>
+<l n="567">Nunc ope plaga caret, dolor eius semper abundat;</l>
+<l n="568">Et licet ipsa taces, te quoque flamma gravat.</l>
+<l n="569">Plagaque sepe malum parit inconfessa necemque:</l>
+<l n="570">Nos quoque tectus amor sepe gravare solet.</l>
+<l n="571">Ergo quid inde velis, celeri circumspice mente</l>
+<l n="572">Et michi sint animi nuntia verba tui! »</l>
+<l n="573">« Me premit igniferis Venus improba sepius armis</l>
+<l n="574">Et michi vim faciens semper amare iubet.</l>
+<l n="575">Me iubet econtra pudor et metus esse pudicam;</l>
+<l n="576">Hisque coacta meum nescio consilium ».</l>
+<l n="577"><pb n="116"/>« Sit timor iste procul! Hic non est causa timoris:</l>
+<l n="578">His rebus nunquam proditor ullus erit.</l>
+<l n="579">Ut tuus existat hoc tantum Pamphilus optat;</l>
+<l n="580">Nititur omnis ad hoc cura laborque suus.</l>
+<l n="581">Mille modis acres habitus michi prodidit ignes,</l>
+<l n="582">Cum michi flens graviter talia verba refert:</l>
+<l n="583">Est Galathea meus dolor et medicina doloris,</l>
+<l n="584">Hec dare sola potest vulnus opemque michi!</l>
+<l n="585">Illius ad lacrimas pietas me flere coegit,</l>
+<l n="586">Et tamen in tacito pectore leta fui.</l>
+<l n="587">Omnia cernebam fieri velut ipsa volebam;</l>
+<l n="588">Ardentes sensi vos simul igne pari,</l>
+<l n="589">Ledere flamma solet; precor, ipsi parcite vobis,</l>
+<l n="590">Vosque duos mecum iungere possit amor!»</l>
+<l n="591">« Quod petis affecto, nichil et michi carius esset</l>
+<l n="592">Si meus annueret istud uterque parens.</l>
+<l n="593">Istud enim nostris fieri non convenit ausis,</l>
+<l n="594">Si bene vellemus nec locus esset ad hoc;</l>
+<l n="595">Nam mecum mater custos michi semper habetur</l>
+<l n="596">Totaque me servat nocte dieque domus ».</l>
+<l n="597"><pb n="118"/>« Ingeniosus amor portas et claustra relaxat,</l>
+<l n="598">Vincit quicquid obest ingeniosus amor.</l>
+<l n="599">Vanos pone metus, pueriles corrige curas,</l>
+<l n="600">Mecum dulcis amor te petit ut venias! »</l>
+<l n="601">« Es modo facta mee furtive conscia mentis,</l>
+<l n="602">Huius et es melior pars michi consilii.</l>
+<l n="603">Ut michi consilium te deprecor utile dones,</l>
+<l n="604">Hoc te ne pudeat consuluisse michi.</l>
+<l n="605">Est scelus atque nephas seducere fraude puellas:</l>
+<l n="606">Dedecus et magnum crimen habere potes ».</l>
+<l n="607">« Non pudibunda tegam famam caput ante loquacem</l>
+<l n="608">Nec mea facta negant consuluisse tibi,</l>
+<l n="609">Nunc quicumque volet meus hic contrarius esse,</l>
+<l n="610">Proferat his rebus si quid obesse potest!</l>
+<l n="611">Viribus hic totis veniat contendere mecum:</l>
+<l n="612">Aut victus taceat aut modo victor eat!</l>
+<l n="613">Quam citius mecum ratio compesceret illum,</l>
+<l n="614">Cum ratione nichil diceret ille michi.</l>
+<l n="615"><pb n="120"/>Vir bonus et pulcher, genus altum, copia grandis,</l>
+<l n="616">Dulcis amor nostri pars erit auxilii.</l>
+<l n="617">Fama loquax taceat, taceat quoque murmur iniquum!</l>
+<l n="618">Absque pudore suas res habet ista vias ».</l>
+<l n="619">« O Deus, in quantis animus versatur amantis,</l>
+<l n="620">Quem timor hac illac pellit amorque gravis!</l>
+<l n="621">Hi duo discordes hunc nocte dieque fatigant;</l>
+<l n="622">Esse quod optat amor, hoc vetat esse timor.</l>
+<l n="623">Quid faciat nescit; semper per devia currens</l>
+<l n="624">Errat, et errando vulnus amoris alit.</l>
+<l n="625">Me sibi subdit amor, illi licet usque rebellem</l>
+<l n="626">Meque repugnantem fortius urget amor.</l>
+<l n="627">Sic afflicta diu, casso quoque fessa labore,</l>
+<l n="628">Mesta loquor, quam sic vivere malo mori! »</l>
+<l n="629">« Ut maiora suo surgunt incendia motu</l>
+<l n="630">Lisque repugnando maior et ira furit,</l>
+<l n="631">Sic Venus ipsa suis ipsi sibi noxia bellis</l>
+<l n="632">Surgit et opposita vulnera lite fovet.</l>
+<l n="633">Non potes ergo tuas bellis extinguere flammas,</l>
+<l n="634">Sed cum pace tuus mitior ignis erit.</l>
+<l n="635">Imperium Veneris fac, dum sua miles haberis,</l>
+<l n="636">Ne tibi sit dampno lisque laborque tuus,</l>
+<l n="637"><pb n="122"/>Insipiens temere, male perdis gaudia vite,</l>
+<l n="638">Teque tuosque dies noxius error habet.</l>
+<l n="639">Tantum mente vides vultus absentis amici,</l>
+<l n="640">Nocte dieque tuos nec minus ipse videt.</l>
+<l n="641">Alter in alterius fert tantum lumina vultus:</l>
+<l n="642">Res dabit ambobus ista morando necem.</l>
+<l n="643">Sed, reor, hoc quod amas leviter depellere credis?</l>
+<l n="644">Huius discidii mors fera finis erit.</l>
+<l n="645">Parce iuventuti, complectere gaudia vite;</l>
+<l n="646">Leta decet letis pascere corda iocis.</l>
+<l n="647">Et modo sola veni paulisper ludere mecum:</l>
+<l n="648">Hec tibi nostra domus poma nucesque dabit;</l>
+<l n="649">Vix erit iste meus sine fructibus angulus unquam,</l>
+<l n="650">De quibus ecce frui quolibet ipsa potes.</l>
+<l n="651">Sed modo nescio quis vir fortiter ostia movit:</l>
+<l n="652">Vir fuit an ventus? Sed reor esse virum...</l>
+<l n="653">Est homo! Per quoddam nos prospicit ecce foramen!</l>
+<l n="654">Pamphilus est, vultus si bene nosco suos!</l>
+<l n="655"><pb n="124"/>Arte seram retro paulatim vique reducit...</l>
+<l n="656">Ad nos ingreditur! Quid modo cesso loqui? »</l>
+<l n="657">« Cur furiose fores confringis, Pamphile, nostras?</l>
+<l n="658">Emptas nempe meo destruis ere fores.</l>
+<l n="659">Quid vis vel cuius venisti nuntius ad nos?</l>
+<l n="660">Dicere si quid habes, dic celer atque redi ».</l>
+<l n="661">« O Galathea, mee super omnia causa salutis!</l>
+<l n="662">Da michi per longas basia mille moras!</l>
+<l n="663">Nec tamen his sumptis sitiens meus ardor abibit,</l>
+<l n="664">Sed crescit placidis acrior ipse iocis.</l>
+<l n="665">En ego tota meis mea gaudia claudo lacertis!</l>
+<l n="666">En complector onus dulce piumque michi!</l>
+<l n="667">Huc mea direxit felix vestigia casus,</l>
+<l n="668">Nam tenet iste locus hoc quod amo melius! »</l>
+<l n="669">« Me vicina vocat: loquar illi iamque revertar,</l>
+<l n="670">Nam nimis hoc vereor, huc modo ne veniat.</l>
+<l n="671">Quid clamas? Propero veniens; hec ostia claudo,</l>
+<l n="672">Nullus enim remanet hic nisi sola domus.</l>
+<l n="673"><pb n="126"/>Me mea cura tenet, michi dic cito dicere quid vis,</l>
+<l n="674">Me tecum longas non licet ire vias ».</l>
+<l n="675">« En modo dulcis amor viridisque iuventa locusque</l>
+<l n="676">Nos, Galathea, monent pascere corda iocis!</l>
+<l n="677">En lasciva Venus nos ad sua gaudia cogit</l>
+<l n="678">Inque suos usus nos iubet ire modo.</l>
+<l n="679">Quid moror? Huius ope supplex mea vota requiram.</l>
+<l n="680">Tu patiens facti, te precor, esto mei ».</l>
+<l n="681">« Pamphile, tolle manus! te frustra nempe fatigas!</l>
+<l n="682">Nil valet iste labor! Quod petis esse nequit!</l>
+<l n="683">Pamphile, tolle manus! Male nunc offendis amicam!</l>
+<l n="684">Iamque redibit anus: Pamphile, tolle manus!</l>
+<l n="685">Heu michi! Quam parvas habet omnis femina vires!</l>
+<l n="686">Quam leviter nostras vincis utrasque manus!</l>
+<l n="687">Pamphile! Nostra tuo cur pectore pectora ledis?</l>
+<l n="688">Quod sic me tractas est scelus atque nephas!</l>
+<l n="689">Desine! Clamabo! Quid agis? Male detegor a te!</l>
+<l n="690"><pb n="128"/>Perfida, me miseram, quando redibit anus?</l>
+<l n="691">Surge, precor! Nostras audit vicinia lites!</l>
+<l n="692">Que tibi me credit non bene fecit anus!</l>
+<l n="693">Ulterius tecum me non locus iste tenebit</l>
+<l n="694">Nec me decipiet, ut modo fecit, anus!</l>
+<l n="695">Huius victor eris facti, licet ipsa relucter,</l>
+<l n="696">Sed tamen inter nos rumpitur omnis amor!»</l>
+<l n="697">« Nos modo paulisper requiescere convenit ambos,</l>
+<l n="698">Dum, facto cursu, noster anhelat equus.</l>
+<l n="699">Quam male dilecto respectum luminis aufers!</l>
+<l n="700">Curque lavas lacrimis flebilis ora tuis?</l>
+<l n="701">Sum reus ex toto, modo quaslibet accipe penas</l>
+<l n="702">Et maior meritis pena sit ipsa meis.</l>
+<l n="703">En quecumque voles patiens ad verbera presto!</l>
+<l n="704">Sic peccasse tamen non mea culpa fuit.</l>
+<l n="705">Et modo iudicium, si vis, veniamus ad equum:</l>
+<l n="706">Aut modo sim liber aut ratione reus.</l>
+<l n="707">Ardentes oculi, caro candida, vultus herilis,</l>
+<l n="708">Verbula, complexus, basia grata, locus</l>
+<l n="709"><pb n="130"/>Fomentum sceleris michi principiumque dedere.</l>
+<l n="710">Institit hortator his michi rebus amor:</l>
+<l n="711">His furor intumuit rabiesque libidinis arsit,</l>
+<l n="712">Hortanturque sequi facta nephanda michi.</l>
+<l n="713">Iste meos sensus subvertit pessimus error</l>
+<l n="714">Per quem nostra tibi gratia surda fuit.</l>
+<l n="715">De quibus accusor merito culpabilis esses:</l>
+<l n="716">Fons huius fueras materiesque mali.</l>
+<l n="717">Tam gravis ira duos non convenit inter amantes,</l>
+<l n="718">Sed, si forte venit, sit tamen ipsa brevis.</l>
+<l n="719">Semper amans delicta pati bene debet amantis:</l>
+<l n="720">Culpe communis fer patienter onus.</l>
+<l n="721">En remeabit anus, tristes, precor, exue vultus,</l>
+<l n="722">Ne nos per lacrimas sentiat esse reos ».</l>
+<l n="723">« Ante fores vacuis tenuit me femina nugis,</l>
+<l n="724">Que Marcum proprio vinceret alloquio.</l>
+<l n="725">Cur, Galathea, tuo corrumpis lumina fletu?</l>
+<l n="726">Quem michi demonstras, hic dolor unde venit?</l>
+<l n="727">Absens donec eram, quid tecum Pamphilus egit?</l>
+<l n="728">Te, Galathea, precor, ordine cuncta refer ».</l>
+<l n="729"><pb n="132"/>« Convenit ut nostros queras quasi nescia casus,</l>
+<l n="730">Cum res consiliis facta sit ista tuis!</l>
+<l n="731">Fructibus ipsa suis que sit cognoscitur arbor</l>
+<l n="732">Tuque michi factis nosceris ipsa tuis.</l>
+<l n="733">Poma nucesque michi dare non bene disposuisti,</l>
+<l n="734">Cum tuus iste foret Pamphilus ante fores!</l>
+<l n="735">Ut locus esset, ad hoc tua te vicina vocavit,</l>
+<l n="736">Quo spoliata forem virginitate mea!</l>
+<l n="737">O quam magna foris te fecit causa morari!</l>
+<l n="738">Quam bene vestra suas ars tegit insidias!</l>
+<l n="739">Implevere suos scelus et fallacia cursus:</l>
+<l n="740">In laqueum fugiens decidit ecce lepus! »</l>
+<l n="741">« Increpor iniuste. Procul hoc michi crimen abesse!</l>
+<l n="742">Qua ratione voles me satis expediam.</l>
+<l n="743">Etati nostre male nomen criminis huius</l>
+<l n="744">Convenit, ars tanti nec studiosa mali.</l>
+<l n="745">Si qua modo concepta iocis contentio vobis</l>
+<l n="746">Contigit, absenti que michi culpa fuit?</l>
+<l n="747"><pb n="134"/>Sit quecumque potest, nichil ad me lis utriusque,</l>
+<l n="748">Quam movet insipiens, non ego, vester amor.</l>
+<l n="749">Die tamen ignoti seriem michi, Pamphile, facti,</l>
+<l n="750">Huius origo mali ne sit operta michi ».</l>
+<l n="751">« Arguor e minima, si scires ordine, culpa</l>
+<l n="752">Estque michi meritis durior ira meis.</l>
+<l n="753">Sed decet archanum celari semper amantum,</l>
+<l n="754">Nam dixisse pudet, cum pudor omnis abest.</l>
+<l n="755">Tantum lenire rixas tibi convenit ire;</l>
+<l n="756">Quod superest inter nos decet esse duos ».</l>
+<l n="757">« Pamphile, dic illi nostros quasi nesciat actus,</l>
+<l n="758">Res nec percipiat qualiter ista venit!</l>
+<l n="759">Quod tibi consuluit a te quasi nescia querit,</l>
+<l n="760">Ut videatur in hoc non nocuisse michi.</l>
+<l n="761">Artibus innumeris michi devia plura dedisti,</l>
+<l n="762">Sed tamen indiciis ars patet ipsa suis.</l>
+<l n="763">Sic piscis curvum iam captus percipit hamum,</l>
+<l n="764">Sic avis humanos capta videt laqueos!</l>
+<l n="765"><pb n="136"/>Et modo quid faciam? Fugiam captiva per orbem?</l>
+<l n="766">Ostia iure michi claudet uterque parens.</l>
+<l n="767">Metiar hac illac oculis vigilantibus orbem,</l>
+<l n="768">Leta tamen misere spes michi nulla venit ».</l>
+<l n="769">« Ut graviter doleat non pertinet ad sapientem,</l>
+<l n="770">Cum dolor ad dominum premia nulla ferat.</l>
+<l n="771">Hoc moderanter habe reparari quod nequit arte,</l>
+<l n="772">Quod male persuasit immoderatus amor!</l>
+<l n="773">Convenit ad vestros modus et prudentia casus</l>
+<l n="774">Quodque sequi deceat querere consilium.</l>
+<l n="775">Mordet enim graviter discordia pectus amantis</l>
+<l n="776">Et fovet in bellis vulnera ceca suis.</l>
+<l n="777">Que bene vos foveat placidam concedite pacem:</l>
+<l n="778">Hec tua sit coniux, vir sit et iste tuus!</l>
+<l n="779">Per nie votorum iam compos uterque suorum,</l>
+<l n="780">Per me felices, este mei memores! »</l>
+</lg></div>
+</body></text>
+</TEI>
+</teiCorpus>
