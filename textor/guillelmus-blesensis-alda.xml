@@ -1,0 +1,627 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Alda</title>
+    <author>Guillelmus Blesensis</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-27">Generato da Textor 3.0.2 il 2026-12-27</date>
+    <idno type="URI">https://www.cesura.info/textor/guillelmus-blesensis-alda</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="bertini1998">Alda, a cura di F. Bertini, in Commedie latine del XII e XIII secolo, VI, Genova, Dipartimento di archeologia, filologia classica e loro tradizioni dell’Università, 1998.</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Commedia elegiaca di Guglielmo di Blois (1170 circa), dichiarata derivazione da una commedia di Menandro: Pirro si introduce travestito da sorella presso la giovane Alda.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Si riproduce il solo testo latino nell’edizione di F. Bertini (<em>Commedie latine del XII e XIII secolo</em>, VI, Genova, Dipartimento di archeologia, filologia classica e loro tradizioni dell’Università, 1998); restano fuori l’introduzione, l’apparato, la traduzione italiana a fronte e il commento. Il testo è stato ricavato per riconoscimento ottico dalla copia digitale (cartella «Libri» di F. Delle Donne), confrontando due letture e ricontrollando sulle immagini i punti dubbi; possono restare refusi. La numerazione dei versi segue l’edizione; i numeri di pagina rinviano all’edizione a stampa.</p>
+<p>Edizione di riferimento: <hi rend="italic">Alda</hi>, a cura di F. Bertini, in <hi rend="italic">Commedie latine del XII e XIII secolo</hi>, VI, Genova, Dipartimento di archeologia, filologia classica e loro tradizioni dell’Università, 1998.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="carmen" n="1"><head>Alda</head>
+<lg n="1">
+<l n="1"><pb n="48"/>Dum parit Alda perit; Ulfus pro coniuge natam</l>
+<l n="2">Diligit atque vices in patre matris agit.</l>
+<l n="3">Ne vir eam videat, aut ipsa virum, pater illam</l>
+<l n="4">Claudit; eam Pirrus, nomine captus, amat.</l>
+<l n="5">Servus eum fallit, anus adiuvat, hunc mulierem</l>
+<l n="6">Sentit mentitum clausa puella marem.</l>
+<l n="7">Concipit illa, pater queritur tandemque reperto</l>
+<l n="8">Artifici fraudis fit socer; acta placent.</l>
+<l n="9">Versibus ut pulicis et musce iurgia lusi,</l>
+<l n="10">Occurrit nostro mascula virgo stilo:</l>
+<l n="11"><pb n="50"/>Nominis accipio pro nomine significatum.</l>
+<l n="12">Non potui nomen lege domare pedum.</l>
+<l n="13">Venerat in linguam nuper peregrina Latinam</l>
+<l n="14">Hec de Menandri fabula rapta sinu:</l>
+<l n="15">Vilis et exul erat et rustica plebis in ore,</l>
+<l n="16">Que fuerat comis vatis in ore sui.</l>
+<l n="17">Dumque novi studium comedi quereret illa,</l>
+<l n="18">Quem vice Menandri posset habere sui,</l>
+<l n="19">Me pro Menandro volui sibi reddere, longe</l>
+<l n="20">Impar proposito materiaque minor.</l>
+<l n="21">E Pro fracta navi dicar simulasse cupressum:</l>
+<l n="22">Extra propositum musa cucurrit iter.</l>
+<l n="23">Exeo comedum, fines comedia transit</l>
+<l n="24">Nostra suos, miscens non sua verba suis</l>
+<l n="25">Inveniet lasciva nimis sibi verba pudicus.</l>
+<l n="26">Lector: materie, non mea, culpa fuit.</l>
+<l n="27">DÒ Ne matronaret meretrix in verba Sabine,</l>
+<l n="28">Sunt sua materie reddita verba sue.</l>
+<l n="29">Fusus in amplexus parientis coniugis, Ulfus</l>
+<l n="30">Iratos queritur in sua dampna deos;</l>
+<l n="31"><pb n="52"/>« Accidit — Ulfus ait — solummodo prosperitatis</l>
+<l n="32">Hoc domini, quod nil prosperitatis habet.</l>
+<l n="33">Non misere miser est cui non datur unde nocere</l>
+<l n="34">Irati possit numinis ira sibi.</l>
+<l n="35">Non misere misier est, cui nil concessit habendum</l>
+<l n="36">Casus, cur surdo supplicet ille Iovi.</l>
+<l n="37">Non misere miser est, cui nil auferre valebit,</l>
+<l n="38">Quin minus ex dampno sit miser ille suo.</l>
+<l n="39">Nil felicis habet qui felix esse putatur,</l>
+<l n="40">Non est, quem miserum credimus esse, miser.</l>
+<l n="41">Ille stat et lapsum metuit; iacet, utque resurgat</l>
+<l n="42">Expectans, alter: non habet unde cadat.</l>
+<l n="43">Pressus in adversis iam nil timet, immo recursum</l>
+<l n="44">Iam verse expectat tutior ipse rote.</l>
+<l n="45">Hunc, quem leta fovent, comes indivisa secundis</l>
+<l n="46"><pb n="54"/>Cura vigil macerat sollicitatque timor.</l>
+<l n="47">Prosperitas igitur est prosperitate carere,</l>
+<l n="48">Nam venit ex sola prosperitate dolor.</l>
+<l n="49">Hoc satis experior, cui fit modo summa doloris,</l>
+<l n="50">Quod modo summa mee prosperitatis erat.</l>
+<l n="51">Alda comes, dum sospes eras comes apta, meorum</l>
+<l n="52">Respectu, quevis gaudia luctus erant.</l>
+<l n="53">Alterat ecce vices fortuna meique doloris</l>
+<l n="54">Respectu, quevis tristia leta satis.</l>
+<l n="55">Te vivente, fui felix; felicior essem</l>
+<l n="56">Si pariter possem, te moriente, mori.</l>
+<l n="57">Ha! Tunc fata forent pia, si, magis impia facta,</l>
+<l n="58">Protraherent fuso stamina nostra pari.</l>
+<l n="59">Tunc neutri nostrum, quia tunc utrique nocerent,</l>
+<l n="60">Absque dolore foret par in utroque dolor.</l>
+<l n="61">Ut nos integritas unius mentis et unus</l>
+<l n="62">Spiritus univit, auferat una dies!</l>
+<l n="63">Quo sine me, pars magna mei, mea flamma, recedis?</l>
+<l n="64">An sine te vivam pars ego magna tui? »</l>
+<l n="65">Imbre suo pietas perfudert ora loquentis;</l>
+<l n="66"><pb n="56"/>Solatur lacrimas talibus Alda viri:</l>
+<l n="67">« Cur ita, fide comes, in mollitiem mulieris</l>
+<l n="68">Lapsus es, ut lacrimis diffiteare virum?</l>
+<l n="69">Dat tuus in nostro dolor incrementa dolore</l>
+<l n="70">Plus quatiunt lacrime viscera nostra tue.</l>
+<l n="71">A lacrimis desiste, precor, suspiria claude:</l>
+<l n="72">Non gemitu aut lacrimis sum revocanda tuis!</l>
+<l n="73">Si qua tibi est pietas, si qua est compassio nostri</l>
+<l n="74">Si quid habet veri noster amoris amor,</l>
+<l n="75">Quas, moriens et amans, extremas fundo benigno</l>
+<l n="76">Effectu studeas exhilarare preces!</l>
+<l n="77">Artificem recolas te materiamque doloris</l>
+<l n="78">Istius, et moveat te meus iste dolor!</l>
+<l n="79">Nec moveat tamen ut doleas nimis acriter, immo</l>
+<l n="80">Nexilis his precibus possit adesse favor.</l>
+<l n="81">Sic obstetricis probat experientia nostre:</l>
+<l n="82">Filia nascetur, me moriente, tibi.</l>
+<l n="83">Di sensere suum crimen fore dissociari</l>
+<l n="84">Tales quos unus iungit et unit amor.</l>
+<l n="85"><pb n="58"/>Ergo satisfaciunt nobis, culpamque fatentes,</l>
+<l n="86">Dampna tibi pensant restituuntque tua.</l>
+<l n="87">Fatorum invidia tua si tibi tollitur Alda,</l>
+<l n="88">Aut par aut melior redditur Alda tibi.</l>
+<l n="89">Di bene, qui tibi me communi in prole reservant</l>
+<l n="90">Inque mea moriens stirpe superstes ero.</l>
+<l n="91">Pullulat in plantam nostre premortua vite</l>
+<l n="92">In fetu radix multiplicanda suo.</l>
+<l n="93">Ulfe, meum melius aliam renovatur in Aldam</l>
+<l n="94">Esse meosque sibi mutuat illa dies.</l>
+<l n="95">Transeo, non morior, alios transfundor in artus</l>
+<l n="96">Sumptos de nostro corpore deque tuo.</l>
+<l n="97">Pars erat ista tui: prius in patre, de patre fluxit</l>
+<l n="98">In matrem, informis massa globusque rudis.</l>
+<l n="99">Est pariter nostra, pariter vivemus in illa</l>
+<l n="100"><pb n="60"/>Et per eam potero iustior esse tibi.</l>
+<l n="101">Hanc igitur nostris a visceribus pietatis,</l>
+<l n="102">Vir bone, suscipiant viscera blanda tue.</l>
+<l n="103">Hanc tibi committo, tibi que committor in illa</l>
+<l n="104">Inque tua uxorem suscipe prole tuam.</l>
+<l n="105">Ne sine me vivas, ego vivo superstes in illa;</l>
+<l n="106">Sic me, quam rapiunt fata, reservo tibi.</l>
+<l n="107">In patre maternos affectus sentiat illa</l>
+<l n="108">Et pro matre vices in patre matris agas.</l>
+<l n="109">Heres ista mei succedat amoris, amore</l>
+<l n="110">Quo tibi iuncta fui, iuncta sit ista tibi.</l>
+<l n="111">Exhibeas, precor, — ha! Fer opem, Lucina! — papatrem</l>
+<l n="112">Blandum; sis, preprecor, in patre mater ei»</l>
+<l n="113">Dixit et ‘ha geminans vix protulit illa « Vahale!»</l>
+<l n="114">In lucem prodit filia, mater obit.</l>
+<l n="115">Et miser et felix dolet et letatur habetque</l>
+<l n="116">Vir causam fletus letitieque pater;</l>
+<l n="117">Caro vendit ei patrem iactura mariti:</l>
+<l n="118">Desistit sponsus esse, fit unde pater.</l>
+<l n="119">Maternam redimit et pensat filia mortem</l>
+<l n="120">Et quasi pro matre redditur illa patri.</l>
+<l n="121"><pb n="62"/>Paulatim matrem furatur filia patri</l>
+<l n="122">Immemoremque facit coniugis esse virum.</l>
+<l n="123">Totos affectus in se trahit Alda paternos,</l>
+<l n="124">Hoc sibi pro matris nomine nomen erat.</l>
+<l n="125">Quo studio, quanto natura labore creavit</l>
+<l n="126">Aldam, testatur et docet oris honos:</l>
+<l n="127">Alba caro nivibus similisque rosis color esset,</l>
+<l n="128">Si non illa nives vinceret, ille rosas.</l>
+<l n="129">Virginis in facie rosa lilia pingit, et ardet</l>
+<l n="130">Albet et in teneris purpura nixque genis.</l>
+<l n="131">Apta supercilii flexura coronat ocellos,</l>
+<l n="132">Qui quedam risus signa notasque gerunt.</l>
+<l n="133">Aurum mentitur coma, basia forma labrorum</l>
+<l n="134">Invitat teneris assimilata rosis,</l>
+<l n="135">Que castigatus tumor erigit arte studentis</l>
+<l n="136">Nature, ut possint basia plena capi.</l>
+<l n="137">Hanc pater a cunis custos devotus ab omni</l>
+<l n="138">Aspectu prohibet colloquioque viri.</l>
+<l n="139">Pingit et incelat mentem illius atque figurat</l>
+<l n="140"><pb n="64"/>Moribus ornatis sollicitudo patris;</l>
+<l n="141">Imprimit in tenera matronam virgine, stringit</l>
+<l n="142">Annos matura sub gravitate leves.</l>
+<l n="143">Federe concordi discordia iungit, amicat</l>
+<l n="144">Oppositum opposito conciliatque suo.</l>
+<l n="145">Conveniunt fragili rigor in sexu gravitasque</l>
+<l n="146">In teneris annis cumque decore pudor.</l>
+<l n="147">Vim patitur nec lege sua permittitur uti</l>
+<l n="148">Etas nec currit legibus ipsa suis.</l>
+<l n="149">Miratur socium fieri sibi forma pudorem</l>
+<l n="150">Seque vigere stupet in muliere rigor.</l>
+<l n="151">Iam matura thoro, plenis adoleverat annis</l>
+<l n="152">Nec preter patrem viderat Alda virum.</l>
+<l n="153">Sed, licet invideant tante spectacula forme</l>
+<l n="154">Luminibus populi cura timorque patris,</l>
+<l n="155">Fama tamen, nullis claustris obnoxia, claudi</l>
+<l n="156">Aldam non patitur, clausa sit Alda licet.</l>
+<l n="157">Alde fama sonat populi totius in ore,</l>
+<l n="158">Alda fit in populo fabula, vera tamen.</l>
+<l n="159">Forma quidem famam superat; cum mira loquatur,</l>
+<l n="160">Vincitur et veris non valet equa loqui.</l>
+<l n="161"><pb n="66"/>Sollicitant Pirrum tante miracula forme;</l>
+<l n="162">Alde non impar sanguine Pirrus erat.</l>
+<l n="163">Equat eos etas et par possessio patrum,</l>
+<l n="164">Sed mens dispariat dispar utrinque pares.</l>
+<l n="165">Auditu capitur et ceco carpitur igne</l>
+<l n="166">Pirrus et ignorat quid malesanus amet.</l>
+<l n="167">Ignorat quid amet, sed amat pro virgine famam.</l>
+<l n="168">Sic amat ut potius non amet, immo furit.</l>
+<l n="169">Pirro servus erat et nomen Spurius illi</l>
+<l n="170">Nec deerat talis nominis omen ei:</l>
+<l n="171">Velleris instar erat scabie concreta tenaci</l>
+<l n="172">Cesaries unus tota capillus erat;</l>
+<l n="173">Deturpant oculos frontis sub valle sepultos</l>
+<l n="174">Silva supercilii continuusque sopor;</l>
+<l n="175">Nasus caprizans quasi quodam vulnere fractus</l>
+<l n="176">Equatusque genis absque tumore sedet;</l>
+<l n="177">Nascens a labris in latum surgit hiatu</l>
+<l n="178">Amplo seque retro flectit agitque sinum.</l>
+<l n="179">Morbidat et ledit auras a nare vaporans</l>
+<l n="180">Peior quam partis inferioris odor.</l>
+<l n="181"><pb n="68"/>Tenditur in ventrem, longe post terga relictis</l>
+<l n="182">Natibus: hunc sequitur lentus easque trahit.</l>
+<l n="183">Venter precedit natesque secuntur euntem;</l>
+<l n="184">Sic sequitur corpus et preit ipse suum.</l>
+<l n="185">Nil poterat ventris satiare capacis abyssum,</l>
+<l n="186">Et Bachi et Cereris exitiale chaos.</l>
+<l n="187">Iambicat incedens crebrosque in gressibus eius</l>
+<l n="188">Longa facit iambos tibia iuncta brevi;</l>
+<l n="189">Et picturate calige mentita colorem</l>
+<l n="190">Scribitur assiduo tibia rubra foco.</l>
+<l n="191">Accumulata palus hesterne hodierna paludi</l>
+<l n="192">Calciat et contra frigora munit eum.</l>
+<l n="193">Eius opem Pirrus implorat eique doloris</l>
+<l n="194">Insinuat causam materiamque sui.</l>
+<l n="195">Spurius hec secum: « Vigila, bone Iupiter, iste</l>
+<l n="196">Ut sic in longum sit cerebrosus age!</l>
+<l n="197"><pb n="70"/>Non sine furtiva clavi michi cuncta patebunt;</l>
+<l n="198">Nunc saltem poterit Spurius esse satur.</l>
+<l n="199">Nunc opus arte nova tibi, Spuri, discute, Spuri,</l>
+<l n="200">Discute que stomacho grata sit esca tuo.</l>
+<l n="201">Nunc redimenda tibi ieiunia, te quibus olim</l>
+<l n="202">Affecit domini parca crumena tui.»</l>
+<l n="203">« Pone metum, Pirre, vigilo tibi — Spurius inquit —;</l>
+<l n="204">Effectum votis associabo tuis.</l>
+<l n="205">Auditore carens docili doctrina magistri</l>
+<l n="206">Ingrata et sterili semina perdit humo.</l>
+<l n="207">Par idemque mee labor artis erit, nisi tota</l>
+<l n="208">Instes consilio credulitate meo.»</l>
+<l n="209">« Precipe — Pirrus ait —, quia sum parere paratus,</l>
+<l n="210">Pendeo de iussu consilioque tuo.»</l>
+<l n="211">Letus ad hec servus: «Nosti, puer optime, nosti:</l>
+<l n="212">Omnes, ipsa etiam numina, munus amant.</l>
+<l n="213">Quisquis conciliat sibi numina munere, surdos</l>
+<l n="214">Non habet, immo leves in sua vota deos</l>
+<l n="215">Venalemque Iovis qui non conduxerit aurem,</l>
+<l n="216">In vacuum vacuus supplicat ille Tovi.</l>
+<l n="217"><pb n="72"/>Ante Iovem causas inhonestas munus honestat</l>
+<l n="218">Absolvitque reos innocuosque ligat.</l>
+<l n="219">Venditur ante Iovem sceleri pietatis ymago,</l>
+<l n="220">Empta vestitur sub pietate scelus.</l>
+<l n="221">Jam nichil a superis gratis datur, omnia magno</l>
+<l n="222">Constant: magna breve munera munus emunt.</l>
+<l n="223">Templa locant etiam superi sua, pontificatum</l>
+<l n="224">Vendit pontifici Iuppiter ipse suo.</l>
+<l n="225">Gratia summorum merx est, nam gratia gratis</l>
+<l n="226">Non datur: hanc solus prodigus emptor habet.</l>
+<l n="227">Venditur introitus templi prohibetque sacerdos</l>
+<l n="228">Ante Iovem vacuas munere ferre manus.</l>
+<l n="229">Dat nemo gratis, quia gratis nemo recepit,</l>
+<l n="230">Vendit quisque, quia vendidit alter ei.</l>
+<l n="231">Gratia scortatur prostans turpique reducia</l>
+<l n="232">Sub pretio emptores devovet ipsa suos.</l>
+<l n="233">Omnibus, ut breviter loquar, omnia vendit habendi</l>
+<l n="234">Imperiosus amor, omnia munus emit.</l>
+<l n="235"><pb n="74"/>Miraris quorsum tendat digressio nostri</l>
+<l n="236">Sermonis, videor currere preter iter.</l>
+<l n="237">Accipe quo tendat vel quid velit ambitus iste</l>
+<l n="238">Sermonis, nec enim deest sua causa sibi.</l>
+<l n="239">Nam, sicut nequeunt sine munere numina flecti,</l>
+<l n="240">Sic sine muneribus nulla puella capi;</l>
+<l n="241">Exemplumque mali dociles imitantur, amorque</l>
+<l n="242">Muneris, ut vendit cetera, vendit eas.</l>
+<l n="243">Non genus aut formam moresve requirit amantis</l>
+<l n="244">Femina: de pretio est questio prima suo.</l>
+<l n="245">Non dantem, sed munus amat; metitur amorem</l>
+<l n="246">Ex dono; quantum donat amatur amans.</l>
+<l n="247">Hinc Spurce vilesco mee, quia iam spoliato</l>
+<l n="248">Que vendi possit est toga nulla michi.</l>
+<l n="249">Fac igitur mittas Alde quod fascinet eius</l>
+<l n="250">Fureturque animum concilietque tibi;</l>
+<l n="251">Primitiasque tui pastillum sumat amoris:</l>
+<l n="252">Omen habet; poterit talibus Alda capi.</l>
+<l n="253"><pb n="76"/>Verborum includam quedam tormenta novosque</l>
+<l n="254">Ignes a nostris sumpserit illa cibis.</l>
+<l n="255">Prodigus in primis sis munere deque futuro</l>
+<l n="256">Spem facient illi munera prima bonam.</l>
+<l n="257">Sic tibi tunc fuerit geminis abstricta catenis,</l>
+<l n="258">Muneribusque tuis carminibusque meis.</l>
+<l n="259">Non est laudandus vel amandus avarus amator;</l>
+<l n="260">Prodigus esto!» «Nichil est michi!» — Pirrus ait —,</l>
+<l n="261">Spurius: «Hoc novi, novi, puer optime, novi:</l>
+<l n="262">Te patris improbitas non sinit esse probum.</l>
+<l n="263">Austeri et diri senis inclementia nostri —</l>
+<l n="264">Proh pudor! — in puero te facit esse senem.</l>
+<l n="265">Lude, satisfacias annis operosus amator</l>
+<l n="266">Nec senis invigiles moribus ante senem!</l>
+<l n="267">Cum nichil in loculis tibi sit, cur plena laborat</l>
+<l n="268">Archa patris? Patre divite natus eget?</l>
+<l n="269">Falle senem, fiat tibi clavis adultera!» Pirrus</l>
+<l n="270">Sic agit et loculos sarcinat arte suos.</l>
+<l n="271"><pb n="78"/>Spurius accepto pastillum preparat ere:</l>
+<l n="272">Ipse sibi doctor, ipse minister erat.</l>
+<l n="273">In conum prius erigitur, descendere tandem</l>
+<l n="274">Cogitur in latum pasta, premente manu;</l>
+<l n="275">Figitur in medio masse manus, altera circum</l>
+<l n="276">Ducit et extendit attenuatque globum.</l>
+<l n="277">Undique continuus paries ascendit, in amplos</l>
+<l n="278">Extendit ventrem pastea massa sinus.</l>
+<l n="279">Sedulus insudat operi vasisque capacis</l>
+<l n="280">Instar formarat figulus ille novus.</l>
+<l n="281">Dissecat in partes pullos carnisque suille</l>
+<l n="282">Mixtura impinguat et quasi nutrit eos.</l>
+<l n="283">Carnibus ista capax impletur machina digno</l>
+<l n="284">Ordine: servatur omnibus ordo suus.</l>
+<l n="285">In strue prima piper dat fundamenta, secuntur</l>
+<l n="286">Carnes: ille sacro pulvere vestit eas;</l>
+<l n="287">Est superexpansa pro tegmine crusta, coronat</l>
+<l n="288">Crusta superficiem tortilis atque ligat.</l>
+<l n="289">Spurius abscedit, Pirro mittente salutes</l>
+<l n="290">Alde non modicas innumerasque preces.</l>
+<l n="291">Spurius hec secum: «Spuri, genialis agatur</l>
+<l n="292">Qua tibi spe melius accidit ista dies!</l>
+<l n="293"><pb n="80"/>Nil ego pastilli nisi crustula sola comedi</l>
+<l n="294">Cenaque pastillus nunc michi totus erit.</l>
+<l n="295">Crustula sunt semper mea portio; cur? Quia nostri</l>
+<l n="296">Dentibus emeriti sunt inimica senis.</l>
+<l n="297">Ista michi luctata diu tamen ante reliquit,</l>
+<l n="298">Conterat ut dentes hec herus arte meos.</l>
+<l n="299">Amodo parco meis ego dentibus atque terenda</l>
+<l n="300">Illis pastilli viscera sola dabo.</l>
+<l n="301">Iste renodabit, iste integrabit amorem</l>
+<l n="302">Spurce pastillus restituetque tibi.</l>
+<l n="303">Vultu suscipiar hilari, quem bursa coegit</l>
+<l n="304">Excludi, faciens aére plena plicam.»</l>
+<l n="305">Plebis in egestu, quo vilior angulus urbis,</l>
+<l n="306">Spurce quassa domus, tota ruina, sedet.</l>
+<l n="307">Introitum crates spinis crinita tuetur,</l>
+<l n="308">Tota tribus pendet restibus ista domus.</l>
+<l n="309">Spurca domi sola residet villosaque crudo</l>
+<l n="310">Cum sale pannosi suminis exta vorat</l>
+<l n="311">Et fragmenta bibit, in pultes iam resoluta,</l>
+<l n="312">Hesterni iuris atque aliunde dati.</l>
+<l n="313"><pb n="82"/>Spurius ingreditur, oculorum obliquat in illum</l>
+<l n="314">Fulmen et arrepta prosilit illa colo.</l>
+<l n="315">Ictibus inculcat ictus: «IL, furcifer, exi!»</l>
+<l n="316">Clamat, sed profert que gerit illa sacra.</l>
+<l n="317">Placat eam tanti sacri reverentia, friget</l>
+<l n="318">Ira, reformatur gratia lisque cadit.</l>
+<l n="319">Quam circa conviva sedet sollempnis uterque,</l>
+<l n="320">Mensa sibi est pedibus sellula fulta tribus.</l>
+<l n="321">Spurius exhilarat furtivo prandia vino</l>
+<l n="322">Et sibi festivum preparat illa ciphum.</l>
+<l n="323">Tripliciter fractum triplex sutura renodat,</l>
+<l n="324">Fecerat ista rudi vincula sutor acu,</l>
+<l n="325">Filorum claudens vestigia: cannabe factam</l>
+<l n="326">Cera ligaturam sordida pixque ligant.</l>
+<l n="327">Surgitur a cena; congestum stramine pauco</l>
+<l n="328"><pb n="84"/>Sternit amatori Spurca cubile suo;</l>
+<l n="329">Quem superexpandit multis aitriverat etas</l>
+<l n="330">Pannum vulneribus et male squalor edax.</l>
+<l n="331">Squalentem pannum deturpat multa cicatrix:</l>
+<l n="332">Totus sutura sive foramen erat.</l>
+<l n="333">Defluit in partes, vix pars cum parte coheret,</l>
+<l n="334">Vix patitur tractus putrida tela leves.</l>
+<l n="335">Talis utrumque thorus suscepit, saccus utrique</l>
+<l n="336">Tegmen, sed nimium particulare datur.</l>
+<l n="337">Abscondit tegmen breve particulariter ambos:</l>
+<l n="338">Altera pars tegitur, altera nuda patet.</l>
+<l n="339">Colligit in massam sese talosque reflexos</l>
+<l n="340">Natibus adducit Spurca genuque genis;</l>
+<l n="341">Spurius, indocilis flecti, quem sarcina ventris</l>
+<l n="342">Tendit, nil tali proficit arte sibi;</l>
+<l n="343">Dumque latus tegitur, alget male pes laterique</l>
+<l n="344">Supplicat ut modicum compatiatur ei.</l>
+<l n="345">Mutuat a latere tegmen, sed, dum latus alget,</l>
+<l n="346">Pes, licet invitus, tegmina reddit ei.</l>
+<l n="347">Amborum lateri tenuis structura ministrat</l>
+<l n="348">Algorem pariter duritiemque soli.</l>
+<l n="349">Imprimit et scopulos tellus scopulosa sigillat</l>
+<l n="350">In latere amborum seque figurat ibi.</l>
+<l n="351">Succurrit fratri levum latus inque sinistrum,</l>
+<l n="352">Donec dedoleat, altera costa iacet.</l>
+<l n="353">Carnes culmus arat in rugas et, quasi nata</l>
+<l n="354">Sint ibi, sic claudit stramina fossa cutis.</l>
+<l n="355"><pb n="86"/>Stramen enim pannus, quem iam detexuit etas,</l>
+<l n="356">Nec bene castigat nec cohibere potest.</l>
+<l n="357">Spurius in mane cristatus stramine surgit:</l>
+<l n="358">Fit capiti totum preda cubile suo.</l>
+<l n="359">Hesterni cum parte thori discesserat hospes</l>
+<l n="360">Dampnosus. Pirrum convenit, inquit ita:</l>
+<l n="361">« Quantis, Pirre, michi cutis est attrita flagellis!</l>
+<l n="362">Quot, miser, accepi verbera quotque minas!</l>
+<l n="363">Leno compertus, male sum deprensus in ipso</l>
+<l n="364">Crimine nec nostros attigit illa cibos.</l>
+<l n="365">Suspires alias, nil profecturus in Alda!»</l>
+<l n="366">Dixerat, at Pirrum durius angit amor.</l>
+<l n="367">Nulla suis votis blanditur spes nec in ullo</l>
+<l n="368">Succurrit ratio consiliumve sibi.</l>
+<l n="369">In nulla puero spe respirante, camino</l>
+<l n="370">Admixtum est oleum lignaque sicca rogo.</l>
+<l n="371"><pb n="88"/>Quo plus cuncta suis videt adversantia votis,</l>
+<l n="372">Acrius ignescit, improba pestis, amor.</l>
+<l n="373">Mente miser maceratur amans macilentaque menti</l>
+<l n="374">Respondet facies et cutis ossa trahens.</l>
+<l n="375">Huic soror est; vultus est fratris in ore sororis</l>
+<l n="376">Totaque spectatur fratris in ore soror.</l>
+<l n="377">Sic gerit in vultu fratrem soror, ille sororem,</l>
+<l n="378">Ut solum sexus dividat inter eos.</l>
+<l n="379">Iamque tamen non solus agit discrimina sexus,</l>
+<l n="380">Immo qui pueri languet in ore color.</l>
+<l n="381">Languet amans nec languet amor; ne possit amoris</l>
+<l n="382">Vis languere gravis languor amantis agit.</l>
+<l n="383">Suscipit augmentum furor a languore furentis:</l>
+<l n="384">Crescit amor quo plus attenuatur amans.</l>
+<l n="385">Instat ei lacrimis, instat prece sedula nutrix</l>
+<l n="386">Ut causam morbi detegat ille sui.</l>
+<l n="387">Vix lacrimis, vix blanditiis extorquet ab illo</l>
+<l n="388">Quam, quare, quantum, quam malesanus amet.</l>
+<l n="389">Mentis ad archanum fugit atque recolligit intus</l>
+<l n="390">Se totam et secum multa revolvit anus.</l>
+<l n="391">Dum bene fecundum sollertia pectus anilis</l>
+<l n="392">Discutit, occurrit quid sibi possit agi.</l>
+<l n="393"><pb n="90"/>Alde fida comes heret Pirri soror illa</l>
+<l n="394">Que, si non esset femina, Pirrus erat.</l>
+<l n="395">Alde tradiderat suus hanc pater ut, scola morum,</l>
+<l n="396">Informaret eam moribus Alda suis.</l>
+<l n="397">A thalamis Alde vocat hanc nutrix, quasi quedam</l>
+<l n="398">Do Res secreta domi sit peragenda sibi.</l>
+<l n="399">Vestes alternans illis, in fratre sororem</l>
+<l n="400">Occulit inque suo est condita fratre soror.</l>
+<l n="401">E Sic sub veste maris mulierem masculat illa</l>
+<l n="402">Et sub feminea feminat ipsa marem.</l>
+<l n="403">Cuncta notat fraudemque suam non comperit ipsa,</l>
+<l n="404">Fallitur ipsa suo pene magistra dolo</l>
+<l n="405">Pene putat Pirrum fieri sine fraude puellam,</l>
+<l n="406">Pene putat fraudem fraude carere suam.</l>
+<l n="407">Qualiter et quare, quid agat, cur, quando loquatur</l>
+<l n="408">Quove modo, puero sedula monstrat anus</l>
+<l n="409">Doctus abit, timet et sperat, dum mente futura</l>
+<l n="410">Metitur; mixto vota timore tremunt.</l>
+<l n="411">Molliter it, gressus effeminat inque minores</l>
+<l n="412">I Passus incessum temperat ille suum.</l>
+<l n="413"><pb n="92"/>Ad thalamos venit optatos; secretior Aldam</l>
+<l n="414">Abscondit thalamus interiorque domus.</l>
+<l n="415">Emungens in pensa colos, in fila rotundans</l>
+<l n="416">Lanas, impregnat stamine fusa novo;</l>
+<l n="417">Miratur socie reditum que causa moretur;</l>
+<l n="418">Pro socia socium dans sibi Pirrus adest.</l>
+<l n="419">Hesit in aspectu primo quodamque stupore</l>
+<l n="420">Optati vultus numen adorat amans.</l>
+<l n="421">Immotis heret oculis suspensus in illa</l>
+<l n="422">Et temptans ab ea se revocare nequit.</l>
+<l n="423">Fascinat et cupidos spectantis inescat ocellos</l>
+<l n="424">Vernans in tenero virginis ore decor.</l>
+<l n="425">Pene recurrentes indignantesque moveri</l>
+<l n="426">Invitos revocat denique Pirrus eos.</l>
+<l n="427">Rem poterat virgo sensisse, sed adiuvat atque</l>
+<l n="428">Prosperat ipsa sui simplicitate dolum.</l>
+<l n="429">Accedit Pirrus propius, vix dulcia differt</l>
+<l n="430">Oscula vixque virum dissimulare potest.</l>
+<l n="431">Os ori propius infert ut ab ore loquentis</l>
+<l n="432">Verba bibat, quotiens incipit Alda loqui.</l>
+<l n="433">Rem peragente loco, fraudi spondente favorem</l>
+<l n="434">Eventusque bonos tempore, Pirrus ait:</l>
+<l n="435"><pb n="94"/>« Ne fateatur opus infidam me tibi, fida</l>
+<l n="436">O comes, invideam si tibi scire meum,</l>
+<l n="437">Disce quod addidici: mea quod michi sedula nutrix</l>
+<l n="438">Tradidit, hoc tecum participare volo.</l>
+<l n="439">Quod doceo non dissimules iterare frequenter</l>
+<l n="440">Totaque non poteris, dum moriere, mori!</l>
+<l n="441">Vivam servabis tua te post fata tibique</l>
+<l n="442">Ipsa tui magna parte superstes eris».</l>
+<l n="443">Alde simplicitas docilem se spondet eique</l>
+<l n="444">Instat pollicitum solvat ut ille suum.</l>
+<l n="445">« Ne careant fructu documenti semina nostri</l>
+<l n="446">Totam conformes te michi», Pirrus ait;</l>
+<l n="447">« Quod faciam facias et facta meis tua factis</l>
+<l n="448">Succurrant, votis sint tua iuncta meis.»</l>
+<l n="449">Nodat in amplexus igitur stringitque lacertos</l>
+<l n="450">Seque in virgineo colligit ille sinu.</l>
+<l n="451">In nodum pariter collectis Alda lacertis,</l>
+<l n="452">A collo Pirri nobile pendet onus.</l>
+<l n="453">Quali quotque dedit, tot talia suscipit ille</l>
+<l n="454">Oscula, lascivit ille nec illa minus.</l>
+<l n="455"><pb n="96"/>Virginem si dente quasi parcente labellum</l>
+<l n="456">Attigerit, morsum sustinet ille parem.</l>
+<l n="457">Ebibit alterius alter sugitque labellum,</l>
+<l n="458">Mutua luxuriant oscula lege pari.</l>
+<l n="459">Ludit et alterius peregrina vagatur in ore</l>
+<l n="460">Alternatque suos utraque lingua lares.</l>
+<l n="461">Letior intranti peregrine assurgit amice</l>
+<l n="462">Inque suos trahit hanc hospita lingua lares.</l>
+<l n="463">Dum quodam applausu sibi colluctantur, amico</l>
+<l n="464">Amplexu linguam lingua ligata ligat.</l>
+<l n="465">Sumpta satis Pirrus post oscula cetera sumit.</l>
+<l n="466">Defloratus abit virginitatis honor.</l>
+<l n="467">Crebros in fine salientis senserat Alda</l>
+<l n="468">Virge singultus; sedula queque notat</l>
+<l n="469">Inque voluptatem Veneris resoluta volutat</l>
+<l n="470">Secum quid sit ea cauda vel ille tumor;</l>
+<l n="471">Unde voluptatis sit in illo tanta rigore</l>
+<l n="472"><pb n="98"/>Gratia, dum secum discutit, inquit ita:</l>
+<l n="473">« Quondam cara michi, sed nunc carissima, quondam</l>
+<l n="474">Fida comes, sed nunc fida magistra michi,</l>
+<l n="475">Obsequiis debebo tuis quod mortua vivam</l>
+<l n="476">Quodque michi mea post fata superstes ero.</l>
+<l n="477">Quid tibi pro tantis dignum referam documentis?</l>
+<l n="478">Par erit obsequiis gratia nulla tuis.</l>
+<l n="479">Hec documenta, precor, iteres; iterata secundo</l>
+<l n="480">Herebunt animo firmius illa meo.</l>
+<l n="481">Si decies repetas, decies repetita placebunt;</l>
+<l n="482">Nil umquam poterit gratius esse michi.</l>
+<l n="483">Instrumenta, quibus tam dulces utar in usus</l>
+<l n="484">Edoceas, ubi sint invenienda michi!</l>
+<l n="485">Quid sit et unde refer tumor inguinis iste rigentis</l>
+<l n="486">Caudaque nescioque sic operosa tibi!»</l>
+<l n="487">Concutit in risum tam simplex questio Pirrum;</l>
+<l n="488">Ludicra respondens fictaque Pirrus ait:</l>
+<l n="489">« Accipe, fida comes, quid cauda sit ista vel unde</l>
+<l n="490">Quid sit et unde tumor inguinis iste mei.</l>
+<l n="491"><pb n="100"/>Cum tales multas venales exposuisset</l>
+<l n="492">Caudas nuper in hac institor urbe novus,</l>
+<l n="493">In fora colligitur urbs tota locumque puelle</l>
+<l n="494">Stipant; prima nove mercis amore trahor.</l>
+<l n="495">Impar erat pretium pro ponderis imparitate;</l>
+<l n="496">Magni magna, minor cauda minoris erat.</l>
+<l n="497">Est minor empta michi, quoniam minus eris habebam:</l>
+<l n="498">Sedula servitiis institit illa tuis.</l>
+<l n="499">Fecit quod potuit, sed si dimensio maior</l>
+<l n="500">Esse ei, poterat plus placuisse tibi.</l>
+<l n="501">Tenditur in tumidum si forte superba tumorem,</l>
+<l n="502">Exit et a nobis pene revulsa fugit</l>
+<l n="503">Promptaque luctari sociam luctaminis ambit;</l>
+<l n="504">Quod tecum lusit, hoc sibi lucta fuit.</l>
+<l n="505">Post crebros igitur ictus sudataque multum</l>
+<l n="506">Prelia presudat hausta labore suo.</l>
+<l n="507">Tunc patitur quedam fastidia cumque tremore</l>
+<l n="508">Victrici solvit digna tributa sue.</l>
+<l n="509"><pb n="102"/>Tunc sedet ille tumor, pendet rigor ante superbus</l>
+<l n="510">Inque suos languet cauda redacta sinus.»</l>
+<l n="511">Dixerat; in gemitum pectus trahit Alda, loquentis</l>
+<l n="512">Vocibus innectit continuatque suas:</l>
+<l n="513">« Ve tibi, parca nimis! Pauper feliciter esses,</l>
+<l n="514">Si tua caudarum maxima cauda foret!»</l>
+<l n="515">Iocundos Veneris iam continuarat in usus</l>
+<l n="516">Septem cum totidem noctibus ille dies;</l>
+<l n="517">Festinum spondens reditum ne tristia letis</l>
+<l n="518">Succedant, blandis aspera, Pirrus abit.</l>
+<l n="519">Quedam victoris prefert insignia, quodam</l>
+<l n="520">Luxuriat fastu frons hilarata novo.</l>
+<l n="521">In facie ridet animus frontemque serenans</l>
+<l n="522">In vultu poterat mens hilarata legi.</l>
+<l n="523">Colligit in facie mentem casusque secundos</l>
+<l n="524">Arrisisse dolis leta triumphat anus.</l>
+<l n="525">Tam soror exuerat fratrem fraterque sororem,</l>
+<l n="526">Nec iam frater erat illa, nec ille soror.</l>
+<l n="527">Surgit et in crimen Alde iam crescit apertum</l>
+<l n="528">Venter et insolitum viscera tendit onus.</l>
+<l n="529"><pb n="104"/>Ipsa sui ridet surgentia crimina ventris</l>
+<l n="530">Nec vitio vitium credit inesse suo.</l>
+<l n="531">Vera patris ridet mendacia, dum pater illi</l>
+<l n="532">Obicit attactum colloquiumque viri;</l>
+<l n="533">Se numquam novisse virum, vel nomine solo,</l>
+<l n="534">Asserit, et fallit illa, sed absque dolo;</l>
+<l n="535">Veraque non vera veraciter asserit esse</l>
+<l n="536">Salvaturque sua simplicitate dolus.</l>
+<l n="537">Sic neuter mendax fit, simplicitate magistra,</l>
+<l n="538">Quamvis affirmet ille quod illa negat.</l>
+<l n="539">Ille suo fructu non respondente labori</l>
+<l n="540">Sic secum loquitur conqueriturque sibi:</l>
+<l n="541">« Quis prohibere potest pelagus ne fluctuet, ignem</l>
+<l n="542">Ne caleat? Studio fallitur ille suo.</l>
+<l n="543">Turpius insanit qui feminee levitatis</l>
+<l n="544">Motum posse putat sub gravitate regi.</l>
+<l n="545"><pb n="106"/>Nec later absque luto nec serpens absque veneno</l>
+<l n="546">Ullus erit nec fel absque sapore suo;</l>
+<l n="547">Nec vitium commune potest dediscere sexus</l>
+<l n="548">Femineus nec crit femina casta diu.</l>
+<l n="549">Non est ulterius socianda puella puelle:</l>
+<l n="550">Fabricat ipsa sibi de muliere marem!</l>
+<l n="551">Exemplum super hoc cunctis memorabile, nostre</l>
+<l n="552">Virginis implevit mascula virgo sinus.</l>
+<l n="553">Nescio quis mulier vel que vir quodve neutrum</l>
+<l n="554">Fit michi seu genera, nescio, sive gener.</l>
+<l n="555">Nec generum expectans sexu michi de muliebri</l>
+<l n="556">Non expectato vulnus ab hoste tuli.»</l>
+<l n="557">Singula Fama loquax excepit ab ore loquentis</l>
+<l n="558">Infundens bibulis auribus urbis ea;</l>
+<l n="559"><pb n="108"/>Impetit et falsis inhonestat Fama sororem</l>
+<l n="560">Pirri criminibus semivirumque notat.</l>
+<l n="561">"III Errorem Fame Pirrus falsique sorori</l>
+<l n="562">Criminis ascriptam senserat esse notam;</l>
+<l n="563">Ergo modum fraudis retegit nomenque sororis</l>
+<l n="564">Integrat in famam restituitque bonam.</l>
+<l n="565">Acta placent culpaque sua laudatur uterque</l>
+<l n="566">Et deceptoris sponsa fit Alda sui.</l>
+</lg></div>
+</body></text>
+</TEI>
+</teiCorpus>
