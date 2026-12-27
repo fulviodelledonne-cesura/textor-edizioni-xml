@@ -1,0 +1,691 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Carmina Ratisponensia</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-27">Generato da Textor 3.0.2 il 2026-12-27</date>
+    <idno type="URI">https://www.cesura.info/textor/carmina-ratisponensia</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <listWit>
+     <witness xml:id="wit_M" n="M">München, Bayerische Staatsbibliothek, Clm 17142</witness>
+    </listWit>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+    <p>L’apparato critico è codificato nel testo per segmentazione parallela (&lt;app&gt;, &lt;lem&gt;, &lt;rdg&gt;), con le sigle riferite all’elenco dei 1 testimoni (&lt;listWit&gt;); ogni voce conserva in &lt;note&gt; la forma della stampa. I lemmi di più di tre parole si citano come «prima parola-ultima parola».</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+   <variantEncoding method="parallel-segmentation" location="internal"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="pavoni2022">Carmina Ratisponensia. Una raccolta di scambi poetici fra un maestro e le sue allieve agli albori del XII secolo, a cura di M. Pavoni, Firenze, SISMEL - Edizioni del Galluzzo, 2022 (Per verba, 38).</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Raccolta di poesie e lettere latine in versi, per lo più d’amore e in esametri leonini, scambiate fra un maestro venuto da Liegi e le sue allieve in una scuola monastica di Ratisbona agli albori del XII secolo; i componimenti, spesso frammentari, sono trascritti senza ordine nel codice München, Bayerische Staatsbibliothek, Clm 17142, proveniente dal monastero di San Dionigi a Schäftlarn.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Si riproduce il solo testo latino dei sessanta carmi nell’edizione di M. Pavoni, con la prima fascia dell’apparato (quella critico-filologica: lezioni di M e scelte o proposte degli altri editori), registrata sui lemmi del testo. Restano fuori l’introduzione, la traduzione italiana a fronte, le altre due fasce d’apparato (fonti e loci similes, rinvii interni), le note di commento e l’appendice con gli altri versi del codice. Sigle: M = München, Bayerische Staatsbibliothek, Clm 17142; Watt. = Wattenbach; Dr. = Dronke; Sch. = Schaller; Par. = Paravicini. Il testo è stato ricavato dal livello di testo della copia digitale (cartella «Libri» di F. Delle Donne), ripristinando le maiuscole perdute nel riconoscimento; possono restare refusi. I numeri di pagina rinviano all’edizione a stampa.</p>
+<p>Edizione di riferimento: <hi rend="italic">Carmina Ratisponensia. Una raccolta di scambi poetici fra un maestro e le sue allieve agli albori del XII secolo</hi>, a cura di M. Pavoni, Firenze, SISMEL - Edizioni del Galluzzo, 2022 (Per verba, 38).</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="carmen" n="1"><head>1. &lt;Magister&gt;</head>
+<lg n="1">
+<l n="1"><pb n="4"/>Contempnens uvas huius regionis acerbas,</l>
+<l n="2">vulpes ad campos ibat saturanda Falernos.</l>
+<l n="3">Ut venit, placidum dederat iam vinea mustum;</l>
+<l n="4">ut rediit, nostras calcator presserat uvas.</l>
+<l n="5">Tandem perdoluit, quia sors utrobique fefellit.</l>
+<l n="6">Sic ego, dum raras <app><lem>cupio</lem><rdg wit="#wit_M">capio</rdg><note>v. 6 cupio Par.] capio M, Dr.; cupio vel capto dubit. coni. Watt.</note></app> male sanus amicas,</l>
+<l n="7">his etiam carui poteram quibus aptius uti.</l>
+</lg></div>
+<div type="carmen" n="2"><head>2. &lt;Discipula&gt;</head>
+<lg n="2">
+<l n="1">Simia dicaris vel spinx, quibus assimularis</l>
+<l n="2">vultu <app><lem>deformis</lem><rdg wit="#wit_M">deformi</rdg><note>v. 2 deformis Dr.] deformi M, Par.</note></app> nullo moderamine <app><lem>comis</lem><rdg wit="#wit_M">comi</rdg><note>v. 2 comis Dr.] comi M, Par.</note></app>.</l>
+</lg></div>
+<div type="carmen" n="3"><head>3. &lt;Discipule&gt;</head>
+<lg n="3">
+<l n="1">Mittit vestalis chorus ad vos xenia pacis</l>
+<l n="2">concedens vestre dominandi iura caterve,</l>
+<l n="3">sic tamen ut precium virtus sibi reddat honestum.</l>
+</lg></div>
+<div type="carmen" n="4"><head>4. &lt;Discipula magistro&gt;</head>
+<lg n="4">
+<l n="1"><pb n="6"/>Corrige versiculos tibi quos presento, magister,</l>
+<l n="2">nam tua verba mihi reputo pro lumine <app><lem>verbi</lem><note>v. 2 verbi] veri dubit. coni. Watt.</note></app>.</l>
+<l n="3">Sed nimium doleo quia preponas mihi Bertham.</l>
+</lg></div>
+<div type="carmen" n="5"><head>5. &lt;Magister discipule&gt;</head>
+<lg n="5">
+<l n="1">Gaude quod primam te <app><lem>sors</lem><note>v. 1 sors] fors Watt.</note></app> mihi fecit amicam.</l>
+<l n="2">Me turbat graviter qui crebro defluit ymber:</l>
+<l n="3">nam vereor nostris <app><lem>hunc</lem><rdg wit="#wit_M">hanc</rdg><note>v. 3 hunc Par.] hanc M, Watt., Dr.</note></app> vindictam dare culpis.</l>
+</lg></div>
+<div type="carmen" n="6"><head>6. &lt;Responsiva discipule&gt;</head>
+<lg n="6">
+<l n="1">Mens mea letatur corpusque dolore levatur</l>
+<l n="2">idcirco quia me, doctor, dignaris amare.</l>
+</lg></div>
+<div type="carmen" n="7"><head>7. &lt;Discipula&gt;</head>
+<lg n="7">
+<l n="1"><app><lem>Quos</lem><rdg wit="#wit_M">quas</rdg><note>v. 1 quos Sch.] quas M, edd.</note></app> docuit virtus ad honestum vergere pignus</l>
+<l n="2">his mittunt vere mei cordis et oris amice.</l>
+</lg></div>
+<div type="carmen" n="8"><head>8. &lt;Discipula magistro&gt;</head>
+<lg n="8">
+<l n="1"><pb n="8"/>Te, cunctis <app><lem>&lt;aliis&gt;</lem><rdg wit="#wit_M"/><note>v. 1 &lt;aliis&gt; suppl.] om. M, edd.</note></app> <app><lem>quem</lem><rdg wit="#wit_M">qui</rdg><note>v. 1 quem Sch.] qui M, Watt.; que Dr., Par.</note></app> plus amplector amicis,</l>
+<l n="2">sollicitat rerum graviter me causa tuarum.</l>
+</lg></div>
+<div type="carmen" n="9"><head>9. &lt;Responsiva magistri&gt;</head>
+<lg n="9">
+<l n="1">Salva <app><lem>sis</lem><note>v. 1 sis] contra metrum</note></app>, inmensa pro scriptis laude repensa.</l>
+<l n="2">Quamvis, amor care, scriptum velut innuit a te,</l>
+<l n="3">non tamen oro meis de rebus solliciteris,</l>
+<l n="4">sat quia cautus ego <app><lem>de re</lem><note>v. 4 de re] de te Par.</note></app> per cuncta cavebo.</l>
+</lg></div>
+<div type="carmen" n="10"><head>10.</head>
+<lg n="10">
+<l n="1"><app><lem>Optat</lem><note>v. 1 optat] optet Dr.</note></app> ut ista tibi, tua sic mihi litera scribi.</l>
+</lg></div>
+<div type="carmen" n="11"><head>11. &lt;Magister?&gt;</head>
+<lg n="11">
+<l n="1">Eice, Christe, tua tenebras de corde lucerna</l>
+<l n="2">his <app><lem>qui</lem><note>v. 2 qui] qua Watt.</note></app> sancta tui <app><lem>querunt</lem><rdg wit="#wit_M">querit</rdg><note>v. 2 querunt Watt.] querit M</note></app> vestigia verbi.</l>
+</lg></div>
+<div type="carmen" n="12"><head>12. &lt;Magister discipule&gt;</head>
+<lg n="12">
+<l n="1">Es dilecta mihi, quia munera cara dedisti:</l>
+<l n="2">vas bene tornatum nitidumque bibentibus aptum,</l>
+<l n="3"><pb n="10"/>allia preterea, mea que poscit medicina.</l>
+<l n="4">Si tamen addideris plus, grates semper habebis.</l>
+</lg></div>
+<div type="carmen" n="13"><head>13. &lt;Magister aut prepositus hemme&gt;</head>
+<lg n="13">
+<l n="1">En ego, quem nosti, sed amantem prodere noli!</l>
+<l n="2">Deprecor ad vetulam te mane venire Capellam:</l>
+<l n="3">pulsato <app><lem>leviter</lem><rdg wit="#wit_M">leniter</rdg><note>v. 3 leviter Watt.] leniter M</note></app>, quoniam manet inde <app><lem>minister</lem><rdg wit="#wit_M">manet manet inde magister</rdg><note>v. 3 minister] manet manet inde magister M, lin. del. et corr. in interl. M¹</note></app>.</l>
+<l n="4">Quod celat pectus modo, tunc retegit tibi lectus.</l>
+</lg></div>
+<div type="carmen" n="14"><head>14. &lt;Discipula hemme?&gt;</head>
+<lg n="14">
+<l n="1">Prepositus vetule mandat tibi fausta Capelle,</l>
+<l n="2"><app><lem>H&lt;emma&gt;</lem><rdg wit="#wit_M">H.</rdg><note>v. 2 H&lt;emma&gt; Par.] H. M, Watt., Dr.</note></app>, quam primam sibi sors bona fecit amicam.</l>
+<l n="3">Prima tamen non es, quia duxerat antea bis tres:</l>
+<l n="4">septima venisti supremaque vix placuisti.</l>
+</lg></div>
+<div type="carmen" n="15"><head>15. &lt;Magister?&gt;</head>
+<lg n="15">
+<l n="1">Domne lascive, viventi luxuriose,</l>
+<l n="2">tot tradi iuvenes remanet <app><lem>quot</lem><rdg wit="#wit_M">quod</rdg><note>v. 2 quot Watt.] quod M</note></app> in orbe volucres.</l>
+<l n="3">Stulti ceu fertur proverbia sepe locuntur:</l>
+<l n="4">ex ipsis sumunt illis incognita que sunt.</l>
+<l n="5">Hoc cum detegitur, pro certo decipiuntur.</l>
+<l n="6">Sic tibi fit misere dum non es quod cupis esse.</l>
+<l n="7"><pb n="12"/>Scribis materiem, sed non finis rationem,</l>
+<l n="8">sensu que nescis, tenuis verbis lacerabis.</l>
+<l n="9">Deformi facie lustras circa loca queque:</l>
+<l n="10">non parcet vetulo luxus tuus atque pusillo,</l>
+<l n="11"><app><lem>deseris expertes</lem><rdg wit="#wit_M">expertos deseris</rdg><note>v. 11 deseris expertes emend.] expertos deseris M, Watt.; deseris expertos Par.</note></app>, maiores quosque requiris.</l>
+<l n="12">Innupte nuptam te derisere puelle,</l>
+<l n="13">conveniens nomen ponunt tibi demonialem,</l>
+<l n="14">amplexus ullos non effugies nisi castos.</l>
+<l n="15"><app><lem>Pervigil</lem><note>v. 15 pervigil] pervergil Par.</note></app> urbanas bene scis pulsare fenestras,</l>
+<l n="16">et semel inmissa non sponte tua redis ultra,</l>
+<l n="17">donec sudantem fessum quoque reddis amantem.</l>
+<l n="18">Miror te talem dementem sic facientem.</l>
+<l n="19">Me, quem debueras venerari, voce lacessas,</l>
+<l n="20">eructans virus quo ferves plenior intus;</l>
+<l n="21">sed, quia tu vilis, contra nos scripta capessis.</l>
+<l n="22">Indignumque <app><lem>reor</lem><rdg wit="#wit_M">duco</rdg><note>v. 22 reor] duco M, lin. del. et corr. in interl. M¹</note></app> si totis viribus utor</l>
+<l n="23">adversus domnam quam nescio desidiosam.</l>
+<l n="24">Vade tamen propere, cervicem subde magistre,</l>
+<l n="25">verberibus sevis alioquin conficieris.</l>
+</lg></div>
+<div type="carmen" n="16"><head>16. &lt;Magister discipule?&gt;</head>
+<lg n="16">
+<l n="1"><pb n="14"/>Prepono reliquis te solam que bene servis.</l>
+</lg></div>
+<div type="carmen" n="17"><head>17. &lt;Magister?&gt;</head>
+<lg n="17">
+<l n="1">Cinthia <app><lem>quem</lem><rdg wit="#wit_M">que</rdg><note>v. 1 quem Par.] que M, Watt.</note></app> tenerum pia nobis prestitit aprum,</l>
+<l n="2">rex et <app><lem>convive</lem><note>v. 2 convive] ex concive corr. in interl. M¹</note></app>, suavemque bonumque probate.</l>
+</lg></div>
+<div type="carmen" n="18"><head>18. &lt;Discipule&gt;</head>
+<lg n="18">
+<l n="1">Hunc mihi Mercurius florem dedit ingeniosus,</l>
+<l n="2">quo possim viciis precibusque resistere fedis.</l>
+<l n="3">Ius igitur nullus retinet de me quoque stultus:</l>
+<l n="4">quos incesta iuvant consortia nostra <app><lem>relinquant</lem><note>v. 4 relinquant] ex relinquat corr. M¹</note></app>.<note type="apparato">vv. 4-5 transp. Dr.</note></l>
+<l n="5">Qui nostris longe sociis discordat ab ore,</l>
+<l n="6">in quorum numero si converseris, abesto!</l>
+<l n="7">Vix admittuntur <app><lem>qui</lem><note>v. 7 qui] ex quis corr. M¹ ut videtur</note></app> rebus mille probantur,</l>
+<l n="8">sed tamen hos modice <app><lem>complectimur</lem><note>v. 8 complectimur] ex complectitur corr. M¹; complectitur Watt., Dr.</note></app> atque modeste.</l>
+<l n="9">Denique quis virtus nostrum vult credere pignus,</l>
+<l n="10">illos extrema curat bene fingere <app><lem>lima</lem><rdg wit="#wit_M">luna</rdg><note>v. 10 lima Par.] luna M, Watt., Dr.</note></app>,</l>
+<l n="11">ut sermone bono clam crescant atque perito,</l>
+<l n="12">moribus egregiis sint undique rite politis.</l>
+<l n="13"><pb n="16"/>Ergo quam venias prius ad nos, instrue pennas,</l>
+<l n="14">si <app><lem>quas</lem><note>v. 14 quas] ex quis corr. M¹</note></app> imposuit ratio tibi quando creavit,</l>
+<l n="15">ne qua parte dolo sis oblitus inveterato.</l>
+<l n="16">Quem similis morum sibi iunxit fama bonorum,</l>
+<l n="17">illi vestalis chorus obtat dona salutis.</l>
+</lg></div>
+<div type="carmen" n="19"><head>19. &lt;Magister?&gt;</head>
+<lg n="19">
+<l n="1">Christe, potestatem mihi da, precor, <app><lem>hac</lem><rdg wit="#wit_M">hanc</rdg><note>v. 1 hac Par.] hanc M, Watt.</note></app> potiorem</l>
+<l n="2">cum maior fuero: nunc fulgeo nomine solo.</l>
+</lg></div>
+<div type="carmen" n="20"><head>20. &lt;Discipula magistro&gt;</head>
+<lg n="20">
+<l n="1">Explorare mei te credo munia voti,</l>
+<l n="2">quod perpendiculum rogitas a me tabularum.</l>
+<l n="3">Prospice re parva mea sit devotio quanta,</l>
+<l n="4">que non tarda tuis favet oficiosa petitis.</l>
+<l n="5">Ergo tuo lateri dum iungas que tibi feci,</l>
+<l n="6">interiore nota cordis me sedulo porta.</l>
+</lg></div>
+<div type="carmen" n="21"><head>21. &lt;Discipule magistro&gt;</head>
+<lg n="21">
+<l n="1"><pb n="18"/>Quas livor recoquit, quas gloria nostra perurit,</l>
+<l n="2">dicunt murenulas nos ex stagno fabricatas.</l>
+<l n="3">Verba potest facile patiens animus tolerare,</l>
+<l n="4">at si pugnabunt, nos <app><lem>Palladis</lem><note>v. 4 palladis] ex pallidis corr. in interl. M¹</note></app> arma iuvabunt</l>
+<l n="5">fracturas plumbum quod habet sub arundine fixum.</l>
+<l n="6">Ergo vippereas <app><lem>satagas</lem><note>v. 6 satagas] satagat Par.</note></app> compescere linguas:</l>
+<l n="7">fertur avis tenero semper fore candida rostro.<note type="apparato">v. 7 om. Par.</note></l>
+</lg></div>
+<div type="carmen" n="22"><head>22. &lt;Magister&gt;</head>
+<lg n="22">
+<l n="1">Sum merito tutus perfectos quosque secutus,</l>
+<l n="2">et sic semper ero, quia fit mihi litera medo.</l>
+<l n="3">Cur paterer tali quod lederer a moniali?</l>
+<l n="4">Immo viros pellam, multo mage vinco puellam.</l>
+</lg></div>
+<div type="carmen" n="23"><head>23. &lt;Magister discipule&gt;</head>
+<lg n="23">
+<l n="1">Anulus in donis missus fit pignus amoris.</l>
+<l n="2">Ergo de more fedus studeamus inire.</l>
+</lg></div>
+<div type="carmen" n="24"><head>24. &lt;Responsiva discipule&gt;</head>
+<lg n="24">
+<l n="1"><pb n="20"/>Fedus <app><lem>quod</lem><rdg wit="#wit_M">quo</rdg><note>v. 1 quod Watt.] quo M</note></app> narras nutrix mea nescit Honestas,</l>
+<l n="2">nec prorsus talem voluit me discere morem.</l>
+</lg></div>
+<div type="carmen" n="25"><head>25. &lt;Discipula magistro&gt;</head>
+<lg n="25">
+<l n="1">Non valeo <app><lem>crebrum</lem><note>v. 1 crebrum] ex crebras corr. M¹</note></app> de te sufferre regressum,</l>
+<l n="2">ad te cum nostre <app><lem>concurrunt</lem><note>v. 2 concurrunt] concurrant Watt., Dr.</note></app> queque puelle.</l>
+</lg></div>
+<div type="carmen" n="26"><head>26. &lt;Discipula&gt;</head>
+<lg n="26">
+<l n="1"><app><lem>Quos</lem><note>v. 1 quos] ex quod corr. M¹</note></app> docuit virtus ad honestum tendere fedus,</l>
+<l n="2">hos non amoveam, sed dignis digna rependam.</l>
+<l n="3">Non autem didici privato federe iungi.</l>
+</lg></div>
+<div type="carmen" n="27"><head>27. &lt;Magister?&gt;</head>
+<lg n="27">
+<l n="1">Nuper velate, Domino vos sanctificate:</l>
+<l n="2">ne frustra sponsum signaverit anulus illum.</l>
+<l n="3">Velatas noviter vocat ad nova iura magister,</l>
+<l n="4">scilicet ut sapiant et opus levitatis omittant.</l>
+</lg></div>
+<div type="carmen" n="28"><head>28.</head>
+<lg n="28">
+<l n="1"><pb n="22"/><app><lem>Semipedis</lem><rdg wit="#wit_M">semipedes</rdg><note>v. 1 semipedis emend.] semipedes M, Ebel</note></app> quod se <app><lem>comitem</lem><rdg wit="#wit_M">comitari</rdg><note>v. 1 comitem emend.] comitari M, Ebel</note></app> vult dactilus esse,</l>
+<l n="2" rend="indent">versu pentametro te meminisse volo.</l>
+</lg></div>
+<div type="carmen" n="29"><head>29. &lt;Magister discipule&gt;</head>
+<lg n="29">
+<l n="1"><app><lem>Reddo</lem><note>v. 1 reddo] ex redo corr. in interl. M¹</note></app> vicem digne pensans tua scripta benigne:</l>
+<l n="2">pectore devotam te scripsisti mihi <app><lem>totam</lem><note>v. 2 totam] ex totum corr. M¹</note></app>,</l>
+<l n="3">sic ego devotus, quamvis sim carne remotus.</l>
+<l n="4">Spiritus ipse quidem tecum sit semper et idem,</l>
+<l n="5">spiritus est unus fidei servans sibi munus.</l>
+<l n="6">Si mea mens talis frustretur vota sodalis,</l>
+<l n="7">hanc <app><lem>renuam</lem><rdg wit="#wit_M">renitam</rdg><note>v. 7 renuam Par.] renitam M, Dr.</note></app>, <app><lem>ne quam</lem><note>v. 7 ne quam] nequam Dr.</note></app> quis nequam dixerit equam.</l>
+<l n="8">Hoc fidei pignus semper servabo benignus</l>
+<l n="9">– ne qua succedat! – <app><lem>si et</lem><note>v. 9 si et] sic ut Dr.</note></app> omnis forma recedat.</l>
+<l n="10">Dicimus ante vale quam desint carminis ale.</l>
+<l n="11"><app><lem>Cetera</lem><note>v. 11 Cetera] corr. M¹ in ras.; †...senta† Dr.</note></app> iam dicam blande moniturus amicam.</l>
+<l n="12">His versus isti respondent <app><lem>quos</lem><rdg wit="#wit_M">pro</rdg><note>v. 12 quos Dr.] pro M, Par.</note></app> <app><lem>posuisti</lem><rdg wit="#wit_M">potuisti</rdg><note>v. 12 posuisti emend.] potuisti M, edd.</note></app>,</l>
+<l n="13">verba quidem saltum demonstrant pectoris altum,</l>
+<l n="14">cum descendisti, sed dic, ubi me posuisti?</l>
+<l n="15">Totus erat tecum, sperabam te quoque mecum.</l>
+<l n="16"><pb n="24"/>Iste sed accessus me commovet atque recessus,</l>
+<l n="17"><app><lem>ascendens</lem><note>v. 17 ascendens] descendens Dr.</note></app> ad me quo nescio cesseris a me.</l>
+<l n="18">Sto, stas, sic stamus, mutuo sic nos adamamus!</l>
+<l n="19">Unum si velle sit nobis, sit quoque nolle.</l>
+</lg></div>
+<div type="carmen" n="30"><head>30. &lt;Hemma magistro&gt;</head>
+<lg n="30">
+<l n="1">G pro H posita que fertur nomine gemma</l>
+<l n="2">illi quem cura suevit nutrire benigna,</l>
+<l n="3">non mater qualem nato cupit esse salutem,</l>
+<l n="4">sed <app><lem>quam</lem><note>v. 4 quam] quia Watt.</note></app> spiritui debet se vita regenti.</l>
+<l n="5">O decus, optande mihi pars o maxima fame!</l>
+<l n="6">Dic, rogo, dic, iuvenis probe, dic, fili mihi dulcis,</l>
+<l n="7">quid tibi, quid feci, quid me, dic, deseruisti?</l>
+<l n="8">Non opus est florem te poscere mercurialem:</l>
+<l n="9">nam <app><lem>retines</lem><rdg wit="#wit_M">retinens</rdg><note>v. 9 retines Watt.] retinens M</note></app> herbam tibi me curante dicatam,</l>
+<l n="10">que spiret dulcem <app><lem>pigmenti</lem><rdg wit="#wit_M">pigmenta</rdg><note>v. 10 pigmenti Par.] pigmenta M, Watt.</note></app> suavis odorem.</l>
+</lg></div>
+<div type="carmen" n="31"><head>31. &lt;Discipule magistro&gt;</head>
+<lg n="31">
+<l n="1"><pb n="26"/>Munere donatis, Cesar, <app><lem>vinxisti</lem><rdg wit="#wit_M">vixisse</rdg><note>v. 1 vinxisti emend.] vixisse M, edd.</note></app> tabellis:</l>
+<l n="2">credimus esse parum nisi demus nos quoque donum</l>
+<l n="3">temporibus festis et moribus utile nostris.</l>
+<l n="4">Immo tibi, frater, dat amor tibi munera noster</l>
+<l n="5"><app><lem>haut</lem><rdg wit="#wit_M">aut</rdg><note>v. 5 haut Dr.] aut M, Watt.; non dubit. coni. Watt.</note></app> de materie producta sed ex ratione,</l>
+<l n="6">iusta relativis que dictant munia flammis,</l>
+<l n="7">ut videas inopes non prorsus egere sorores:</l>
+<l n="8">Mercurii nate sunt tres et Philologie</l>
+<l n="9">quas pater ingenii iussit nobis famulari,</l>
+<l n="10">ne <app><lem>titubet</lem><rdg wit="#wit_M">titubes</rdg><note>v. 10 titubet Watt.] titubes M</note></app> studium sub inepta negotia flexum.</l>
+<l n="11"><app><lem>Euprophonen</lem><note>v. 11 euprophonen] enprophonen Watt.; euprophoren Dr.</note></app> docti primam dixere <app><lem>Pelasgi</lem><rdg wit="#wit_M">palesgi</rdg><note>v. 11 pelasgi Watt.] palesgi M, Dr.</note></app>,</l>
+<l n="12"><app><lem>comi voce</lem><note>v. 12 comi voce] commoce (que) Watt.;</note></app> bonos que <app><lem>blande</lem><note>v. 12 blande] blanda Watt.</note></app> receptat amicos;<note type="apparato">v. 12 commote[nque] Dr.</note><note type="apparato">v. 12 que] om. Dr.</note></l>
+<l n="13"><app><lem>eugialen</lem><note>v. 13 eugialen] engialen Watt., Dr.</note></app> aliam susceptis officiosam;</l>
+<l n="14">virtutum robur comes his <app><lem>Basithea</lem><note>v. 14 Basithea] scil. pasithea; Basilea Dr.</note></app> locatur,</l>
+<l n="15">ex habitu casto quod agit decorans et honesto.</l>
+<l n="16">Has tibi contiguum si vis prestamus in usum,</l>
+<l n="17">condicione tamen facias <app><lem>ut te</lem><note>v. 17 ut te] vite Watt.; vitam Dr.</note></app> specialem,</l>
+<l n="18">distans hospitibus quibus est vaga mens uti corpus.</l>
+<l n="19">Te decet ut placide fidas venereris ubique.</l>
+<l n="20">Unda calens patrie <app><lem>monet</lem><note>v. 20 monet] movet Dr.</note></app> ut sis fervidus igne,</l>
+<l n="21">igne salutari quo virtus debet <app><lem>amari</lem><rdg wit="#wit_M">amori</rdg><note>v. 21 amari Watt.] amori M</note></app>.</l>
+</lg></div>
+<div type="carmen" n="32"><head>32. &lt;Responsiva magistri&gt;</head>
+<lg n="32">
+<l n="1"><pb n="28"/>Carmine dives eram cum paucis rebus egebam,</l>
+<l n="2">carmina posthabui postquam ditescere cepi.</l>
+<l n="3">Iam non est tutum contendere carmine tecum.</l>
+<l n="4">Prolem Mercurii tibi testaris famulari:</l>
+<l n="5">illa mihi sobolis sunt munia mercurialis.</l>
+<l n="6">Quin ipsam doctam scio te docuisse Minervam,</l>
+<l n="7">que dedit ignitum vultum tibi corque peritum</l>
+<l n="8">teque saginavit <app><lem>vel</lem><note>v. 8 vel] expunx. M¹</note></app> <app><lem>sic</lem><note>v. 8 sic] add. in interl. M¹; se Dr.</note></app> <app><lem>ignescere</lem><rdg wit="#wit_M">ignoscere</rdg><note>v. 8 ignescere Par.] ignoscere M, Watt.; cognoscere Dr.</note></app> iussit,</l>
+<l n="9">ne <app><lem>lateat</lem><rdg wit="#wit_M">late</rdg><note>v. 9 lateat Watt.] late M</note></app> quantas gestent tua pectora flammas,</l>
+<l n="10">flammas et turpes quibus et me, torrida, torres.</l>
+<l n="11">Longe precellis, longe me carmine vincis,</l>
+<l n="12">victum me fateor tandemque manus dare cogor.</l>
+<l n="13">Treicius vates iustas <app><lem>reperit sibi</lem><note>v. 13 reperit sibi] ex sibi reperit corr. M¹</note></app> clades,</l>
+<l n="14">presumens vestrum scribendo lacessere sexum;</l>
+<l n="15">risit ventosas tritone Marsia buccas,</l>
+<l n="16"><pb n="30"/>hinc cute detracta defluxit ut amnis in arva.</l>
+<l n="17">Femineisque mares cesserunt litibus omnes.</l>
+<l n="18">Sit satis exemplis me commonitum memoratis,</l>
+<l n="19">hanc ut devitem quia non sum par tibi litem.</l>
+</lg></div>
+<div type="carmen" n="33"><head>33. &lt;Responsiva discipularum&gt;</head>
+<lg n="33">
+<l n="1">Quod me collaudas, tanquam tritonia Pallas</l>
+<l n="2"><app><lem>fecerit</lem><rdg wit="#wit_M">fecerat</rdg><note>v. 2 fecerit Watt.] fecerat M, Dr.</note></app> ignitam metrique sub arte peritam</l>
+<l n="3">me, non ingratum mihi, quamvis gratia verbum</l>
+<l n="4">hoc tua prestiterit potius quam res <app><lem>solidarit</lem><rdg wit="#wit_M">solidaret</rdg><note>v. 4 solidarit Dr.] solidaret M, Watt.</note></app>.</l>
+<l n="5"><app><lem>Laus etenim</lem><note>v. 5 laus etenim] laus ete || laus etenim M; sed laus Dr.</note></app> quam <app><lem>fert</lem><note>v. 5 fert] fatur Dr.</note></app> dilectio non reprobatur,</l>
+<l n="6">sed dare velle manus <app><lem>te</lem><rdg wit="#wit_M">esse</rdg><note>v. 6 te Watt.] esse M</note></app> miror, cum neque <app><lem>victus</lem><rdg wit="#wit_M">vinctus</rdg><note>v. 6 victus Watt.] vinctus M, Dr.</note></app></l>
+<l n="7">a me dicaris neque penam promerearis.</l>
+<l n="8">Treicius vates et Marsia, quod vehementes</l>
+<l n="9">extiterant animo, diras meruere profecto.</l>
+<l n="10">Nos nihil astute, nihil illicitum meditate,</l>
+<l n="11">ne sine muneribus discedere te sineremus</l>
+<l n="12">unanimes sobolem dedimus tibi mercurialem:</l>
+<l n="13">quam si fastidis melioraque dona requiris,</l>
+<l n="14">Iunonis comitem dabimus quacumque placentem</l>
+<l n="15">attamen est forma pulcherrima Deiopea!</l>
+<l n="16">Hanc cape promissam tibi, princeps eole, quondam:</l>
+<l n="17">spernimus antiquas non <app><lem>propter</lem><rdg wit="#wit_M">prestet</rdg><note>v. 17 propter Watt.] prestet M; prestent Par.</note></app> <app><lem>omina</lem><note>v. 17 omina] nomina Watt., Dr.; omnia Par.</note></app> nimphas.</l>
+<l n="18"><pb n="32"/>Nunc ne plura tibi scribam, <app><lem>commotio</lem><rdg wit="#wit_M">commoda</rdg><note>v. 18 commotio Watt.] commoda M</note></app> regni</l>
+<l n="19">famaque terribilis prohibet tristissima nobis,</l>
+<l n="20">virgis mobilibus avium vice <app><lem>que</lem><rdg wit="#wit_M">qui</rdg><note>v. 20 que Watt.] qui M</note></app> residemus.</l>
+<l n="21"><app><lem>Esto</lem><rdg wit="#wit_M">esse</rdg><note>v. 21 esto Dr.] esse M, Watt., Par.</note></app> memor nostri, vivas ubicumque morari</l>
+<l n="22">te iubeat dominus, nos denique corde videmus.</l>
+<l n="23">Iam valeas animo, valeas quoque corpore tuto,</l>
+<l n="24">sic ut <app><lem>nil in eis</lem><note>v. 24 nil in eis] neve minus Dr.</note></app> deposcat sors tua nec plus.</l>
+</lg></div>
+<div type="carmen" n="34"><head>34. &lt;Discipule magistro&gt;</head>
+<lg n="34">
+<l n="1">Monstrat Clio bonam sub honesto nomine famam,<note type="apparato">vv. 1-6 om. Dr.</note></l>
+<l n="2">obtima Calliope vox est signata latine,</l>
+<l n="3">haut bene <app><lem>limatum</lem><note>v. 3 limatum] ex ligatum corr. in interl. M¹</note></app> quas poscis comere votum.</l>
+<l n="4">Numquid proposito <app><lem>concepte</lem><rdg wit="#wit_M">concepto</rdg><note>v. 4 concepte Par.] concepto M, Watt.</note></app> sunt scelerato</l>
+<l n="5">Grecos inlustres muse quondam facientes?</l>
+<l n="6">Est fedus &lt;...&gt; cum matre Cupido,<note type="apparato">v. 6 post Cupido alb. spat. fere 5 litt. rel. M: lac. vero post fedus coni. Watt., Par.</note></l>
+<l n="7">qui tibi spe vacua promisit federa nostra,</l>
+<l n="8">ut scribas penna te decipiens fugitiva.</l>
+<l n="9">Sed tamen ille puer tibi dictat inepta, magister,</l>
+<l n="10">quomodo nos primas tibi demonstravit amicas.</l>
+<l n="11"><pb n="34"/>Erras nimirum nec habet te Legia natum,</l>
+<l n="12">si nos molitis pariles vis esse puellis.</l>
+<l n="13">Illos diligimus quos sculpsit provida virtus,</l>
+<l n="14">quosque modestia se monuit spectare modeste.</l>
+<l n="15">Ergo correcti cape sanus munia voti</l>
+<l n="16">et vome <app><lem>pestiferam</lem><note>v. 16 pestiferam] ex pistiferam corr. in interl. M¹</note></app> Veneris puerique cicutam,</l>
+<l n="17">ridentis flentes mutilatum fedus amantes.</l>
+<l n="18">Denique si tibi se fautorem Iupiter ipse</l>
+<l n="19">adderet et cithara peteret nos Phebus acuta,</l>
+<l n="20">omnibus adiunctis in vota <app><lem>nefaria</lem><note>v. 20 nefaria] alb. spat. rel. M: suppl. M¹</note></app> <app><lem>divis</lem><rdg wit="#wit_M">di</rdg><note>v. 20 divis] di M: suppl. in interl. M¹</note></app>,</l>
+<l n="21">spes tua concideret et leto fine careret.</l>
+<l n="22">Te non castorum decepit miles amorum</l>
+<l n="23">Ovidius, qui <app><lem>te</lem><note>v. 23 te] tibi corr. M¹</note></app> <app><lem>persuasit</lem><rdg wit="#wit_M">suasit</rdg><note>v. 23 persuasit Dr.] suasit M, Watt., Par.</note></app> <app><lem>carmen</lem><rdg wit="#wit_M">carnem</rdg><note>v. 23 carmen Dr.] carnem M, Watt., Par.</note></app> amare,</l>
+<l n="24">quo subvertuntur miseri, non erudiuntur.</l>
+<l n="25"><app><lem>Si</lem><note>v. 25 si] sic Par.</note></app> condonamus tibi culpas <app><lem>diiudicamus</lem><note>v. 25 diiudicamus] dum iudicamus Par.</note></app></l>
+<l n="26"><app><lem>antidoto</lem><rdg wit="#wit_M">antodoto</rdg><note>v. 26 antidoto Dr.] antodoto M, Watt.</note></app> sane rationis te valuisse.</l>
+<l n="27">Posce tamen puerum mordax sedare flagellum,</l>
+<l n="28"><app><lem>an te</lem><note>v. 28 an te] alb. spat. rel. M: suppl. M¹</note></app> castigat quem spes mendosa fatigat?</l>
+<l n="29">Gratia domnarum <app><lem>quicquid prestabit</lem><rdg wit="#wit_M">bis scrip.</rdg><note>v. 29 quicquid prestabit] bis scrip. M, lin. del. M¹</note></app> honestum,</l>
+<l n="30">hoc illi reddit <app><lem>qui</lem><rdg wit="#wit_M">que</rdg><note>v. 30 qui Watt.] que M</note></app> cuncta modesta requirit.</l>
+</lg></div>
+<div type="carmen" n="35"><head>35. &lt;Discipula magistro&gt;</head>
+<lg n="35">
+<l n="1"><pb n="36"/>Non incauta tibi Lethen sed callida fugi,</l>
+<l n="2">ne dicas animum quod agat conceptio nostrum.</l>
+<l n="3">Non tantum <app><lem>nocuit</lem><rdg wit="#wit_M">bis scrip.</rdg><note>v. 3 nocuit] bis scrip. M, lin. del. M¹</note></app> nec tali iure <app><lem>valebit</lem><note>v. 3 valebit] ex balebit corr. in interl. M¹</note></app>,</l>
+<l n="4"><app><lem>† quin se reposcant †</lem><note>v. 4 † quin se reposcant †] fort. si te poscant</note></app> mihi, docte, limina <app><lem>dicant</lem><note>v. 4 dicant] ex docant corr. in interl. M¹; te add. M, lin. del. M¹</note></app></l>
+<l n="5">omnia verba tui, que discedens retulisti,</l>
+<l n="6">et recolo nostre fuerint que verba decane.</l>
+<l n="7">Hoc discessuro fuit apta salutis imago.</l>
+<l n="8">Hoc etiam per te nosti, si stas <app><lem>ratione</lem><rdg wit="#wit_M">rationem</rdg><note>v. 8 ratione Watt.] rationem M</note></app>,</l>
+<l n="9">qualis tantarum sapientia sit dominarum,</l>
+<l n="10">nullus doctorum scit pandere <app><lem>philosophorum</lem><rdg wit="#wit_M">philosophiam</rdg><note>v. 10 philosophorum Watt.] philosophiam M</note></app>:</l>
+<l n="11">sunt etenim clare nimium stabilesque figure</l>
+<l n="12">et fundamentum vim non metuens fluviorum.</l>
+<l n="13">His nostri stabiles fieri creduntur honores.</l>
+<l n="14">At prorsus <app><lem>dubita</lem><rdg wit="#wit_M">dubito</rdg><note>v. 14 dubita emend.] dubit. in app. Par.; dubito M, Watt.</note></app> quid sit super oscula nostra.</l>
+<l n="15">Hec tua si credis, noli superaddere nobis,</l>
+<l n="16">ni fiat causa rationi non aliena.</l>
+<l n="17">Sed si quid <app><lem>falso</lem><rdg wit="#wit_M">falsum</rdg><note>v. 17 falso emend.] falsum M, edd.</note></app> dixisti, sponte remitto,</l>
+<l n="18">nam quod amant stolidi cito credunt posse repleri.</l>
+<l n="19">Nil mihi displicuit, quia mens mea non dubitavit</l>
+<l n="20">quin penitus nostris vellet contendere verbis.</l>
+<l n="21">Sed sapiens fueras, hec quod loca sancta petebas,</l>
+<l n="22">ut tibi responsum fieret divinitus aptum,</l>
+<l n="23"><pb n="38"/>reddere <app><lem>quo</lem><note>v. 23 quo] pro Watt.</note></app> nostris posses bona verba choreis,</l>
+<l n="24">ut tibi Calliope sermonem subderet apte.</l>
+<l n="25">Quid domino dixi causas audire volenti?</l>
+<l n="26">Ob socrus rugas pallescere te referebas.</l>
+<l n="27">Hoc si dixisti, laudandam rem simulasti.</l>
+<l n="28">Ut repetas iterum romam, reor utile nostrum,</l>
+<l n="29">et <app><lem>sanctis</lem><note>v. 29 sanctis] in ras. M</note></app> referas grates pro munere dandas,</l>
+<l n="30">qui tibi responsum dictabant tam preciosum.</l>
+<l n="31">Dic, que misisti, qua silva composuisti?</l>
+<l n="32">Ut reor, hanc muse tibi <app><lem>dilecte</lem><note>v. 32 dilecte] alb. spat. rel. M: suppl. M¹</note></app> tribuere,</l>
+<l n="33">hanc et tu studio sapiens venerabere crebro,</l>
+<l n="34">gramma<app><lem>te</lem><note>v. 34 te] add. in interl. M¹</note></app> namque sacro te nobilitavit apollo.</l>
+<l n="35">Iam precor ut caveas scriptis terrere puellas,</l>
+<l n="36">† quas nosti per me nil responsi †</l>
+<l n="37">in quibus astute &lt;...&gt; facundia lingue.<note type="apparato">v. 37 sine lac. M</note></l>
+<l n="38">Vivas et valeas, que sunt contraria vincas.</l>
+<l n="39">Alba ligustra cadunt, <app><lem>vaccinia</lem><note>v. 39 vaccinia] ex vacentia corr. in interl. M¹</note></app> nigra leguntur.<note type="apparato">v. 39 om. Par.</note></l>
+</lg></div>
+<div type="carmen" n="36"><head>36. &lt;Discipula magistro&gt;</head>
+<lg n="36">
+<l n="1">Salve mitto tibi, <app><lem>quod</lem><note>v. 1 quod] add. in interl. M¹</note></app> non queat adtenuari</l>
+<l n="2">tempore vel spacio terrarum centuplicato.</l>
+<l n="3"><pb n="40"/><app><lem>Dextra</lem><note>v. 3 dextra] ex dextera corr. M¹</note></app> Dei, cunctos spectans virtute probatos,</l>
+<l n="4">assit ubique frequens tibimet felicia mittens.</l>
+</lg></div>
+<div type="carmen" n="37"><head>37. &lt;Discipula aliis discipulis&gt;</head>
+<lg n="37">
+<l n="1">Tempus adest lacrimis, <app><lem>instat</lem><note>v. 1 instat] alb. spat. rel. M: suppl. M¹</note></app> quia causa doloris.</l>
+<l n="2">O nimium misere, que sunt ventura timete!</l>
+<l n="3">Et <app><lem>vobis clare</lem><rdg wit="#wit_M">clare vobis</rdg><note>v. 3 vobis clare Par.] clare vobis M, Watt.</note></app> virtutis tela parate,</l>
+<l n="4">ut que possitis superare nocentia vobis.</l>
+<l n="5">Sed cur hec scribam, si vultis noscere, dicam:</l>
+<l n="6"><app><lem>qui regnum</lem><note>v. 6 qui regnum] qui reg || qui regnum M</note></app> tenuit nature debita solvit</l>
+<l n="7">et puer insipiens vult pro patre nunc fore pollens.</l>
+<l n="8">Ergo timor magnus me cogit fundere fletus:</l>
+<l n="9">nam dispergemur nisi Christus nos tueatur.</l>
+<l n="10">Quod scriptum legimus iam iam venisse <app><lem>videmus</lem><note>v. 10 videmus] ex venemus corr. M¹</note></app>:</l>
+<l n="11">ve populo, regi qui subditus est puerili!</l>
+<l n="12">Omnia vertuntur et deteriora secuntur.</l>
+</lg></div>
+<div type="carmen" n="38"><head>38. &lt;Discipula magistro&gt;</head>
+<lg n="38">
+<l n="1"><pb n="42"/>Quid tibi precipue scribam nequeo reputare,</l>
+<l n="2" rend="indent">qui laudes multas esse mihi memoras.</l>
+<l n="3">Num tamen ista ioco dicas an corde sereno,</l>
+<l n="4" rend="indent">me latet et dubius pendet adhuc animus.</l>
+<l n="5">Nam pretermissis que sunt insignia cunctis,</l>
+<l n="6" rend="indent">laudasti formam sit quasi digna meam,</l>
+<l n="7">si quid laudis habet res quam febris horrida sorbet.</l>
+</lg></div>
+<div type="carmen" n="39"><head>39. &lt;Discipula magistro&gt;</head>
+<lg n="39">
+<l n="1">Si puer est talis quo iungi me tibi gestis,</l>
+<l n="2">ut quocumque ferat <app><lem>solidum</lem><note>v. 2 solidum] stolidum Par.</note></app> voto sibi cernat</l>
+<l n="3">et maneat constans idem fervens nova captans,</l>
+<l n="4">sit procul a nobis! Nam si quis perstat ineptis,</l>
+<l n="5">luctus adest grandis dum vult persistere ceptis,</l>
+<l n="6">nec quandoque viam percurrere consulo ceptam.</l>
+<l n="7">Hec tibi ne nimias reddant peto scripta querelas:</l>
+<l n="8">nam mihi res suadet quicquid mea litera <app><lem>profert</lem><note>v. 8 profert] prodet Dr.</note></app>.</l>
+<l n="9">Sed <app><lem>nec</lem><note>v. 9 nec] add. in interl. M¹</note></app> honor <app><lem>medio quemquam</lem><rdg wit="#wit_M">quemquam medio</rdg><note>v. 9 medio quemquam Dr.] quemquam medio M, Watt., Par.</note></app> desistere cepto</l>
+<l n="10">esset et aucta magis contractio suspicionis.<note type="apparato">v. 10 &lt;...&gt; quid ames ni&lt;...&gt;ium incautus &lt;...&gt;utat utile &lt;...&gt;mum add. post suspicionis in marg. sect. M¹; †ne quid ames nimium, incaute, sit† utile [pri]mum Dr.; &lt;n&gt;e quid ames ni&lt;m&gt;ium: cautus &lt;p&gt;utat utile &lt;pri&gt;mum Par. (cfr. App. 5. 111 ne quid agas nimium vehemens reor utile primum).</note></l>
+<l n="11"><pb n="44"/>Sic placet et nostrum differri tempore ceptum,</l>
+<l n="12">tutius ut nostris vincamus noxia culpis.</l>
+</lg></div>
+<div type="carmen" n="40"><head>40. &lt;Discipula magistro&gt;</head>
+<lg n="40">
+<l n="1">Est tibi vana fides, non est dilectio perpes.</l>
+<l n="2">Qui fortis nomen tibi iunxit perdidit omen.</l>
+<l n="3">Quid prodest nomen si non retinebis honorem?</l>
+<l n="4">Nomine fulgebunt tali qui fortia querunt.</l>
+<l n="5">†Habere† potius sis amodo iure vocatus.<note type="apparato">v. 5 ante habere alb. spat. fere 7 litt. rel. M</note><note type="apparato">v. 5 †habere†] ignavus Dr.</note></l>
+<l n="6">Nunc breviter dicam cur hec enigmata solvam.</l>
+<l n="7">Cum tibi versiculos misi ratione politos,</l>
+<l n="8">non mihi responsum curasti reddere dignum.</l>
+<l n="9">Istud nempe tue vicium successio culpe.<note type="apparato">v. 9 post v. 6 posuit Dr.</note></l>
+<l n="10">Sed mihi <app><lem>rescribis</lem><rdg wit="#wit_M">rescripsi</rdg><note>v. 10 rescribis emend.] rescripsi M, Watt.; rescripsti Dr.; rescribi Par.</note></app>: «vetuit turbatio regni».</l>
+<l n="11">Tu solus pesti potuisses huic medicari!</l>
+<l n="12">Nec lorica tuum pectus protexit ineptum</l>
+<l n="13">ensis namque tuus, multa ferrugine tectus,</l>
+<l n="14">et si percussit hostem sine vulnere mansit.</l>
+<l n="15">At miror clipeum tua <app><lem>que</lem><rdg wit="#wit_M">qua</rdg><note>v. 15 que Watt.] qua M</note></app> ferret manus aptum.</l>
+<l n="16">Dextra, reor: timido nam convenit hoc bene Sclavo.</l>
+<l n="17">Sed forsan dicis: «Deerat mihi nuntius omnis».</l>
+<l n="18">Que tibi porrexit mea scripta tua mihi ferret,</l>
+<l n="19">mittere si velles vel si componere scires.</l>
+</lg></div>
+<div type="carmen" n="41"><head>41. &lt;Responsiva magistri&gt;</head>
+<lg n="41">
+<l n="1"><pb n="46"/>Nolo meis culpis assignes quod cita scriptis</l>
+<l n="2" rend="indent">non responsa dabam que dare debueram.</l>
+<l n="3">Non servo nonum quod amicis scribo per annum.</l>
+<l n="4" rend="indent"><app><lem>Peniteatque</lem><note>v. 4 peniteatque] peniteat Par.</note></app> “Sclavi” consimilesque tui,</l>
+<l n="5">huius desidie, nosti, <app><lem>quia</lem><note>v. 5 quia] qui Watt.</note></app> causa fuere:</l>
+<l n="6" rend="indent">illorum subitus me latuit reditus.</l>
+</lg></div>
+<div type="carmen" n="42"><head>42. &lt;Discipula magistro&gt;</head>
+<lg n="42">
+<l n="1">Nomine quod resonat tibi res feliciter addat.<note type="apparato">vv. 1-4 om. Dr.</note></l>
+<l n="2" rend="indent">Hoc mittens obtat que bona cuique parat,</l>
+<l n="3">cum scriptis oculos subigat tua dextera nostros</l>
+<l n="4" rend="indent">† ne pigram me tibi missa credas †<note type="apparato">v. 4 me – credas] credas me tibi missa Watt.</note></l>
+<l n="5">sed quia certa meis non das responsa lituris,</l>
+<l n="6" rend="indent">quid scribam dubius non mihi fert animus.</l>
+<l n="7">Id tantum doleo quod iactas ore protervo</l>
+<l n="8" rend="indent">ex nobis multa noscere te <app><lem>stolida</lem><rdg wit="#wit_M">stolide</rdg><note>v. 8 stolida Watt.] stolide M</note></app>.</l>
+<l n="9">Non cure nobis est si quid inutile garris:</l>
+<l n="10" rend="indent">si laudas etiam, spernimus ut nebulam.</l>
+<l n="11">Ergo virgineis fugiat procul ille choreis</l>
+<l n="12" rend="indent"><app><lem>agnis</lem><rdg wit="#wit_M">agnus</rdg><note>v. 12 agnis Watt.] agnus M</note></app> infestus qui <app><lem>solet</lem><rdg wit="#wit_M">dolet</rdg><note>v. 12 solet Watt.] dolet M</note></app> esse lupus.</l>
+</lg></div>
+<div type="carmen" n="43"><head>43. &lt;Discipula magistro&gt;</head>
+<lg n="43">
+<l n="1"><pb n="48"/>Ut valeas animo, quamvis irata, rogabo.</l>
+<l n="2">Ipsa re didici mihi divos insidiari,</l>
+<l n="3">nam sub amicicia tu me deludis inepta:</l>
+<l n="4">me verbis, alias <app><lem>opera</lem><rdg wit="#wit_M">operam</rdg><note>v. 4 opera Watt.] operam M</note></app> complexus amicas.</l>
+<l n="5">Quid queror? Adversis mihi fiat quod precor illis:</l>
+<l n="6">fert <app><lem>quoscumque</lem><rdg wit="#wit_M">quacumque</rdg><note>v. 6 quoscumque Dr.] quacumque M, Watt., Par.</note></app> <app><lem>coma</lem><note>v. 6 coma] ex poma corr. in interl. M¹</note></app> <app><lem>serpentes</lem><rdg wit="#wit_M">serpentis</rdg><note>v. 6 serpentes Watt.] serpentis M</note></app> dira Medusa</l>
+<l n="7">nimphis insiliant que nunc tua federa temptant.</l>
+</lg></div>
+<div type="carmen" n="44"><head>44. &lt;Discipula magistro&gt;</head>
+<lg n="44">
+<l n="1">Me <app><lem>quia</lem><note>v. 1 quia] ex qui corr. M¹</note></app> fecisti letari sede decenti,</l>
+<l n="2">invidie iaculo de multis ledor amaro.</l>
+<l n="3">Sed ne me noceant et ad imum vulnera condant,</l>
+<l n="4">iam tua prevideat <app><lem>pietas</lem><note>v. 4 pietas] pietas [que] Watt.</note></app> illasque <app><lem>repellat</lem><rdg wit="#wit_M">repellas</rdg><note>v. 4 repellat Dr.] repellas M, Watt.</note></app>.</l>
+</lg></div>
+<div type="carmen" n="45"><head>45. &lt;Discipule&gt;</head>
+<lg n="45">
+<l n="1">Vos proficiscentes prohibetis nos fore tristes,</l>
+<l n="2">presertim verni <app><lem>quia</lem><rdg wit="#wit_M">que</rdg><note>v. 2 quia Watt.] que M</note></app> <app><lem>tempore</lem><rdg wit="#wit_M">temporis</rdg><note>v. 2 tempore Par.] temporis M, Watt., Dr.</note></app> huc redituri.</l>
+<l n="3">Crederet hoc durum pia mens, si non daret unum</l>
+<l n="4"><pb n="50"/>solamen nobis domni comitatus Hugonis.</l>
+<l n="5">Hic o! O! Quantos secum deduxit amicos,</l>
+<l n="6">vestibus insignes et verbis se reputantes</l>
+<l n="7">omnes victuros quos norica nutrit ephebos!</l>
+<l n="8">Non nobis horum placet experientia morum:</l>
+<l n="9">si steterint clari, vos flebitis inde <app><lem>reiecti</lem><note>v. 9 reiecti] contra metrum</note></app>;</l>
+<l n="10">si fuerint victi, cantabitis inde recepti.</l>
+</lg></div>
+<div type="carmen" n="46"><head>46. &lt;Discipule magistro&gt;</head>
+<lg n="46">
+<l n="1">Nobis Pierides ferrent si vota fideles</l>
+<l n="2" rend="indent">optarent tibi que vellet apollo bene,</l>
+<l n="3">sic <app><lem>ut te</lem><note>v. 3 ut te] vite Watt., Dr.</note></app> laute sonus oblectaret ubique</l>
+<l n="4" rend="indent">et nil quod cantet Iupiter esse putet.</l>
+<l n="5">Nos tamen has hilares quamquam dis inferiores</l>
+<l n="6" rend="indent">odas exprimimus, quas notat alta salus.</l>
+<l n="7">Ergo tibi festum sit salve centuplicatum,</l>
+<l n="8" rend="indent">expectatus ades gaudia certa <app><lem>ferens</lem><note>v. 8 ferens] feres Dr.</note></app>.</l>
+<l n="9">Denique non stolide <app><lem>tibi</lem><rdg wit="#wit_M">te</rdg><note>v. 9 tibi Watt.] te M, Par.</note></app> <app><lem>dicimus</lem><note>v. 9 dicimus] diximus Watt.</note></app> hinc <app><lem>abeunde</lem><note>v. 9 abeunde] abeunti Watt.; abeunte Par.</note></app></l>
+<l n="10" rend="indent">quod pax atque salus sit tibi iam reditus.</l>
+<l n="11">Nunc igitur nobis, quia gaudes, flos probitatis</l>
+<l n="12" rend="indent">&lt;...&gt;</l>
+</lg></div>
+<div type="carmen" n="47"><head>47. &lt;Discipula&gt;</head>
+<lg n="47">
+<l n="1">Nos quibus ornatum <app><lem>Dominus</lem><note>v. 1 Dominus] om. Par.</note></app> dedit et dabit aptum,</l>
+<l n="2">laudis yperbolice non oblectamur honore.</l>
+<l n="3"><pb n="52"/>Nec tamen indignor quia pulchra <app><lem>venustaque</lem><note>v. 3 venustaque] ex vetustaque corr. in interl. M¹</note></app> dicor,</l>
+<l n="4">si modo simpliciter venit hec laus, non petulanter.</l>
+<l n="5">Sic detestor eum qui cor gerit insidiosum:</l>
+<l n="6">quasque <app><lem>iacit</lem><rdg wit="#wit_M">iacet</rdg><note>v. 6 iacit Watt.] iacet M</note></app> madide nigro sunt felle sagitte.</l>
+</lg></div>
+<div type="carmen" n="48"><head>48. &lt;Magister&gt;</head>
+<lg n="48">
+<l n="1">Que mihi prima novum dederat bene prodiga nummum,</l>
+<l n="2">semper amanda mee statuetur filia dextre.</l>
+</lg></div>
+<div type="carmen" n="49"><head>49. &lt;Magister discipule&gt;</head>
+<lg n="49">
+<l n="1">Edita sub primis rursus quasi surda requiris</l>
+<l n="2">dicens que tanti mihi sit fiducia cepti.</l>
+<l n="3">Sospite stans <app><lem>cura</lem><rdg wit="#wit_M">mihi sit add.</rdg><note>v. 3 cura] mihi sit add. M, expunx. M¹</note></app> non curem scribere plura,</l>
+<l n="4">quod tamen hec finxit mens, indignatio strinxit.</l>
+<l n="5">Que tibi marcescunt, mihi mens, audacia crescunt.</l>
+<l n="6">Quod fore me brutum garris, non est tibi tutum.</l>
+<l n="7">Sed quia mendacem bene convenit esse loquacem,</l>
+<l n="8">egraque nec fortis mihi sit commotio cordis.</l>
+<l n="9">Invida cum nollet tua mens, mea provida pollet,</l>
+<l n="10">Palladi devota: mihi sufficiunt sua dona.</l>
+<l n="11">Emula cornicis, quicquid fers garrula dicis.</l>
+<l n="12">Nomen <app><lem>habens</lem><note>v. 12 habens] habes Watt.</note></app> scurre, <app><lem>de me</lem><rdg wit="#wit_M">dente</rdg><note>v. 12 de me Par.] dente M, Watt.</note></app> convicta, recurre.</l>
+<l n="13"><app><lem>Non</lem><rdg wit="#wit_M">est add.</rdg><note>v. 13 non] est add. M, del. M¹</note></app> superest fundum tibi nectar mellis ad imum.</l>
+</lg></div>
+<div type="carmen" n="50"><head>50. &lt;Zona&gt;</head>
+<lg n="50">
+<l n="1"><pb n="54"/><app><lem>Me</lem><note>v. 1 me] se Dr.</note></app> tibi dantis amor quasi dulcis ros fluat in cor</l>
+<l n="2">cingarisque nova per centum gaudia zona.</l>
+</lg></div>
+<div type="carmen" n="51"><head>51.</head>
+<lg n="51">
+<l n="1"><app><lem>Gaudet</lem><rdg wit="#wit_M">gaudeo</rdg><note>v. 1 gaudet emend.] gaudeo M, edd.</note></app> <app><lem>melodiis</lem><rdg wit="#wit_M">me iiidis</rdg><note>v. 1 melodiis emend.] me iiidis M; me numeris Dr.; me ludis Par.</note></app> sambuca nitescere <app><lem>comptis</lem><note>v. 1 comptis] ex verbis corr. in interl. M¹</note></app>,</l>
+<l n="2">docta peritorum posuit <app><lem>quas</lem><rdg wit="#wit_M">quos</rdg><note>v. 2 quas emend.] quos M, edd.</note></app> dextra virorum.</l>
+<l n="3"><app><lem>Sed</lem><rdg wit="#wit_M">si</rdg><note>v. 3 sed emend.] si M, edd.</note></app> mihi Pierides hoc plus tribuere sorores,</l>
+<l n="4">quod recinit laute <app><lem>mea limmata</lem><note>v. 4 mea limmata] Limnatidi Dr.</note></app> turba Diane.</l>
+</lg></div>
+<div type="carmen" n="52"><head>52. &lt;Discipula&gt;</head>
+<lg n="52">
+<l n="1">Mercurii famule, scribendo loquendo perite,</l>
+<l n="2"><app><lem>stant</lem><note>v. 2 stant] sta Dr.</note></app> mecum, ne quid presumptio garrula possit.</l>
+<l n="3"><app><lem>Providus</lem><note>v. 3 providus] parvulus Dr.</note></app> ergo cave tibi ne gravius cruciere</l>
+<l n="4">quam <app><lem>corvus</lem><rdg wit="#wit_M">curvus</rdg><note>v. 4 corvus Dr.] curvus M</note></app>, niveam <app><lem>cum</lem><note>v. 4 cum] cui dubit. in app. Par.</note></app> dempsit lingua figuram.</l>
+</lg></div>
+<div type="carmen" n="53"><head>53. &lt;Discipula&gt;</head>
+<lg n="53">
+<l n="1">Cantio Fortune mihi te commendat, amice,</l>
+<l n="2">si proprie dicis que sit sententia verbis.</l>
+</lg></div>
+<div type="carmen" n="54"><head>54. &lt;Magister?&gt;</head>
+<lg n="54">
+<l n="1"><pb n="56"/>Nomen de pilo sumsi ne vincar ab ullo.</l>
+</lg></div>
+<div type="carmen" n="55"><head>55. &lt;Discipula magistro&gt;</head>
+<lg n="55">
+<l n="1">Hesperidum ramis hec mala recepta superbis</l>
+<l n="2">doxa puellarum dat regi palladiarum,</l>
+<l n="3">Hercule nobilior, quia non tulit omnia victor.</l>
+</lg></div>
+<div type="carmen" n="56"><head>56. &lt;Magister discipule&gt;</head>
+<lg n="56">
+<l n="1">Hoccine pro scriptis precium mihi perfida reddis,</l>
+<l n="2">ut fugias a me, nec inepta velis meminisse</l>
+<l n="3">quot vel quanta pii dederim tibi munia voti?</l>
+<l n="4">Si tibi plana fides esset, secreta venires</l>
+<l n="5">ac mihi deferres secreti quicquid haberes.</l>
+</lg></div>
+<div type="carmen" n="57"><head>57. &lt;Discipula magistro&gt;</head>
+<lg n="57">
+<l n="1">Nunc autem non re sed in astu vis agitare,</l>
+<l n="2">ut tibi me dedam, licet <app><lem>agnoscens</lem><note>v. 2 agnoscens] agnoscas Watt., Dr.</note></app> alienam.</l>
+<l n="3">Denique lauta bone non aufers signa puelle.</l>
+<l n="4"><pb n="58"/>Ut tibi plus scribam <app><lem>vetat</lem><rdg wit="#wit_M">vetit</rdg><note>v. 4 vetat Watt.] vetit M</note></app> indignatio, que iam</l>
+<l n="5">me monet ut queram meliores teque relinquam.</l>
+</lg></div>
+<div type="carmen" n="58"><head>58. &lt;Discipule magistro&gt;</head>
+<lg n="58">
+<l n="1">Iam felix valeas letusque per omnia vivas,</l>
+<l n="2">Pierides muse te largo sepius use.</l>
+<l n="3">Ad nos <app><lem>deducto</lem><note>v. 3 deducto] deducito Watt.</note></app> iubilamus amore probato!</l>
+<l n="4">Mercurius faciem nobis monstraret herilem</l>
+<l n="5">si regis comites non essent <app><lem>urbe</lem><note>v. 5 urbe] in urbe Watt.</note></app> frequentes.</l>
+<l n="6">Hac causa vetite trans <app><lem>aera</lem><note>v. 6 aera] amnem dubit. coni. Watt.</note></app> desuper ire,</l>
+<l n="7">corde tibi canimus melos quodcumque negamus.</l>
+<l n="8">Ergo, pater, chere, <app><lem>salom</lem><note>v. 8 salom] saloni Watt.</note></app> lac cui decet esse.</l>
+</lg></div>
+<div type="carmen" n="59"><head>59. &lt;Magister discipule&gt;</head>
+<lg n="59">
+<l n="1">Non constat verbis dilectio sed benefactis.</l>
+<l n="2">Quod mihi te verbis et amicam sentio factis,</l>
+<l n="3">si sospes vivam, benefactum par tibi reddam.</l>
+</lg></div>
+<div type="carmen" n="60"><head>60.</head>
+<lg n="60">
+<l n="1"><pb n="60"/>Compensent fidei signum virtutis alumni,</l>
+<l n="2">splendor quos animi sociavit <app><lem>Belorophonti</lem><rdg wit="#wit_M">berolophonti</rdg><note>v. 2 Belorophonti Par.] berolophonti M</note></app>.</l>
+</lg></div>
+</body></text>
+</TEI>
+</teiCorpus>
