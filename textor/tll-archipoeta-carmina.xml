@@ -1,0 +1,1261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Carmina</title>
+    <author>Archipoeta</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-28">Generato da Textor 3.0.2 il 2026-12-28</date>
+    <idno type="URI">https://www.cesura.info/textor/tll-archipoeta-carmina</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="tll-archipoeta-carmina">The Latin Library, Carmina, https://www.thelatinlibrary.com/archpoet.html.    <ref target="https://www.thelatinlibrary.com/archpoet.html"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Dieci carmi dell’Archipoeta, poeta goliardico vicino a Rainaldo di Dassel, tra cui la Confessio.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo è ripreso dalla pagina della Latin Library <ref target="https://www.thelatinlibrary.com/archpoet.html">https://www.thelatinlibrary.com/archpoet.html</ref>, che non indica l’edizione da cui il testo deriva. Non ha apparato critico. Si riproduce soltanto il testo latino con le divisioni della pagina, conservandone grafia e numerazione; sono omessi titoli, indici, note e avvertenze moderni.</p>
+<p>Edizione di riferimento: The Latin Library, <hi rend="italic">Carmina</hi>, https://www.thelatinlibrary.com/archpoet.html.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<div type="sectio" n="1">
+<head>I</head>
+<lg>
+<l n="1">lingua balbus, hebes ingenio,</l>
+<l n="2">viris doctis sermonem facio.</l>
+<l n="3">sed quod loquor, qui loqui nescio,</l>
+<l n="4">necessitas est, non praesumptio.</l>
+</lg>
+<lg>
+<l n="5">nulli vestrum reor ambiguum</l>
+<l n="6">viris bonis hoc esse congruum,</l>
+<l n="7">ut subportet magnus exiguum,</l>
+<l n="8">aegrum sanus et prudens fatuum.</l>
+</lg>
+<lg>
+<l n="9">ne sim reus et dignus odio,</l>
+<l n="10">si lucernam ponam sub modio,</l>
+<l n="11">quod de rebus humanis sentio,</l>
+<l n="12">pia loqui iubet intentio.</l>
+<l n="13">brevem vero sermonem facio,</l>
+<l n="14">ne vos gravet longa narratio,</l>
+<l n="15">ne dormitet lector prae taedio</l>
+<l n="16">et «tu autem» dicat in medio.</l>
+</lg>
+<lg>
+<l n="17">ad aeternam beatitudinem</l>
+<l n="18">lapsum deus revocans hominem</l>
+<l n="19">verbum suum, suam imaginem</l>
+<l n="20">misit ad nos per matrem virginem.</l>
+</lg>
+<lg>
+<l n="21">est unita deitas homini,</l>
+<l n="22">servo suo persona domini,</l>
+<l n="23">morti vita, splendor caligini,</l>
+<l n="24">miseria beatitudini.</l>
+</lg>
+<lg>
+<l n="25">scimus ista potentialiter</l>
+<l n="26">magis facta quam naturaliter,</l>
+<l n="27">scrutantibus spiritualiter</l>
+<l n="28">scire licet quare, non qualiter.</l>
+</lg>
+<lg>
+<l n="29">arte mira, miro consilio</l>
+<l n="30">quaerens ovem bonus opilio</l>
+<l n="31">vagantibus in hoc exilio</l>
+<l n="32">locutus est nobis in filio.</l>
+</lg>
+<lg>
+<l n="33">sanctum suae mentis consilium</l>
+<l n="34">patefecit mundo per filium,</l>
+<l n="35">ut reiecto cultu sculptilium</l>
+<l n="36">deum nosset error gentilium.</l>
+</lg>
+<lg>
+<l n="37">poetarum seductos fabulis</l>
+<l n="38">veritatis instruxit regulis,</l>
+<l n="39">signis multis atque miraculis</l>
+<l n="40">fidem veram dedit incredulis.</l>
+</lg>
+<lg>
+<l n="41">obmutescant humana somnia,</l>
+<l n="42">nil occultum, iam patent omnia;</l>
+<l n="43">revelavit fata latentia</l>
+<l n="44">non sapiens, sed sapientia.</l>
+</lg>
+<lg>
+<l n="45">conticescat falsa temeritas,</l>
+<l n="46">ubi palam loquitur veritas;</l>
+<l n="47">quod divina probat auctoritas,</l>
+<l n="48">non improbet humana falsitas.</l>
+</lg>
+<lg>
+<l n="49">huius mundi praeterit orbita;</l>
+<l n="50">stricta ducit ad vitam semita.</l>
+<l n="51">qui scrutatur renum abscondita,</l>
+<l n="52">trutinabit hominum merita.</l>
+</lg>
+<lg>
+<l n="53">iudex iustus, inspector cordium</l>
+<l n="54">nos ad suum trahit iudicium</l>
+<l n="55">redditurus ad pondus proprium</l>
+<l n="56">bona bonis, malis contrarium.</l>
+</lg>
+<lg>
+<l n="57">in hac vira misere vivitur,</l>
+<l n="58">vanitas est omne, quod cernitur.</l>
+<l n="59">heri natus hodie moritur,</l>
+<l n="60">finem habet omne, quod oritur.</l>
+</lg>
+<lg>
+<l n="61">sed qui dedit ad tempus vivere,</l>
+<l n="62">vitam brevem potest producere;</l>
+<l n="63">vitam potest de morte facere,</l>
+<l n="64">qui mortuos iubet resurgere.</l>
+</lg>
+<lg>
+<l n="65">nos ad regna vocat caelestia,</l>
+<l n="66">ubi prorsus nulla miseria,</l>
+<l n="67">sed voluptas et vera gaudia,</l>
+<l n="68">quae sit deus ornnibus omnia.</l>
+</lg>
+<lg>
+<l n="69">puniamus virtute vitium,</l>
+<l n="70">cuius caret fine supplicium.</l>
+<l n="71">terreat nos ignis incendium,</l>
+<l n="72">foetor, fletus et stridor dentium.</l>
+</lg>
+<lg>
+<l n="73">sciens deus nos esse teneros</l>
+<l n="74">et gehennae dolores asperos</l>
+<l n="75">pia voce revocat miseros</l>
+<l n="76">ovem suam ponens in humeros.</l>
+</lg>
+<lg>
+<l n="77">o pietas inaestimabilis!</l>
+<l n="78">omnipotens incorruptibilis,</l>
+<l n="79">creaturae misertus mobilis</l>
+<l n="80">est pro nobis factus passibilis.</l>
+</lg>
+<lg>
+<l n="81">est alapas passus et verbera,</l>
+<l n="82">ludicrorum diversa genera,</l>
+<l n="83">spura, spinas et praeter cetera</l>
+<l n="84">crucis morte damnatus aspera.</l>
+</lg>
+<lg>
+<l n="85">cum creator in cruce patitur,</l>
+<l n="86">ferreus est, qui non conpatitur;</l>
+<l n="87">cum salvator lancea pungitur,</l>
+<l n="88">saxeus est, qui non conpungitur.</l>
+</lg>
+<lg>
+<l n="89">conpungamur intus in anima</l>
+<l n="90">iram dei placantes lacrima!</l>
+<l n="91">dies irae, dies novissima</l>
+<l n="92">cito venit, nimis est proxima.</l>
+</lg>
+<lg>
+<l n="93">ecce redit districtus arbiter,</l>
+<l n="94">qui passus est misericorditer.</l>
+<l n="95">redit quidem, sed iam minaciter;</l>
+<l n="96">coactus est, non potest aliter.</l>
+<l n="97">mundus totus commotus acriter</l>
+<l n="98">vindicabit auctorem graviter,</l>
+<l n="99">et torquebit reos perenniter</l>
+<l n="100">quamvis iuste, tamen crudeliter.</l>
+</lg>
+<lg>
+<l n="101">vos iudicis estis discipuli,</l>
+<l n="102">in scriptura divina seduli,</l>
+<l n="103">Christiani lucernae populi,</l>
+<l n="104">contemptores praesentis saeculi.</l>
+</lg>
+<lg>
+<l n="105">vos non estis virgines fatuae,</l>
+<l n="106">vestrae non sunt lampades vacuae,</l>
+<l n="107">vasa vestra manant assidue</l>
+<l n="108">caritatis oleo mutuae.</l>
+</lg>
+<lg>
+<l n="109">vos pascitis gregem dominicum</l>
+<l n="110">erogantes divinum triticum</l>
+<l n="111">quibusdam plus, quibusdam modicum,</l>
+<l n="112">prout quemque scitis famelicum.</l>
+<l n="113">decus estis ecclesiasticum;</l>
+<l n="114">cum venerit iudex in publicum,</l>
+<l n="115">ut puniat omne maleficum,</l>
+<l n="116">sedebitis in thronis iudicum.</l>
+</lg>
+<lg>
+<l n="117">verumtamen in mundi fluctibus,</l>
+<l n="118">ubi nemo mundus a sordibus,</l>
+<l n="119">quod dicitis in vestris cordibus,</l>
+<l n="120">compungendum est in cubilibus.</l>
+<l n="121">insistite piis operibus</l>
+<l n="122">bene vestris utentes opibus;</l>
+<l n="123">nam deo dat, qui dat inopibus:</l>
+<l n="124">ipse deus est in pauperibus.</l>
+</lg>
+<lg>
+<l n="125">ut divina testatur pagina,</l>
+<l n="126">opes multae sunt iusto sarcina;</l>
+<l n="127">summa virtus est elemosina,</l>
+<l n="128">dici debet virtutum domina.</l>
+</lg>
+<lg>
+<l n="129">hanc commendo vobis prae ceteris;</l>
+<l n="130">abscondatur in sinu pauperis.</l>
+<l n="131">crede mihi: si quid deliqueris,</l>
+<l n="132">per hanc deum placare poteris.</l>
+</lg>
+<lg>
+<l n="133">hanc conmendo vobis praecipue,</l>
+<l n="134">haec est via vitae perpetuae,</l>
+<l n="135">quod salvator ostendens congrue</l>
+<l n="136">dixit: omni petenti tribue.</l>
+</lg>
+<lg>
+<l n="137">scitis ista, neque vos doceo,</l>
+<l n="138">sed quod scitis, facere moneo.</l>
+<l n="139">pro me loqui iam tandem debeo,</l>
+<l n="140">non sum puer, aetatem habeo.</l>
+<l n="141">vitam meam vobis enucleo,</l>
+<l n="142">paupertatem meam non taceo:</l>
+<l n="143">sic sum pauper et sic indigeo,</l>
+<l n="144">quod tam siti quam fame pereo.</l>
+</lg>
+<lg>
+<l n="145">non sum nequam, nullum decipio:</l>
+<l n="146">uno tantum laboro vicio:</l>
+<l n="147">nam libenter semper accipio</l>
+<l n="148">et plus mihi quam fratri cupio.</l>
+</lg>
+<lg>
+<l n="149">si vendatur propter denarium</l>
+<l n="150">indumentum, quod porto, varium,</l>
+<l n="151">grande mihi fiet opprobrium;</l>
+<l n="152">malo diu pati ieiunium.</l>
+<l n="153">largissimus largorum omnium</l>
+<l n="154">praesul dedit hoc mihi pallium</l>
+<l n="155">magis habens in caelis praemium</l>
+<l n="156">quam Martinus, qui dedit medium.</l>
+</lg>
+<lg>
+<l n="157">nunc est opus, ut vestra copia</l>
+<l n="158">sublevetur vatis inopia;</l>
+<l n="159">dent nobiles dona nobilia:</l>
+<l n="160">aurum, vestes et his similia.</l>
+</lg>
+<lg>
+<l n="161">ne pauperi sit excusatio,</l>
+<l n="162">det quadrantem gazophylatio;</l>
+<l n="163">haec viduae fuit oblatio,</l>
+<l n="164">quam divina conmendat ratio.</l>
+</lg>
+<lg>
+<l n="165">viri digni fama perpetua,</l>
+<l n="166">prece vestra complector genua:</l>
+<l n="167">ne recedam hinc manu vacua,</l>
+<l n="168">fiat pro me collecta mutua.</l>
+</lg>
+<lg>
+<l n="169">mea vobis patet intentio;</l>
+<l n="170">vos gravari sermone sentio;</l>
+<l n="171">unde finem sermonis facio,</l>
+<l n="172">quem sic finit brevis oratio.</l>
+</lg>
+<lg>
+<l n="173">praestet vobis creator Eloy</l>
+<l n="174">caritatis lecytum olei,</l>
+<l n="175">spei vinum, frumentum fidei,</l>
+<l n="176">et post mortem ad vitam provehi.</l>
+</lg>
+<lg>
+<l n="177">nobis vero mundo fruentibus,</l>
+<l n="178">vinum bonum saepe bibentibus,</l>
+<l n="179">sine vino deficientibus</l>
+<l n="180">nummos rnultos pro largis sumptibus.</l>
+</lg>
+<lg>
+<l n="181">amen.</l>
+</lg>
+</div>
+<div type="sectio" n="2">
+<head>II</head>
+<lg>
+<l n="182">Fama tuba dante sonum</l>
+<l n="183">excitata vox preconum</l>
+<l n="184">clamat viris regionum</l>
+<l n="185">advenire virum bonum,</l>
+<l n="186">patrem pacis et patronum,</l>
+<l n="187">cui Vienna parat tronum.</l>
+<l n="188">multitudo marchionum;</l>
+<l n="189">turba strepens istrionum</l>
+<l n="190">iam conformat tono tonum.</l>
+<l n="191">genus omen balatronum</l>
+<l n="192">intrat ante diem nonum;</l>
+<l n="193">quisque sperat grande donum.</l>
+</lg>
+<lg>
+<l n="194">Nomen vatis vel personam</l>
+<l n="195">manifeste non exponam;</l>
+<l n="196">sed quem fuga fecit Ionam</l>
+<l n="197">per figuram satis bonam</l>
+<l n="198">Ione nomen ei ponam.</l>
+</lg>
+<lg>
+<l n="199">Lacrimarum fluit rivus</l>
+<l n="200">quas effundo fugitivus</l>
+<l n="201">intra cetum semivivus,</l>
+<l n="202">tuus quondam adoptivus;</l>
+<l n="203">sed pluralis genitivus</l>
+<l n="204">nequam nimis et lascivus</l>
+<l n="205">mihi factus est nocivus.</l>
+</lg>
+<lg>
+<l n="206">Voluptate volens frui</l>
+<l n="207">conparabar brute sui</l>
+<l n="208">nec cum sancto sanctus fui.</l>
+<l n="209">unde timens iram tui</l>
+<l n="210">sicut Ionas dei sui</l>
+<l n="211">fugam petens fuga rui.</l>
+</lg>
+<lg>
+<l n="212">Ionam deprehensum sorte</l>
+<l n="213">reum tempestatis orte,</l>
+<l n="214">condempnatum a cohorte</l>
+<l n="215">mox absorbent ceti porte.</l>
+<l n="216">sic et ego dignus morte</l>
+<l n="217">prave vivens et distorte</l>
+<l n="218">cuius carnes sunt absorte</l>
+<l n="219">(sed cor manet adhuc forte)</l>
+<l n="220">reus tibi vereor te</l>
+<l n="221">miserturum mihi forte.</l>
+</lg>
+<lg>
+<l n="222">Ecce Ionas tuus plorat,</l>
+<l n="223">culpam suam non ignorat,</l>
+<l n="224">pro qua cetus eum vorat:</l>
+<l n="225">veniam vult et implorat,</l>
+<l n="226">ut a peste qua laborat</l>
+<l n="227">solvas eum quem honorat</l>
+<l n="228">tremit colit et adorat.</l>
+</lg>
+<lg>
+<l n="229">Si remittas hunc reatum</l>
+<l n="230">et si ceto des mandatum,</l>
+<l n="231">cetus cuius os est latum</l>
+<l n="232">more suo dans hiatum</l>
+<l n="233">vomet vatem decalvatum</l>
+<l n="234">et ad portum destinatum</l>
+<l n="235">feret fame tenuatum,</l>
+<l n="236">ut sit rursus vates vatum</l>
+<l n="237">scribens opus tibi gratum.</l>
+<l n="238">te divine mentis fatum</l>
+<l n="239">ad hoc iussit esse natum,</l>
+<l n="240">ut decore probitatum</l>
+<l n="241">et exemplis largitatum</l>
+<l n="242">reparares mundi statum.</l>
+</lg>
+<lg>
+<l n="243">Hunc reatum si remittas,</l>
+<l n="244">inter enses et sagittas</l>
+<l n="245">tutus ibo quo me mittas,</l>
+<l n="246">hederaum ferens vittas.</l>
+</lg>
+<lg>
+<l n="247">Non timebo Ninivitas</l>
+<l n="248">neque gentes infronitas;</l>
+<l n="249">vincam vita patrum vitas</l>
+<l n="250">vitans ea que tu vitas.</l>
+<l n="251">poetria inauditas</l>
+<l n="252">scribam tibi, si me ditas.</l>
+<l n="253">Ut iam loquar manifeste;</l>
+<l n="254">paupertatis premor peste</l>
+<l n="255">stultus ego qui penes te</l>
+<l n="256">nummis equis victu veste</l>
+<l n="257">dies omnes duxi feste;</l>
+<l n="258">nunc insanus plus Oreste,</l>
+<l n="259">male vivens et moleste,</l>
+<l n="260">trutannizans inhoneste</l>
+<l n="261">omne festum duco meste;</l>
+<l n="262">res non eget ista teste.</l>
+</lg>
+<lg>
+<l n="263">Pacis auctor, ultor litis,</l>
+<l n="264">esto vati tuo mitis</l>
+<l n="265">neque credas imperitis;</l>
+<l n="266">genitivis iam sopitis</l>
+<l n="267">sanctior cum heremeits:</l>
+<l n="268">quicquid in me malum scitis</l>
+<l n="269">amputabo, si velitis.</l>
+<l n="270">ne nos apprehendat sitis,</l>
+<l n="271">ero palmes et tu vitis.</l>
+</lg>
+</div>
+<div type="sectio" n="3">
+<head>III</head>
+<lg>
+<l n="272">«omnia tempus habent», et ego breve postulo tempus,</l>
+<l n="273">ut possim paucos praesens tibi reddere versus:</l>
+<l n="274">electo sacro, praesens in regmine macro.</l>
+<l n="275">virgineo more non haec loquor absque rubore.</l>
+<l n="276">vive, vir inmense, tibi concedit regimen se,</l>
+<l n="277">consilio cuius regitur validaque manu ius.</l>
+<l n="278">pontificum flos es et maximus inter eos es.</l>
+<l n="279">incolumis vivas, plus Nestore consilii vas.</l>
+<l n="280">vir pie, vir iuste, precor, ut moneam precibus te,</l>
+<l n="281">vir ratione vigens, dat honorem tota tibi gens.</l>
+<l n="282">amplecti minimos magni solet esse viri mos.</l>
+<l n="283">cor miseris flecte, quoniam probitas decet haec te.</l>
+<l n="284">pauperie plenos solita pietate fove nos.</l>
+<l n="285">et transmontanos, vir transmontane, iuva nos.</l>
+<l n="286">nulla mihi certe de vita spes nisi per te.</l>
+<l n="287">frigore sive fame tolletur spiritus a me.</l>
+<l n="288">asperitas brumae necat horriferumque gelu me.</l>
+<l n="289">continuam tussim patior, tamquam phthisicus sim,</l>
+<l n="290">sentio per pulsum, quod non a morte procul sum.</l>
+<l n="291">esse probant inopes nos corpore cum reliquo pes.</l>
+<l n="292">unde verecundo vultu tibi verba precum do,</l>
+<l n="293">in tali veste non sto sine fronte penes te:</l>
+<l n="294">liber ab interitu sis et memor esto mei tu.</l>
+</lg>
+</div>
+<div type="sectio" n="4">
+<head>IV</head>
+<lg>
+<l n="295">Archicancellarie, vir discrete mentis,</l>
+<l n="296">cuius cor non agitur levitatis ventis</l>
+<l n="297">aut morem transgreditur viri sapientis,</l>
+<l n="298">non est in me forsitan id, quod de me sentis.</l>
+<l n="299">audi preces, domine, veniam petentis;</l>
+<l n="300">exaudi suspiria gemitusque flentis</l>
+<l n="301">et onus impositum ferre non valentis,</l>
+<l n="302">quod probare potero multis argumentis.</l>
+</lg>
+<lg>
+<l n="303">tuus in perpetuum servus et poeta</l>
+<l n="304">ibo, si praeceperis, etiam trans freta,</l>
+<l n="305">et, quodcumque iusseris, scribam mente laeta,</l>
+<l n="306">sed angusti temporis me coartat meta.</l>
+</lg>
+<lg>
+<l n="307">iubes angustissimo spatio dierum</l>
+<l n="308">me tractare seriem augustarum rerum,</l>
+<l n="309">quas neque Virgilium posse nec Homerum</l>
+<l n="310">annis quinque scribere constat esse verum.</l>
+</lg>
+<lg>
+<l n="311">vis, ut infra circulum parvae septimanae</l>
+<l n="312">bella scribam fortia breviter et nane,</l>
+<l n="313">quae vix in quinquennio scriberes, Lucane,</l>
+<l n="314">vel tu, vatum maxime, Maro Mantuane.</l>
+</lg>
+<lg>
+<l n="315">vir virorum optime, parce tuo vati,</l>
+<l n="316">qui se totum subicit tuae voluntati;</l>
+<l n="317">precor, cum non audeam onus tantum pati,</l>
+<l n="318">ut rigorem temperes ardui mandati.</l>
+</lg>
+<lg>
+<l n="319">nosti, quod in homine non sit eius via;</l>
+<l n="320">prophetiae spiritus fugit ab Elia,</l>
+<l n="321">Elisaeum deserit saepe prophetia,</l>
+<l n="322">nec me semper sequitur mea poetria.</l>
+</lg>
+<lg>
+<l n="323">aliquando facio versus mille cito</l>
+<l n="324">et tunc nulli cederem versuum perito,</l>
+<l n="325">sed post tempus modicum cerebro sopito</l>
+<l n="326">versus a me fugiunt carminis oblito.</l>
+</lg>
+<lg>
+<l n="327">quae semel emittitur, nescit vox reverti;</l>
+<l n="328">scripta sua corrigunt etiam diserti.</l>
+<l n="329">versus volunt corrigi denuoque verti,</l>
+<l n="330">ne risum segnities pariat inerti.</l>
+</lg>
+<lg>
+<l n="331">loca vitant publica quidam poetarum</l>
+<l n="332">et secretas eligunt sedes latebrarum,</l>
+<l n="333">student, instant, vigilant nec laborant parum</l>
+<l n="334">et vix tandem reddere possunt opus clarum.</l>
+</lg>
+<lg>
+<l n="335">ieiunant et abstinent poetarum chori,</l>
+<l n="336">vitant rixas publicas et tumultus fori</l>
+<l n="337">et, ut opus faciant, quod non possint mori,</l>
+<l n="338">moriuntur studio subditi labori.</l>
+</lg>
+<lg>
+<l n="339">unicuique proprium dat natura munus:</l>
+<l n="340">ego numquam potui scribere ieiunus;</l>
+<l n="341">me ieiunum vincere posset puer unus:</l>
+<l n="342">sitim et ieiunium odi quasi funus.</l>
+</lg>
+<lg>
+<l n="343">unicuique proprium dat natura donum:</l>
+<l n="344">ego versus faciens bibo vinum bonum</l>
+<l n="345">et quod habent melius dolia cauponum;</l>
+<l n="346">tale vinum generat copiam sermonum.</l>
+</lg>
+<lg>
+<l n="347">tales versus facio, quale vinum bibo;</l>
+<l n="348">nihil possum facere nisi sumpto cibo;</l>
+<l n="349">nihil valent penitus, quae ieiunus scribo;</l>
+<l n="350">Nasonem post calicem carmine praeibo.</l>
+</lg>
+<lg>
+<l n="351">mihi numquam spiritus prophetiae datur,</l>
+<l n="352">nisi prius fuerit venter bene satur;</l>
+<l n="353">dum in arca cerebri Bacchus dominatur,</l>
+<l n="354">in me Phoebus irruit et miranda fatur.</l>
+</lg>
+<lg>
+<l n="355">scribere non valeo pauper et mendicus,</l>
+<l n="356">quae gessit in Latio Caesar Fridericus,</l>
+<l n="357">qualiter subactus est Tuscus inimicus,</l>
+<l n="358">praeter te, qui Caesaris integer amicus.</l>
+</lg>
+<lg>
+<l n="359">poeta pauperior omnibus poetis</l>
+<l n="360">nihil prorsus habeo, nisi quod videtis;</l>
+<l n="361">unde saepe lugeo, quando vos ridetis;</l>
+<l n="362">nec me meo vitio pauperem putetis.</l>
+</lg>
+<lg>
+<l n="363">fodere non debeo, quia sum scholaris,</l>
+<l n="364">ortus ex militibus proeliandi gnaris;</l>
+<l n="365">sed quia me terruit labor militaris,</l>
+<l n="366">malui Virgilium sequi quam te, Paris.</l>
+</lg>
+<lg>
+<l n="367">mendicare pudor est, mendicare nolo,</l>
+<l n="368">fures multa possident, sed non absque dolo.</l>
+<l n="369">quid ergo iam faciam, qui nec agros colo,</l>
+<l n="370">nec mendicus fieri nec fur esse volo?</l>
+</lg>
+<lg>
+<l n="371">saepe de miseria meae paupertatis</l>
+<l n="372">conqueror in carmine viris litteratis.</l>
+<l n="373">laici non sapiunt ea, quae sunt vatis,</l>
+<l n="374">et nil mihi tribuunt, quod est notum satis.</l>
+</lg>
+<lg>
+<l n="375">a viris Teutonicis multa solent dari,</l>
+<l n="376">digni sunt prae ceteris laude singulari.</l>
+<l n="377">. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .</l>
+<l n="378">. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .</l>
+<l n="379">praesules Italiae, praesules avari,</l>
+<l n="380">potius idolatrae debent nominari;</l>
+<l n="381">vix quadrantem tribuunt pauperi scholari:</l>
+<l n="382">quis per dona talia poterit ditari?</l>
+</lg>
+<lg>
+<l n="383">doleo, cum video leccatores multos</l>
+<l n="384">penitus inutiles penitusque stultos,</l>
+<l n="385">nulla prorsus animi ratione fultos</l>
+<l n="386">sericis et variis indumentis cultos.</l>
+</lg>
+<lg>
+<l n="387">vellem, soli milites eis ista darent,</l>
+<l n="388">et de nobis praesules nostri cogitarent,</l>
+<l n="389">non leonum spoliis asinos ornarent;</l>
+<l n="390">sed dum quaerunt gloriam, pietate carent.</l>
+</lg>
+<lg>
+<l n="391">eia nunc pontifices pietatis mirae,</l>
+<l n="392">cum poeta soleat foris esurire,</l>
+<l n="393">mimi solent cameras vestras introire,</l>
+<l n="394">qui nil sciunt facere praeter insanire.</l>
+</lg>
+<lg>
+<l n="395">pereat hypocrisis omnium parcorum!</l>
+<l n="396">scimus, quod avarus est cultor idolorum.</l>
+<l n="397">commendetur largitas praesulum largorum;</l>
+<l n="398">electus Coloniae primus est eorum.</l>
+</lg>
+<lg>
+<l n="399">in regni negotiis potens et peritus</l>
+<l n="400">a regni negotio nomen est sortitus;</l>
+<l n="401">praecepti dominici memor, non oblitus</l>
+<l n="402">tribuit hilariter, non velut invitus.</l>
+</lg>
+<lg>
+<l n="403">unde fit, ut aliquid petere praesumam:</l>
+<l n="404">nudus ego, metuens frigus atque brumam,</l>
+<l n="405">qui vellus non habeo nec in lecto plumam;</l>
+<l n="406">tam libenter mihi det, quam libenter sumam.</l>
+</lg>
+<lg>
+<l n="407">Archicancellarie, spes es mea solus;</l>
+<l n="408">in te non est macula, non est in te dolus.</l>
+<l n="409">longa tibi tempora det fatalis colus,</l>
+<l n="410">cuius illustrabitur claritate polus.</l>
+</lg>
+<lg>
+<l n="411">nummos, quos tu dederas, bene dispensavi:</l>
+<l n="412">pauperem presbyterum hac aestate pavi,</l>
+<l n="413">ut te deus protegat in labore gravi</l>
+<l n="414">et coram te corruant inimici pravi.</l>
+</lg>
+<lg>
+<l n="415">largum habens dominum nolo parcus esse,</l>
+<l n="416">nolo sine socio mea frui messe:</l>
+<l n="417">nobilis est animi pluribus prodesse;</l>
+<l n="418">largo numquam poterit animo deesse.</l>
+</lg>
+<lg>
+<l n="419">secundum quod habeo, tribuo libenter</l>
+<l n="420">neque panem comedo solus et latenter,</l>
+<l n="421">et non sum, qui curias intrem imprudenter,</l>
+<l n="422">sicut illi faciunt, quorum deus venter.</l>
+</lg>
+<lg>
+<l n="423">Archicancellarie, spes et vita mea,</l>
+<l n="424">in quo mens est Nestoris et vox Ulixea,</l>
+<l n="425">Christus tibi tribuat annos et trophaea</l>
+<l n="426">et nobis facundiam, ut scribamus ea.</l>
+</lg>
+</div>
+<div type="sectio" n="5">
+<head>V</head>
+<lg>
+<l n="427">nocte quadam sabbati somno iam refectus,</l>
+<l n="428">cum mihi fastidio factus esset lectus,</l>
+<l n="429">signo crucis muniens frontem, vultus, pectus</l>
+<l n="430">indui me vestibus, quibus eram tectus.</l>
+<l n="431">sic dum nec accumberem neque starem rectus,</l>
+<l n="432">tantus odor naribus rneis est iniectus,</l>
+<l n="433">quantum numquam protulit spica nardi nec thus</l>
+<l n="434">neque liquor balsami recens et electus.</l>
+</lg>
+<lg>
+<l n="435">ortus erat Lucifer, stella matutina,</l>
+<l n="436">cum perfusus undique luce repentina</l>
+<l n="437">sum raptus ad aethera quadum vi divina;</l>
+<l n="438">ubi deus raptor est, dulcis est rapina.</l>
+</lg>
+<lg>
+<l n="439">repente sub pedibus hunc relinquo mundum</l>
+<l n="440">et in orbem videor ingredi secundum,</l>
+<l n="441">cuius admirabile lumen et iocundum</l>
+<l n="442">non valet exprimere verbis os facundum.</l>
+</lg>
+<lg>
+<l n="443">non est ibi gemitus neque vox dolentis,</l>
+<l n="444">ubi sanctus populus immortalis gentis</l>
+<l n="445">liber a periculis, tutus a tormentis</l>
+<l n="446">pace summa fruitur et quiete mentis.</l>
+</lg>
+<lg>
+<l n="447">ibi pulchritudinem vidi domus dei,</l>
+<l n="448">ipsum tamen oculi non videre mei;</l>
+<l n="449">nam divinae tantus est splendor faciei,</l>
+<l n="450">quod mirantur angeli, qui ministrant ei.</l>
+</lg>
+<lg>
+<l n="451">hic nec Aristotelem vidi nec Homerum</l>
+<l n="452">tamen de sententiis nominum et rerum,</l>
+<l n="453">de naturis generum atque specierum</l>
+<l n="454">magnus mihi protulit Augustinus verum.</l>
+</lg>
+<lg>
+<l n="455">post haec ad archangelum loquens Michaelem,</l>
+<l n="456">qui regit per angelos populum fidelem,</l>
+<l n="457">ab eo sum monitus, ut secreta celem</l>
+<l n="458">et caeli consilia nemini revelem.</l>
+</lg>
+<lg>
+<l n="459">unde quamvis cernerem de futuris multa,</l>
+<l n="460">quae sunt intellectibus hominum sepulta,</l>
+<l n="461">caeli tamen prodere vereor occulta.</l>
+<l n="462">tu vero ne timeas, praesul, sed exulta.</l>
+</lg>
+<lg>
+<l n="463">tibi deputatus est unus angelorum,</l>
+<l n="464">super omnes alios os habens decorum,</l>
+<l n="465">sicut tu virtutibus operum clarorum</l>
+<l n="466">meritis praeradias omnium proborum.</l>
+</lg>
+<lg>
+<l n="467">huius ope proelia te vicisse scias,</l>
+<l n="468">ut des deo gloriam nec superbus fias;</l>
+<l n="469">tui dux itineris est per omnes vias</l>
+<l n="470">pro tuis excessibus preces fundens pias.</l>
+</lg>
+<lg>
+<l n="471">per hunc regnum Siculi fiet tui iuris;</l>
+<l n="472">ad radicem arboris ponitur securis:</l>
+<l n="473">tyrannus extollitur et est sine curis,</l>
+<l n="474">sed eius interitus venit instar furis.</l>
+</lg>
+<lg>
+<l n="475">nolo tibi denique nimium blandiri</l>
+<l n="476">neque meo domino blandiens mentiri:</l>
+<l n="477">nemo potest adeo mundus inveniri,</l>
+<l n="478">ut sit sine macula mens et actus viri.</l>
+</lg>
+<lg>
+<l n="479">ille sanctus, inclitus, gemma sacerdotum,</l>
+<l n="480">cuius nomen omnibus reor esse notum,</l>
+<l n="481">qui suis miraculis replet orbem totum,</l>
+<l n="482">se dicit adversum te nimis esse motum.</l>
+</lg>
+<lg>
+<l n="483">cumque vellet conqueri de te coram deo,</l>
+<l n="484">vix querelam distulit flexus fletu meo;</l>
+<l n="485">flebam namque graviter, sicut saepe fleo,</l>
+<l n="486">lacrimis indutias postulans ab eo.</l>
+</lg>
+<lg>
+<l n="487">fluebant ab oculis lacrimarum rivi,</l>
+<l n="488">et quia compescere lacrimas nequivi,</l>
+<l n="489">de terra ridentium lacrimans exivi,</l>
+<l n="490">inventus in lectulo more semivivi.</l>
+<l n="491">precor ergo, domine, flos praesentis aevi,</l>
+<l n="492">ut ad sancti gratiam redeas in brevi:</l>
+<l n="493">res eius diripiunt quidam lupi saevi,</l>
+<l n="494">quas tu restituere verbo potes levi.</l>
+</lg>
+<lg>
+<l n="495">quamvis incessabilis sarcina curarum</l>
+<l n="496">mentem tuam distrahat nec fatiget parum,</l>
+<l n="497">scire tamen opus est, quid sit deo carum:</l>
+<l n="498">iuvare viriliter res ecclesiarum.</l>
+</lg>
+<lg>
+<l n="499">fac ergo concordiam cum sancto Martino,</l>
+<l n="500">qui pro te multotiens me potavit vino;</l>
+<l n="501">quod haec pax sit melior quam cum Palatino,</l>
+<l n="502">novit quisquis agitur spiritu divino.</l>
+</lg>
+<lg>
+<l n="503">cum te vir sanctissimus vellet accusare,</l>
+<l n="504">vix eum prohibui lacrimans amare.</l>
+<l n="505">et quia sic volui pro te laborare,</l>
+<l n="506">debes mihi magnum quid in hoc festo dare.</l>
+</lg>
+<lg>
+<l n="507">tussis indeficiens et defectus vocis</l>
+<l n="508">cum ruinam nuntient obitus velocis,</l>
+<l n="509">circumdant me gemitus in secretis locis,</l>
+<l n="510">nec iam libet solitis delectari iocis.</l>
+</lg>
+<lg>
+<l n="511">quamvis tamen moriar et propinquem fini,</l>
+<l n="512">et me fata terreant obitus vicini,</l>
+<l n="513">non possum diligere nomen Palatini,</l>
+<l n="514">per quem facta carior est lagoena vini.</l>
+</lg>
+<lg>
+<l n="515">afflixit iniuriis populum et clerum;</l>
+<l n="516">sed de tot iniuriis diversarum rerum</l>
+<l n="517">ego non conquererer, ut iam loquar verum,</l>
+<l n="518">nisi mihi carius venderetur merum.</l>
+</lg>
+<lg>
+<l n="519">ut tyrannis comitis exponatur ipsi,</l>
+<l n="520">tales versus facio, quales numquam scripsi:</l>
+<l n="521">omne vae, quod legitur in Apocalypsi,</l>
+<l n="522">ferat, nisi liberet vites ab eclipsi.</l>
+</lg>
+<lg>
+<l n="523">interim me dominus iuxta psalmum David</l>
+<l n="524">regit et in pascuae claustro collocavit;</l>
+<l n="525">hic mihi, non aliis vinum abundavit:</l>
+<l n="526">abbas bonus pastor est et me bene pavit.</l>
+</lg>
+</div>
+<div type="sectio" n="6">
+<head>VI</head>
+<lg>
+<l n="527">en habeo versus te praecipiente reversus;</l>
+<l n="528">sit tibi frons laeta versus recitante poeta.</l>
+<l n="529">laudibus aeternum nullus negat esse Salernum;</l>
+<l n="530">illuc pro morbis totus circumfluit orbis,</l>
+<l n="531">nec debet sperni, fateor, doctrina Salerni,</l>
+<l n="532">quamvis exosa mihi sit gens illa dolosa.</l>
+<l n="533">quid sim passus ibi, nequit ex toto modo scribi;</l>
+<l n="534">iam febre vexatus nimioque dolore gravatus</l>
+<l n="535">hic infirmabar, quod vivere posse negabar,</l>
+<l n="536">et mihi dicebant medici, qui signa videbant:</l>
+<l n="537">«ecce, poeta, peris, non vives, sed morieris.»</l>
+<l n="538">sed febrem tandem medicina fugavit eandem;</l>
+<l n="539">nostri languoris testis tibi sit color oris,</l>
+<l n="540">in vultu pallor apparet adhuc, nisi fallor.</l>
+<l n="541">dum sapiens fieri cupio medicusque videri,</l>
+<l n="542">insipiens factus sum mendicare coactus.</l>
+<l n="543">nunc mendicorum socius sum, non medicorum,</l>
+<l n="544">nudus et incultus cunctis appareo stultus;</l>
+<l n="545">pro vili panno sum vilis parque trutanno.</l>
+<l n="546">nec me nudavit ludus neque fur spoliavit:</l>
+<l n="547">pro solo victu sic sum spoliatus amictu,</l>
+<l n="548">pro victu vestes consumpsi, dii mihi testes.</l>
+</lg>
+<lg>
+<l n="549">dum redeo, didici populi totius ab ore,</l>
+<l n="550">quod tua distribuas solo pietatis amore.</l>
+<l n="551">per mundum redoles tanto bonitatis odore,</l>
+<l n="552">Caesaris adiutor, speciali dignus honore.</l>
+</lg>
+<lg>
+<l n="553">te pauper sequitur, te praedicat omnis egenus,</l>
+<l n="554">idcirco quod sis hilaris dator atque serenus;</l>
+<l n="555">tu miseris pater es multa dulcedine plenus;</l>
+<l n="556">nulla quidem virtus est, a qua sis alienus.</l>
+</lg>
+<lg>
+<l n="557">cum de praesulibus male quisque loquatur avaris,</l>
+<l n="558">omnes extollunt te laudibus undique claris.</l>
+<l n="559">tu cum trans Alpes famosus ut hic habearis,</l>
+<l n="560">re famam superas, non a fama superaris.</l>
+</lg>
+<lg>
+<l n="561">optime vir, cuius soror est et amica Minerva,</l>
+<l n="562">qua bene cuncta regis quamvis in gente proterva,</l>
+<l n="563">sic da pauperibus, sic in caelis coacerva,</l>
+<l n="564">ne totum dones aliis, vero mihi serva.</l>
+</lg>
+<lg>
+<l n="565">vir pie, qui numquam bursam pro paupere nodas,</l>
+<l n="566">quantum sis largus, largo mihi munere prodas.</l>
+<l n="567">inde poeta tuus tibi scribam carmen et odas.</l>
+<l n="568">sit finis verbi verbum laudabile: do, das.</l>
+</lg>
+</div>
+<div type="sectio" n="7">
+<head>VII</head>
+<lg>
+<l n="569">Archicancellarie,</l>
+<l n="570">viris maior ceteris,</l>
+<l n="571">splendore prudentiae,</l>
+<l n="572">qua prudentes praeteris,</l>
+<l n="573">iubar es ecclesiae,</l>
+<l n="574">sicut sol est aetheris.</l>
+<l n="575">laudes tibi canimus,</l>
+<l n="576">cuius luce iubaris</l>
+<l n="577">illustratur animus</l>
+<l n="578">Friderici Caesaris,</l>
+<l n="579">quod libenter facimus,</l>
+<l n="580">cum sis dator hilaris.</l>
+<l n="581">pollens bonis moribus</l>
+<l n="582">et nitore generis</l>
+<l n="583">in humanis artibus</l>
+<l n="584">et divinis litteris</l>
+<l n="585">cum sis maior omnibus,</l>
+<l n="586">nullo minor crederis.</l>
+<l n="587">vir fortis et sapiens</l>
+<l n="588">Fortunam non sequeris,</l>
+<l n="589">in adversis patiens,</l>
+<l n="590">modestus in prosperis,</l>
+<l n="591">cuncta bene faciens</l>
+<l n="592">recta via graderis.</l>
+<l n="593">Ulixe facundior</l>
+<l n="594">Tulliane loqueris,</l>
+<l n="595">columba simplicior</l>
+<l n="596">nulli fraudes ingeris,</l>
+<l n="597">serpente callidior</l>
+<l n="598">a nullo deciperis.</l>
+<l n="599">Alexandro fortior</l>
+<l n="600">inimicos conteris,</l>
+<l n="601">David mansuetior</l>
+<l n="602">a cunctis diligeris,</l>
+<l n="603">Martinoque largior</l>
+<l n="604">das, quod iuste peteris.</l>
+<l n="605">in regni negotio</l>
+<l n="606">fit quodcumque praecipis,</l>
+<l n="607">qui sine consilio</l>
+<l n="608">nihil prorsus incipis;</l>
+<l n="609">viget tanto socio</l>
+<l n="610">mens Romani principis.</l>
+<l n="611">adhuc starent moenia</l>
+<l n="612">Mediolanensium</l>
+<l n="613">nec Caesar per proelia</l>
+<l n="614">victor esset hostium,</l>
+<l n="615">nisi dei gratia</l>
+<l n="616">te dedisset socium.</l>
+<l n="617">electum Coloniae</l>
+<l n="618">claris dignum laudibus</l>
+<l n="619">prae multa pauperie</l>
+<l n="620">nudis laudo pedibus;</l>
+<l n="621">conqueror hoc hodie</l>
+<l n="622">coram sanctis omnibus.</l>
+<l n="623">dum sanctorum omnium</l>
+<l n="624">colitur celebritas,</l>
+<l n="625">singuli colentium</l>
+<l n="626">gerunt vestes inclutas,</l>
+<l n="627">Archicancellarium</l>
+<l n="628">vatem pulset nuditas.</l>
+<l n="629">poeta composuit</l>
+<l n="630">rationem rhythmicam,</l>
+<l n="631">at Irus imposuit</l>
+<l n="632">melodiam musicam,</l>
+<l n="633">unde bene meruit</l>
+<l n="634">mantellum et tunicam.</l>
+</lg>
+</div>
+<div type="sectio" n="8">
+<head>VIII</head>
+<lg>
+<l n="635">Praesul urbis Agrippinae,</l>
+<l n="636">qui rigorem disciplinae</l>
+<l n="637">bonitate temperas,</l>
+<l n="638">nihil agens indiscrete,</l>
+<l n="639">ne sit fama mendax de te,</l>
+<l n="640">vita famam superas.</l>
+</lg>
+</div>
+<div type="sectio" n="9">
+<head>IX</head>
+<lg>
+<l n="641">salve mundi domine, Caesar noster ave!</l>
+<l n="642">cuius bonis omnibus iugum est suave;</l>
+<l n="643">quisquis contra calcitrat putans illud grave,</l>
+<l n="644">obstinati cordis est et cervicis pravae.</l>
+<l n="645">princeps terrae principum, Caesar Friderice,</l>
+<l n="646">cuius tuba titubant arces inimicae,</l>
+<l n="647">tibi colla subdimus tigres et formicae</l>
+<l n="648">et cum cedris Libani vepres et myricae.</l>
+</lg>
+<lg>
+<l n="649">nemo prudens ambigit te per dei nutum</l>
+<l n="650">super reges alios regem constitutum</l>
+<l n="651">et in dei populo digne consecutum</l>
+<l n="652">tam vindictae gladium, quam tutelae scutum.</l>
+<l n="653">unde diu cogitans, quod non esset tutum</l>
+<l n="654">Caesari non reddere censum vel tributum,</l>
+<l n="655">vidua pauperior tibi do minutum,</l>
+<l n="656">de cuius me laudibus pudet esse mutum.</l>
+</lg>
+<lg>
+<l n="657">tu foves et protegis magnos et minores,</l>
+<l n="658">magnis et minoribus tuae patent fores;</l>
+<l n="659">omnes ergo Caesari sumus debitores,</l>
+<l n="660">qui pro nostra requie sustinet labores.</l>
+<l n="661">dent fruges agricolae, pisces piscatores,</l>
+<l n="662">auceps volatilia, feras venatores:</l>
+<l n="663">nos poetae pauperes, opum contemptores,</l>
+<l n="664">scribendo Caesareos canimus honores.</l>
+</lg>
+<lg>
+<l n="665">filius ecclesiae fidem sequor sanam,</l>
+<l n="666">contemno gentilium falsitatem vanam,</l>
+<l n="667">unde iam non invoco Phoebum vel Dianam</l>
+<l n="668">nec a Musis postulo linguam Tullianam.</l>
+<l n="669">Christi sensus imbuat mentem Christianam,</l>
+<l n="670">ut de Christo domini digna laude canam,</l>
+<l n="671">qui potenter sustinens sarcinam mundanam</l>
+<l n="672">relevat in pristinum gradum rem Romanam.</l>
+</lg>
+<lg>
+<l n="673">scimus per desidiam regum Romanorum</l>
+<l n="674">ortas in imperio spinas impiorum</l>
+<l n="675">et sumpsisse cornua multos populorum,</l>
+<l n="676">de quibus commemoro gentem Lombardorum.</l>
+</lg>
+<lg>
+<l n="677">quae dum turres erigit more Giganteo,</l>
+<l n="678">volens altis turribus obviare deo,</l>
+<l n="679">contumax et fulmine digna Cyclopeo</l>
+<l n="680">instituta principum sprevit ausu reo.</l>
+</lg>
+<lg>
+<l n="681">libertatis titulo volens gloriari,</l>
+<l n="682">nolens in Italia regem nominari,</l>
+<l n="683">indignata regulis legum coartari</l>
+<l n="684">extra legum terminos coepit evagari.</l>
+</lg>
+<lg>
+<l n="685">de tributo Caesaris nemo cogitabat,</l>
+<l n="686">omnes erant Caesares, nemo censum dabat;</l>
+<l n="687">civitas Ambrosii velut Troia stabat,</l>
+<l n="688">deos parum, homines minus formidabat.</l>
+</lg>
+<lg>
+<l n="689">dives bonis omnibus et beata satis,</l>
+<l n="690">nisi quia voluit repugnare fatis,</l>
+<l n="691">cuius esse debuit summa libertatis,</l>
+<l n="692">ut, quod erat Caesaris, daret ei gratis.</l>
+</lg>
+<lg>
+<l n="693">surrexit interea rex iubente deo,</l>
+<l n="694">metuendus hostibus tamquam ferus leo,</l>
+<l n="695">similis in proeliis Iudae Maccabaeo,</l>
+<l n="696">de quo, quidquid loquerer, minus esset eo.</l>
+</lg>
+<lg>
+<l n="697">non est eius animus in curanda cute,</l>
+<l n="698">curam carnis comprimit animi virtute;</l>
+<l n="699">de communi cogitans populi salute</l>
+<l n="700">pravorum superbiam premit servitute.</l>
+</lg>
+<lg>
+<l n="701">quanta sit potencia vel laus Friderici,</l>
+<l n="702">cum sit patens omnibus, non est opus dici.</l>
+<l n="703">qui rebelles lancea fodiens ultrici,</l>
+<l n="704">repraesentat Carolum dextera victrici.</l>
+</lg>
+<lg>
+<l n="705">hic ergo considerans orbem conturbatum</l>
+<l n="706">potenter aggreditur opus deo gratum</l>
+<l n="707">et ut regnum revocet ad priorem statum,</l>
+<l n="708">repetit ex debito census civitatum.</l>
+</lg>
+<lg>
+<l n="709">prima suo domino paruit Pavia,</l>
+<l n="710">urbs bona, flos urbium, clara, potens pia;</l>
+<l n="711">digna foret laudibus et topographia,</l>
+<l n="712">nisi quod nunc utimur brevitatis via.</l>
+</lg>
+<lg>
+<l n="713">post Paviam ponitur urbs Novariensis,</l>
+<l n="714">cuius pro imperio dimicavit ensis</l>
+<l n="715">frangens et reverberans viribus immensis</l>
+<l n="716">impetum superbiae Mediolanensis.</l>
+</lg>
+<lg>
+<l n="717">carmine, Novaria, semper meo vives,</l>
+<l n="718">cuius sunt per omnia commendandi cives,</l>
+<l n="719">inter urbes alias eris laude dives,</l>
+<l n="720">donec desint Alpibus frigora vel nives.</l>
+<l n="721">laetare, Novaria, numquam vetus fies,</l>
+<l n="722">meis te carminibus renovari scies:</l>
+<l n="723">famae tuae terminus nullus erit dies,</l>
+<l n="724">nunc est tibi reddita post laborem quies.</l>
+</lg>
+<lg>
+<l n="725">Mediolanensium dolor est immensus,</l>
+<l n="726">prae dolore nimio conturbatur sensus.</l>
+<l n="727">civibus Ambrosii furor est accensus,</l>
+<l n="728">dum ab eis petitur ut a servis census.</l>
+</lg>
+<lg>
+<l n="729">interim praecipio tibi, Constantine:</l>
+<l n="730">iam depone dexteram, tuae cessent minae!</l>
+<l n="731">Mediolanensium tantae sunt ruinae,</l>
+<l n="732">quod in urbe media modo regnant spinae.</l>
+<l n="733">tantus erat populus atque locus ille,</l>
+<l n="734">si venisset Graecia tota cum Achille,</l>
+<l n="735">in qua tot sunt moenia, tot potentes villae,</l>
+<l n="736">non eam subicere possent annis mille.</l>
+</lg>
+<lg>
+<l n="737">iussu tamen Caesaris obsidetur locus,</l>
+<l n="738">donec ita venditur esca sicut crocus.</l>
+<l n="739">in tanta penuria non est ibi iocus,</l>
+<l n="740">ludum tandem Caesaris terminavit rochus.</l>
+</lg>
+<lg>
+<l n="741">sonuit in auribus angulorum terrae</l>
+<l n="742">et in maris insulis huius fama gerrae;</l>
+<l n="743">quam si mihi liceat plenius referre,</l>
+<l n="744">hoc opus Aeneidi poteris praeferre.</l>
+</lg>
+<lg>
+<l n="745">modis mille scriberem bellicos conflictus,</l>
+<l n="746">hostiles insidias et viriles ictus,</l>
+<l n="747">quantis minis impetit ensis hostem strictus,</l>
+<l n="748">qualiter progreditur castris rex invictus.</l>
+<l n="749">erant in Italia greges vespillonum,</l>
+</lg>
+<lg>
+<l n="750">semitas obsederat rabies praedonum,</l>
+<l n="751">quorum cor ad scelera semper erat pronum,</l>
+<l n="752">quibus malum facere videbatur bonum.</l>
+<l n="753">Caesaris est gloria, Caesaris est donum,</l>
+<l n="754">quod iam patent omnibus viae regionum,</l>
+<l n="755">dum ventis exposita corpora latronum</l>
+<l n="756">surda flantis boreae captant aure sonum.</l>
+</lg>
+<lg>
+<l n="757">iterum describitur orbis ab Augusto,</l>
+<l n="758">redditur res publica statui vetusto;</l>
+<l n="759">pax terras ingreditur habitu venusto,</l>
+<l n="760">et iam non opprimitur iustus ab iniusto.</l>
+</lg>
+<lg>
+<l n="761">volat fama Caesaris velut velox equus;</l>
+<l n="762">hac audita trepidat imperator Graecus,</l>
+<l n="763">iam, quid agat nescius, iam timore caecus,</l>
+<l n="764">timet nomen Caesaris, ut leonem pecus.</l>
+</lg>
+<lg>
+<l n="765">iam tyranno Siculo Siculi detrectant;</l>
+<l n="766">Siculi te sitiunt, Caesar, et exspectant;</l>
+<l n="767">iam libenter Apuli tibi genu flectant,</l>
+<l n="768">mirantur, quid detinet, oculos humectant.</l>
+</lg>
+<lg>
+<l n="769">Archicancellarius viam praeparavit,</l>
+<l n="770">dilatavit semitas, vepres exstirpavit,</l>
+<l n="771">ipso iugo Caesaris terram subiugavit;</l>
+<l n="772">et me de miseriae lacu liberavit.</l>
+</lg>
+<lg>
+<l n="773">imperator nobilis, age sicut agis!</l>
+<l n="774">sicut exaltatus es, exaltare magis!</l>
+<l n="775">fove tuos subditos, hostes caede plagis,</l>
+<l n="776">super eos irruens ultione stragis.</l>
+</lg>
+</div>
+<div type="sectio" n="10">
+<head>X</head>
+<lg>
+<l n="777">Estuans intrinsecus ira vehementi</l>
+<l n="778">in amaritudine loquar mee menti:</l>
+<l n="779">factus de materia levis elementi</l>
+<l n="780">folio sum similis de quo ludunt venti.</l>
+</lg>
+<lg>
+<l n="781">Cum sit enim proprium viro sapienti</l>
+<l n="782">supra petram onere sedem fundamenti,</l>
+<l n="783">stultus ego comparor fluvio labenti</l>
+<l n="784">sub eodem aere nunquam permanenti.</l>
+</lg>
+<lg>
+<l n="785">Feror ego veluti sine nauta navis,</l>
+<l n="786">ut per vias aeris vaga fertur avis.</l>
+<l n="787">non me tenent vincula, non me tenet clavis,</l>
+<l n="788">quero mei similes et adiungor pravis.</l>
+</lg>
+<lg>
+<l n="789">Mihi cordis gravitas res videtur gravis,</l>
+<l n="790">iocus est amabilis dulciorque favis;</l>
+<l n="791">quicquid Venus imperat, labor est suavis;</l>
+<l n="792">que nunquam in cordibus habitat ignavis.</l>
+</lg>
+<lg>
+<l n="793">Via lata gradior more iuventutis,</l>
+<l n="794">inplico me viciis immemor virtutis,</l>
+<l n="795">voluptatis avidus magis quam salutis,</l>
+<l n="796">mortuus in anima curam gero cutis.</l>
+</lg>
+<lg>
+<l n="797">Presul discretissime, veniam te precor:</l>
+<l n="798">morte bona morior, dulci nece necor;</l>
+<l n="799">meum pectus sauciat puellarum decor,</l>
+<l n="800">et quas tactu nequeo, saltem corde mechor.</l>
+</lg>
+<lg>
+<l n="801">Res est arduissima vincere naturam,</l>
+<l n="802">in aspectu virginis mentem esse puram;</l>
+<l n="803">iuvenes non possumus legem sequi dura</l>
+<l n="804">leviumque corporum non habere curam.</l>
+</lg>
+<lg>
+<l n="805">Quis in igne positus igne non uratur?</l>
+<l n="806">quis Papie demorans castus habeatur,</l>
+<l n="807">ubi Venus digito iuvenes venatur,</l>
+<l n="808">oculis illaqueat, facie predatur?</l>
+</lg>
+<lg>
+<l n="809">Si ponas Ypolitum hodie Papie,</l>
+<l n="810">non erit Ypolitus in sequenti die:</l>
+<l n="811">Veneris in thalamos ducunt omnes vie;</l>
+<l n="812">non est in tot turribus turris Alethie.</l>
+</lg>
+<lg>
+<l n="813">Secundo redarguor etiam de ludo,</l>
+<l n="814">sed cum ludus corpore me dimittit nudo,</l>
+<l n="815">frigidus exterius mentis estu sudo;</l>
+<l n="816">tunc versus et carmina meliora cudo.</l>
+</lg>
+<lg>
+<l n="817">Tercio capitulo memoro tabernam.</l>
+<l n="818">illam nullo temore sprevi neque spernam,</l>
+<l n="819">donec sanctos angelos venientes cernam</l>
+<l n="820">cantantes pro mortuis "Requiem eternam."</l>
+</lg>
+<lg>
+<l n="821">Meum est propositum in taberna mori,</l>
+<l n="822">ut sint vina proxima morientis ori.</l>
+<l n="823">tunc cantabunt letius angelorum chori:</l>
+<l n="824">"Sit deus propitius huic potatori."</l>
+</lg>
+<lg>
+<l n="825">Poculis accenditur animi lucerna;</l>
+<l n="826">cor inbutum nectare volat ad superna.</l>
+<l n="827">mihi sapit dulcius vinum de taberna</l>
+<l n="828">quam quod aqua miscuit presulis pincerna.</l>
+</lg>
+<lg>
+<l n="829">Ecce mee proditor pravitatis fui,</l>
+<l n="830">de qua me redarguunt servientes tui.</l>
+<l n="831">sed eorum nullus est accusator sui,</l>
+<l n="832">quamvis velint ludere seculoque frui.</l>
+</lg>
+<lg>
+<l n="833">Iam nunc in presentia presulis beati</l>
+<l n="834">secundum dominici regulam mandati</l>
+<l n="835">mittat in me lapidem neque parcat vati,</l>
+<l n="836">cuius non est animus conscius peccati.</l>
+</lg>
+<lg>
+<l n="837">Sum locutus contra me quicquid de me novi</l>
+<l n="838">et virus evomui quod tam diu fovi.</l>
+<l n="839">vita vetus displicet, mores placent novi;</l>
+<l n="840">homo videt faciem, sed cor patet Iovi.</l>
+</lg>
+<lg>
+<l n="841">Iam virtutes diligo, viciis irascor,</l>
+<l n="842">renovatus animo spiritu renascor;</l>
+<l n="843">quasi modo genitus novo lacte prascor,</l>
+<l n="844">ne sit meum amplius vanitatis vas cor.</l>
+</lg>
+<lg>
+<l n="845">Electe Colonie, parce penitenti,</l>
+<l n="846">fact, misericordiam veniam petenti</l>
+<l n="847">et da penitenciam culpam confitenti:</l>
+<l n="848">feram quicquid iusseris animo libenti.</l>
+</lg>
+<lg>
+<l n="849">Parcit enim subditis leo ex ferarum</l>
+<l n="850">et est erga subditos immemor irarum,</l>
+<l n="851">et vos idem facite, principes terrarum:</l>
+<l n="852">quod caret dulcedine, nimis est amarum.</l>
+</lg>
+</div>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
