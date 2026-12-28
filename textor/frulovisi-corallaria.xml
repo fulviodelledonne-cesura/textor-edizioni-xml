@@ -1,0 +1,485 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Corallaria</title>
+    <author ref="https://www.mirabileweb.it/author/titus-livius-frulovisius-n-1400-ca-m-post-1456-author/22475 https://www.wikidata.org/wiki/Q2436996 https://viaf.org/viaf/44738753 https://portail.biblissima.fr/ark:/43093/pdataa6f31f7b06a27d5add194c04e13e4e71a15d473d">Titus Livius Frulovisius</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-28">Generato da Textor 3.0.2 il 2026-12-28</date>
+    <idno type="URI">https://www.cesura.info/textor/frulovisi-corallaria</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <listWit>
+     <witness xml:id="wit_C" n="C">Cambridge, Library of St John’s College, C. 10</witness>
+    </listWit>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="bisanti2021">Tito Livio Frulovisi, Corallaria, edizione critica, traduzione e commento a cura di A. Bisanti, Firenze, SISMEL - Edizioni del Galluzzo, 2021 (Teatro umanistico, 19).</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>La prima delle commedie latine di Tito Livio Frulovisi, rappresentata a Venezia durante i ludi scolastici, sotto il doge Francesco Foscari: in dodici scene, tra vecchie innamorate, giovani raggiratori, un servo e un tedesco, la beffa dei coralli con cui il giovane Miles spilla oro e argento alla ricca Claudipoti, fino alle nozze finali, sul modello di Plauto e Terenzio.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Si riproduce il testo latino dell’edizione di A. Bisanti (Firenze 2021): titolo, argomento, prologo e dodici scene, con le battute dei personaggi; in nota alla battuta l’apparato critico (C = Cambridge, Library of St John’s College, C. 10, codice unico; Previté-Orton e Pinzone = editori precedenti) e l’apparato dei loci similes, con i numeri di riga dell’edizione. Restano fuori l’elenco dei personaggi, l’introduzione, la nota al testo, la traduzione italiana a fronte, le note di commento e gli indici. Il testo è stato ricavato dal livello di testo del PDF (cartella «Libri» di F. Delle Donne), correggendo gli errori del riconoscimento ottico verificabili con il lessico latino; possono restare refusi, specie negli apparati. I numeri di pagina rinviano all’edizione a stampa.</p>
+<p>Edizione di riferimento: Tito Livio Frulovisi, <hi rend="italic">Corallaria</hi>, edizione critica, traduzione e commento a cura di A. Bisanti, Firenze, SISMEL - Edizioni del Galluzzo, 2021 (Teatro umanistico, 19).</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus" n="1">
+<div type="titulus" n="titulus"><head>Titulus</head>
+<p n="2"><pb n="6"/>Corallaria T. Livii Frulovisii incipit. Titulus. Acta Venetiis ludis Romanis Francisco Foscari duce, Leonardo Mocenigo, Iacobo Trivisano, Bertucio Quirino, Fantino Michaele, Antonio Contareno et Petro Lauredano procuratoribus, indictione undecima. Egit Hyeronimus de Ponte. Modos fecere Leonardus Piçolus et Iohannes Gratius luditibiis. Tota est peracta Latina.<note type="apparato">6. luditibiis C Previté-Orton: ludis tibiis Pinzone</note><note type="fonti">5-6. modos ... luditibiis: didasc. Ter. eun.; didasc. Ter. Andr.; didasc. Ter. ad.; didasc. Ter. Phorm.; didasc. Ter. heaut.; didasc. Ter. hec.</note><note type="fonti">6. tota ... latina: didasc. Ter. hec.</note><note type="apparato">7. tuum ingenium tuum vetus C Previté-Orton: tuum ingenium vetus Pinzone</note></p>
+</div>
+<div type="argumentum" n="argumentum"><head>Argumentum</head>
+<p n="8">Claudipotim anum senex amabat Heuclio. Hec Facetum deperibat. Uterque frustra amabat. Adulescens Miles corallis atque versutiis auro argentoque emungit mulierem. Sed ubi patuere doli, nubit Claudipotis Heuclioni. Hernia Germana, diu sexum mentita, uxor Faceti et sodalis Henrici est facta domina.<note type="fonti">10. auro argentoque emungit mulierem: Ter. Phorm. 682</note></p>
+</div>
+<div type="prologus" n="prologus"><head>Prologus. Loquitur Hyeronimus de Ponte</head>
+<p n="13">Ne cui vestrum mirum sit qui sim et cur venerim, paucis dabo et simul eloquar nomen meum. Praeceptor huc me misit meus. Oratorem voluit esse, non prologum. Nomen Hyeronimus est mihi. Nunc attendi te quid velim. Si quicquam unquam meruit de vobis et vestris liberis, date operam nobis statariam, atque attendite equo animo. Neque vos moveat ora tio malivolum, qui ita dictitant: non licere novas dare fabulas: satis esse gre<pb n="8"/>ce scriptitatas et conversas latine. Sint fuerintque grece et latine multe. Qua gratia ab studio et industria hominem student reicere? Retrahere volunt in ocium. Credunt mutata hominum ingenia, quanquam omnino perierint virtutis precia. Quod fecere Greci, facerent et Latini, si sibi honoris palmam presto scirent. Avaricia, ambicio, invidia, crudelitas, iniquum bonorum pervertunt ingenia. Scitis ab urbe fere condita in hodiernum moris semper fuisse et esse in nostra patria his feriis discipulis praeceptores aliquid ludorum dare. Qui certant hastis, qui saltationibus, qui Baccho magis sacrificant. Honestior est nobis visus hic ludus scenicus. In hoc est nostrum studium placere adulescentulis nostris discipulis vobisque et populo. Neque ex hoc studio aliam palmam expetimus, nisi quod vobis iocunda sit voluntas nostra. Scio malivolos detrahere et argumento et stilo. Id illi sibi hoc responsum habeant.Alias sibi excogitent et in publicum adducant. Facta eos laudent, non maledicta oratio. Non adducimus veteres fabulas, quod una perierint Graecorum libri cum ingeniis. Tum veteres sunt ita trite quod ex nostris feminis sciant et murilege. Nova delectant, nova placent, vetera senium inducunt. Nunc virtutem et aequanimitatem expeto vestram vosque queso et obtestor: equo animo attendite dum huiusce fabulae argumentum eloquor.<note type="apparato">20-21. malivolum C: malevo- lum Previté-Orton Pinzone</note><note type="fonti">15-16. ne cui vestrum ... paucis dabo: Plaut. Amph. 17; aul. r; Ter. heaut. 3, ro</note><note type="fonti">16. simul eloquar no- m.en m.eum: Plaut. Amph. r8; mil. glor. 85</note><note type="fonti">r6-r7. praeceptor ... meus: Plaut. Amph. 20</note><note type="fonti">17. oratorem ... non prologum: Ter. heaut. II</note><note type="fonti">r8. nunc ... velim: Ter. Phorm. 24 rg. date ... statariam: Ter. heaut. 35</note><note type="fonti">20. atque attendite equo animo: Ter. hec. 28</note><note type="fonti">2r. qui ita dicti.tant: Ter. Phorm. 4</note><note type="fonti">23-24. qua gratia ... reicere: Ter. Phorm. 18</note><note type="fonti">24. retrahere ... ocium: Ter. Phorm. 2</note><note type="fonti">35. detrahere et argumento et stilo: Ter. Phorm. 5</note><note type="fonti">35-36. idilli ... habeant:Ter. Phorm. 16</note><note type="fonti">42-43. equo animo ... eloquor: Plaut. mil. glor. 98</note></p>
+<p n="44">Pise, in Italia in ora maritima, fuit urbs opulentissima, quoad apud illos fuit iusticia. Ibi fuit honestus senatus, boni negociatores, dives respublica, concordia multa, honor paupertatis atque virtutis. Sed ubi luxuria atque avaricia urbem invasere et superbia, illic omnia sunt mutata. Non est nunc consilium dicere quid miseriarum propter has comites patiatur illa. Quum iam fortuna declinaret urbis, magno natu Claudipotis mulier virum Facetum honore summo loco summo natum deperibat, isque non pluris faciebat illam atque presegmina ex unguibus illi tonsor que totunderat. Amabatur haec anus ab decrepito Heuclione, nec maioris faciebat senem quam ab Faceto fieret illa. Faceto fa<pb n="10"/>mulatus fuerat adulescens Miles, pauper, versutus et subdolus. Is persuasit mulieri posse conficere quas optabat nuptias. Adducit in Aedem Paupertatis sibi advocatum herum ad iuris religionisque consultum virum. Militis monitu in templo Facetum mulier prestolatur. Uterque se videt senex et anus. Abeunt inde. Revertitur ad herum Miles et, quod illius uxor cardiacam patiatur, petit corallos ex sententia medici. Quibus habitis, pro Faceto donat mulierem. Firmat nuptias ignaro Faceto. Postridie ad anum recta proficiscitur adulescens. Rogat hero Faceto mille minas mutuo, quod triremes in Syriam navigent. Impetravit. Abiit Athenas, inde in patriam. Suam ducit uxorem. Missam facit praetoriam militiam. Claudius et Agisaretus consobrini hoc dant consilii Claudipoti: quod, cui potest, nubat Heuclioni. Medio tempore virgo Germana, Hernia nomine, non obscuro loco nata, forma su per omnes pulchra, sub habito viri sexum mentita Faceto est famulata. Hanc, virum falsum creditam, deperibat herilis filia. Stupri appellavit. Quod ubi non impetravit ab Hernia, illam insimulat patri corruptae fidei. Tunc, coacta, Hernia sexum manifestat. Fortunam narrat suam. Duxit illam Facetus uxorem, uti celaret dedecus filiae. Misertus mirum in modum adulescentulae Germanae, Henricus Germanus, sodalis eius itidem et verna Faceti, ab Ascalapho iniuste qui plectebatur, redditur hero suo summa affectus leticia, quod illius socius sua sit facta domina.<note type="fonti">47-48. ubi luxuria ... et superbia: Sali. Cat. 12,2 :52-:53. ex unguibus ... to- tunderat: Plaut. aul. 312</note><note type="fonti">57. sibi advocatum: Ter. ad. 646</note><note type="apparato">73. a specie bus usque ad compositis linea subscripta C</note><note type="fonti">56. bene sapio, sentio bene: Plaut. Amph. 448; Bacch. 817, 820</note></p>
+</div>
+<div type="scaena" n="1"><head>I. Cleobula et Iohanna mulieres</head>
+<p n="81"><label>Cle.</label> Audire visa sum vocem Iohannae vicinae. Atque eccam. Quid queris, Iohanna?<note type="fonti">81. audire visa sum ... eccam: Ter. eun. 454</note></p>
+<p n="83"><label>Io.</label> Te atque tuam salutem.</p>
+<p n="84"><label>Cle.</label> Ecastor, de te haud aliter sentio. Sed quid quod adeo te sollicitam, adeo moeroris plenam conspicio?</p>
+<p n="86"><label>Io.</label> Tuus me sollicitat morbus agitatque.</p>
+<p n="87"><label>Cle.</label> <pb n="12"/>Aesculapio habeo gratiam atque Saluti, quod meliuscula sum.<note type="fonti">87-88. meliuscula sum: Ter. hec. 354</note></p>
+<p n="89"><label>Io.</label> Sic videor videre. Quod gaudeo omnemque de me meoque animo eiicio molestiam, immo quum magis magisque cogito ac tuam formam contemplor, neque tibi aliquid perspicio morbi neque invalitudinis, ni fors amas quod amari frustra est.<note type="apparato">89-90. de me meoque corr. Previté-Orton: dememeque C</note><note type="fonti">89. sic videor videre: Ter. ad. 384</note><note type="fonti">91-92. aliquid ... morbi: Ter. hec. 357</note></p>
+<p n="94"><label>Cle.</label> Unde hoc signi tibi facis?</p>
+<p n="95"><label>Io.</label> Quod te colore, mehercle, non malo tum etiam cui non parum est adiumenti.<note type="fonti">95-96. non parum est adiumenti: Plaut. Epid. 336 109-IIO. quid aliud voluisti dicere: Ter. eun. 504</note></p>
+<p n="97"><label>Cle.</label> Adiumenti? Ah, sic di cis, Iohanna?</p>
+<p n="98"><label>Io.</label> Non vis? Non dicam. Censen ignaram me huiusce artis an quia non eodem pacto ornatam vides? Ita me Venus amet, uti, si te graviori morbo affectam non essem rata, quod me nunc vincis vieta tu quidem fores. Sed quis has nunc audit nostras technas?<note type="apparato">100. quod C Pinzone:: que (quae} Previté-Orton</note></p>
+<p n="103"><label>Cle.</label> Aequior sum nunc tibi, te quod huic admisces crimini. Neque animum inducere queo alio coram hac su per re verbum faceres, etiam ipso Cupidine.</p>
+<p n="106"><label>Io.</label> More nostrarum evenit, ut dum garrule esse cupimus et quum aetatem verba contrivimus, principium orationis omne de nobis elabitur. Quid volui dicere, edepol, sum oblita.</p>
+<p n="109"><label>Cle.</label> At mirabare et formam et ornatum meum: nisi, quid aliud voluisti dicere?</p>
+<p n="111"><label>Io.</label> Id quidem volui dicere. Quid mulieris es? Valet corpus, nisi quicquam cupit quod non audes aperire, et id est quod te ad langorem ducit.<note type="fonti">II2-II3. ad lan- gorem ducit: Plaut. asin. 574-575; Ter. heaut. 806-807</note></p>
+<p n="114"><label>Cle.</label> Quid id est?</p>
+<p n="115"><label>Io.</label> Venus aut Cupido te tenet.</p>
+<p n="116"><label>Cle.</label> Sin aliud scirem qui meam tibi magis firmarem fidem quam iusiurandum, id pollicerer tibi: apud me non esse quid tale.</p>
+<p n="119"><label>Io.</label> <pb n="14"/>Mulier, audacter iuras. Verum abs te aliud expeto coniecturae signive, quo istud credam tibi. Narra ergo quid id siet. Cl e. - Non est opus pro lato. Percuntari desinas.<note type="fonti">121. non est opus ... desinas: Ter. hec. 104-105</note></p>
+<p n="122"><label>Io.</label> Ah, quasi non tute id magis cupias dicere quam ego quid sit audire!</p>
+<p n="124"><label>Cle.</label> At mibi vir interminatus est meus, ne cui id palam faciam. Non ego viri imperium flocifacere soleo.</p>
+<p n="126"><label>Io.</label> Non soleas. Quid ipse sciet? Num tute scis, ubi huic viciniae migrasti, quo pacto me taciturnam atque secretam semper habueris? Omnia tua mibi credidisti. Ecquid decepta es mea loquacitate?</p>
+<p n="130"><label>Cle.</label> Secreta esses. At dico ab amni muliere, sin alia taceres quam quod nescis. Verum id mibi si non esset vicii quod predico tibi, nunquam tam lepide diceres quod crederem istuc tibi.</p>
+<p n="134"><label>Io.</label> Dic ergo, nec mibi maiorem expectationem iniice. Profecto tacebo et omnem in hac re vigilantiam adhibebo.</p>
+<p n="136"><label>Cle.</label> Non ego ut vigiles postulo. Verum ubi audiveris, dormiat lingua!</p>
+<p n="138"><label>Io.</label> Dormibit. Narra, quaeso.</p>
+<p n="139"><label>Cle.</label> Ausculta igitur.<note type="fonti">139-140. ausculta ... swn: Ter. hec. rr4</note></p>
+<p n="140"><label>Io.</label> Istic sum.</p>
+<p n="141"><label>Cle.</label> Meus ad me vir corallos haud vilis domum cum detulisset, rogo nunquid illos furto fecerit suos. Negat, imperat, immo magnopere interminatur lecto ne discedam.</p>
+<p n="144"><label>Io.</label> Quamobrem, aut hi sibi quid coralli volunt?</p>
+<p n="145"><label>Cle.</label> Mediusfi.dius id non tibi mirum magis quam mibi fuit, usque quo quamobrem id faceret rescivi.</p>
+<p n="147"><label>Io.</label> Quid id est?</p>
+<p n="148"><label>Cle.</label> Claudipotis Facetum amat perdite ipsiusque cupit nuptias. Meus vir, callidus et versutus, suis versuciis persuasit mu- !ieri id facile ab Faceto posse impetrare. Abs quo corallos hos adduxit. Sperat illis argenti et hac fallacia magnum modum latum iri domum ad me atque omnem familiam.<note type="apparato">152. omnem corr. Previté-Orton: omnen C</note></p>
+<p n="153"><label>Io.</label> <pb n="16"/>Quaenam est haec Claudipotis? Illanccine ais mulierem quae habitat domi apud phanum Paupertatis?</p>
+<p n="155"><label>Cle.</label> Istanc ipsam. Verum minime dee sacruficat, sed Pluto potius.</p>
+<p n="157"><label>Io.</label> Hui! Anum insanam narras. Sexagenaria est hec mulier, et novas nuptias cupit.<note type="apparato">157. na&lt;r&gt;ras suppl. Previté-Orton: naras C</note></p>
+<p n="159"><label>Cle.</label> Immo, si scias quo studio instet, id magis dicasi Pollicita est Militi minas centum, huic si rei letum imponet finem. Sed, ut audio illius sententiam, maius erit nostre domi ex hac re emolumentum.<note type="fonti">159. immo, si scias: Ter. heaut. 599, 770</note><note type="fonti">159-160. pollicita ... mina.s centum: Ter. heaut. 724</note></p>
+<p n="163"><label>Io.</label> Dic, obsecro, quid aut quo pacto.</p>
+<p n="164"><label>Cle.</label> Quod scivi, dixi. Quod nescio, nescium id tradam tibi. Quicquid erit, id omne scies.</p>
+<p n="166"><label>Io.</label> Sic volo, immo te obsecro quod sic fiat. N am ego, solide scias, tua gaudebo gaudia. Tempus est domum ut ego concedam, si forte meus adventarit, ei ne molesta fiam. Vale.<note type="apparato">167-168. concedam si: concedam ne si C ante co".</note><note type="fonti">166. te obsecro: Ter. Andr. 351, 899; heaut. 302, 644, 1015, 1048; eun. 95,247, 561,714, 886, 1088; Phorm. 319; ad. 325</note><note type="fonti">166-167. nam ego ... gaudia: Ter. Andr. 964</note></p>
+<p n="169"><label>Cle.</label> Et tu. Dii boni! Quid, malum, infelicitatis est hoc nostrum, ut tam garrulae simus! Quid tam futiles! Quod mihi credidit nunc vir, alii me commisisse! Verum non minus accusandus is est, ad nos qui quod taceri vult id tradit. Simul vereor haec ne mea procacitas impedimento sit viro, quo boni quod cupit id minime nanciscatur. Per me alius, hercle, nemo scibit. Hoc unum molestum est: me quod in lecto cupit esse. Heus, Thessala! Tuus sin advenit herus, fac sciam, me quod in lecto recondam.<note type="apparato">170. gacr&gt;rule simus corr. Previté-Orton: garule scimus C</note><note type="fonti">169-170. quid malum ... nostrum: Ter. ad. 544</note><note type="fonti">176. tuus ... fac sciam: Plaut. mil. glor. 480</note></p>
+</div>
+<div type="scaena" n="2"><head>II. Claudipotis mulier et Bromia ancilla</head>
+<p n="178"><label>Clau.</label> Cui audivisti melius evenire quam mihi, si Miles sua sapientia nuptias has confecerit quas usque expetivi? Quod si fiet, immortalitatem mihi nancisci videbor, cum quod diti <pb n="18"/>mea concredam bona, tum quod viro nubam primorum principi. Quanto in honore habebor! Hoc tamen mihi vicio dabunt: Faceto quod aliquanto sum natu grandior, etsi is sit senex.<note type="fonti">183-184. viro ... principi: Plaut. Amph. 204</note></p>
+<p n="187"><label>Bro.</label> Hera, dicant quid velint. Nunc mihi videre sapere quod animum adiecisti ad nuptias. Sed bona venia dicam: te cum Heuclio expetebat, et imprudens et demens extitisti.<note type="fonti">189. demens: Ter. heaut. 254</note></p>
+<p n="190"><label>Clau.</label> Num tute scis, decrepito si nubat anus, alter alteri maiori est molestiae quam sit voluptati? Heuclio est natu pergrandior.</p>
+<p n="193"><label>Bro.</label> Annos natus est sexaginta, ut coniicio, nec minorem multo iudico aetatem tuam.<note type="fonti">193. annos natus ... coniicio: Ter. heaut. 62</note><note type="fonti">194. istuc ... deos: Ter. Andr. 522</note><note type="fonti">194. 846</note></p>
+<p n="195"><label>Clau.</label> Tace, stulta. Nisi quod claudico, eque valeo vireoque atque olim quum annos eram nata triginta. Et nuberem decrepito? Deos quaeso ut meus Facetus sit superstes.<note type="fonti">197. ut ... sit superstes: Ter. ad. 487</note></p>
+<p n="198"><label>Bro.</label> Sit, si te ducet.</p>
+<p n="199"><label>Clau.</label> Ducet.</p>
+<p n="200"><label>Bro.</label> Non, edepol, multum habeo fidei Militi.</p>
+<p n="201"><label>Clau.</label> Qui?</p>
+<p n="202"><label>Bro.</label> Pauper est.</p>
+<p n="203"><label>Clau.</label> Et pauperes vidi bonos.</p>
+<p n="204"><label>Bro.</label> Non illis creditur tamen.</p>
+<p n="205"><label>Clau.</label> Hic mihi monstravit et sapientiam eius atque quam familiari utatur Faceto. Ne dubita. Iuno et Hymeneus aderunt meis nuptiis, nam eorum in phanis et meae domi sacrufico lubens.</p>
+<p n="209"><label>Bro.</label> Et lubentius quam Baccho?</p>
+<p n="210"><label>Clau.</label> Baccho quotidie, continuo Iunoni meas preces effundo, supplico, revereor dominam, reginam, deam.</p>
+<p n="212"><label>Bro.</label> Religiosa es.</p>
+<p n="213"><label>Clau.</label> Ecquid gaudes mea gaudia?<note type="apparato">213. ecquid corr. Pinzone: equid C aequid Previté-Orton</note></p>
+<p n="214"><label>Bro.</label> Ita me iuvet libertas suoque sancto condecoret cognomine, uti iam diu nihil audivi quod magis gaudeam. Fiant modo! Et tuam adhuc mirata sum sapientiam, quod tam diu <pb n="20"/>vidua fueris. Pol, memini, antequam mancipium facta sum, domi in patria me nuptam viro et nunc servio viduae mulieri! Sed tibi per omnes iuro deos atque deas: etsi hic me si nuptam faceres, praestarem reginis omnibus que sunt in patria mea. Quo me nunc tu, eo te beatior fui, si vidua eras. Mea sententia, non plus est incommodi mulieri sine cerere quam vivere sine viro. Ecastor, hoc est mihi e multis in hac servitute incommodum: quod turturi quam mulieri dego similior.<note type="fonti">226. credam tibi: Ter. eun. I28</note></p>
+<p n="229"><label>Clau.</label> Non, edepol, tam cito di cis quin citius credam tibi. Sed sic moris est in nostra patria.<note type="fonti">229. ferendum ... animo: Ter. Photm. 138, 1020</note><note type="fonti">230. minus ... molesta: Plaut. aul. 768</note></p>
+<p n="231"><label>Bro.</label> Pessimus atque inhumanissimus.</p>
+<p n="232"><label>Clau.</label> Quod sors dedit, ferendum est equo animo. Te modo hilarem meis in nuptiis face. Minus ego tibi ero molesta, ubi nupta fuero viro.<note type="fonti">232-233. qui properans venit: Ter. eun. 291</note><note type="fonti">233. estne ... tuus consobrinus: Ter. Andr. 8oo-8o2</note><note type="fonti">234-235. abi intro ... parata: Ter. Andr. 523</note></p>
+<p n="235"><label>Bro.</label> Dii presto faxint! Sed quisnam hic est, ad nos qui properans venit? Estne Claudius tuus consobrinus?</p>
+<p n="237"><label>Clau.</label> Est. Ahi intro. Ego hunc operibor. Tu fac omnia sint parata, ne quum ingressa fuero, prandio tu mihi quidem sis mora e.<note type="apparato">239. Omnia sunt hec Latina nomina. Sed hec mulier ditissima fuit et clauda, inde dicitur Claudipotis quasi clauda potens C in marg.</note></p>
+</div>
+<div type="scaena" n="3"><head>III. Claudipotis mulier, Claudius et Agisaretus adulescentes</head>
+<p n="240"><label>Clau.</label> Quam tristis est. Metuo quid siet.<note type="fonti">240. metuo quid siet: Ter. heaut. 620</note></p>
+<p n="241"><label>Cl.</label> Adibo atque meo modo obiurgabo hanc insanam quae se, me, omnem progeniem ab avo atque atavo usque ad pronepotes suis ineptiis dedecorat. Haec optat nuptias Faceti. Vir dives, nobilis, fortunatus, primorum princeps, potens, factiosus et, quod magis est, aetate vigens decrepitam duceret? O insanam!<note type="apparato">241. adibo corr. Previté-Orton: adhibo C et sic ubique</note><note type="fonti">241. hanc insanam: Plaut. men. 373</note><note type="fonti">241-243. quae se ... dedecorat: Plaut. Bacch. 498; Ter. hec. 210</note><note type="fonti">243-244. vir ... primorum princeps: Plaut. Amph. 204</note><note type="fonti">245. decrepitam duceret: Ter. ad. 938</note></p>
+<p n="247"><label>Clau.</label> <pb n="22"/>Quid hic insanam nominat?</p>
+<p n="248"><label>Cl.</label> Ad te venia, mulier.</p>
+<p n="249"><label>Clau.</label> Quid tristis es?</p>
+<p n="250"><label>Cl.</label> Rogas quid tristis siem?<note type="fonti">250. quid tristis ... siem: Ter. ad. 82-83</note></p>
+<p n="251"><label>Clau.</label> Quin te rogem quem sic sollicitum videam?</p>
+<p n="252"><label>Cl.</label> Tua me sollicitat amentia, tui mores, tue denique nuptiae.<note type="fonti">252. tua me sollicitat amentia: Ter. Andr. 887</note></p>
+<p n="253"><label>Clau.</label> Quid nuptiarum narras?</p>
+<p n="254"><label>Cl.</label> Quid nuptiarum? Tacet hec mulier. Non audet aperire recte consulentibus suam venerem et populum implet: "Nubam Faceto!" Faceto nubes, anus decrepita?<note type="apparato">254. audet corr. Previté-Orton: adet C</note></p>
+<p n="257"><label>Clau.</label> Quid mihi nunc maledicis? Dedecore te, ornati viri si facio nuptias dignas nobis?</p>
+<p n="259"><label>Cl.</label> Non.Aeque malum foret, si faceres. Non fi.ent, mihi crede.</p>
+<p n="260"><label>Clau.</label> Quid id scis?<note type="apparato">260. quid id scis C in marg.</note></p>
+<p n="261"><label>Cl.</label> Quia Facetus vir est ornatus divitiis, potentia, honoribus atque aetate bona. Is te decrepitam duceret?<note type="apparato">261. Cl. corr. Previté-Orton: Clau. C</note></p>
+<p n="263"><label>Clau.</label> Quod malum est id dicis? Quod boni tantum excerpis? Fortunas ille meas contemnet et tantas pecunias?</p>
+<p n="265"><label>Cl.</label> Sunt illine divitiae? Tum, si cuperet uxorem, quapropter eam duceret nisi quod illi pareret heredem? Parere tu quidem per annos iam diu non potes. Quisnam est qui huc advenit? Agisaretus, mehercle, est. Nec is quidem est alacris.<note type="fonti">266-267. parere ... non potes: Ter. ad. 93I</note></p>
+<p n="269"><label>Agi.</label> Gaude, Claudi, congratulareque sapienti sobrinae oh novas nuptias.</p>
+<p n="271"><label>Clau.</label> Misera sum.</p>
+<p n="272"><label>Cl.</label> Ariolare, Agisarete. Huic quid iubes congratulari?</p>
+<p n="273"><label>Agi.</label> Audi quibus rumoribus, quibus tropheis haec ornet nostram domum. Implevit haec omnem populum quod Faceto nubit. Nec est quicquam illi quod sit molestius.</p>
+<p n="276"><label>Clau.</label> Quid ais?</p>
+<p n="277"><label>Agi.</label> Hoc quod vis. Facetus modo me apud forum apprehendit. Non audere dicit hac amente in publicum prodire. Haec dum mecum vix, plerique adibant virum, gratulantes quod hanc puellam duceret. Is continuo istam execrari, negare scire quid dicerent. Orat hic nos quod hanc admoneamus <pb n="24"/>molesta ne siet, si eius volumus amicitia uri. Dicit illi non esse gratas nuptias. Quasobres, si tibi vis, nobis hanc maculam effuge, praeterea inimicitias tanti viri, vel tute tuopte ingenio vive. Tibi anumum induce neque nos tibi sobrinos neque necessarios neque familiaris neque benivolentis. Tu quid aiS, Claudi?<note type="apparato">289. scitis nescitisque corr. Previté-Orton: sistis ne sitisve C</note><note type="fonti">282. si ... amicicia uri: Ter. hec. 764</note></p>
+<p n="290"><label>Cl.</label> Istuc ago quidem.<note type="fonti">290. mirar eti.am unde: Ter. Andr. 750</note></p>
+<p n="291"><label>Clau.</label> Scitis nescitisve, si Facetus me expetit, illum ego non contemnam. Illi nec me obtrudam tamen. Mirar etiam unde rumor hic urbem pervaserit.<note type="fonti">291. rumor hic: Ter. Andr. r87</note></p>
+<p n="294"><label>Cl.</label> Tua loquacitate atque protervitate. Sed iam desine te nosque onerare iniuriis, si sapis. Vale et melius disce. Agisarete, visne eamus?</p>
+<p n="297"><label>Agi.</label> Eamus.</p>
+<p n="298"><label>Clau.</label> Abiere. Quid hoc est incommodi? Facile plus est hic mali quam illic fuisset borri. Per urbem irrideor. Unde hoc sciverunt? At memini alii dixisse nemini nisi Bromie. Verum aperui et Lesbie. Sed non propalasset illa. Ingrediar aedes ac in ancillam omnem hanc evomam molestiam.<note type="apparato">299. propalasset corr. Pinzone: propallasset C Previté-Orton</note><note type="apparato">302. Hernia lingua Sabinorum est infir- mitas testiculorum, que tandem in uxorem Faceto dabitur C in marg.</note><note type="fonti">299-300. ac in ancillam ... molestiam: Ter. hec. 5I5</note></p>
+</div>
+<div type="scaena" n="4"><head>IV. Henricus Germanus et Hernia ancilla</head>
+<p n="303"><label>Hen.</label> Tace, sodes. Quid te maceras, Sigismonde? Non est hoc malum infortunii, mihi crede. Stude virtuti. Virtus in pulchro corpore adiuvat: cui enim est forma non desunt omnia.<note type="fonti">303. tace, sodes: Ter. ad. 5I7</note></p>
+<p n="306"><label>Her.</label> Mulierum hoc est proprium, non viri. Feminae me concupiscunt. Cum viris non sum tutus: me falso virum rentur. O fortunatos Ethiopes, quibus licet esse pudicos!</p>
+<p n="309"><label>Hen.</label> Viri fac te ut credant virum. Mulieres si te amant, illis redde vicem.</p>
+<p n="311"><label>Her.</label> At meum institutum est alienum fore a Venere.</p>
+<p n="312"><label>Hen.</label> <pb n="26"/>Quid ita? Non poteris tamen. Scio te quod amet herilis filia.</p>
+<p n="314"><label>Her.</label> At scin quo pacto? Ut non liceat esse tuto domi nisi presence hero!</p>
+<p n="316"><label>Hen.</label> O fortunate, nescis quantum in hac re sit boni! Gere morem adulescentulae. Quid si tibi nuberet illa?</p>
+<p n="318"><label>Her.</label> Nuberet? Nubat suis mancipibus adulescentulis primariis! Est mihi sententia abhorrere a Venere atque omnibus hero fore fidelem.</p>
+<p n="321"><label>Hen.</label> Quid ergo te maceras? Si non vis, nega. Mulieres non soluere viris vim inferre.</p>
+<p n="323"><label>Her.</label> Non sint solitae! Hippolito mortem machinata est Phedra inhonestaeque complures castis atque pudicis. O infortunatum me! O infelicem! Cagarne talem herum missum facere oh talem filiam? Hac in urbe vix quattuor mensis fui et istanc propter execrandam formam tris patronos habui. Tertius hic est. Duo reliqui pellium fuere fabri. Credidi honestum genus honesta facere. Id me falsum habuit.</p>
+<p n="330"><label>Hen.</label> Quid haec mutatio fit? An tibi tanto est detrimento forma?</p>
+<p n="332"><label>Her.</label> Maiori multo quam dico.</p>
+<p n="333"><label>Hen.</label> Si fors haec mea foret qui te calamitosum dicis, me ditem arbitrarer. Ita mos est hominum: sua cuique ingrata est fortuna. Sigismonde, si quid habes incommodi damnive, mihi egre est et id sollicitor in mirum modum. Sed si mihi auscultabis, modo caetera sint ut velis, oh istuc non mutabis patronum. Vale, nisi quid me vis.</p>
+<p n="339"><label>Her.</label> Et tu.Amplius tecum hac super re deliberari volam et nihil agam quin prius inter nos et consultemus et co&lt;m&gt;mentemur. Sed quisnam ingreditur aedes? Herus est. Ingrediar, si quid me velit. Quis hic est alter senex qui illum sequitur? Heuclio, ecastor, est. 342-343. ingrediar, si quid me velit: Ter. hec. 429</p>
+</div>
+<div type="scaena" n="5"><head>V. Heuclio et Facetus senes et Expertus servus</head>
+<p n="346"><label>Heu.</label> <pb n="28"/>Quid faciendum censes, Experte? Adeon Facetum hac de causa, presertim cum audiam meos illi desponsatos amores?<note type="fonti">346. quid faciendum censes: Ter. eun. 720</note></p>
+<p n="349"><label>Ex.</label> Here, nihil dicam consilii tibi. Quum dormis, plus sapis me vigilante. Fac quod in rem videtur tuam.<note type="fonti">350. fac ... tuam: Ter. hec. 391</note></p>
+<p n="351"><label>Heu.</label> At volo quod sentis id aperias mihi. Non ego flocifacio consilium tuum, quod mihi profuisse nonnunquam memini. Dic quod tibi videtur.<note type="fonti">353. clic quod tibi videtur: Ter. Andr. 315</note></p>
+<p n="354"><label>Ex.</label> Velim profuisse. Verum quod facio, quod dico, et facio et dico sedulo. Si non conducit, tuum est ignoscere mihi et mentem, non facta, notare. Iubesne dicam?<note type="fonti">354-355. facio et dico sedulo: Plaut. Epid. 293</note></p>
+<p n="357"><label>Heu.</label> Immo iubeo atque impero.</p>
+<p n="358"><label>Ex.</label> Nunquam effugiam auctoritatem tuam. Mihi sic videtur: non adeundum Facetum. Nam, si est quod nuptias cupiat, id credito illum facere auri argentive gratia, non mulieris. Quod si fit, non ille mutabit sententiam oratione tua, sed sententia tua suum probabit consilium. Si non cupit, periculum est ne nuptias quas expetis aliis persuadeas aperiendo tuo consilio. Ego dixi et, si sentio parum, tu fac quod in rem videtur tuam.<note type="fonti">358. nunquam effugi.am auctoritatem: Ter. Eun. 390</note></p>
+<p n="365"><label>Heu.</label> Ego hunc adeundum censeo.</p>
+<p n="366"><label>Ex.</label> Quid facies?</p>
+<p n="367"><label>Heu.</label> Ego hunc arabo, huic supplicabo. Sequere: non possum pati.<note type="fonti">367. hnnc ... supplicabo: Ter. Andr. 312</note><note type="fonti">367-369. sequere ... sequor: Ter. hec. 879</note></p>
+<p n="369"><label>Ex.</label> Sequor. Quid valet nescio dicam avaricia an amor? Hic candellas secum sociat, portat decus capuli et cupit nuptias. Ex tribus cun&lt;e&gt;tis execrandis hunc penes duo sunt: senex luxuriosus et avarus dives. Tertium est superbum pauper. Pauperem hunc nescio, nisi quod pleraque sibi deesse sentit. Superbum scio serio.<note type="apparato">371. cun&lt;e&gt;tis suppl. Previté-Orton: cuntis C</note><note type="apparato">371-372. ab ex tribus usque ad pau- per linea subsaipta C</note><note type="fonti">370. decus capuli: Plaut. asin. 892</note></p>
+<p n="375"><label>Fa.</label> <pb n="30"/>Heuclio, iamdudum introissem, nisi quod has te videbam prospectantem aedes. Nunquid me vis?</p>
+<p n="377"><label>Heu.</label> Salvus sis, amice. Ad te venio, meam vitam, omnem meam salutem, meam spem, in quo sitae sunt omnes opes denique et vita mea.<note type="fonti">377-378. ad te ... meam spem: Plaut. asin. 664; Ter. Andr. 319</note></p>
+<p n="380"><label>Fa.</label> Quid verborum fundis? Meliori sin in aetate essemus, vicii mihi non mediocris suspicionem iniiceres. Sed quid est tantum a me quod expetis?<note type="apparato">381. suspicionem correxi: suspictionem C Previté-Orton</note><note type="fonti">380. quid ver- borum fundis: Ter. ad. 769</note></p>
+<p n="383"><label>Heu.</label> Vitam, mibi quam perdere potes.</p>
+<p n="384"><label>Fa.</label> Mehercle, si te perdidissem, te mihi quaesito opus esse rerer. Sed quid vis?</p>
+<p n="386"><label>Heu.</label> Claudipotim uxorem ducis.</p>
+<p n="387"><label>Fa.</label> Aiunt alii quoque multi.</p>
+<p n="388"><label>Heu.</label> Id si facis, me nisi apud Orcum videbis.<note type="apparato">388. me nisi C Pinzone: [non] me nisi Previté-Orton</note></p>
+<p n="389"><label>Fa.</label> Quid?</p>
+<p n="390"><label>Heu.</label> Quia moriar nisi illam uxorem duxero.<note type="fonti">390. mori.ar ... duxero: Ter. eun. 888</note></p>
+<p n="391"><label>Fa.</label> Quid si non ducam?<note type="apparato">391. si corr. Previté-Orton: si si C</note></p>
+<p n="392"><label>Heu.</label> Grandem a me solidamque inibis gratiam.</p>
+<p n="393"><label>Fa.</label> Tute, Heuclio, scis etiam ab ineunte aetate qua observantia quaque benivolentia te prosecutus fuerim. Quanquam istas cupiam nuptias, tamen, ut tibi prosim, omnia possim perpeti. Sin hoc est tibi tam gratum, a me hanc inibis gratiam.</p>
+<p n="397"><label>Heu.</label> Facete, benivolentiam tuam et familiaritatem memini, nec abs te aliud sperabam responsi quam quod aufero. Eo. Quantum hac in vita fuero, tuus semper ero.</p>
+<p n="400"><label>Fa.</label> Eho! Mecum in prandium, Heuclio?<note type="apparato">400. eho corr. Previté-Orton: heo C</note></p>
+<p n="401"><label>Heu.</label> Non est nunc commodum.</p>
+<p n="402"><label>Fa.</label> Nunquid me vis aliud?</p>
+<p n="403"><label>Heu.</label> Ut valeas.</p>
+<p n="404"><label>Fa.</label> Et tu. Abiit. Nihil audivi iamdiu quod molestius foret quam hic rumor. Verum sapientis est Ciceronianum esse, ut nunc fui. Est quippe istud rhetoricum persuadere hominibus ut te ament serviantque tibi cum opus est. Illis sis liberalis, eorum maxime que tibi sint ingrata. Polliceare multa. Sed quum <pb n="32"/>tempus est interdum faciendi promissa, tibi aliquid eveniat impedimenti qua nequeas et videare grandes ad illum questus facere. Accuses fortunam. Hoc est nostrum sapere: multa polliceri, nibil observare. Sed prandium corrumpitur. Ingrediar. Ecquis huc prodit. Detrahite hoc pallium, et tu, Sigismonde, hos soccos! Caeteri, parate dapes ut discumbarnus!<note type="apparato">405. a sapientis usque ad esse linea subscripta C</note><note type="apparato">412. prandium voCilbulum subscriptum C</note><note type="apparato">413-414. a prodit u.sque ad Sigismonde linea subscripta C</note><note type="apparato">414. a soccos u.sque ad discumbamus linea subscripta C</note><note type="apparato">416. EfiKl.eicov id est bene flens et est avarus prope in bonis semper flens C in marg.</note></p>
+</div>
+<div type="scaena" n="6"><head>VI. Heuclio senex, Expertus servus et Pecuphilus adulescens</head>
+<p n="418"><label>Heu.</label> Si certum esset quod mihi pollicitus est ipsus Facetus, omnem profecto de me eiicerem molestiam. Verum hi nostri me sollicitant mores: quod verbo amici, re sumus nunc1, maxime ubi argentum agitur.</p>
+<p n="422"><label>Ex.</label> Sic est, here. Sed bonus est hic vir.<note type="fonti">422-423. sed bonus ... bonus: Ter. Andr. 915</note></p>
+<p n="423"><label>Heu.</label> Hic vir sit bonus! Verum ab aliorum ingenio nostrorum quenquam non invenias quicquam declinatum, quin sibi bene malit esse quarn alteri. Tinieo tantum bolum eripi mihi de faucibus. Hic autem quis est ad me hac in ultima platea qui sic properans venit? Estne Pecuphilus, gnatus meus? Is est. Adeamus hominem.<note type="fonti">425-426. timeo ... de faucibus: Ter. heaut. 673</note><note type="fonti">426-427. hic autem ... venit: Ter. Phorm. 215</note></p>
+<p n="429"><label>Ex.</label> I pre. Sequor.<note type="fonti">429. i pre. sequor: Ter. Andr. 171 43D-43 r. salve ... gnate mi: Ter. hec. 455-456</note></p>
+<p n="430"><label>Pe.</label> Salve, pater.</p>
+<p n="431"><label>Heu.</label> Et tu, gnate mi.</p>
+<p n="432"><label>Pe.</label> Quid te tarn tristem video?</p>
+<p n="433"><label>Heu.</label> Nihil quicquam.</p>
+<p n="434"><label>Pe.</label> Pater, licetne?<note type="fonti">434. pater, licetne: Ter. Andr. 893</note></p>
+<p n="435"><label>Heu.</label> Dic.</p>
+<p n="436"><label>Pe.</label> Ac bona venia?</p>
+<p n="437"><label>Heu.</label> Loquere.</p>
+<p n="438"><label>Pe.</label> Ac tuta?</p>
+<p n="439"><label>Heu.</label> Quin dic quid velis!</p>
+<p n="440"><label>Pe.</label> <pb n="34"/>Ego, pater, postquam adulescere coepi, tute scis quam tibi morigerus fuerim. Nihil usquam ingratum fare putavi quod sim ausus attingere. Que grata credidi, egi omnia. Quapropter, si quippiam hac mea tibi aperiam oratione quod minus iocundus sit, tuum erit mihi ignoscere. Nam me id facere scito, tibi ut prosim, non te ut dete&lt;r&gt;ream.<note type="apparato">445. dete&lt;r&gt;ream suppl. Previté-Orton: deteream C</note></p>
+<p n="446"><label>Heu.</label> Quid id est? Timeo quid apportet haec purgatio.</p>
+<p n="447"><label>Pe.</label> In ore est ornni populo te istuc aetatis amare. Quod tua causa et famae tuae mihi non parum est egre.<note type="fonti">447. in ore est omni populo: Ter. ad. 3</note><note type="fonti">448. illum bine abire iubebo: Ter. heaut. 585</note></p>
+<p n="449"><label>Heu.</label> Amare autem?</p>
+<p n="450"><label>Pe.</label> Amare? Ita. Et, quod plus est, anum decrepitam.</p>
+<p n="451"><label>Heu.</label> Numne satis esset senem anu uti quam iuvene?</p>
+<p n="452"><label>Pe.</label> Nec tibi usus est muliere grandi natu neque minore. Tuum est quiete et ociose vivere. Tua haec non patitur aetas laborem mulieris.</p>
+<p n="455"><label>Heu.</label> Experte, cu&lt;r&gt;re. I domum. Nuncia me venturum. Fac omnia in prandio parata sient.<note type="apparato">455. cu&lt;r&gt;re suppl. Previté-Or- ton: cure C</note><note type="apparato">455. nuncia corr. Previté-Orton: num C</note><note type="fonti">455-456. cu&lt;r&gt;re ... parata sient: Ter. eun. 499</note></p>
+<p n="457"><label>Ex.</label> Eo.</p>
+<p n="458"><label>Heu.</label> Pecuphile, gnate mi, amorem hunc quem accusas meum tua gratia fit et natorum tibi. Fateor id enim istuc aetatis me non esse commodum amori operam dare. Verum hanc reliquam vitam pauxilulam certum est conter&lt;e&gt;re me, dum tibi relinquam plurimum: non fugiam laborem, non dolorem, non famam denique, ut id efficiam tibi.<note type="apparato">461. conter&lt;e)re suppl. Previté-Orton: contene C</note></p>
+<p n="464"><label>Pe.</label> Quod me amas molestum non est, sed quod te non respicis. At te, quaeso, quod tantum hoc erit commodum, quod mihi et nepotibus hac re plurimum facias?</p>
+<p n="467"><label>Heu.</label> Dicam tibi. Claudipotim mulierem, si fieri potest, volo uxorem. Id si fit cum mea tum tua comitate, non erit quin nepotibus tuis natis hinc eveniat plurimum boni.</p>
+<p n="470"><label>Pe.</label> At hec mulier dives est magnificaque, quod me sciscere scis. Etsi grandis natu, virum, crede, cupit, qui faciat illi quod ancillae et sociae mulieres facere nequeunt. Id in te non es<pb n="36"/>set. Pone quod speciebus sive compositis aromatibus id seme! aut ad summum ter hoc anno faceres: continuo foret invocandus Aesculapius, Saluti devovendum, ad pristinum te si statum redderet. Pater, istaec missa face vitaeque tue consule, quoad tempus datur.</p>
+<p n="478"><label>Heu.</label> Hui! Credis tam imbecilem me?</p>
+<p n="479"><label>Pe.</label> Potentem vellem et firmum. Senectus autem magis est usui Palladi quam Veneri.</p>
+<p n="481"><label>Heu.</label> Ego, Pecuphile fili, certum est nullum effugiam laborem, dum plurimum relinquam tibi.</p>
+<p n="483"><label>Pe.</label> Pater, virtute tua et maiorum nostrorum dites sumus satis. Porro ego meliori aetate neque tam alienus a tuis moribus uti es profundam.<note type="fonti">483. pater ... satis: Plaut. aul. 166; capt. 324</note></p>
+<p n="486"><label>Heu.</label> Profundas? Dementis est non omnia facere auri gratia, illud ut consequatur. Auro dignitates, honores, amicitias nanciscimur. Auro cives quasi reges facti sumus. Auro viris caelum datur. Aurum denique illud est condimentum quo sine suave nihil aut salsum reperitur.<note type="apparato">488-489. ab auro usque ad datur linea rubscripta C</note><note type="apparato">489. qua sine co". Pinzone: qui sine C Previté-Orton</note><note type="fonti">489-490. aurum ... reperitur: Plaut. Cas. 221-222;</note></p>
+<p n="491"><label>Pe.</label> Pater, non odi ego aurum. Multa multis tamen suasit perperam plerosque quoque et auri sitis calamitosos fecit, quum plusquam satis et iustum fuit conati sunt possidere.<note type="fonti">491-492. pater ... perperam: Plaut. capt. 328</note></p>
+<p n="494"><label>Heu.</label> Stude auro, fili. Audi parentem. Ausculta meis dictis.</p>
+<p n="495"><label>Pe.</label> Pernimium tuos perdidici mores, pater. Avarus satis superque sum. Immo, quo plura habeo, plura desidero: abhorrendum vicium. Verum enim vero te demiror, qui tam grandior sis et me vincas avaricia. Si profecto me plus ac longius vivere posses, id tamen non foret naturale. Magis accideret casu. Ego, quia serius quam tu sum natus, longiori forem usurus vita. Magnum vitae tempus rem modicam non expetit. Tibi autem spes nulla potest esse diuturnae vitae, mea quamvis potest esse brevis. Ni forte ista causa foret quod, quam longius progrederis, tam magis deficis tibique te sentis egere. Sed quo deficis, id aurum non est, verum virtus naturae.<note type="apparato">503. ista co". Previté-Orton: iste C</note><note type="fonti">497. verum enim- vero: Plaut. capt. 999: Ter. ad. 255</note></p>
+<p n="508"><label>Heu.</label> <pb n="38"/>Sic est, fili. Mea tamen sic est sententia: niti, conari manibus pedibusve quod illa nubat mihi et ad nos illa deveniat preda. Vale.</p>
+<p n="511"><label>Pe.</label> Et tu. Mihi sunt in fabrica fabri. Visam quid operis faciunt ne illos necquiquam munerer. Dii immortales, quid aut quantum avariciae huic est seni! An credit sibi argentum ut mortem tollat? Eque moritur dives aut pauper. Mehercle, quot memoriter memoravit commoda pecuniae! Incommoda nulla dixit. Pecunia naufragia patimur, insidiis et sicarii et gladiatoris precipitamur, domi non sumus tuti, ne dicam peregre. Quot videmus in dies auri ex i&lt;m&gt;moderata siti de maioribus minores fieri, de potentibus imbeciles, de nobilibus ignobiles! Sed stultior ego qui bene sapio, sentio bene, bona utor oratione, re tamen totus sum ipsus pater. Quum adulescentior fui nec quid hec valetudo foret nondum etiam cognoveram, fui audax, fortis, strenuus. Nunc effete sunt vires avaricia. Omnia timeo, mortem in primis, quae mihi nusquam veniebat in mentem. Arma metuo, hostes, exilia, damna. Vir fui: nunc adeo effeminatus avaricia, omnis ut virtutis expers pene siem. Sed ire cesso quo coepi hoc iter.<note type="apparato">512. eque moritur dives aut pauper in marg. C</note><note type="apparato">5I4. sicarii corr. Pinzone: siccarii C Previté-Orton</note><note type="apparato">516. i&lt;IIDmoderata suppl. Previté-Orton: imoderata C</note><note type="apparato">522. in primis C: imprimis Previté-Orton</note><note type="apparato">527. Hic Miles fuit servitor cuiusdam Veneri, qui saepe fiebat pretor, id est villarum maior, sed dicitur consuetudine miles et vulgo, cum dici deberet pretorius militum tribnnus in marg. C</note><note type="fonti">518. sed stultior ego qui: Plaut. Amph.</note><note type="fonti">522-523. nusquam veniebat in mentem: Ter. eun.</note><note type="fonti">525. sed ire cesso: Plaut. asin. 125; Epid. 100; Ter. Phorm. 285; ad. 712, 451 916</note></p>
+</div>
+<div type="scaena" n="7"><head>VII. Miles adulescens et Claudipotis mulier</head>
+<p n="528"><label>Mi.</label> Neminem esse arbitrar cui magis advorsae sient bona e felicitates quam mihi. Hac credidi fallacia ditem futurum me fuissemque, nisi nugax haec mulier omnibus id iam propalasset. Claudius et Agisaretus illam territavere, velut audio, dissuasereque, immo ademere spem omniam nuptiarum. Mea opus est ad hanc rem et solita et prompta malicia. Quid di<pb n="40"/>cam primum? Quid exordiar? Dicamne sic? Nihil egero. Quid si sic? Tantundem. Perii, miseri Nullamne inveniam viam qua illud ad me retraham fugitivum argentum? Excita te, Miles, atque ad tuum ingenium, tuum, vetus, versutum, callidus, fallax, maliciosus. Proh deum fidium, inventum est! Adeundam censeo mulierem. Sed estne ea, que nunc properans venit? Ea est. Non opus fuit adire me illius aedes. Meam illam domum advenit. Vah, plus est spei quam volebam. Haec secum loquitur. Dissimulabo quod illam videam et subauscultabo quae dicat.<note type="fonti">528-529. neminem ... guam mihi: Ter. eun. 324-325</note><note type="fonti">532-533. mea opus est ... malicia: Plaut. Epid. 546</note><note type="fonti">534-535. quid exordiar ... tantumdem: Ter. heaut. 676</note><note type="fonti">536. ad me ... argen- tum: Ter. heaut. 678</note><note type="fonti">538. proh deum fidium: Plaut. asin. 23-24</note><note type="fonti">541. plus est spei quam volebam: Ter. heaut. 659</note><note type="fonti">542. dissimulabo quod illam videam: Plaut. mil. glor. 993</note></p>
+<p n="544"><label>Clau.</label> Dii boni, cui credas? Hic Miles pollicitus est has se confecturum nuptias. Quam sancte iurabat Facetum non abhor&lt;re&gt;re nuptiis! Non venit. Non apparet. Consobrini ad me venere. Quid non dixere contumeliae, quod Facetum appetam atque amem! Adibo hunc, iam quod me deputat indignam ad quam veniat.<note type="apparato">545-546. abhor&lt;:re&gt;re suppl. Previté-Orton: aborre C</note><note type="apparato">548. amem rorr. Previté-Or- ton: amen C - adibo C01T. Previté-Orton: adhibo C</note><note type="fonti">544. cui credas: Ter. ad. 330</note><note type="fonti">545. quam sancte iurabat: Ter. hec. 6o s6r-s6.z. calcibus ... pultando et pulsitando: Plaut. Amph. ro.z6; Bacch. 586; Ter. ad. 88</note></p>
+<p n="550"><label>Mi.</label> Satius esset tibi quod me nusquam vidisses nec audivisses, et arcae tue. Emungam auro te, decrepita!</p>
+<p n="552"><label>Clau.</label> In re si fuisset nostra, ad me venisset, scio. Verum enimvero scire volo Faceti quis in hac re sit animus. Nam, me si parvi facit, illud ego negligam.</p>
+<p n="555"><label>Mi.</label> Minoris quoque. Verum faciam quod aliter credas. Adeundam censeo, nec cessandum amplius.</p>
+<p n="557"><label>Clau.</label> Salve, Miles. Ad te venio, me quod indignam deputas quam adeas.</p>
+<p n="559"><label>Mi.</label> Et tu salve multum, quam haud minus revereor regina Iunone.</p>
+<p n="561"><label>Clau.</label> Credo. Iam tu profecto calcibus pene foribus cardines effregisti meis et pultando et pulsitando.<note type="apparato">562. pultando C: pulsando corr. Previté-Orton</note></p>
+<p n="563"><label>Mi.</label> Hera, venissem ad te, sed expectabam a tuo sperato quod habui tandem.</p>
+<p n="565"><label>Clau.</label> <pb n="42"/>Aequene habuisti atque ego?</p>
+<p n="566"><label>Mi.</label> Quid tibi fuit?</p>
+<p n="567"><label>Clau.</label> Malum. Obiurgare me consobrini minitareque. Quid non effecere? Denique dicunt Facetum me non maioris facere ac illius vernam Sigismondum.</p>
+<p n="570"><label>Mi.</label> Tua sollicitat illos pecunia. Metuunt ut, qmmm nupta fueris, nihil ad eos deveniat tuae pecuniae.<note type="apparato">570. q&lt;u&gt;um suppl. Previté-Orton: qwn C</note></p>
+<p n="572"><label>Clau.</label> Non sunt veri?</p>
+<p n="573"><label>Mi.</label> Non.</p>
+<p n="574"><label>Clau.</label> Miseram me! Quanto in moerore fui! Quanto cum timore! Credidi, stulta, quod serio dicerent!</p>
+<p n="576"><label>Mi.</label> Ausculta, si vis iam.</p>
+<p n="577"><label>Clau.</label> Ausculto.</p>
+<p n="578"><label>Mi.</label> Primo Facetus negare nuptias, ego instare quod sociale sit animai homo. Uxorem ducere vellet, cui auderet omnia credere, committeret bona. Tum ego tuam laudare virtutem et alia multa quae non audeo coram dicere, quae censuere in nuptiis, laudare te miris modis. Tum denique, victus meo consilio, sibi dicit ultra dotem si nuptiale donum facis mille minas, nuptias placere sibi. Verum non bene memoria tenet tuam formam. Cras luci statim adibit te in Aedem Paupertatis. I, sodes, orna te quantum potes. Istuc spero adiuturos deos.<note type="apparato">580. committeret C Previté-Orton: committere Pinzone</note><note type="apparato">585. adibit co". Previté-Orton: adhibit C</note><note type="fonti">578. primo ... instare: Ter. hec. 120</note><note type="fonti">579. uxorem ducere vellet: Ter. hec. 151</note><note type="fonti">580. tuam laudare virtutem: Ter. eun. 1090</note><note type="fonti">586. orna te: Plaut. Epid.</note></p>
+<p n="587"><label>Clau.</label> Eo nunc domum. Non declinabo quicquam a tuo consilio. Nuptias si perficies, habebis quod constitui. Si quid supererit, id de lucro putato esse.<note type="fonti">588-589. si quid ... esse: Ter. ad. 816</note></p>
+<p n="590"><label>Mi.</label> Hera, tuum me non movet munus, sed tibi quod ex animo bene volo et istud quia non minus arbitrar conducere Faceto. Tu tamen, si quid mihi dabis, memori et grato dabis.</p>
+<p n="593"><label>Clau.</label> Vale, frater germane, in qua repositae sunt spes opesque meae. Laudabis nostram liberalitatem.<note type="fonti">593-594. in quo .. opesque meae: Ter. ad. 455</note></p>
+<p n="595"><label>Mi.</label> Vale tu quoque. Quid nunc primum intendam? Ibo ad herum. Assimulabo cum iurisconsulto viro religioso habeam causam, qui divertatur in Paupertatis Phano mihique se sit opus advocato. Illum ad eum mane cras adducam. Eum fallam, hanc suppilabo.<note type="apparato">601. Ascalaphos nomen est fictum a poetis cuiusdam diaboli qui conversus est in bubonem: pro quo capitur hic quidam Venetus qui noctis custodiam habebat et era&lt;t&gt; (era C Previté-Orton) crudelissimus camifex C in marg.</note></p>
+</div>
+<div type="scaena" n="8"><head>VIII. Henricus Germanus et Ascalaphos</head>
+<p n="602"><label>Hen.</label> <pb n="44"/>Hic Sigismondus, here, ita me Phebus ac Plutos iuvent, honestus est et fidelis.</p>
+<p n="604"><label>Asc.</label> Fidelis? Fidelis? Violasset heram.</p>
+<p n="605"><label>Hen.</label> Non possum animum inducere quo credam.</p>
+<p n="606"><label>Asc.</label> Non, quia illi similis es.</p>
+<p n="607"><label>Hen.</label> Honestus sum et scio illum honestiorem.</p>
+<p n="608"><label>Asc.</label> Tace, sacrilege! Curabimus tibi aliisque scelestis perpetuum ut sit exemplum.</p>
+<p n="610"><label>Hen.</label> Here, hic est Germanus, et hac in vestra patria tribus heris est famulatus, quod noluerit impudica facere.</p>
+<p n="612"><label>Asc.</label> Res apparet.</p>
+<p n="613"><label>Hen.</label> Primo erat uxor vestrarum quae dicitur pudica.</p>
+<p n="614"><label>Asc.</label> Quid tum postea?</p>
+<p n="615"><label>Hen.</label> Hunc amabat perdite.</p>
+<p n="616"><label>Asc.</label> Quid si amabat?</p>
+<p n="617"><label>Hen.</label> Ubi aperuit istud Sig&lt;is&gt;mondo ...<note type="apparato">617. Sigcis&gt;mondo suppl. Pinzone: Sigmondo C Previté-Orton 62.4. cetero COtf. Previté-Orton: ce- tetero C</note></p>
+<p n="618"><label>Asc.</label> Quid is fecit?</p>
+<p n="619"><label>Hen.</label> Continuo nactus est alterum cuius verna foret.</p>
+<p n="620"><label>Asc.</label> Istuc credam tibi, furcifer! Illam immo timuit ne illum accusaret viro.</p>
+<p n="622"><label>Hen.</label> Ita me iuvet imperator divum atque hominum, ut nihil mentior. Audi quod reliquum est eius infortunium.</p>
+<p n="624"><label>Asc.</label> Erit non minimum. Non viciabit de cetero mulierem.</p>
+<p n="625"><label>Hen.</label> Vos iustiora facietis.</p>
+<p n="626"><label>Asc.</label> Talia.</p>
+<p n="627"><label>Hen.</label> Ego, here, non sum deprecaturus causam Sigismondi, neque causam dico, sin est in ilio peccatum, quin suis dignus factis precium fuerat. Sed te quaeso, audi quid cum eius secundo patrono designavit.</p>
+<p n="631"><label>Asc.</label> <pb n="46"/>Quid dices mihi? Illum ego in vincla duci iubebo. Primum verberibus caesum multabo usque ad necem. Postremum eripiam articulos illi dicamque manifesto furto deprehensum et, si potero, diis manibus sacrificabo.<note type="fonti">632. multabo usque ad necem: Ter. Andr. 199</note></p>
+<p n="635"><label>Hen.</label> Audi, quaeso! Non obsto, here, tibi quin facias quod in rem sit tuam et honorem tuum. Obsecro te atque obtestor, audi!</p>
+<p n="638"><label>Asc.</label> Meum non est audire tuos equalis.</p>
+<p n="639"><label>Hen.</label> Quid si dicam quod placebit?</p>
+<p n="640"><label>Asc.</label> Dic, sed brevem orationem incipesse.<note type="fonti">640. dic ... incipesse: Plaut. capt. 214</note></p>
+<p n="641"><label>Hen.</label> Secundi patroni filia quae deperibat illum. Hunc tertium nactus est, credens patricium genus honestius longe, quod ita est.</p>
+<p n="644"><label>Asc.</label> Quid ergo dices mihi?</p>
+<p n="645"><label>Hen.</label> Quod diceret ille, si solutus esset.</p>
+<p n="646"><label>Asc.</label> Nondum illum habeo mea custodia, sed ad illum propero quod meum in eum expleam voluptatem detque poenarum tantum quantum sat est humano corpori.</p>
+<p n="649"><label>Hen.</label> Misereat adulescentis! Bonum postremo comperies.</p>
+<p n="650"><label>Asc.</label> Bonum? Muttito, ni quam illum ante vinciri te nunc mavoles?<note type="apparato">650. muttito Pinzone: mutito C Previté-Orton:</note></p>
+<p n="652"><label>Hen.</label> Ego istuc nolo. Verumtamen quam sadali meo desim, mortem me pati potius est decretum. Si me occides, nihil minus dicam. Virgo adulescenti vim inferre voluit. Ubi non impetravit, optimum adulescentem insimulavit probri.</p>
+<p n="656"><label>Asc.</label> Vespertiliones, vespertiliones!<note type="apparato">656. vespertiliones vespertiliones linea subscripta C</note></p>
+<p n="657"><label>Hen.</label> Hem, quid hic vult?</p>
+<p n="658"><label>Asc.</label> Vespertiliones!<note type="apparato">658. vespertiliones vocabulum subscriptum C</note></p>
+<p n="659"><label>Hen.</label> Certum est cum innocente Sigismondo emori cupio.</p>
+<p n="660"><label>Asc.</label> Vespertiliones!</p>
+<p n="661"><label>Ve.</label> Quid vis?</p>
+<p n="662"><label>Asc.</label> Hunc rapite atque abducite in tenebras exteriores!<note type="apparato">662. abducite Pinzone: adducite C Previté-Orton:</note><note type="apparato">662. ab abducite usque ad exteriores linea sub- scripta C</note></p>
+<p n="663"><label>Ve.</label> Quem?</p>
+<p n="664"><label>Asc.</label> Hunc Theotonicum omnium nequissimum.<note type="fonti">664. hunc ... nequissimum: Plaut. asin. 922</note></p>
+<p n="667"><label>Hen.</label> <pb n="48"/>Nusquam fui ubi bonus non habitus fuerim.</p>
+<p n="668"><label>Asc.</label> Maledicit Ascalapho. Vos voco testis.</p>
+<p n="669"><label>Ve.</label> Erimus.<note type="fonti">669. abducite hunc ab oculis: Plaut. Bacch. 822; capt. 764</note></p>
+<p n="670"><label>Hen.</label> Nihil quicquam dixi mali.</p>
+<p n="671"><label>Asc.</label> Abducite hunc ab oculis. Audet etiam muttire. Ego ei ostendam quid pericli sit adversari Ascalapho. Atque audite! Curate quod illi peius sit quam cui est pessimissime.<note type="apparato">673. philacam vocabulum subscriptum C</note><note type="fonti">673. abductus est in philacam: Plaut. capt. 751</note></p>
+<p n="674"><label>Ve.</label> Curabimus.</p>
+<p n="675"><label>Asc.</label> Abducite hunc ocius. Abiere. Abductus est in philacam. Sciet quid mihi datum sit potestatis. Plectetur, etsi mali nihil quicquam fecerit, eritque de se bonum exemplum aliis, ne audeant adversum me iure nec iniuria verbum facere. Hoc est magistratus gerere: omnia regio more vivere, surmno terrori bonis esse perditisque. Sed ad Facetum ire cesso, illum qui perdi&lt;ti&gt;ssimum mihi se daturum pollicitus est. Ille mihi dabit poenarum tantum quantum meus expetit animus. Iam diu est quod neminem morti dedi. Afficiar in istunc omni voluptate. Tum Heuclioni more gessero, qui ab ilio impetravit ne Claudipotem duceret.<note type="apparato">677. sommo corr. Pinzone: sommo C Previté-Orton</note><note type="apparato">679. perdi(ti&gt;ssimum suppl. Previté-Orton: perdissimum C</note></p>
+</div>
+<div type="scaena" n="9"><head>IX. Miles adulescens et Cleobula mulier</head>
+<p n="686"><label>Mi.</label> Quis usquam me fuit astutior? Quis magis versutus? Quis maiores ludos fecit?</p>
+<p n="688"><label>Cle.</label> Quos ludos?</p>
+<p n="689"><label>Mi.</label> Scin illa tua simulatio quantum ad nos afferet eris, utilitacis, divitiarum?</p>
+<p n="691"><label>Cle.</label> Nescio. Narra, quaeso!</p>
+<p n="692"><label>Mi.</label> Mulier es. Tacere non posses.</p>
+<p n="693"><label>Cle.</label> Qui, malum, non possem? Quo pacto id simulavi quod voluisti? Nemini dixi. Novit id solum Deus, omnia qui novit, et mea vicina Iohanna.</p>
+<p n="696"><label>Mi.</label> <pb n="50"/>Potuisti id tacere? Cl e. - Potui et potero istud. Narra, quaeso, quid si et.<note type="fonti">696. potuisti id tacere: Ter. eun. ror</note></p>
+<p n="698"><label>Mi.</label> Audi ergo.</p>
+<p n="699"><label>Cle.</label> Audio.</p>
+<p n="700"><label>Mi.</label> Claudipoti, quam dixi tibi, talem pollicitus sum me daturum operam quod Faceto nubet quem deperit, quique non pluris illam &lt;facit&gt; atque floces putridioris meri. Difficile fuit his dolis nancisci palmam quam sum nactus. Ea, me ubi primum audivit, continuo implevit populum se nuptam Faceto; post obiurgata est a suis miris modis; ad postremum, meo suasu quum in Paupertatis Aedem venisset, meum illuc herum Facetum ad iuris religionisque consultum virum advocatum meum adduxi. Ubi se videre uterque, non est compertus iuris consultus. Domum inde reducti sumus. Redeo tum ad Facetum, simulans in syncopim cecidisse te. Illum rogo quos vidisti corallos ex sententia medici, te ut valentem facerent. Quos ubi habui, illico firmavi nuptias et ad ipsam pro Faceto nuptiale donum feci. Antequam ad te veniam vesperi, tantum consequor et auri et argenti, nobis ut perpetuae pecuniae sint futurae.<note type="apparato">702. &lt;facit&gt; add. Previté-Orton - floces corr. Pinzone: flaoces C Previté-Orton</note><note type="fonti">705. ad postremum: Plaut. aul. 526</note><note type="fonti">705-706. meo suasu: Ter. Phorm. 730</note></p>
+<p n="716"><label>Cle.</label> Unde id?</p>
+<p n="717"><label>Mi.</label> Satis est sin eripiam te servitio publico multarum matronarum.</p>
+<p n="719"><label>Cle.</label> Hec, ecastor, opera tua mihi sic haud ingrata foret, quod mulierum pedisequa siem, nisi te servum servorum conspicerer.<note type="apparato">72o-721. a siem usque ad conspicerer linea subscripta</note></p>
+<p n="722"><label>Mi.</label> Dici non potest quam sit incommodum hic militiam praetoriam sequi. Primum supplicato dignis opus est et indignis suam libertatem vendere. Sit uxor tibi sive formosa filia ve! soror, satis habeas abunde tribunatus et tribunum legatum crebro faciunt usuramque capiunt mulieris. Tibi si forma fuisset, hec non essent facienda fallacia.</p>
+<p n="728"><label>Cle.</label> Et ego vix saepe tuta fui.</p>
+<p n="729"><label>Mi.</label> Scio te fecisse cum praetoribus quod impudicae solent. Tua tamen haec non culpa fuit, sed mea, te qui mecum duxi. <pb n="52"/>Quod faciundum fuit; aliter vivendum non erat. Quod si noluissem, fui quandoque tribunus qui non fuissem decurio.</p>
+<p n="736"><label>Cle.</label> Erimus hic diu?</p>
+<p n="737"><label>Mi.</label> Non.</p>
+<p n="738"><label>Cle.</label> Ubi?</p>
+<p n="739"><label>Mi.</label> In patriam proficiscemur.</p>
+<p n="740"><label>Cle.</label> Athenas?</p>
+<p n="741"><label>Mi.</label> Ita. Ahi. Simul omnia compone que nobiscum ferantur; nam, ut arbitrar, erit hodie noctu nobis iter.<note type="fonti">742. memorem m.ones: Plaut. capt. 191; Ter. ad. 251</note></p>
+<p n="743"><label>Cle.</label> Faciam.</p>
+<p n="744"><label>Mi.</label> Atque audin? Ex te non exeat istuc.<note type="fonti">744. occludam aedes: Plaut. aul. 724</note></p>
+<p n="745"><label>Cle.</label> Memorem mones.<note type="apparato">745. regina&lt;m&gt; suppl. Previté-Orton: regina C</note></p>
+<p n="746"><label>Mi.</label> Vale, Cleobula. Ad Claudipotim proficiscor.</p>
+<p n="747"><label>Cle.</label> Et tu. Occludam aedes et neminem introducam neque regina&lt;m&gt; Iunonem sin introire vellet. Et componam quae meus mihi vir dixit. Ibique tutum erit et certum quod ex me nemo scibit, si neminem videro neque cum quipia&lt;m&gt; verba fecero.<note type="apparato">747. quipia&lt;m&gt; suppl. Previté-Orton: quipia C</note><note type="apparato">751. Claudius adulescens add. Previté-Orton</note></p>
+</div>
+<div type="scaena" n="10"><head>X. Facetus et Fabricius senes &lt;Claudius adulescens&gt;</head>
+<p n="752"><label>Fac.</label> Cui audivisti maiorem factam contumeliam quam mihi? Ego Sigismondum quia honestum credidi quo pacto meae domi habui, mehercle, non aliter mihi acsi fuisset familiaris filius et tantum ausus est dedecoris inferre meae domi! Quid das consilii, Fabrici?<note type="apparato">754. a mehercle usque ad acsi linea subscripta C</note><note type="fonti">752. cui audivisti ... quam mihi: Ter. Phorm. 349</note><note type="fonti">754-755. non aliter ... filius: Plaut. capt. 273</note></p>
+<p n="757"><label>Fab.</label> Si res clam adhuc est, mitte adulescentem. Satius est quippe dissimulare te quam dare operam ut id palam veniat et opinione vulgi sit sic iudicandum.<note type="apparato">759. sic C: om. Previté-Orton</note></p>
+<p n="760"><label>Fac.</label> Tu secundus conscius es. Nam admodum iratus rem apemi Ascalapho isque est eius avidus sanguinis, cum quod <pb n="54"/>Claudipotim missam facio Heuclioni, Ascalaphi genere proximo, tum quod sanguinem usque sitit.<note type="fonti">762-763. genere proximo: Ter. Phorm. 125; ad. 651</note></p>
+<p n="764"><label>Fab.</label> Ascalaphi nomen?<note type="apparato">764-767. ab Ascalaphi nomen usque ad nequissimum linea subscripta C</note></p>
+<p n="765"><label>Fac.</label> Be.</p>
+<p n="766"><label>Fab.</label> Be? At nomen huic non conseruit. Be vox est agni mansueti. Hunc predicas tyrannorum nequissimum.</p>
+<p n="768"><label>Fac.</label> Credo istuc nomen permutatum, quod magis sit lupi quam agni similis, vel denotatum forte quod iustum aut iniustum nequeat cognoscere.<note type="apparato">769. de- notatum C: denominatum corr. Previté-Orton</note></p>
+<p n="771"><label>Fab.</label> Utrinque, pol, bene dictum! Ascalaphos autem quid dabat consilii?</p>
+<p n="773"><label>Fac.</label> Continuo petiit illum sibi in manum dari suam ut in illum crudelitatem exerceret et ab eo vix impetravi quod hac noctu mea in philaca teneretur. Et ni fuisset quod Heuclionem mihi plurimum arbitratur debere, id nunquam fecisset dedissetque iam ultra quam satis poenarum fuisset. Haec ubi fuerit fassus, si tibi videtur, illum hinc abire iubebo ne, se quum forte purgare vellet, meam cuipiam criminaretur.<note type="fonti">773. petiit ... suam: Ter. Andr. 297</note><note type="fonti">778. si tibi videtur: Ter. Phorm.</note></p>
+<p n="780"><label>Fab.</label> Senum ubique tutissimum est consilium. Non potuit melius inveniri.</p>
+<p n="782"><label>Fac.</label> Sic faciundum videtur.</p>
+<p n="783"><label>Cla.</label> Haec insana se cruciat, angit, sollicitat sua temeritate. Non sat erat deludi, ni argentum etiam profudisset. Ita me iuvet eius hereditas uti defessus sum Facetum oppido quaeritando. Sed ubi quaeram? Quo nunc primum intendam? Quaesivi in foro, in gymnasiis, in tonstrinis. Ubi non? Hominem vidisse se non aiebat quisquam. Sed domum ire pergam. Ibi forte convenero.<note type="fonti">785-786. defessus sum ... quaeritando: Plaut. Epid. 197</note><note type="fonti">786. sed ubi ... intendam: Ter. Andr. 343</note><note type="fonti">787. quaesivi ... in tonstrinis: Plaut. Amph. 1011; Epid. 198</note><note type="fonti">787-788. hominem vidisse ... quisquam: Ter. Andr.</note><note type="fonti">788. domum ire pergam: Plaut. asin. 594; men. 963: mil. glor. 1278; Ter. 358 Phorm.</note></p>
+<p n="790"><label>Fab.</label> Non posset melius fieri. Etiam adulescenti si non esset argentum, illi da saltem in sumptum dimidium minae.<note type="fonti">791. in sumptum dimidium minae: Ter. ad. 370</note></p>
+<p n="792"><label>Fac.</label> At dabo etiam quattuor, quo longius abeat.</p>
+<p n="794"><label>Fab.</label> <pb n="56"/>Sapienter.</p>
+<p n="795"><label>Cla.</label> Sed estne Facetus hic quem video cum Fabricio? Est, est! Adibo. Salve, affinis!<note type="apparato">795. adibo rorr. Previtl-Orton: adhibo C</note></p>
+<p n="797"><label>Fab.</label> Utrum sic salutas?</p>
+<p n="798"><label>Cla.</label> Utrunque, verum in primis affinem Facetum.</p>
+<p n="799"><label>Fac.</label> Qua ratione affinis? An quia tua consobrina me sponsum expetat?<note type="apparato">799. expetat correxi: expectat C Previ- té-Orton</note></p>
+<p n="801"><label>Cla.</label> Expetebat antequam suus illius speratus esses. Nunc nihil cupit optatque magis.<note type="fonti">802-803. virtute ... satis: Plaut. aul. r66; capt. 324 Bos. haec anus ... nonpotest: Ter. ad. 93I</note></p>
+<p n="803"><label>Fac.</label> Speret ut velit. Me nunquam habebit. Virtute deum et maiorum meorum dives sum satis. Nec mihi quisquam est filius. Uxorem si ducerem, talem legerem ex qua prolem susciperem. Haec anus per annos diu parere non potest.<note type="apparato">803. quisquam rorr. Previté-Orton: quisque C</note></p>
+<p n="807"><label>Cla.</label> Ah, sic dicis, Facete? Sic illudis nostrum genus tam superbe?<note type="apparato">8o8. aetate(Jl]) suppl. Previté-Orton: aetate C</note></p>
+<p n="809"><label>Fac.</label> Quid ludorum facit, tuae sin accusat aetate&lt;m&gt; consobri-</p>
+<p n="810"><label>Cla.</label> At tibi non satis ludorum videtur polliceri se ducturum, donare sponsam corallis qui minas valent, inde ab ea minas mille, et dare repudium mulieri?</p>
+<p n="813"><label>Fac.</label> Ego quid dicas nescio. Illi anui, ut audio, sunt data verba, sed nequaquam a me.<note type="apparato">813. anui corr. Previté-Orton: annui C</note><note type="fonti">813. illi anui ... sunt data verba: Plaut. Bacch. 744 Brs-817. cur sic dicis ... dediscit: Plau. Amph. 687-688</note></p>
+<p n="815"><label>Cla.</label> Cur sic dicis?</p>
+<p n="816"><label>Fac.</label> Quia verum didici dicere.</p>
+<p n="817"><label>Cla.</label> Male facit qui quod didicit id dediscit. Nonne habet tuos corallos testis?</p>
+<p n="819"><label>Fac.</label> Estne corallis testidictio? Quid, malum, corallos narras?</p>
+<p n="820"><label>Cla.</label> Habuisti corallos? Responde mihi!</p>
+<p n="821"><label>Fac.</label> Habui et Militi adulescenti mutuo dedi quod eius uxor in syncopini incidisset. Necdum restituit illos.</p>
+<p n="823"><label>Cla.</label> Facete, mehercle, facete dictum! Sed visne uxorem?<note type="fonti">823. facete dictum: Plaut. capt. 176</note></p>
+<p n="824"><label>Fac.</label> Non uxorem, sed corallos.</p>
+<p n="825"><label>Cla.</label> Redde nobis quod h&lt;ab&gt;uisti numerum.<note type="apparato">825. h(ab&gt;uisti suppl. Previti-Orton: hW.ti C</note></p>
+<p n="826"><label>Fac.</label> <pb n="58"/>Quid uumorum uarras? Nihil habui. Tibi mecum rei nihil est. Meum ego repetam ubi, ubi erit. Eamus lrinc, Fabrici!<note type="fonti">826-827. cibi ... nihil est: Plaut. men. 648</note></p>
+<p n="828"><label>Fab.</label> Eamus.</p>
+<p n="829"><label>Cla.</label> Sic deludis. In ius voco te.<note type="fonti">829. in ius voco te: Plaut. asin. 480</note></p>
+<p n="830"><label>Fac.</label> Sive in ius sive in iudicatum. Quo magis voles. Mihi nusquam nubet illa. Eamus.</p>
+<p n="832"><label>Fab.</label> Eamus. Quid hic dicit?</p>
+<p n="833"><label>Fac.</label> Ut ex verbis eius indico, magnas nugas, grandis dolos fecit Miles huic mulieri. Verum doleo me quod admiscuerit. Mulierem dicit mihi minarum dedisse mille. Ita me iuvet Iupiter uti nescio quid dicat. Mutuo dedi corallos Militi. Is ad me nondum attulit illos. Sed quid potest mihi?</p>
+<p n="838"><label>Fab.</label> Dixtin illi hac super re verbum ullum?</p>
+<p n="839"><label>Fac.</label> Non.</p>
+<p n="840"><label>Fab.</label> Nec cum alio quicquam?</p>
+<p n="841"><label>Fac.</label> Tantundem egi.</p>
+<p n="842"><label>Fab.</label> Petiisti numos illam verbo sive per tua scripta?</p>
+<p n="843"><label>Fac.</label> Non.</p>
+<p n="844"><label>Fab.</label> Quid ergo times?</p>
+<p n="845"><label>Fac.</label> Nihil, nisi famam. Et, si volam corallos, necesse erit sectari lites.</p>
+<p n="847"><label>Fab.</label> Noli te macerare. Hac super re sanius deliberabimus. I nunc domum, ac primam rem primum expedi.</p>
+<p n="849"><label>Fac.</label> Eo. Ergo vale.</p>
+<p n="850"><label>Fab.</label> Si quid voles, domi ero.<note type="fonti">850. si quid voles, domi ero: Ter. heaut. 872</note></p>
+<p n="851"><label>Fac.</label> Ad te venero.</p>
+<p n="852"><label>Cla.</label> Abiere. Quid dicam huic dementi, quam monere et obiurgare nihil quicquam est? Persuadebo sibi quas potest nuptias, ut falsarum per ipsas rumore purgare possit.</p>
+</div>
+<div type="scaena" n="11"><head>XI. Pecuphilus, Ascalaphos et Fabricius</head>
+<p n="855"><label>Pe.</label> Quam inepte, mea sententia, pater nunc facit meus, qui per amorem se cruciat, macerat, afficit se meque amni molestia! <pb n="60"/>Quid opus est illi muliere, quae, si domi suae fuerit, triduum fuerit, continuo necessum sit polintoribus uti?<note type="apparato">856. Pecuphilus, amator pecuniarum in marg. C.</note><note type="apparato">857. quam corr. Previté-Otton: quuamC</note><note type="fonti">858. cruciat, macerat: Plaut. Cas. 445</note></p>
+<p n="861"><label>Asc.</label> Pecuphilum ubi comperero, ut tantum sibi patrique natisque sciat devenisse boni? Quo nunc primum intendam?<note type="apparato">861. patrique corr. Previté-Orton: patrisque C</note><note type="fonti">862. quo nunc primum intendam: Ter. Andr. 343</note></p>
+<p n="863"><label>Pe.</label> Ascalaphon video laetum. Quid est quod sic gestit? Credo aliquem aut Acheronti dedit aut daturus est. Sanguinem sitit, quem forsan sibi paratum poculum novit. Revocabo hominem. Ascalaphe!<note type="apparato">865. poculum corr. Previté-Orton: pocunlum C</note></p>
+<p n="867"><label>Asc.</label> Quis hic est sacrilegus, me qui nominat, nec aliquid addit honoris sua vocatione? Satis istis terrori non possum esse.<note type="apparato">867. nec corr. Previté-Orton: ne C</note><note type="fonti">867. me qui nominat: Plaut. Cure. 304; Ter. Phorm. 990</note></p>
+<p n="869"><label>Pe.</label> Ascalaphe!</p>
+<p n="870"><label>Asc.</label> Familiariorem oportet esse, nam terrori summo sum caeteris.<note type="fonti">870. familiariorem oportet esse: Ter. Phorm. 8sr</note></p>
+<p n="872"><label>Pe.</label> Ascalaphe, respice ad me! Nihil respondes?<note type="apparato">872. nihil corr. Previté-Orton:</note><note type="fonti">872. nihil respondes: Ter. ad. 64r</note></p>
+<p n="873"><label>Asc.</label> Non te rebar. Alium credidi. Stomacabar mecum.<note type="apparato">873. stomacabar C: stomac&lt;IDabar suppl. Previté-Orton</note><note type="fonti">873. stomacabar mecum: Ter. eun. 323</note></p>
+<p n="874"><label>Pe.</label> At ego tuus sum consobrinus.</p>
+<p n="875"><label>Asc.</label> Hanc ideo causam condono tibi, sed de caetero reveretor magistratum.</p>
+<p n="877"><label>Pe.</label> Ero ut me voles esse. Sed vidistin patrem?<note type="apparato">877. vidistin nibil C corr. Previté-Orton: vidistim C</note><note type="fonti">877. ero ut me voles esse: Plaut. capt. 228</note></p>
+<p n="878"><label>Asc.</label> Tuum?</p>
+<p n="879"><label>Pe.</label> Ita.</p>
+<p n="880"><label>Asc.</label> Audivi, vidi et scio ubi sit.<note type="apparato">88o. sit corr. Previté-Orton: scit C</note><note type="fonti">88o. scio ubi sit: Ter. eun. 3SI</note></p>
+<p n="881"><label>Pe.</label> Quid agit? Quo pacto se angit?</p>
+<p n="882"><label>Asc.</label> Angit. Utinam sollicitus sic usque sollicitus siem.</p>
+<p n="883"><label>Pe.</label> Quid est?</p>
+<p n="884"><label>Asc.</label> Iam scires, si me honestius appellasses.</p>
+<p n="885"><label>Pe.</label> Dicendum est tamen.</p>
+<p n="886"><label>Asc.</label> Dicam. Dis tu profecto quidem sane factus es.<note type="apparato">886. profecto corr. Previté-Orton: profferta C</note></p>
+<p n="887"><label>Pe.</label> Sunt mihi pecuniae, sed in dies magis pauper est animus.</p>
+<p n="888"><label>Asc.</label> Auctae sunt.</p>
+<p n="889"><label>Pe.</label> <pb n="62"/>Augebuntur. Mitte pecunias. Dic quid agat pater. Eius enim mirum in modum timeo vitae.</p>
+<p n="891"><label>Asc.</label> Laetus est.</p>
+<p n="892"><label>Pe.</label> Quamobrem?</p>
+<p n="893"><label>Asc.</label> Nuptiis.</p>
+<p n="894"><label>Pe.</label> Nuptiis? Quibus nuptiis? Claudipotis nupta est Faceto.</p>
+<p n="895"><label>Asc.</label> Nihil scis. Miles adulescens miris dolis decepit illam et ex ea habuit sexcentas minas atque argentea vasa quae pluris erant. O bonam fallaciam! O bonos dolos, quibus ad vos tanta devenit fortuna!</p>
+<p n="899"><label>Pe.</label> Tantam dicis fortunam, quod patri nubat mulier, illum quae triduum sepultum faciat.<note type="apparato">899. mulier co". Previté-Orton: mmulier C</note></p>
+<p n="901"><label>Asc.</label> Faciat. Aut tu primo auctus es ipsis nuptiis. Donatus es mille minis omnemque reliquam rem eius propter nuptias patri donavit.</p>
+<p n="904"><label>Pe.</label> Quid id fieri potuit? Haec mulier illum semper flocifecit. Facetum usque expetivit. Nunc exuit se bonis.</p>
+<p n="906"><label>Asc.</label> Tantum est.</p>
+<p n="907"><label>Pe.</label> Fortassis, se cum irrisum iri sciret, petiit paternas nuptias et pater, more patrio, dissimulavit velle quod deperibat.</p>
+<p n="909"><label>Asc.</label> Id. est. Verum non veniebat in mentem mihi.</p>
+<p n="910"><label>Pe.</label> Cui dantur magistratus?</p>
+<p n="911"><label>Fab.</label> Ascalaphon si quis mihi commonstrarit, magnam et solidam a me inibit gratiam.</p>
+<p n="913"><label>Pe.</label> Te quaerit Fabricius.</p>
+<p n="914"><label>Asc.</label> Summus est amicus Faceto. Me credo velit in nervos dem vernam illum qui filiam ausus est Faceti appellare stupri. Quem affligam ex sententia. Adibo hominem. Fabrici, salve!<note type="apparato">916. adibo am. Previté-Orton: ad- hibo C</note><note type="fonti">914. summus est amicus: Ter. Andr. 970; Phorm. 35</note></p>
+<p n="917"><label>Fab.</label> Te ipsum quaero. Scin quid volebam?<note type="fonti">917. te ipsum quaero: Ter. ad. 266</note></p>
+<p n="918"><label>Asc.</label> Dic.</p>
+<p n="919"><label>Fab.</label> Te rogat Facetus, ad se quod mittas Henricum suum.</p>
+<p n="920"><label>Asc.</label> Henricum? Dedit poenarum satis, sed maiores dabit. Audet, audet mecum de iure certare!</p>
+<p n="922"><label>Fab.</label> Moestas eius facies nuptias, nisi illum reddis.</p>
+<p n="923"><label>Asc.</label> Nuptias? Quas nuptias? Duxitne Claudipotim?</p>
+<p n="924"><label>Fab.</label> <pb n="64"/>Non.</p>
+<p n="925"><label>Pe.</label> Ut timui, miser!</p>
+<p n="926"><label>Fab.</label> Nimis est decrepita. Sed audi quod maius est. Faceti virgo filia cepit odio Sigismondum, illum Germanum quem in noxa sumus arbitrati. At id falsum fuit.</p>
+<p n="929"><label>Asc.</label> Verbis victus est Facetus, ut audio, et me voluit vincere Henricus iste. Verum ego sapiens, qui auris occludi ne me certando vinceret. Daret illum mihi et ultus fuissem filiam.<note type="fonti">929. verbis victus est: Plaut. mil. glor. 188</note></p>
+<p n="932"><label>Fab.</label> Sic iusticiam ministras? Non audis purgatione&lt;m&gt; rei. Male agis. Nihil est magis tyrannicum, nec Deo quod displiceat magis. Redde nobi&lt;s&gt; Henricum, mali qui nihil fecit.</p>
+<p n="935"><label>Asc.</label> Henricum mitte et narra, quaeso, quo pacto vobis verba data sient.</p>
+<p n="937"><label>Fab.</label> Fuere, sed a sua. Nam odium atrox ceperat illa illius. Hinc co&lt;m&gt;menta fuerat quod audisti.<note type="fonti">937. odium ... ceperat: Ter. hec. 219</note></p>
+<p n="939"><label>Asc.</label> Hem, audisti illum. Ideo facile fuit vos illius verbis vinci.</p>
+<p n="940"><label>Fab.</label> Audienda erat, etiam si fuisset reus.</p>
+<p n="941"><label>Pe.</label> Quas tricas narras? Audienda erat, etiam si fuisset reus! Hui! Grandem eloquentiam senis!<note type="fonti">941. quas tricas narras: Plaut. Cure. 613</note></p>
+<p n="943"><label>Fab.</label> Auscultate. Haec, quam hic credit Sigismondum, semper Hernia virgo fuit Germana, non obscuro loco nata, quae, quia pater illi senem obtrudit, abierat ex patria, multa inde perpessa, dissimulans sexum ut pudica viveret. Sed forma obstabat. Omittam caetera.Accusata denique ea quam scis accusatione, coacta est sexum aperire nupsitque Faceto. Uterque te orat et ego quod ad nos des nostrum Henricum.</p>
+<p n="950"><label>Asc.</label> Perpulchrae fabulae!</p>
+<p n="951"><label>Fab.</label> Da nobis Henricum!</p>
+<p n="952"><label>Pe.</label> Da no bis Henricum!</p>
+<p n="953"><label>Fab.</label> Dabit. Sine exoret, Ascalaphe!<note type="fonti">953. sine exoret: Plaut . .Bacch. 1199; Ter. heaut. 1050; ad. 936</note></p>
+<p n="954"><label>Asc.</label> Patrui gratia.</p>
+<p n="955"><label>Fab.</label> Tibi habemus gratiam omnes. té-Orton: nobi C 938. co~rrumenta suppl. Previté-Orton: tomenta C 944· virgo<note type="fonti">955. habemus gratiam: Ter. eun. 1091; ad. 886</note></p>
+</div>
+<div type="scaena" n="12"><head>XII. Hernia virgo et Henricus Germanus</head>
+<p n="958"><label>Her.</label> <pb n="66"/>O fortuna, o fata, quis vobis obstabit, quis adversabitur? Quo magis effugi virum senem, in eum magis incidi. Omitto quot inconmmoda passa sum dum adhuc celarem sexum. Tamen nunc diis deabusque omnibus gratias ago, quod ornato viro nubam et pudice nubam, quod quando vix credidi. Pene nunc laeticia istuc efferor. Alia volui nibil minus.<note type="apparato">960. inco&lt;m&gt;moda suppl. Previté-Orton: incomoda C</note><note type="fonti">958. o fortuna: Ter. hec. 406; Phorm. 840</note></p>
+<p n="964"><label>Hen.</label> Dum sodalis fui fidelis, pene vitam perdidi. Sed Ascalaphon mira dicere quod sin ita est, vix me continebo quin illam deosculer dissuavierque praesente viro, hero meo Faceto. Sed haeccine est quam vid&lt;e&gt;o. Mehercle, fere non novi.<note type="apparato">967. vid&lt;e&gt;o suppl. Previté- Orton: vido C</note><note type="fonti">966. deosculer: Plaut. Cas. 136, 453, 454</note><note type="fonti">967. sed ... video: Ter. eun. 848</note></p>
+<p n="968"><label>Her.</label> Henrice, salve. Propter me in multa devenisti mala et propter me declinasti multa et tibi semper bene erit.</p>
+<p n="970"><label>Hen.</label> Ita me iuvet Plutos eripiatque de manu Ascalaphi ut bene gaudeo in teque omnis repono spes opesque meas.<note type="apparato">971. spes corr. Previté-Orton: sspes C</note><note type="fonti">971. in teque ... spes: Ter. ad. 455</note></p>
+<p n="972"><label>Her.</label> Gaude audacter. In omnibus adiuvabere a me.</p>
+<p n="973"><label>Hen.</label> Gaudeo et credo sic eveniat pudicis caeteris. Vos valete, spectatores optimi!<note type="fonti">973-974. vos valete, spectatores optimi: Plaut. Bacch. 121 1; men. 1 162; Ter. heaut. 1067; eun. 1094; Phorm. 1055; Hor. ars 154</note></p>
+</div>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
