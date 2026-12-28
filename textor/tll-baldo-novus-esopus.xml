@@ -1,0 +1,1524 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Novus Esopus</title>
+    <author>Baldo</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-28">Generato da Textor 3.0.2 il 2026-12-28</date>
+    <idno type="URI">https://www.cesura.info/textor/tll-baldo-novus-esopus</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="tll-baldo-novus-esopus">The Latin Library, Novus Esopus, https://www.thelatinlibrary.com/baldo.html.    <ref target="https://www.thelatinlibrary.com/baldo.html"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Raccolta medievale di favole in versi che si presenta come nuovo Esopo.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo è ripreso dalla pagina della Latin Library <ref target="https://www.thelatinlibrary.com/baldo.html">https://www.thelatinlibrary.com/baldo.html</ref>, che non indica l’edizione da cui il testo deriva. Non ha apparato critico. Si riproduce soltanto il testo latino con le divisioni della pagina, conservandone grafia e numerazione; sono omessi titoli, indici, note e avvertenze moderni.</p>
+<p>Edizione di riferimento: The Latin Library, <hi rend="italic">Novus Esopus</hi>, https://www.thelatinlibrary.com/baldo.html.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<div type="sectio" n="1">
+<head>[Prologus.]</head>
+<lg>
+<l n="1">UERSIBVS istud opus, cuius fuit auctor ESOPVS,</l>
+<l n="2">BALDO, quod exegit rudis eius musa, coegit.</l>
+<l n="3">Artis adhuc prisce quod fictum tempore disce,</l>
+<l n="4">Simplicitate stili, nouitatis origine uili;</l>
+<l n="5">Et licet arte foris nullius id esse decoris</l>
+<l n="6">Ante uideretur nec ob hoc placuisse putetur,</l>
+<l n="7">Vt tamen agnouit, quid agendum mystice promit</l>
+<l n="8">Interiusque geri documenta simillima ueri,</l>
+<l n="9">Traxit ab enormi sub forma carminis [h]orni,</l>
+<l n="10">Plus blandimenti quia dant noua carmina menti;</l>
+<l n="11">Quod licet esset ei graue pondus materiei,</l>
+<l n="12">Qui pedibus senis strictisque cucurrit habenis</l>
+<l n="13">Per tam dumosi nemoris loca tamque fragosi,</l>
+<l n="14">Vis imitandi, rei iocus insitus et speciei</l>
+<l n="15">Exhibuere tamen scribendi grande leuamen,</l>
+<l n="16">[H]ac ut morosa prodesset et arte iocosa.</l>
+<l n="17">[C]arminibus quisquis tangi dignaberis istis,</l>
+<l n="18">Ne pociora petas quam que prior edidit aetas:</l>
+<l n="19">Si qua tamen digne sumenda putaueris inde,</l>
+<l n="20">Non fugia[n]t mentem scriptorem propter inertem!</l>
+<l n="21">In quibus accures, quod inest ut rite figures,</l>
+<l n="22">Cantus et in partes, quibus hoc bene congruit, aptes:</l>
+<l n="23">Nec sermone rudi, nec uilis ymagine ludi</l>
+<l n="24">Quominus utaris his versibus, ammonearis,</l>
+<l n="25">Si quid in his cernis, quod opus sit habere modernis.</l>
+</lg>
+</div>
+<div type="sectio" n="2">
+<head>I. [De cane et umbra prede.]</head>
+<lg>
+<l n="26">ANXIVS in cellam natorum carnis offellam</l>
+<l n="27">Dum canis ex more fluuium prope ferret in ore,</l>
+<l n="28">Eius ut est umbra uisa maiore sub unda,</l>
+<l n="29">Hanc post dimissam festinus anhelat ad ipsam,</l>
+<l n="30">Dumque cupita petit, dederat quod sors sibi, demit,</l>
+<l n="31">Morte cadens iusta carnis per inania frusta.</l>
+<l n="32">[S]ic habuisse parum, quod habet, discatis auarum,</l>
+<l n="33">Cui nichil usque satis fore constat in anteparatis:</l>
+<l n="34">Vnde fit, ut demens augendo peculia preceps,</l>
+<l n="35">Omnibus amissis, pereat delusus ab ipsis.</l>
+</lg>
+</div>
+<div type="sectio" n="3">
+<head>II. [De agricola, qui thesaurum inuenit.]</head>
+<lg>
+<l n="36">COTIBVS in duris fodiens rudis incola ruris,</l>
+<l n="37">Cespite sub lauri uas plenum repperit auri;</l>
+<l n="38">Cuius erat uotum, soli sit ut hoc sibi totum.</l>
+<l n="39">Dumque timet partem cuiuis dare, respuit artem</l>
+<l n="40">Consiliumque uiri cuiuslibet inde requiri,</l>
+<l n="41">Credulus unius per opem fore, quod sit alius.</l>
+<l n="42">Eligit ipse tamen sibi, quos ad tale iuuamen</l>
+<l n="43">Esse putat iustos, his gazis quos tot (h)onustos</l>
+<l n="44">Dirigat uxori, ratus est ubi cuncta reponi.</l>
+<l n="45">Quod sic dum credit, procul in sua quisque recedit,</l>
+<l n="46">His opibus partis solitae sibi fraudibus artis,</l>
+<l n="47">Moris ut est cautos fatui fore rebus adauctos.</l>
+<l n="48">Nec minus ipse quidem manet ambiciosus ibidem,</l>
+<l n="49">Denuo maius humus reputans quod det sibi munus;</l>
+<l n="50">Sicque laborando, nichil inueniensque morando,</l>
+<l n="51">Nocte domum tristis remeans, se sentit ab istis</l>
+<l n="52">Verba per uxoris fructu caruisse laboris.</l>
+<l n="53">Sic defraudari spes improba sueuit auari,</l>
+<l n="54">Cui cor inardescit, quo plus sibi copia crescit,</l>
+<l n="55">Ydropis exemplo, qui plus sitit usque bibendo.</l>
+<l n="56">Cui magis hoc aequum fuerat coniungere secum</l>
+<l n="57">Participem notum quam soli perdere totum.</l>
+</lg>
+</div>
+<div type="sectio" n="4">
+<head>III. [De fatuo, qui sapienciam acquirit.]</head>
+<lg>
+<l n="58">[V]IR fatuus quidam, sapienter ducere uitam</l>
+<l n="59">Dum cupit atque parum petit addiscenda morarum</l>
+<l n="60">Haec documenta sibi, doctoris ab ore periti</l>
+<l n="61">Sumit, ut hec cordi studeat sex uerba reponi:</l>
+<l n="62">"Istud et illud agas; huc, illuc quandoque uadas;</l>
+<l n="63">Inferius, sursum, uaria uice, dirige cursum;</l>
+<l n="64">In quibus ad plenum latet alta sciencia rerum".</l>
+<l n="65">Hac breuitate more confisus in artis amore,</l>
+<l n="66">Instat ad hoc solum, labiis memor ut sit eorum,</l>
+<l n="67">Non ut rimetur, quod in his, quid agatur, habetur,</l>
+<l n="68">Speque breuis cartae, quia sic confidit in arte,</l>
+<l n="69">Nulli prudentum similem se iactat habendum.</l>
+<l n="70">Quadam forte die meditantibus alta sophiae</l>
+<l n="71">Sex sua uerba refert; his se simul et sua prefert:</l>
+<l n="72">In quibus hunc uere patuit racionis egere.</l>
+<l n="73">Hic patet intentis, quod opus sit inane legentis:</l>
+<l n="74">Ni, quod in ore sonat, mens intus id omne reponat,</l>
+<l n="75">Ne uelut hic dudum faciat de se fore ludum.</l>
+</lg>
+</div>
+<div type="sectio" n="5">
+<head>IV. [De sompnolento et fure.]</head>
+<lg>
+<l n="76">CLAM dum latro pedem cuiusdam ferret in edem,</l>
+<l n="77">Surgit, ut exploret, quid fur temptare laboret,</l>
+<l n="78">Ne quid in hac dampni pateretur fraude tyranni;</l>
+<l n="79">Quem cito punisset, si forte quid inde tulisset.</l>
+<l n="80">Haec exploranti, furi quoque multa minanti,</l>
+<l n="81">Mole grauis sompni ceperunt menbra resolui;</l>
+<l n="82">Hocque soporato, compos redit in sua latro,</l>
+<l n="83">Arte sua demptis, quaecumque fuere iacentis.</l>
+<l n="84">Mane uir hic facto surgens, iam limine fracto,</l>
+<l n="85">Flebilis et mestus dat inanes undique questus,</l>
+<l n="86">Hisque dolet tegnis male sic sua perdita segnis.</l>
+<l n="87">Legeris hec quisquis, uerbis monearis in istis,</l>
+<l n="88">Vt uigili cura caueas, que sunt nocitura,</l>
+<l n="89">Ne pateat predae locus usquam mentis in aede,</l>
+<l n="90">Semper et insistas, ut ei uigilando resistas;</l>
+<l n="91">Perque probos mores nocturnos pelle timores.</l>
+<l n="92">Cuius enim cordis fuerit domus inscia sordis</l>
+<l n="93">Integer et uitae qui se reget et sua rite,</l>
+<l n="94">Nec mala cuiusquam meditando peregerit usquam,</l>
+<l n="95">Non ope loricae nec egebit acumine sicae</l>
+<l n="96">More nec hostili cuiusque iuuamine pili:</l>
+<l n="97">Solo uirtutum quem constat robore tutum.</l>
+</lg>
+</div>
+<div type="sectio" n="6">
+<head>V. [De paupere et fure.]</head>
+<lg>
+<l n="98">MENBRA fouens lecto quidam sub paupere tecto,</l>
+<l n="99">Cui nichil est plus quam cereris cadus et domus usquam,</l>
+<l n="100">Prorsus adempturum quendam sibi talia furum</l>
+<l n="101">Dum presentiret, surrexit, ut obuius iret.</l>
+<l n="102">Sed, quia cognoscit, nichil hic quod perdere possit,</l>
+<l n="103">Ad requiem tandem rediit securus eandem.</l>
+<l n="104">Quo fur, captato pro uoto tempore grato,</l>
+<l n="105">Dempsit pauxillum cereris, quod habebat, et illum,</l>
+<l n="106">Veste superiecta, detexit et abstulit extra.</l>
+<l n="107">Continuo surgens clamore nimisque perurgens,</l>
+<l n="108">Multatum faede compellit cedere predae,</l>
+<l n="109">Vique facit multa, sibi reddat ut omnia tulta;</l>
+<l n="110">Moxque, suis letus sumptis, redit intro quietus,</l>
+<l n="111">Nec uiolenter eum quis adit post tale tropheum.</l>
+<l n="112">Nunquam iustus ita spem ponat in hac sibi uita,</l>
+<l n="113">Nec se uirtutum credat munimine tutum,</l>
+<l n="114">Negligat ut contra uigilare nocencia monstra</l>
+<l n="115">Insidiatoris hominis magis interioris:</l>
+<l n="116">Cui ne quid possit contingere tale, quod obsit,</l>
+<l n="117">Sit racione pari catus et uigil hunc imitari.</l>
+</lg>
+</div>
+<div type="sectio" n="7">
+<head>VI. [De fure, qui radium lunae equitauit.]</head>
+<lg>
+<l n="118">DIVITIS ante fores uigilantes nocte latrones</l>
+<l n="119">Semet adhortantur, huc prorsus ut ingrediantur.</l>
+<l n="120">Quos id conari dum sensit et ista minari,</l>
+<l n="121">Clam monuit talem per fraudem collateralem,</l>
+<l n="122">Querat ut hic alte, tot opes qua repperit arte;</l>
+<l n="123">Hisque requisitus, dedit haec responsa peritus:</l>
+<l n="124">"More iuuentutis comes olim furta secutis,</l>
+<l n="125">Per radium lunae tute, quasi tramite fune</l>
+<l n="126">Qualibet a rima tecti ducebar ad ima;</l>
+<l n="127">Quo radio sursum referebam denuo cursum,</l>
+<l n="128">Diues et intactus tales plerumque per actus".</l>
+<l n="129">Huius ouans dictis, temerarius unus in istis</l>
+<l n="130">Tecta domus scandit, radioque foramina paadit,</l>
+<l n="131">Cuique manu nisus, pronus ruit intus, relisus,</l>
+<l n="132">Suppliciumque satis tantae dedit improbitatis.</l>
+<l n="133">Hac racione uides arti succumbere uires,</l>
+<l n="134">Qui fueras tantae racionis nescius ante.</l>
+</lg>
+</div>
+<div type="sectio" n="8">
+<head>VII. [De fraudulento, qui sua fraude decipitur.]</head>
+<lg>
+<l n="135">BINI collegae parili duo dolia lege</l>
+<l n="136">Distribuunt lentis, racione sed impare mentis,</l>
+<l n="137">Alter ut aequalis sua pars foret atque sodalis,</l>
+<l n="138">Alter ut excedat solitaque cupidine ledat;</l>
+<l n="139">Deque sua parte clam iecit in illius arte,</l>
+<l n="140">Vasque suo texit uelamine sicque recessit,</l>
+<l n="141">Rursus ut huc tandem uenientibus hic ad eandem</l>
+<l n="142">Cercior accedat, socio pars altera cedat.</l>
+<l n="143">Quo uir ut accessit simplex, dum talia nescit,</l>
+<l n="144">Vas uidet addictum sibi ueste sodalis amictum;</l>
+<l n="145">Quod factum digna quia credit et arte benigna,</l>
+<l n="146">Cogitat, unde quidem par reddere possit eidem.</l>
+<l n="147">Ergo suae testae detracta preside ueste,</l>
+<l n="148">Texit amore pari uas inde sodalis auari;</l>
+<l n="149">Quod dum nesciret, parat improbus, huc ut abiret,</l>
+<l n="150">Speque sui signi breuior pars accidit illi.</l>
+<l n="151">Quisque tuis gaudes sociis pretendere fraudes,</l>
+<l n="152">Id tibi contingat, quod ficta parabola signat!</l>
+<l n="153">Inpactus pici, uulgo solet utpote dici,</l>
+<l n="154">Omne retorquetur, quodcumque dolare uidetur.</l>
+</lg>
+</div>
+<div type="sectio" n="9">
+<head>VIII. [De simia, que secare uoluit.]</head>
+<lg>
+<l n="155">STARET in arbusto dum simia more uetusto,</l>
+<l n="156">Arte uidet serrae pro consuetudine terrae</l>
+<l n="157">Grande procul scindi robur super ardua Pindi:</l>
+<l n="158">Protinus affectat, dum tale quid inuida spectat;</l>
+<l n="159">Cominus accessit, mox sector ut inde recessit,</l>
+<l n="160">Incubuitque super temptatque, quod hic quoque nuper,</l>
+<l n="161">Dumque sedendo secat lignum, quod forte patebat,</l>
+<l n="162">Testiculos rima concluserat eius in ima.</l>
+<l n="163">Quod cum nesciret, sectorque repente ueniret,</l>
+<l n="164">Surgere conatur; sed rimula clausa moratur.</l>
+<l n="165">Huius namque modi specie se nescia prodi,</l>
+<l n="166">Sic inopinato perimi nec credula fato,</l>
+<l n="167">Proicie[n]s extra cuneum, femur angit et exta,</l>
+<l n="168">Liquerat inmissum quem truncum sector in ipsum.</l>
+<l n="169">Cuius opus stultum rediens ne linquat inultum,</l>
+<l n="170">Verbere cum uerbis super hanc his instat acerbis:</l>
+<l n="171">"Dic, age: qua causa sic sunt tua uiscera clausa?</l>
+<l n="172">Non est naturae, tibi sint ut talia curae".</l>
+<l n="173">Tristis ad hec infit: "Mea me demencia strinxit,</l>
+<l n="174">Tale per inuentum dum facta relinquo parentum".</l>
+<l n="175">Prouidus accuret sibi lector, ut ista figuret</l>
+<l n="176">Officiumque sequi naturae, iuris et aequi;</l>
+<l n="177">Sitque dehinc cure patrum sibi uiuere iure,</l>
+<l n="178">Ne cupidus sector, hominumque sub infima uector,</l>
+<l n="179">Intra scissuras solitas nos claudere curans,</l>
+<l n="180">Callidus illudat, sub Tartara nosque retrudat</l>
+<l n="181">Suppliciis dignis astrictos uindicis ignis,</l>
+<l n="182">Quo male gestorum nos sero denique morum</l>
+<l n="183">Penitet, et frustra, digressos lege uetusta.</l>
+</lg>
+</div>
+<div type="sectio" n="10">
+<head>IX. [De duobus ursis et rege eorum.]</head>
+<lg>
+<l n="184">GRATOS esse parum coram se rege ferarum</l>
+<l n="185">Sunt duo conquesti nimis ursi, mutuo mesti.</l>
+<l n="186">Cui sint ut cari, ceperunt talia fari,</l>
+<l n="187">Maior, ut est moris, factus suadela minoris:</l>
+<l n="188">"Cur non eniti uolumus famulamine miti,</l>
+<l n="189">Simus ut huic grati, iubet ad quaecumque, parati?"</l>
+<l n="190">Quem minor hortatur, ne quid sibi tale loquatur:</l>
+<l n="191">"Propria sectemur magis huic quam sic famulemur".</l>
+<l n="192">Maior, ut ignauus, nequiquam talia suasus</l>
+<l n="193">Instat, ut e cunctis, fuerant tunc que sibi, iunctis</l>
+<l n="194">Equalis, librae sub pondere, pars sit utrique.</l>
+<l n="195">Qua minor accepta, letus redit in sua septa,</l>
+<l n="196">Integra seruando sua semper et amplificando.</l>
+<l n="197">Maior, collegis ut par sit ad omnia regis,</l>
+<l n="198">Quicquid habet census, dat eis sicut intimus eius,</l>
+<l n="199">Plus aliis factus sibi consiliarius aptus.</l>
+<l n="200">Ob quam rem miram gregis istius unus, in iram</l>
+<l n="201">Actus, torquetur, quod sic nouus ursus ametur;</l>
+<l n="202">Quem nimis astutum perhibent sic esse locutum:</l>
+<l n="203">"Proximus est, o rex, homini magis austure sorex;</l>
+<l n="204">Hunc tamen inuentum studet ocius esse peremptum.</l>
+<l n="205">Accipitrem blando moderamine nutrit ouando</l>
+<l n="206">Atque manu missum reuocat cito nutibus ipsum".</l>
+<l n="207">Ceperat interea bos hac mugire platea.</l>
+<l n="208">Qua nouitate soni prius hac regione leoni</l>
+<l n="209">Prorsus inaudita, pelli timet arce potita.</l>
+<l n="210">Ne formidandum sit ob hec sibi uel dubitandum,</l>
+<l n="211">Admonet ursus herum tali sub ymagine rerum:</l>
+<l n="212">"Vis metuenda parum, uox est ubi tanta minarum.</l>
+<l n="213">Arbore suspensus uter olim, flamine tensus,</l>
+<l n="214">Vt terreret aues, crepitus iactabat inanes.</l>
+<l n="215">Hic quoque fit terror uulpi, dum nescit, et error;</l>
+<l n="216">Quem pede dum tangit sollers et dentibus angit,</l>
+<l n="217">Intus inanescit, uis illa tumoris ut exit".</l>
+<l n="218">Cui non credenti regnoque sibique timenti,</l>
+<l n="219">Vrso dante fidem, bos supplex ducitur idem.</l>
+<l n="220">Cui tam sincere studuit per cuncta placere,</l>
+<l n="221">Ne comes huic rursus foret iste miserrimus ursus,</l>
+<l n="222">Quodque fuit peius, complexibus excidit eius.</l>
+<l n="223">Victus ad extremum per tanta pericula rerum,</l>
+<l n="224">Se doluit frustra liquisse domestica lustra,</l>
+<l n="225">Denique certatim satagit sua commoda statim,</l>
+<l n="226">Ad modicum factus par fratris et ipsius actus.</l>
+<l n="227">[V]t fore discatis contenti iure paratis,</l>
+<l n="228">Haec uos ursorum doceant figmenta duorum,</l>
+<l n="229">Ne, quae sunt extra, faciant uos linquere uestra.</l>
+</lg>
+</div>
+<div type="sectio" n="11">
+<head>X. [De columba, mure, coruo, testudine et capreolo.]</head>
+<lg>
+<l n="230">SVMMA columbarum, licet in grege dux sit earum,</l>
+<l n="231">Rite per antiquum murem sibi faecit amicum.</l>
+<l n="232">Que uelut incaute legerent dum semina caute,</l>
+<l n="233">Arte solo iactis cohibentur retibus artis;</l>
+<l n="234">Cumque laborarent, ut se simul inde leuarent,</l>
+<l n="235">Antra petunt muris quodam sub cespite ruris.</l>
+<l n="236">Quas ibi mus uolui miserans, parat inde resolui,</l>
+<l n="237">Cassibus abrosis solito sibi more dolosis.</l>
+<l n="238">Qua specie facti coruus testudoque capti,</l>
+<l n="239">In supradicti sunt federe soricis icti.</l>
+<l n="240">His simul unitis, datur huic id soluere litis:</l>
+<l n="241">Censeat ut gnarus, quid largo distet auarus,</l>
+<l n="242">Inter eos ortum, quod adhuc contingere portum</l>
+<l n="243">Non poterat tutum, fuerat nec ante solutum.</l>
+<l n="244">Hec raesponsa catus mus reddidit ille rogatus:</l>
+<l n="245">"Horrea cuiusdam cum muribus ipse quibusdam</l>
+<l n="246">Ingrediens quondam, uas plenum semine quoddam</l>
+<l n="247">Cum sociis scandi, nec erat locus hic penetrandi;</l>
+<l n="248">Pars igitur nostrum solito magis undique rostrum</l>
+<l n="249">Inprimit et mandit multoque foramine pandit.</l>
+<l n="250">Vas quoniam largi fuerat sine tegmine spargi,</l>
+<l n="251">Non fuit his menti, sed ali de uase fluenti.</l>
+<l n="252">Sic manet intactum prius in nichilumque redactum".</l>
+<l n="253">Quorum capreolus, fugiendo per auia solus,</l>
+<l n="254">Foedus init, subitusque sinit, mox rete subiuit;</l>
+<l n="255">Cumque moras uinctus pateretur longius intus,</l>
+<l n="256">Poenitet afflictum sic foedus id esse relictum.</l>
+<l n="257">Mus tamen ille uetus, sociis succurrere suetus,</l>
+<l n="258">Hunc uenatoris statuit dissoluere loris.</l>
+<l n="259">Qui, dum peruerse raptus foret ante super se</l>
+<l n="260">Dumque superbiret, quod cunctis forcior iret,</l>
+<l n="261">Iam facile captus, tam pene repente subactus,</l>
+<l n="262">Omne suum sane didicit fore robur inane.</l>
+<l n="263">Hoc tibi commentum, lector, sit ut in monimentum:</l>
+<l n="264">Sic adeo noli tibimet confidere soli,</l>
+<l n="265">Cuilibet ipse pari contempseris ut sociari,</l>
+<l n="266">Sed nec amicorum cuiquam tamen inferiorum;</l>
+<l n="267">Nam quod neglectum solet et procul esse reiectum,</l>
+<l n="268">Summam sepe satis uim continet utilitatis.</l>
+</lg>
+</div>
+<div type="sectio" n="12">
+<head>XI. [De bubonibus et coruis.]</head>
+<lg>
+<l n="269">IVNXIT eo toruos bubonibus unio corvos,</l>
+<l n="270">Vt possit dici, stabiles iam sint quod amici;</l>
+<l n="271">Sed, uelut est moris bubones noctis in horis</l>
+<l n="272">Fortiter inpelli magis ad certamina belli,</l>
+<l n="273">Arce suae sedis communis et ante quietis</l>
+<l n="274">Turpiter hos pellunt, nidos et ab arbore uellunt.</l>
+<l n="275">Sic grex coruorum superatus uiribus horum</l>
+<l n="276">Ante suum regem peciit super his sibi legem.</l>
+<l n="277">Mox percontatur rex, qualiter hos tueatur,</l>
+<l n="278">Presidio Martis uel spe cuiuslibet artis.</l>
+<l n="279">Vnus ad hoc fatur, qui doctior esse putatur:</l>
+<l n="280">"Hinc assentemur, quo non licet, ut minitemur.</l>
+<l n="281">Palma datur quando magis assentaminine blando;</l>
+<l n="282">Nam, si luctemur, superari posse ueremur.</l>
+<l n="283">Est in luctando fatum uariabile quando,</l>
+<l n="284">Et gladius nunc hinc, aliquando seuit et illinc.</l>
+<l n="285">Sepe fit, ut nostis, quod transfuga preda sit hostis.</l>
+<l n="286">Si facimus pactum, nostrum decus est male fractum;</l>
+<l n="287">Blandimenta precum uertunt in candida tetrum.</l>
+<l n="288">His reor ulcisci facti discrimina prisci".</l>
+<l n="289">Ipse dehinc coruus, leso quasi corpore prorsus,</l>
+<l n="290">Squalidus et tristis, bubonibus incipit istis,</l>
+<l n="291">Prostratus terrae, sua quaeque pudenda referre:</l>
+<l n="292">"En miserandus ego, maciae confectus et aeuo!</l>
+<l n="293">Quo michi pergendum dubito, uel quid sit agendum.</l>
+<l n="294">Quis michi tecta dabit, defectaque membra iuuabit?"</l>
+<l n="295">Cuius molliti bubones famine miti,</l>
+<l n="296">Hunc secretorum socium fecere suorum,</l>
+<l n="297">Crebroque ducebant, ubi nidificare uolebant.</l>
+<l n="298">Cumque locus criptae nulli superabilis ipse</l>
+<l n="299">Ante uideretur, uinci tamen arte docetur.</l>
+<l n="300">Quod queat ut credi, facit hic, qui presidet edi,</l>
+<l n="301">Pandit et id totum, soli quod erat sibi notum,</l>
+<l n="302">Hocque docet signo, quid agatur ab hoste maligno:</l>
+<l n="303">"Si fruticum fragmen uolucrum deduxerit agmen</l>
+<l n="304">Vnguibus aut rostris, solus patet hic ubi postis,</l>
+<l n="305">Moxque datis lignis aliis si subditur ignis,</l>
+<l n="306">Hac cadet arte doli domus ista suique coloni."</l>
+<l n="307">Credulus hic ales rediens docet ista sodales.</l>
+<l n="308">Coruorum coetus, satis hoc hortamine letus,</l>
+<l n="309">Ore ferens stramen caueae breuis ante foramen.</l>
+<l n="310">Qua simul inuenti fuerant sub nocte silenti,</l>
+<l n="311">Vssit eos digne, succenso deforis igne,</l>
+<l n="312">Indiciis horum, sic dedecus ultus auorum.</l>
+<l n="313">His decet auditis, ut micius ire uelitis</l>
+<l n="314">Hac ope uirtutis, spes est ubi nulla salutis.</l>
+<l n="315">Ne confidatis secreta, nec his retegatis,</l>
+<l n="316">Cum quibus egistis pugnae discrimina tristis!</l>
+</lg>
+</div>
+<div type="sectio" n="13">
+<head>XII. [De simia et testudinibus.]</head>
+<lg>
+<l n="317">SEDE sui regni iam simia corpore segni</l>
+<l n="318">Pulsa uagabatur, querens ubi pauper alatur.</l>
+<l n="319">Tandem, lustratis regionibus undique latis,</l>
+<l n="320">Alta petit ficus, qua uictus habetur amicus.</l>
+<l n="321">Qua uicina mari cupiens testudo cibari,</l>
+<l n="322">Quod cecidisset humi, sibimet studet anxia sumi.</l>
+<l n="323">Sic sub amore pari statuunt hac sede morari,</l>
+<l n="324">Vnanimes factae, dapis huius gaudia nactae.</l>
+<l n="325">Quam traxisse moras longae regionis ad (h)oras</l>
+<l n="326">Eius amica dolens, comitemque relinquere nolens,</l>
+<l n="327">Mittit collegam, sibi quae se nunciet egram,</l>
+<l n="328">Nec fore cuiusquam sibi spem medicaminis usquam,</l>
+<l n="329">Idque referre monet, si cor sibi simia donet,</l>
+<l n="330">Arte salutari sic se cito posse iuuari.</l>
+<l n="331">Facta dehinc tristis conchis terroribus istis,</l>
+<l n="332">Sedulitate precum rogat hanc deducere secum.</l>
+<l n="333">Quam sic hortatur, hac fraudis et arte precatur:</l>
+<l n="334">"O mi fida comes dulcisque per omnia fomes,</l>
+<l n="335">Munere cuius ego iam longo tempore dego,</l>
+<l n="336">Actenus his largis quas ficubus arbore spargis,</l>
+<l n="337">Atque tuis micis tecum refouebar amicis!</l>
+<l n="338">Haec iam sicca negat fructus, quos ferre solebat,</l>
+<l n="339">Nullaque spes uitae regione sub hac fit utrique.</l>
+<l n="340">Ad loca nostra ueni, uictus ubi dantur ameni.</l>
+<l n="341">Si uenies ergo, nostro gestabere tergo,</l>
+<l n="342">Tutaque prorsus eris, dum sic suspensa ueheris".</l>
+<l n="343">Credula promissis supra mare fertur ab ipsis;</l>
+<l n="344">Cui procul a ripa loquitur testudo perita:</l>
+<l n="345">"Vxor, amica, uetus multis iacet egra diebus;</l>
+<l n="346">Cuius erit pesti cor, ut asserit, utile uestri:</l>
+<l n="347">Quod si mittatur, languor procul inde fugatur".</l>
+<l n="348">Huic tantae fraudi quid prouida dixerit, audi:</l>
+<l n="349">"Non erat id mecum, dum sic eo per mare tecum;</l>
+<l n="350">Alta super fici quod nuper ut inscia liqui;</l>
+<l n="351">Tucius huc aeque si me reuehatis utraeque,</l>
+<l n="352">Vos sequar absque mora, repetet cor ut interiora".</l>
+<l n="353">Sic redit illa dolis, remanentibus his ibi solis.</l>
+<l n="354">Quae percontantes, cur non comitetur amantes,</l>
+<l n="355">Ceu condixerunt, delusas se doluerunt.</l>
+</lg>
+</div>
+<div type="sectio" n="14">
+<head>XIII. [De uulpe, leone et asino.]</head>
+<lg>
+<l n="356">ERRANTEM per agrum uulpes derisit onagrum,</l>
+<l n="357">Quem pro laude soni uesci dedit illa leoni;</l>
+<l n="358">Qui sit ut illusus, referam lectoris ad usus.</l>
+<l n="359">Nam cum sensisset, famis hic quod mole perisset,</l>
+<l n="360">More suo ludens, retulit sibi talia prudens:</l>
+<l n="361">"Si sine corde feram nec habentem lumina dedam,</l>
+<l n="362">Dic, si uesceris, qua me cito dante frueris?"</l>
+<l n="363">Cui cum dixisset se mandere, quaeque dedisset,</l>
+<l n="364">Protinus inpelli cor ad hoc male suasit aselli,</l>
+<l n="365">Ipsius ut blanda prece currat ad oscula danda;</l>
+<l n="366">Digna repentinae fuit huic quod causa ruinae.</l>
+<l n="367">Mox leo, consumpto iam pene cadauere cuncto,</l>
+<l n="368">Dum cor habere nequit, aures et lumina querit,</l>
+<l n="369">Subdola iam pridem uulpes que dempsit eidem.</l>
+<l n="370">Talia querenti, nec se reperisse dolenti:</l>
+<l n="371">"Non aliquem culpes", respondet subdola uulpes,</l>
+<l n="372">"Non sic deceptus, nec tam foret ultro prouectus,</l>
+<l n="373">Si supradictorum frueretur quolibet horum".</l>
+<l n="374">Nouerit ille sibi solummodo talia scribi,</l>
+<l n="375">Mente quidem captum quem constat ad utile factum;</l>
+<l n="376">Quem si forte peti contingat ymagine leti,</l>
+<l n="377">Si cor inanescat, aures oculusque patescat,</l>
+<l n="378">Sub specie pacis ne corruat arte fugacis.</l>
+</lg>
+</div>
+<div type="sectio" n="15">
+<head>XIV. [De uulpe et leone.]</head>
+<lg>
+<l n="379">MONS erat ad pastus animalibus uber et aptus;</l>
+<l n="380">Sed dominantis heri datur hunc uis tanta tueri,</l>
+<l n="381">Prosit ut omnino generi nichil inde ferino.</l>
+<l n="382">His obstante bonis dicione metuque leonis,</l>
+<l n="383">Quo terrore ferae metuentes prorsus egere</l>
+<l n="384">Perpetuoque pati uictus sibi dampna negati,</l>
+<l n="385">Quaque die dandam statuunt sibi mutuo quandam</l>
+<l n="386">Tocius esse gregis pro tanti numine regis.</l>
+<l n="387">Forte die quadam uulpes ait: "En ego uadam;</l>
+<l n="388">Idque licet nolim, quoniam sors obtulit olim,</l>
+<l n="389">Protinus inpendam me morsibus eius edendam".</l>
+<l n="390">Que dum sic iret, quo pacto fallere quiret,</l>
+<l n="391">Hunc meditatur herum solita uertigine rerum,</l>
+<l n="392">Huicque propinquando fert talia famine blando:</l>
+<l n="393">"Huc ego mittebar, ueluti pro sorte uidebar</l>
+<l n="394">Iussa, ferens mecum censum, dare quem fuit aequum,</l>
+<l n="395">Scilicet agnellum pinguem satis atque tenellum;</l>
+<l n="396">Quem leo, predo ferox, rapuit michi, maximus heros,</l>
+<l n="397">Meque renitentem, sibi nec parere uolentem</l>
+<l n="398">Non sine tormento laniauit dente cruento;</l>
+<l n="399">Sed uulpina caro gustu quia fetet amaro,</l>
+<l n="400">Hanc post uindictam me deserit utpote uictam".</l>
+<l n="401">Quod ratus ulcisci leo dedecus, haec ait ipsi:</l>
+<l n="402">"Dic, rogo, si nosti, locus est ubi cercior hosti".</l>
+<l n="403">"Ecce lacuna uetus", uulpes ait, "est ubi suetus,</l>
+<l n="404">Hunc ubi predonem poteris punire leonem".</l>
+<l n="405">Cumque propinquaret lacui, quo dicta probaret,</l>
+<l n="406">Hunc putat introrsum, sua dum nat ymago deorsum.</l>
+<l n="407">Inde nec impune petit impiger ima lacunae,</l>
+<l n="408">Sed racione perit, dum rem sub ymagine querit.</l>
+<l n="409">Sic euaserunt animalia, quod timuerunt,</l>
+<l n="410">Vulpis et hoc sensu sunt omnia libera censu.</l>
+<l n="411">Ad dominantis (h)onus ad danda tributaque pronus</l>
+<l n="412">Amodo quisquis eris, quid agas, hac arte doceris;</l>
+<l n="413">Nam si quid molis pateris, quod pendere nolis,</l>
+<l n="414">Caucius est astu quam te defendere fastu.</l>
+</lg>
+</div>
+<div type="sectio" n="16">
+<head>XV. [De rege et duobus pulicibus.]</head>
+<lg>
+<l n="415">CESARIS in lecto, niueo uelamine tecto,</l>
+<l n="416">Sexquipedem letum perhibent requiescere suetum,</l>
+<l n="417">Sanguine cuius ali quem mos erat absque sodali.</l>
+<l n="418">Qui tantum uiuum metuens contingere diuum,</l>
+<l n="419">Menbra iacentis heri lingebat acumine leni.</l>
+<l n="420">Gaudia tanta pulex fore maxima commoda ducens,</l>
+<l n="421">Postulat, temporum socius sit ut ipse bonorum.</l>
+<l n="422">"Condicione pari potes", hec ait, "ipse morari."</l>
+<l n="423">Qua sibi lege data, fruitur stacione rogata.</l>
+<l n="424">Intrat nocte thorum posthac rex nescius horum;</l>
+<l n="425">Lenis ut inprimis uenis sopor influit imis,</l>
+<l n="426">Inde pulex mordax, magis irrequietus et audax,</l>
+<l n="427">Corpus obit rostro, tectum regale sub ostro,</l>
+<l n="428">Tamque frequens seuit, dum somnum prorsus ademit.</l>
+<l n="429">Expulit a tergo rex pallia protinus ergo;</l>
+<l n="430">His procul excussis, astantibus ilico iussis,</l>
+<l n="431">Retro dedit saltum nouus incola, lapsus in altum;</l>
+<l n="432">Est tamen inuentus pedo, pro consorte peremptus.</l>
+<l n="433">Sic tandem letus rex et pro uelle quietus</l>
+<l n="434">Somnum rursus init, procul hinc ferus hostis ut iuit.</l>
+<l n="435">Discat ad hoc mitis cupidum contempnere litis,</l>
+<l n="436">Aequus et est, si quis caueat, sicut hospes iniquis,</l>
+<l n="437">Ne simul utcumque perimi contingat utrumque</l>
+<l n="438">Suppliciis dignis pro factis forte malignis.</l>
+</lg>
+</div>
+<div type="sectio" n="17">
+<head>XVI. [De coruo et angue.]</head>
+<lg>
+<l n="439">ANGVIS erat suetus corui consumere foetus;</l>
+<l n="440">A quo se dampno nullo cohibebat in anno.</l>
+<l n="441">Quod dum tale pati grauis esset sarcina patri,</l>
+<l n="442">Luminibus tandem ratus est priuaret ut anguem,</l>
+<l n="443">Vel dum dormiret, aliter si forte nequiret.</l>
+<l n="444">Cuius uir quidam tantam compescuit iram,</l>
+<l n="445">Dum presensisset, temptare quod id uoluisset;</l>
+<l n="446">Sicque dehortatur, ne tale quid aggrediatur:</l>
+<l n="447">"Quod reputas, durum nimis est et inane futurum,</l>
+<l n="448">Ne paciaris idem, quod auis temeraria pridem,</l>
+<l n="449">Cuius ad exemplum sibi precipit esse cauendum.</l>
+<l n="450">Victus ad extremum maciae segnisque per euum</l>
+<l n="451">Scorpio, capturae spe deficiente future,</l>
+<l n="452">Cogitat, ut saltem uiuat per quamlibet artem.</l>
+<l n="453">Continuos pisces, ut alatur, fallere gliscens,</l>
+<l n="454">His, sicut antique licet, insidiatur unique.</l>
+<l n="455">Vt malefactorum se poenituisse priorum</l>
+<l n="456">Proderet, astutus sic est ex more locutus:</l>
+<l n="457">"Tempus adest dici, quod uobis prosit, amici.</l>
+<l n="458">Cras piscatores per cunctas has regiones,</l>
+<l n="459">Se uos capturos minitantes, constat ituros;</l>
+<l n="460">Nec uestrum rimis sic quisque latebit in imis,</l>
+<l n="461">Vt piscatorum laqueos euadat eorum.</l>
+<l n="462">Vt tuti sitis mecumque uenire uelitis,</l>
+<l n="463">In terram tutam facili uos tramite ducam;</l>
+<l n="464">Vosque meo collo duo nunc, simul et duo, tollo."</l>
+<l n="465">Quos ita ducendo, sic semper et hos comedendo,</l>
+<l n="466">Deliciis magnis hac uixit fraude tot annis.</l>
+<l n="467">Tum uolucrum quedam sectari nescia predam,</l>
+<l n="468">Vnguibus et pennis ac toto corpore segnis,</l>
+<l n="469">Sic se sustolli prece flagitat inuida molli.</l>
+<l n="470">Quam patulis chelis precibus tulit eius anhelis;</l>
+<l n="471">Cumque lacum quendam, quo se putat esse ferendam,</l>
+<l n="472">Tanti latronis procul aspexisset in (h)oris,</l>
+<l n="473">Ossaque cum spinis quam plura iacere sub imis,</l>
+<l n="474">Se metuente mori, cum sit locus ipse timori,</l>
+<l n="475">Incumbens hosti, laniabat acumine rostri;</l>
+<l n="476">Mox sed ab obsceno cadit ipsius icta ueneno:</l>
+<l n="477">Hostis it illesus, uolucer perit ipse comesus.</l>
+<l n="478">Tale quod exemplum tibi, corue, sit ut documentum,</l>
+<l n="479">Quo punire modo ualeas tua pignora, prodo:</l>
+<l n="480">Quemlibet ornatum uideas, ubicumque paratum,</l>
+<l n="481">Qui tamen ore geri bene possit et usque uideri,</l>
+<l n="482">Prouidus assumens planumque per aera ducens,</l>
+<l n="483">Ad loca iactabis serpentis et inde uolabis".</l>
+<l n="484">Quod cum fecisset, post hunc speculator et isset,</l>
+<l n="485">Hoc ornamento sumpto, redit, angue perempto,</l>
+<l n="486">Suauiter antiquum coruum sic ultus amicum.</l>
+<l n="487">[Qu]isquis erit lector, uitae sit ut amodo rector,</l>
+<l n="488">Exteriora legat, sua semper et intima querat</l>
+<l n="489">Et, quacumque uia ualet, instet in allegoria,</l>
+<l n="490">Quae uinci monstrat leuius racione, quod obstat,</l>
+<l n="491">Inmoderatarum quam garrulitate minarum.</l>
+</lg>
+</div>
+<div type="sectio" n="18">
+<head>XVII. [De uiro et uase olei.]</head>
+<lg>
+<l n="492">VXOR ab antiquo fnit infoecunda marito.</l>
+<l n="493">Mesticiam cuius cupiens lenire uir huius,</l>
+<l n="494">His blandimentis solatur tristia mentis:</l>
+<l n="495">"Cur sic tristaris lamentis, uxor, amaris?</l>
+<l n="496">Pulchrae prolis eris satis amodo munere felix".</l>
+<l n="497">Pro nichulo ducens hec coniux talia prudens,</l>
+<l n="498">His uerbis plane, quod ait uir, monstrat inane:</l>
+<l n="499">"Rebus inops quidam, fatuumque plus tibi dicam,</l>
+<l n="500">Vas olei plenum, quod longum retro per euum</l>
+<l n="501">Legerat orando, loca per diuersa uagando,</l>
+<l n="502">Fune ligans arto, tecti suspendit in alto,</l>
+<l n="503">Dum prestolatur tempus, quo pluris ematur,</l>
+<l n="504">Quo locupletari se sperat et arte beari.</l>
+<l n="505">Talia dum captat, hec stultus inania iactat:</l>
+<l n="506">"Ecce potens factus, fuero dum talia nactus!</l>
+<l n="507">Vinciar uxori, quantum queo, nobiliori;</l>
+<l n="508">Tunc sobolem gignam, se meque per omnia dignam,</l>
+<l n="509">Cuius opus morum genus omne preibit auorum.</l>
+<l n="510">Cui nisi tot uitae fuerint insignia rite,</l>
+<l n="511">Fustis hic absque mora feriet caput eius et ora".</l>
+<l n="512">Quod dum narraret, dextramque minando leuaret,</l>
+<l n="513">Vt percussisset puerum, quasi presto fuisset,</l>
+<l n="514">Vas in predictum manus inscia dirigit ictum,</l>
+<l n="515">Seruatumque sibi uas ilico fregit oliui,</l>
+<l n="516">Sic inopinatum deflens miserabile fatum:</l>
+<l n="517">"Heu! quid inops egi? quo memet opesque redegi?</l>
+<l n="518">Quos male tractaui, dum nescius ista putaui,</l>
+<l n="519">Stulticiaeque minae sunt huius causa ruinae".</l>
+<l n="520">Quod uir ut audiuit, surrexit et obuius iuit,</l>
+<l n="521">Verberet ut sponsam fari sibi taliter ausam.</l>
+<l n="522">Que mox hunc digne percussit uerbere linguae:</l>
+<l n="523">"Haec tua te multum monstrat presumpcio stultum.</l>
+<l n="524">Ante cecidisti, qui me tam uulnere tristi,</l>
+<l n="525">Quam uestigares, quod in hoc tibi, stulte, notares.</l>
+<l n="526">En pacior, muri domini quod tempore duri</l>
+<l n="527">Contigit insonti, perimit quem uerbere conti.</l>
+<l n="528">Cuius in ede nigrum perhibent habitasse chelidrum,</l>
+<l n="529">Indidit, ut credo, cui nomen et ipsa nigredo;</l>
+<l n="530">Scandere qui suerat puerum, quem mater alebat.</l>
+<l n="531">Quo mus inuento, superastat dente cruento;</l>
+<l n="532">Protinus exanguis perit eius morsibus anguis</l>
+<l n="533">Filioli cedem genitor putat, intrat ut edem,</l>
+<l n="534">Morte ratus dignum per sanguinis hunc fore signum;</l>
+<l n="535">Menbraque frustatim iacit extra limina statim.</l>
+<l n="536">Sed postquam sciuit, soboles quoniam sua uiuit,</l>
+<l n="537">Indoluit prorsus, facinus quod id esset adorsus.</l>
+<l n="538">Tandem correptus racionibus his uir ineptus,</l>
+<l n="539">Sensit in exemplis mulieris tam sapientis,</l>
+<l n="540">Insciciae quantae tempus censere sit ante,</l>
+<l n="541">Vanaque sectari, sectandaque non meditari,</l>
+<l n="542">Ac nisi post culpam de quoquam sumere mulctam.</l>
+</lg>
+</div>
+<div type="sectio" n="19">
+<head>XVIII. [De mure et gatto.]</head>
+<lg>
+<l n="543">QVA disiungatur uel qua racione iu[n]gatur</l>
+<l n="544">Fedus amicorum, rex quendam phylosophorum</l>
+<l n="545">Consulit, ut gnarum rerum specialiter harum.</l>
+<l n="546">Pectore prudenti cui rettulit ista petenti:</l>
+<l n="547">Sunt contra morem, simulant qui pacis amorem,</l>
+<l n="548">Rebus cepta malis cum sit dilectio talis.</l>
+<l n="549">Mus colitur gatto, sed ad hoc, ut tempore capto</l>
+<l n="550">Hac specie pacis sit preda cibusque rapacis.</l>
+<l n="551">Cuius dum fauces artaret callidus auceps</l>
+<l n="552">Insitus et reti foret in discrimine leti,</l>
+<l n="553">Accedens iuxta, mus temptat soluere frustra;</l>
+<l n="554">Nam mustela retro stat buboque lumine tetro,</l>
+<l n="555">Quos constat uere mures ex more timere.</l>
+<l n="556">Gattus, ut antiquos muris uidet hos inimicos</l>
+<l n="557">Eius ad interitum iuxta concurrere ritum,</l>
+<l n="558">Supplex implorat, ueniens ut recia rodat:</l>
+<l n="559">Si foret exclusus, fieret sibi maximus usus.</l>
+<l n="560">Famine quem blando permulcet talia fando:</l>
+<l n="561">"Que nocitura times, ut, amice, pericula uites?</l>
+<l n="562">Ore meo ducam te leniter, utpote ludam,</l>
+<l n="563">Nec paciare mali quicquam gestamine tali.</l>
+<l n="564">Id nam spectantes, raptores te prope stantes,</l>
+<l n="565">Vt iam desperent, dum sic portabere, cedent".</l>
+<l n="566">Quod mus dum credit, laqueos ex more peredit,</l>
+<l n="567">Liber et exiuit mox gattus, ut ante petiuit,</l>
+<l n="568">Impaciensque more murem complectitur ore.</l>
+<l n="569">Qui cum clamaret, grauiter quia se cruciaret,</l>
+<l n="570">Respondit gattus, id agat quod amore coactus</l>
+<l n="571">Iuxta promissum; se ledere denegat ipsum,</l>
+<l n="572">Excusans tali sese racione sodali:</l>
+<l n="573">"Quid me causaris? de dentibus ipse queraris,</l>
+<l n="574">A quibus artari te constat et excruciari.</l>
+<l n="575">Numquid habent dentes aures oculosque patentes?</l>
+<l n="576">Aure trahant questus, quos iactas pectore mestus.</l>
+<l n="577">Dentibus ecce feris iam protinus excrucieris</l>
+<l n="578">Inque meum uentrem duceris, dente carentem!"</l>
+<l n="579">Talia dicendo, miserum suffocat edendo.</l>
+<l n="580">Arte doli tanti perit hic confisus amanti.</l>
+<l n="581">Spernite, lectores, tales simulantis amores,</l>
+<l n="582">Pollicitis oris, quamuis uideantur amoris,</l>
+<l n="583">Nec confidatis, ne forte per hoc pereatis.</l>
+<l n="584">Verba quidem mellis sunt plena, sed intima fellis,</l>
+<l n="585">In quibus est nusquam fidei spes certa quibusquam;</l>
+<l n="586">His qui confidit, mus dictus ut ante, peribit.</l>
+</lg>
+</div>
+<div type="sectio" n="20">
+<head>XIX. [De uiro, dracone et simia.]</head>
+<lg>
+<l n="587">VT cesset queri, melius quid ubique uideri</l>
+<l n="588">Viuentum possit, peiusque quid omnibus obsit,</l>
+<l n="589">Fabula philosophi liquido manifestat Esopi.</l>
+<l n="590">In qua monstratur, homo sepe quod inueniatur</l>
+<l n="591">Deterior brutis, proprie magis atque salutis</l>
+<l n="592">Inmemor, auctoris curaeque fuisse minoris;</l>
+<l n="593">Idque docet uerum ficta sub ymagine rerum.</l>
+<l n="594">Per nemorum sentes draco, simia, uir fugientes,</l>
+<l n="595">Ictu fortunae cecidere sub ima lacunae.</l>
+<l n="596">Quos ubi uenator, loca tunc secus ipsa uiator,</l>
+<l n="597">Forte sub inmundo stratos uidet esse profundo,</l>
+<l n="598">Tantae molis onus sursum leuat ilico pronus,</l>
+<l n="599">Incolumes extra deducens remige dextra.</l>
+<l n="600">Protinus emersi, sunt in sua quique reuersi.</l>
+<l n="601">Vt nemus intret idem, posthac contingit eidem</l>
+<l n="602">Cum canibus rursum procul indagantibus ursum.</l>
+<l n="603">Cui spe uenanti, famis anxietate uaganti,</l>
+<l n="604">Mel tulit inuentum, quod dulce sit huic alimentum,</l>
+<l n="605">Pro benefactorum uice simia preteritorum;</l>
+<l n="606">Duxit et ore draco gemmis auroque meraco</l>
+<l n="607">Ornatum sertum, sibi regis in arce repertum.</l>
+<l n="608">Quod uir ut hic dignus sumpsit memorabile pignus,</l>
+<l n="609">Indicat huic fabro, puteo quem traxit ab atro,</l>
+<l n="610">Namque ferebatur, catus inde quod hic habe[b]atur.</l>
+<l n="611">Cuius amore pari se postulat arte leuari.</l>
+<l n="612">Nam, quoniam prisci facti putat hunc reminisci</l>
+<l n="613">Et meminit, quantae fidei sibi per nemus ante</l>
+<l n="614">In sua uota fere, quas iuuerat, ultro fuere,</l>
+<l n="615">Auxiliatorem sibi credidit hunc meliorem;</l>
+<l n="616">Cui memorabat, uti fuit eius presto saluti.</l>
+<l n="617">Quo faber inspecto regisque per atria uecto,</l>
+<l n="618">Asserit obnixe, diadema quod abstulit ipse.</l>
+<l n="619">Cuius rex uerbis, furiis accensus, acerbis</l>
+<l n="620">Iussit, ut est moris, furem concidere loris;</l>
+<l n="621">Cumque diu cesus sic esset et undique lesus,</l>
+<l n="622">Se petit audiri post facti uerbera diri.</l>
+<l n="623">Narrat et exsanguis, sibi qualiter id tulit anguis,</l>
+<l n="624">Tocius atque rei seriem nomenque diei,</l>
+<l n="625">Quem stupet inmiti sibi tam nunc mente reniti,</l>
+<l n="626">Et dolet infecti furti se crimine plecti.</l>
+<l n="627">Cuius onus colli dissoluunt hac precae molli.</l>
+<l n="628">Quem rex, ceu norat meruisse, decenter honorat,</l>
+<l n="629">Aurificem dandum precepit et ad cruciandum,</l>
+<l n="630">Vt falsi testis det penas pro male gestis.</l>
+<l n="631">Quisquis enim fodit foueam, quem subdolus odit,</l>
+<l n="632">Atque repentinam parat huic inferre ruinam,</l>
+<l n="633">Iuxta psalmistam foueam prius incidit istam,</l>
+<l n="634">Per quam punitum constat scelus ante cupitum.</l>
+</lg>
+</div>
+<div type="sectio" n="21">
+<head>XX. [De fure in testimonium arborem inuocante.]</head>
+<lg>
+<l n="635">CVM duo uicini foderent secus arua Ticini,</l>
+<l n="636">His auri plenum casus patefaecit aenum.</l>
+<l n="637">Qui minor est horum, nituit spectamine morum;</l>
+<l n="638">Alter ad omne scelus fraudis fore fertur anhelus.</l>
+<l n="639">Hic reputans secum, collegam fallat at aequum.</l>
+<l n="640">Vota sui cordis tegit hoc sub tegmine fraudis:</l>
+<l n="641">"Infodiamus humi noti sub cespite dumi,</l>
+<l n="642">Quicquid fortuna tribuente recepimus una".</l>
+<l n="643">Mox id ut utrisque placuit, redit in sua quisque.</l>
+<l n="644">Callidus, huc docte ueniens ea tollere nocte,</l>
+<l n="645">Gesserat ex toto, socio procul inde remoto.</l>
+<l n="646">Mane dehinc facto, sic secum tempore pacto</l>
+<l n="647">Mitis adhortatur, communiter huc ut eatur.</l>
+<l n="648">Quo dum uenissent, id munus ut inde tulissent,</l>
+<l n="649">Vndique lustrando, telluris et ima cauando,</l>
+<l n="650">Se male deceptos deflent, nichul intus adeptos;</l>
+<l n="651">Quique fuit tantae fraudis sibi conscius ante</l>
+<l n="652">Inuidieque neuo primo maculatus ab aeuo,</l>
+<l n="653">Inposuit fratri furti scelus omne patrati,</l>
+<l n="654">Quodque sibi prorsus hic nocte tulisse sit ausus.</l>
+<l n="655">Cumque repugnaret, sub iudice seque rogaret</l>
+<l n="656">Leniter audiri, scelus hoc et utrimque requiri,</l>
+<l n="657">Maior eum natu, proprio cogente reatu,</l>
+<l n="658">Arguit indigne sceleris fraudisque malignae.</l>
+<l n="659">Cui sic respondit, mox talia censor ut audit:</l>
+<l n="660">"Dic michi, si testis sit quislibet his male gestis".</l>
+<l n="661">Ille uir haud aequus aurique cupidine cecus:</l>
+<l n="662">"Haec" ait, "arbor erit testis, qui talia querit,</l>
+<l n="663">Tegmine sub cuius uas auri teximus huius.</l>
+<l n="664">Huc proficiscamur, si uis, ut id experiamur".</l>
+<l n="665">Huius enim rixae fuerat quia prescius ipse,</l>
+<l n="666">Arbor et introrsum summo tenus usque deorsum</l>
+<l n="667">Tota putrescebat medioque foramen habebat,</l>
+<l n="668">Eius in interna concluserat ante cauerna,</l>
+<l n="669">Queque rogaretur, qui falso testificetur.</l>
+<l n="670">Huc ad conflictum properant, erat utpote dictum.</l>
+<l n="671">Hac ope munitus, hac semper et arte potitus,</l>
+<l n="672">Perfidus ut primum uenit arboris huius ad imum,</l>
+<l n="673">Dissimulando rogat, scelus arbor ut hoc sibi prodat.</l>
+<l n="674">His puer inclusus perhibetur uocibus usus:</l>
+<l n="675">"Aeris hic inuenti socius tibi nocte silenti</l>
+<l n="676">Improbus huc uenit, clam prorsus et illud ademit".</l>
+<l n="677">His ait auditis mentis uir ad omnia mitis:</l>
+<l n="678">"Crimen ut hoc fraudis pateat, quod taliter audis,</l>
+<l n="679">Arbiter, obiectum michi fac, quod cogito, rectum:</l>
+<l n="680">Hoc sit ut arbustum flammis ultricibus ustum".</l>
+<l n="681">Quod cum iussisset flammas circumque tulisset:</l>
+<l n="682">"Quis" ait, "iste furor? pater, huc ades! intus aduror".</l>
+<l n="683">Mox pater et natus, censore iubente, crematus</l>
+<l n="684">Iure dat has penas, statuit quia sic alienas.</l>
+<l n="685">Sic qui uicinum sibi quemlibet aut peregrinum</l>
+<l n="686">Ledere conatur, ius contra fasque minatur,</l>
+<l n="687">Se grauiore peti discat discrimine leti,</l>
+<l n="688">Vt uice, qua mensus fuerat, sit et ipse remensus.</l>
+</lg>
+</div>
+<div type="sectio" n="22">
+<head>XXI. [De lepore, gatto et pardo.]</head>
+<lg>
+<l n="689">FORTE specum quandam lepus olim nactus amandam,</l>
+<l n="690">Vespere iam facto, subit hanc procul hospite gatto.</l>
+<l n="691">Quo solitum iuxta repetente domestica lustra,</l>
+<l n="692">Ante sui postis stat limen, ut obruat hostis,</l>
+<l n="693">Nec parcens irae uetat hunc sua tecta subire.</l>
+<l n="694">Sic altercantes, sibi sepe diuque minantes,</l>
+<l n="695">Constituere queri sub pardo, iudice ueri,</l>
+<l n="696">Cuius censurae statuunt se subdere iure,</l>
+<l n="697">His utriusque minis stabilis quia mutuo finis</l>
+<l n="698">Nullus habebatur, requies nec certa dabatur.</l>
+<l n="699">Legis enim rectae fuit eius uita senectae;</l>
+<l n="700">Et licet hoc pardus sit tempore corpore tardus,</l>
+<l n="701">Calliditate uiget nec mentis acumine friget.</l>
+<l n="702">Vt ueniunt, cuncta referunt, lis unde sit orta.</l>
+<l n="703">Quos hic affatur, dum sic censere rogatur:</l>
+<l n="704">"Querite censorem, quem constat ad hoc meliorem;</l>
+<l n="705">Namque per etatem quemquam non iudico fratrem;</l>
+<l n="706">Factus et antique monachus pro crimine uitae,</l>
+<l n="707">Carnes detestor, foliis et gramine uescor;</l>
+<l n="708">Vsque sub occasum solis nichil intrat omasum.</l>
+<l n="709">Crede michi, tantum comedo, quod sit sacrosanctum,</l>
+<l n="710">Ac michi dicendi datur hora modusque tacendi.</l>
+<l n="711">Luminis effectus minuit michi longa senectus,</l>
+<l n="712">Cui solet appendi uictus sub tempus edendi;</l>
+<l n="713">Meque potestatis propriae non esse sciatis,</l>
+<l n="714">Sed dominantis heri sub iure iugoque teneri".</l>
+<l n="715">Tunc lepus et gattus: "Quia sic", ait, "est tuus actus,</l>
+<l n="716">Venimus huc ad te, liti modus hinc sit ut apte".</l>
+<l n="717">Ille suis tegnis non quemquam fallere segnis,</l>
+<l n="718">Indoluisse datur super his, pius ut uideatur,</l>
+<l n="719">Instat et incautis uerbis ad talia comptis;</l>
+<l n="720">Intus enim pungunt cum uerba, forinsecus ungunt:</l>
+<l n="721">"Cernitis, ut dixi, iam iam mea menbra fatisci;</l>
+<l n="722">Huius et, ut scitis, nimis impar sum modo litis.</l>
+<l n="723">To[r]tus et obtusus stat nostri corporis usus;</l>
+<l n="724">Sensibus utatur qui talibus, ille petatur:</l>
+<l n="725">Demus in amplexus uestros tamen ante recessus,</l>
+<l n="726">Nosque salutemus et ad oscula danda paremus.</l>
+<l n="727">Sicque ualedicto, me protinus ite relicto!"</l>
+<l n="728">Mox amplexantes semet, sed et oscula dantes,</l>
+<l n="729">Pacis in hoc signo perierunt dente maligno,</l>
+<l n="730">Stulticiaeque ferunt penas, quas tunc meruerunt.</l>
+<l n="731">Cognita stultorum post talia facta duorum,</l>
+<l n="732">Cui non est curae, sit in his uis quanta figurae,</l>
+<l n="733">Se quoque seduci sciat hac sub ymagine fuci,</l>
+<l n="734">Condicione pari dignus quandoque necari.</l>
+</lg>
+</div>
+<div type="sectio" n="23">
+<head>XXII. [De camelo, coruo, lupo, ursa et leone.]</head>
+<lg>
+<l n="735">PRINCIPIS ignari nimium camelus auari</l>
+<l n="736">Ferre uerebatur sibi ius graue, qui dominatur,</l>
+<l n="737">Spe breuiore boni cupiens seruire leoni</l>
+<l n="738">Inferioris heri quam comptus honore uideri.</l>
+<l n="739">Mente quidem uoluit dum talia, debita soluit</l>
+<l n="740">Presidis antiqui sibi iuris et eius iniqui.</l>
+<l n="741">Cuius inane decus reputans sibi transfuga cecus,</l>
+<l n="742">Sub ducis electi statuit moderamine necti,</l>
+<l n="743">Imperiumque pati magis eius ad omnia grati.</l>
+<l n="744">Ad quem captandum leo se pro tempore blandum</l>
+<l n="745">Finxit, ut est moris, ubi spes rudis extat amoris;</l>
+<l n="746">Cui dedit, ut forti, propriae superesse cohorti,</l>
+<l n="747">Eius et ipse gregis sit censor munere regis.</l>
+<l n="748">Hic tantus princeps senio morboque deinceps</l>
+<l n="749">Fertur eo fractus febriumque rigore coactus,</l>
+<l n="750">Ut solitae predae studio non surgat ab ede,</l>
+<l n="751">Ne quid fomenti valeat dare cuique clienti.</l>
+<l n="752">Dumque fame, siti coruus, lupus, ursa, ministri</l>
+<l n="753">Eius, tunc aeque premerentur nocte dieque,</l>
+<l n="754">Hoc ineunt foedus, fallatur ut iste camelus;</l>
+<l n="755">Hoc qui fecisset, iurant dare, quaeque petisset.</l>
+<l n="756">Coruus, ut est moris fore gutturis improbioris,</l>
+<l n="757">Sic parat ac tutum pecus hoc deludere brutum:</l>
+<l n="758">"En iacet egrotus paruo leo tempore notus,</l>
+<l n="759">Cuius, ut ipse uides, desunt ad forcia uires!</l>
+<l n="760">Pulcher es et gnarus, menbris et origine clarus:</l>
+<l n="761">Dignus es et fortis caput huius habere cohortis.</l>
+<l n="762">Quo duce cognoscit mox, qualiter hic fore possit.</l>
+<l n="763">En" ait, "audisti, domino quid contigit isti,</l>
+<l n="764">Utque sit ad regni moderamina corpore segni,</l>
+<l n="765">Viribus effetis sibi prorsus ad omnia suetis.</l>
+<l n="766">Huc indefessus confestim dirige gressus;</l>
+<l n="767">Post quem regnabis, si fortiter hunc superabis.</l>
+<l n="768">Talia uelle pati tecum sumus ire parati,</l>
+<l n="769">Teque iuuaturi super hec prius et ruituri,</l>
+<l n="770">Si demum nostri dominaberis, utpote nosti,</l>
+<l n="771">Collaque tam lenis domini subdemus habenis".</l>
+<l n="772">Credulus huic fraudi reputat sibi quod fore laudi,</l>
+<l n="773">In spem regnandi ductus tam crimine grandi.</l>
+<l n="774">Eius ab ore perit, quem sic male perdere querit,</l>
+<l n="775">Tresque supradicti saciantur sanguine uicti.</l>
+<l n="776">Mos est coruorum factis gaudere luporum;</l>
+<l n="777">Regnat ut ante leo, cadit eius et iste tropheo.</l>
+<l n="778">Stultus ad hoc discat, ne sic indebita gliscat,</l>
+<l n="779">Neue suo iuri diffidat amore futuri,</l>
+<l n="780">Sed propriae sortis stet semper munere fortis;</l>
+<l n="781">Namque uetustatem qui spreuerit ob nouitatem,</l>
+<l n="782">Alterius zeli uice debet obire cameli.</l>
+</lg>
+</div>
+<div type="sectio" n="24">
+<head>XXIII. [De ariete canem simulante.]</head>
+<lg>
+<l n="783">CVSTOS non uilis canis olim regis ouilis</l>
+<l n="784">Id fore securum faciebat ab agmine furum,</l>
+<l n="785">Nec metuisse minas noctesque diesque lupinas.</l>
+<l n="786">Quo mox defuncto, grauis est dolor in grege cuncto;</l>
+<l n="787">Nam lupus, hostis atrox, nullo prohibente, per agros</l>
+<l n="788">Inde solebat edax, quas uellet, ducere predas.</l>
+<l n="789">Cuius ubique minis grex territus atque rapinis</l>
+<l n="790">Cogitat, obsisti ualeat quibus artibus isti.</l>
+<l n="791">Hisque simul mixtis, casus formidine tristis,</l>
+<l n="792">Dum dubitaretur, super hoc quid ab his ageretur,</l>
+<l n="793">Talia uerba refert aries, qui se magis effert:</l>
+<l n="794">"Cura sit incidi tutoris cornua fidi,</l>
+<l n="795">Me quoque pelle canis, procul hinc qui fetet inanis,</l>
+<l n="796">Circumquaque tegi: uice sic fruar inde catelli".</l>
+<l n="797">Quo sic impleto, rediit lupus ordine sueto</l>
+<l n="798">Temptat et illesus, quid ut hinc sibi tollat ad esus.</l>
+<l n="799">Cuius conatus cohibens canis hic simulatus,</l>
+<l n="800">Impiger accessit uiolentus eumque lacessit,</l>
+<l n="801">Captus ut hac larua fugitando coinquinet arua;</l>
+<l n="802">Idque ter aggressus, redit irritus in sua fessus,</l>
+<l n="803">Atque ter inmundo se stercore foedat eundo.</l>
+<l n="804">Cum properaret item sibi cum cane sumere litem,</l>
+<l n="805">Huius in occursum canis euolat utpote rursum.</l>
+<l n="806">Qui sic currentes per acutos undique sentes,</l>
+<l n="807">Se male depectunt, iter alterutmumque reflectunt.</l>
+<l n="808">Sic canis inbellis spoliatur tegmine pellis.</l>
+<l n="809">Dedecus illatum, longe famis et cruciatum</l>
+<l n="810">Vindicat iratus lupus, est cui talia fatus:</l>
+<l n="811">"Cur tociens tristi formidine me repulisti?"</l>
+<l n="812">"Non ob terrorem, sed ludi propter amorem</l>
+<l n="813">Hoc" ait, "est factum, quod te sic reris abactum".</l>
+<l n="814">"Esse fugam foedam ter" ait, "ludibria credam;</l>
+<l n="815">Amodo ne fallas, tua memet ut hoc modo Pallas,</l>
+<l n="816">Quemquam maiorem, parilem uelut inferiorem,</l>
+<l n="817">Carnem tam uescam dabis esurientis in escam".</l>
+<l n="818">Sic simulatores uariant cum tempore mores.</l>
+<l n="819">Menti sincerae nequeunt eo usque nocere,</l>
+<l n="820">Quin ad momentum sit eis opus illud ademptum;</l>
+<l n="821">Et qua crassantur, qua fraudis et arte minantur,</l>
+<l n="822">Hac hos non mire contingit iure perire.</l>
+</lg>
+</div>
+<div type="sectio" n="25">
+<head>XXIV. [De uulpe et lupo.]</head>
+<lg>
+<l n="823">QVANDO per ima freti solito uulpecula reti</l>
+<l n="824">Aucta solebat ali captu sepissime tali.</l>
+<l n="825">Quam lupus affatur, dum piscibus his epulatur:</l>
+<l n="826">"Pars sit ieiuno de tot michi, pisce uel uno,</l>
+<l n="827">Dulcis amica, precor, quos sic piscare per aequor".</l>
+<l n="828">"Dedecus hoc absit", uulpes ait, "ut tibi pars sit,</l>
+<l n="829">Piscibus exesis, ac his iam caumate lesis,</l>
+<l n="830">Cum potes arte pari, tibi me monstrante, lucrari.</l>
+<l n="831">Hoc modo maiores capies satis ac meliores,</l>
+<l n="832">Si consulta uelis tibi credere iure fidelis:</l>
+<l n="833">Alueolum caudae tibi, si placet, hic sine fraude</l>
+<l n="834">Hac uice subnectam, qua constat me modo uectam;</l>
+<l n="835">Ad libitum pisces capies, si talia disces".</l>
+<l n="836">Quod cum fecisset, sic nexus ouansque preisset,</l>
+<l n="837">Vas id paulatim saxis replet emula statim,</l>
+<l n="838">Sicque tegit limo, prope iam maris ut sit in imo.</l>
+<l n="839">Leta dehinc uillas partesque perambulat illas,</l>
+<l n="840">Quas multis annis hedis uacuarat et agnis</l>
+<l n="841">Ille ferox predo magnusque frequensque comedo.</l>
+<l n="842">Qua moniti doni spe circumquaque coloni,</l>
+<l n="843">Talia uisuri, gaudent decedere ruri,</l>
+<l n="844">Fustibus et tignis raptis, ticionibus ignis,</l>
+<l n="845">Vltio predonis foret illius ut regionis,</l>
+<l n="846">Tempore cum nacto ualeant illudere capto.</l>
+<l n="847">Iamque sibi fracta cauda per talia facta,</l>
+<l n="848">Effugit hanc poenam, cuperet dum plus alienam,</l>
+<l n="849">Inuentisque dolis sub egri tecta leonis,</l>
+<l n="850">Quem febrium pestis dolor excruciabat in extis,</l>
+<l n="851">Vimque sui morbi cuncto patefecerat orbi,</l>
+<l n="852">Indicat huic crebro, quid prosit et ocius egro:</l>
+<l n="853">"Tergone si uulpis corpus circumdare uultis,</l>
+<l n="854">Viribus ablatis redigi sic posse sciatis".</l>
+<l n="855">Dum sic audiret rata uulpes, hoc ut adiret,</l>
+<l n="856">Sorde uolutabri se puluere sparsit et agri:</l>
+<l n="857">"Audio me queri, dicor quia pelle mederi;</l>
+<l n="858">Foetida sed pellis; hanc si fortasse reuellis,</l>
+<l n="859">Fomes erit pestis foris et dolor acrior extis.</l>
+<l n="860">At si pelle lupi, qui subiacet huic modo rupi,</l>
+<l n="861">Cauda priuati, medicaminis arte probati,</l>
+<l n="862">Vndique menbra teges, mox sano corpore deges;</l>
+<l n="863">Cui caput atque pedes cum pelle relinquere debes</l>
+<l n="864">Et uires priscas reparandas sic fore discas".</l>
+<l n="865">Quod uulpes monstrum dum sic uidet ire deorsum:</l>
+<l n="866">"Sic cyrothecatus" ait, "ambulet et pileatus!</l>
+<l n="867">Ad poenam talem uult cogere quisque sodalem.</l>
+<l n="868">Sic eat et mestus per frigora, nudus, et estus,</l>
+<l n="869">Vermibus esca datus sic semper ad hos cruciatus".</l>
+</lg>
+</div>
+<div type="sectio" n="26">
+<head>XXV. [De ueruecibus et coco regis.]</head>
+<lg>
+<l n="870">Agmina ueruecum communi foedere secum</l>
+<l n="871">Viribus obniti statuerunt hostis iniqui,</l>
+<l n="872">Clam uel forte palam si tantam lederet alam.</l>
+<l n="873">Cuius mane gregis geminos ad prandia regis</l>
+<l n="874">Ac totidem caenae cocus aufert ui sine paenae;</l>
+<l n="875">Deque prius mille gregis huius id egerat ille.</l>
+<l n="876">Cumque requisissent, se foederis ut meminissent,</l>
+<l n="877">Presidioque pari socios par esse iuuari,</l>
+<l n="878">His respondetur, quod eis nichil inde nocetur,</l>
+<l n="879">Esse per hunc ritum nec eorum quemque petitum.</l>
+<l n="880">Taliter obliti sibi hosti uelle reniti,</l>
+<l n="881">Speque sub hac tuti, male consuluere saluti;</l>
+<l n="882">Regis enim mensae solito dedit hos cocus ense</l>
+<l n="883">Binos uel trinos nulloque nocente quaternos.</l>
+<l n="884">Ad minimam partem talem uenere per artem,</l>
+<l n="885">Quique remanserunt, agerent quid, ab his didicerunt;</l>
+<l n="886">Namque prius pactum recolentes tam male fractum,</l>
+<l n="887">Condicione pari cuiquam timuere iugari,</l>
+<l n="888">Tuta fides ueri cum nusquam possit haberi,</l>
+<l n="889">In iam promissis etiam iurantibus ipsis,</l>
+<l n="890">Atque supradicti tamen hii periere relicti,</l>
+<l n="891">Nam quia cesserunt a foedere, quod pepigerunt,</l>
+<l n="892">Nec sociae morti cogerunt pectore forti.</l>
+<l n="893">Vindicis ista pati meruerunt premia fati,</l>
+<l n="894">Iure figurantes, deceat quod semet amantes</l>
+<l n="895">Quamlibet ad sortem mentem componere fortem.</l>
+</lg>
+</div>
+<div type="sectio" n="27">
+<head>XXVI. [De cane et lupo.]</head>
+<lg>
+<l n="896">FERTUR ouile macer canis, olim uiribus acer,</l>
+<l n="897">Quoddam tutari iussu senioris auari.</l>
+<l n="898">Qui plus latrando quam morsu uulnera dando,</l>
+<l n="899">Omne, quod obstabat gregibus, procul inde fugabat.</l>
+<l n="900">Sed quia, seu dixi, macies grauis inminet ipsi,</l>
+<l n="901">Hostis in aduentus occurrere sic macilentus</l>
+<l n="902">Mente nequit prompta, nec quemquam laedere contra.</l>
+<l n="903">De grege sic multi periere frequenter inulti.</l>
+<l n="904">Mox ut id ignaro domino patet eius auaro,</l>
+<l n="905">Plus dedit huic uictus, sit ut acrior hostis in ictus.</l>
+<l n="906">Quem lupus ut cernit, quod sic sua numina spernit,</l>
+<l n="907">Ac tam uelocem, solito magis atque ferocem,</l>
+<l n="908">Conuenit hunc blande: "Quid id est, dic, frater amande,</l>
+<l n="909">Quod sic pinguescis, certamen et ultra capescis?</l>
+<l n="910">Quod uideare satur, fateor, per me quod agatur.</l>
+<l n="911">Nunc mea, non ut hebes, benefacta rependere debes:</l>
+<l n="912">Quodlibet ergo pecus michi fer, retributor ut aequus".</l>
+<l n="913">"Nil" ait, "expectes me ferre, quod hinc modo uectes,</l>
+<l n="914">Cum dape non uili, studio saciatus herili,</l>
+<l n="915">Peruigili cura seruem pecus ipsaque rura.</l>
+<l n="916">Sed ne factorum puter inmemor esse tuorum,</l>
+<l n="917">Presidio celeri scio me tibi posse mederi:</l>
+<l n="918">Hic prope namque penum quoddam patet, undique plenum,</l>
+<l n="919">Huc proficiscaris, dapibus celer his ut alaris".</l>
+<l n="920">Quo lupus inuectus et salsa carne refectus,</l>
+<l n="921">Quicquid inest, ambit, telluris et humida lambit.</l>
+<l n="922">Dumque, quid hauriret siciens, ibi nil reperiret,</l>
+<l n="923">Eius erat potus magis olim quam sibi notus.</l>
+<l n="924">Anxius impletur, uini satis hic quod habetur;</l>
+<l n="925">Vtque die fausto letus, quo clamitat, hausto</l>
+<l n="926">Omnimodisque iocis leuat ebrius organa uocis,</l>
+<l n="927">Se quoque more Getae fert tota per atria lete;</l>
+<l n="928">Perque suos gestus eo usque fit ipse molestus,</l>
+<l n="929">Dum famuli tecti, cum fustibus ultro profecti,</l>
+<l n="930">Crura pedesque ferae canibus conuulsa dedere.</l>
+<l n="931">Quem sat iure datum reor illis ad cruciatum,</l>
+<l n="932">Qui canis infesti sibi semper et ore molesti</l>
+<l n="933">Credit adhortatus per falsae uocis hyatus.</l>
+<l n="934">Nulla fides hosti tibi sit, qui talia nosti,</l>
+<l n="935">Prorsus et hostilis tibi sit persuasio uilis,</l>
+<l n="936">Fraude necis dirae ne sic uideare perire!</l>
+</lg>
+</div>
+<div type="sectio" n="28">
+<head>XXVII. [De uiro, coniuge et mediatrice.]</head>
+<lg>
+<l n="937">UIR, ratus uxorem quondam temerasse pudorem,</l>
+<l n="938">Alloquitur plane uocis simulamine uanae:</l>
+<l n="939">"Caenam sumpturus, procul hinc satis, uxor, iturus,</l>
+<l n="940">Non mea tecta petam, nec in hac te nocte quietam".</l>
+<l n="941">Vocibus his extra respondet talia mesta:</l>
+<l n="942">"Qua requie fungar, solita uice ni tibi iungar?"</l>
+<l n="943">Quam uir adhortatur, comes ut sibi fida petatur,</l>
+<l n="944">Per quam secura pociatur nocte futura.</l>
+<l n="945">Mox mediatrici precepit, ut eius amici</l>
+<l n="946">Ianua pulsetur, preparare nec ipse moretur.</l>
+<l n="947">Adueniensque cito, metuens ait: "Ipsa preito;</l>
+<l n="948">Cerne, quod introrsum sursumque sit atque deorsum".</l>
+<l n="949">Intrat ut hec tectum, nexam uidet hanc prope lectum</l>
+<l n="950">Coniugis, herentem, flagris grauiterque dolentem.</l>
+<l n="951">His stupefacta flagris rogat hec, quod sit mediatrix,</l>
+<l n="952">Agnouitque citi redeuntis nocte mariti</l>
+<l n="953">Inmemorisque mero, biberat quod uespere sero,</l>
+<l n="954">Nexibus astrictam, uirgis tam turpiter ictam.</l>
+<l n="955">Sed cum nouisset foris esse, quod ante petisset,</l>
+<l n="956">Per solitum morem flagrat, ut petat eius amorem.</l>
+<l n="957">Cui dum nulla patet uia, qua scelus anxia patret,</l>
+<l n="958">Se caput ad lecti rogat hanc permittere necti,</l>
+<l n="959">Cautaque mutiret nulli, dum mecha rediret.</l>
+<l n="960">Cuius nexa uice stetit hec ibi pro meretrice.</l>
+<l n="961">Illa sub amplexus, resolutos post sibi nexus,</l>
+<l n="962">Se tulit illicitos, inhianter utrisque petitos.</l>
+<l n="963">Qua nubente foris, gemitus dat uincta doloris;</l>
+<l n="964">Sicque uir iratus uinique sapore grauatus</l>
+<l n="965">Tercio sectatur, quid sit sibi uel quid agatur;</l>
+<l n="966">Verbaque nulla dabat, quia sic latuisse putabat.</l>
+<l n="967">Quam super inuectus furiosus hic et uir ineptus,</l>
+<l n="968">Sumens cultellum, secat huic cum nare labellum;</l>
+<l n="969">Inde petit stratum, sic se putat ut saciatum.</l>
+<l n="970">Mecha uoluptati satis ut sibi faecit amati,</l>
+<l n="971">Intrat nocte lares, flens truncas tam male nares;</l>
+<l n="972">Moxque rei gestae dedit ut solatia mestae,</l>
+<l n="973">Vincula confregit citiusque redire coegit,</l>
+<l n="974">Se faciente quidem necti ceu nuper ibidem.</l>
+<l n="975">Cumque sub aurora uir surgens cerneret (h)ora</l>
+<l n="976">Coniugis integre, quam lesam credidit egre,</l>
+<l n="977">Se putat, ut stultus, quod Bachi mole sepultus</l>
+<l n="978">Tale quid egisset, per sompnia uimque tulisset.</l>
+<l n="979">Sic uictus cessit, sic crimen adultera texit.</l>
+<l n="980">Mox intempesta mediatrix nocte regressa,</l>
+<l n="981">Callida sopitum delusit et ipsa maritum;</l>
+<l n="982">Nam dum sensisset hunc surgere, rus ut adisset,</l>
+<l n="983">Vaginamque dari peteret zonaque ligari,</l>
+<l n="984">Cum solo cultro ueniens, dare nititur ultro.</l>
+<l n="985">Quem uir ut agnoscit, renuens, iam dicta poposcit;</l>
+<l n="986">Venit at illa dolo cum cultro denuo solo.</l>
+<l n="987">Ille tremens ira duo facta per hec sibi mira,</l>
+<l n="988">Iecit in hanc cultrum, scelus hoc ita se ratus ultum.</l>
+<l n="989">Hec, ut texisset, male cesa quod ante fuisset,</l>
+<l n="990">Clamitat absque mora cultrum uenisse per ora</l>
+<l n="991">Vulnus et inpactum fortunae casibus actum,</l>
+<l n="992">Ex inprouiso naso labroque reciso.</l>
+<l n="993">Hac specie ueri fit credulus hinc mulieri,</l>
+<l n="994">Insidiis tantis delusus id assimulantis.</l>
+<l n="995">Sic fore fallaces mulieres sicque sagaces</l>
+<l n="996">Sit cunctis clarum tot iniquis artibus harum,</l>
+<l n="997">Nec pro communi uicio te crede uel uni,</l>
+<l n="998">Certa fides oris dum nullis sit uel amoris!</l>
+</lg>
+</div>
+<div type="sectio" n="29">
+<head>XXVIII. [De uulpe et gatto.]</head>
+<lg>
+<l n="999">[C]olloquio pacto uulpes ait obuia gatto:</l>
+<l n="1000">"Qualibus utaris, precor, artibus, ut fatearis".</l>
+<l n="1001">"Artem saltantum de cunctis calleo tantum;</l>
+<l n="1002">Hac" ait, "antique" gattus, "sustentor ubique".</l>
+<l n="1003">Cui uulpes inquit: "Quem sic natura relinquit</l>
+<l n="1004">Viribus expertem, uelut ipse fateris, inertem,</l>
+<l n="1005">Cuilibet est signum non uita credere dignum".</l>
+<l n="1006">Annuit hac gattus uulpis racione coactus.</l>
+<l n="1007">Quam tamen instigat precibusque referre fatigat,</l>
+<l n="1008">Artes quot nosset, quibus aeuum ducere posset.</l>
+<l n="1009">"Qualibus? ex centum didici, quas more parentum</l>
+<l n="1010">Me bene munitam constat producere uitam".</l>
+<l n="1011">"Dignior es uita, tanta, soror, arte potita;</l>
+<l n="1012">Me sed, ad omne fere cui cor sit inutile vere,</l>
+<l n="1013">Turba canum uillae, properans uenator et ille</l>
+<l n="1014">Non modicum terrent, dum sic utrique pererrent".</l>
+<l n="1015">"Digne terreris, quia nullius artis haberis,</l>
+<l n="1016">In pede, gatte, putem cum te posuisse salutem,</l>
+<l n="1017">Pectore prudenti, quod gesto, timore carenti,</l>
+<l n="1018">Mille uiis pergens et memet in omnia uergens".</l>
+<l n="1019">Dum sic se iactat, socium dum sic male tractat,</l>
+<l n="1020">Forte canes idem, uenando per hec loca pridem,</l>
+<l n="1021">Sic altercantes dirimunt, super hos inhiantes.</l>
+<l n="1022">Protinus haud aeque fugiunt per deuia queque:</l>
+<l n="1023">Hic, magis argutus, subit ilicis ardua tutus,</l>
+<l n="1024">Illa pererrando, solito deserta meando,</l>
+<l n="1025">Cum sibi iam fessae uitae spem credat abesse.</l>
+<l n="1026">Gattus hic illudens, sibi fatur ab ilice prudens:</l>
+<l n="1027">"Artibus, ut reris, de tot, quibus apta uideris,</l>
+<l n="1028">Ad te tutandam saltem nunc exhibe quandam.</l>
+<l n="1029">Sed solis uerbis iactantibus atque superbis</l>
+<l n="1030">Consulitur frustra, mors est ubi debita iuxta".</l>
+<l n="1031">Uiribus in uestris qui sic confidere suestis,</l>
+<l n="1032">Amodo discatis, ne sic quandoque ruatis:</l>
+<l n="1033">Ne contempnatis, minimos quos esse putatis,</l>
+<l n="1034">Rebus inoptatis quos sepe ualere sciatis!</l>
+</lg>
+</div>
+<div type="sectio" n="30">
+<head>XXIX. [De lupo et yrco.]</head>
+<lg>
+<l n="1035">EXAGITANS circum, caperet lupus acer ut yrcum,</l>
+<l n="1036">Monte sub ingenti subiit; quem, nocte silenti</l>
+<l n="1037">Si descendisset, seruabat, ut hunc rapuisset.</l>
+<l n="1038">Sed caper ut fontem uidet eminus hunc prope montem,</l>
+<l n="1039">Per triduum totum siciens, petit hinc sibi potum.</l>
+<l n="1040">Vtque sitis cessit, sub aquas sua lumina flexit,</l>
+<l n="1041">Interius spectat, quae cornua cruraque gestat,</l>
+<l n="1042">Quanti terroris prolixaque barba sit oris.</l>
+<l n="1043">Qua caper innisus fallacis ymagine uisus</l>
+<l n="1044">Ac nimis elatus, perhibetur talia fatus:</l>
+<l n="1045">"Amodo cuiusquam formidine terrear usquam?</l>
+<l n="1046">Terga uel obstanti dabo cuique uel insidianti,</l>
+<l n="1047">Cornibus his comptus crurumque uolumine promptus".</l>
+<l n="1048">Talia iactantem, sic seque preesse putantem</l>
+<l n="1049">Dum lupus audisset, tolerare magisque nequisset,</l>
+<l n="1050">Occupat incautum, falsis uirtutibus auctum,</l>
+<l n="1051">Hunc ut terreret, dum non procul inde iaceret.</l>
+<l n="1052">Cuius premorso letali uulnere dorso:</l>
+<l n="1053">"Cur" ait ille fremens, "iactas tot inania demens?"</l>
+<l n="1054">"Desine mirari, lupe, me tibi talia fari.</l>
+<l n="1055">Denique uulgari solet id sermone probari:</l>
+<l n="1056">‘Yrcus quando bibit, quae non sunt debita, dicit;</l>
+<l n="1057">Cum bene potatur, quae non sibi debita, fatur’."</l>
+<l n="1058">Non tamen, oblato necis huius tempore grato,</l>
+<l n="1059">Huic fore parcendum ratus est lupus, hunc sed edendum.</l>
+<l n="1060">Non ultra uires discant presumere uiles,</l>
+<l n="1061">Nec sua non captent, propriis nec uiribus aptent,</l>
+<l n="1062">Munere naturae piod non datur his fore iure;</l>
+<l n="1063">Curaque sit talis: peragat quis ut id Iuuenalis</l>
+<l n="1064">A superis missum se nosse, quod expedit ipsum;</l>
+<l n="1065">Fertur ab Argiuis, quod g[n]oti seliton ubiuis.</l>
+</lg>
+</div>
+<div type="sectio" n="31">
+<head>XXX. [De uulpe et gallo.]</head>
+<lg>
+<l n="1066">NACTA secus uallum quedam uulpecula gallum,</l>
+<l n="1067">Callida rimatur, quibus artibus hic capiatur.</l>
+<l n="1068">Multa reuoluenti sedet hec sentencia menti:</l>
+<l n="1069">Fallat adulando, quem ui nequid, hec sibi fando:</l>
+<l n="1070">"Ante per has horas quas uoces quamque sonoras</l>
+<l n="1071">Nocte dieque pater dederat tuus, o bone frater!</l>
+<l n="1072">Fac igitur signum, rear hoc ut te patre dignum,</l>
+<l n="1073">Vt similis patri uideatur uox fore nati".</l>
+<l n="1074">Gallus adhortantis prece uictus et hoc simulantis,</l>
+<l n="1075">Non metuenda ratus patris, iacit oris hyatus,</l>
+<l n="1076">Lumina claudendo, ueluti solet ipse canendo.</l>
+<l n="1077">Quod uulpes factum cernens sibi tempus ad aptum,</l>
+<l n="1078">Sustulit ignarum, gestans per opaca uiarum.</l>
+<l n="1079">Dedecus illud agi uidet omnis ut incola pagi,</l>
+<l n="1080">Vulpis in occursum dedit ocius undique cursum,</l>
+<l n="1081">Seque sui galli dolet hoc gestamine falli.</l>
+<l n="1082">Cuius post dorsum clamatur: "Dic, age, quorsum</l>
+<l n="1083">Nostra feratur auis uocis modulamine suauis?"</l>
+<l n="1084">Cumque nemus iuxta uulpes sic iret onusta</l>
+<l n="1085">Nec per uirtutem putet ales habere salutem,</l>
+<l n="1086">Extrahat ut prorsus, quos fixerat in cute, morsus,</l>
+<l n="1087">Arte relaxari reputat molimine tali:</l>
+<l n="1088">"Non" ait, "audisti, referant quid inaniter isti:</l>
+<l n="1089">Plebis hic est nostre gallus, sic raptus a hoste?</l>
+<l n="1090">Esse tuum certe decet hunc; fatearis aperte".</l>
+<l n="1091">Talia credentis, cadit ales ab ore loquentis,</l>
+<l n="1092">Arboris inuentae conscendens alta repente</l>
+</lg>
+</div>
+<div type="sectio" n="32">
+<head>Seque sui iuris docet esse nec amodo furis.</head>
+<lg>
+<l n="1093">Sic deluduntur multi, dum uana locuntur,</l>
+<l n="1094">Iure suis culpis, paciendo simillima uulpis;</l>
+<l n="1095">Sepe solet tales quos fallere prouidus ales.</l>
+</lg>
+</div>
+<div type="sectio" n="33">
+<head>XXXI. [De leone et mure.]</head>
+<lg>
+<l n="1096">MVRIBUS in ludum collectis mutuo dudum,</l>
+<l n="1097">Casus agit quendam latebram nimis in metuendam,</l>
+<l n="1098">In qua, sicut erat solitus, leo forte quierat.</l>
+<l n="1099">Cumque uagaretur mus intus, ut egrederetur,</l>
+<l n="1100">Ora quiescentis contingit acumine dentis.</l>
+<l n="1101">Ille, ferox rictu, factusque ferocior ictu,</l>
+<l n="1102">Vnguibus affixit miserum, cui talia dixit:</l>
+<l n="1103">"Que tibi sunt uires, me sic ut ineptus adires?"</l>
+<l n="1104">Cui retulisse ferunt, huc se quod fata tulerunt</l>
+<l n="1105">Sponte nec inmissum, sociis sed agentibus ipsum.</l>
+<l n="1106">Quem uenia dignum, proprio nec uelle malignum,</l>
+<l n="1107">Depositis irae stimulis, leo iussit abire,</l>
+<l n="1108">Cum nil posset ei mors illius esse trophei.</l>
+<l n="1109">Recia uenantum, quondam iactata per antrum,</l>
+<l n="1110">Hunc tenuere ferum post tempora pauca dierum.</l>
+<l n="1111">Cuius clamoris procul hinc sonus editus (h)oris</l>
+<l n="1112">Duxit ad hunc ipsum murem, pietate remissum.</l>
+<l n="1113">Ille sui captus non inmemor, eius et actus,</l>
+<l n="1114">Instat mille modis uinctum dissoluere nodis,</l>
+<l n="1115">Vique iuuat dentis prius huic non ultro nocentis.</l>
+<l n="1116">Sic succurrendum sibimet sciat et miserendum,</l>
+<l n="1117">Alterius culpam quicumque relinquit inultam,</l>
+<l n="1118">Curaque sit menti ueniam dare cuique petenti,</l>
+<l n="1119">Dum liquet ignarum rerum fore quemque suarum.</l>
+</lg>
+</div>
+<div type="sectio" n="34">
+<head>XXXII. [De uulpe et ibide.]</head>
+<lg>
+<l n="1120">INVITATA cibis uulpis fuit artibus ibis;</l>
+<l n="1121">Cui liquidas pultes breuiter det ut inuida uulpes,</l>
+<l n="1122">Has super inmensum uas spargit et undique tensum;</l>
+<l n="1123">Ad quod ut accessit rostrumque famelica pressit,</l>
+<l n="1124">Tristior inde redit, delusam se quia credit.</l>
+<l n="1125">Sed tempus multum non distulit illud inultum;</l>
+<l n="1126">Nuper enim partae cenae non inmemor arte</l>
+<l n="1127">Hanc, ut fallatur, secum prandere precatur.</l>
+<l n="1128">Ampla lagena foris, spiramine stricta sed oris</l>
+<l n="1129">Vulpi plena datur, qua sufficienter alatur.</l>
+<l n="1130">Os sed ut admouit, se tandem perfida nouit</l>
+<l n="1131">Digne delusam, prius hac dape fraudis abusam.</l>
+<l n="1132">Que mox yronice sic fari cepit: "Amice,</l>
+<l n="1133">Ecce recepisti bona, quae largita fuisti.</l>
+<l n="1134">Si placet, utaris; michi parcere ne uerearis;</l>
+<l n="1135">Si dedignaris, ne(c) cuilibet inde queraris,</l>
+<l n="1136">Cum non sit clam te, quod talia feceris ante".</l>
+<l n="1137">Auribus hec cordis quicumque capaciter audis,</l>
+<l n="1138">In te quicquid odis fieri molimine quouis,</l>
+<l n="1139">Cuilibet arte mali caueas inferre sodali!</l>
+</lg>
+</div>
+<div type="sectio" n="35">
+<head>XXXIII. [De ceruo et equo.]</head>
+<lg>
+<l n="1140">CORNIBVS attingens superos et uiribus ingens</l>
+<l n="1141">Ceruus, oberrando per rura, furebat ouando.</l>
+<l n="1142">Cuius terror equum, ueritum concurrere secum,</l>
+<l n="1143">Subdere uenanti se faecit amore iuuandi.</l>
+<l n="1144">Cui prece deuota miser indicat hec sua uota:</l>
+<l n="1145">"Sic inpune sines per nostros amodo fines</l>
+<l n="1146">Hoc errare ferox animal? Tibi dedecus, heros!</l>
+<l n="1147">Ille quidem captus, quantis foret usibus aptus!</l>
+<l n="1148">Quale tibi cesum iecur ipsius esset ad aesum,</l>
+<l n="1149">Quotque parare uales epulas hinc atque sodales!</l>
+<l n="1150">Sed prius ostendi placet hec uia, que sit agendi:</l>
+<l n="1151">Me super inuectus, iaculo sibi transfige pectus,</l>
+<l n="1152">Postque, labore meo sumpto, reuehere tropheo".</l>
+<l n="1153">Ille per amfractus subsellia talia nactus,</l>
+<l n="1154">Vt capiat ceruum, non cessat flectere seruum.</l>
+<l n="1155">Sed uenatoris non inmemor ille furoris,</l>
+<l n="1156">Insiluisse datur frutices, ut se tueatur,</l>
+<l n="1157">Sospes et intactus siluae munimine factus.</l>
+<l n="1158">Viribus effetus nec tanto pondere suetus,</l>
+<l n="1159">Alloquitur tandem sonipes se sic equitantem:</l>
+<l n="1160">"Pene tuis uictus cum sim calcaribus ictus</l>
+<l n="1161">Speque simus predae delusi, iam michi cede,</l>
+<l n="1162">Descendensque cito, me uicto turpiter, ito".</l>
+<l n="1163">Sensit ut ille dolum metuensque relinquere solum</l>
+<l n="1164">Munus id oblatum, quia fit uariabile fatum,</l>
+<l n="1165">Increpuisse pecus sic dicitur, arbiter aequus:</l>
+<l n="1166">"Vlterius poenis nec habebere liber habenis,</l>
+<l n="1167">Nec sessoris eris inmunis, vt amodo reris,</l>
+<l n="1168">Sumpseris istud (h)onus cum gratis, ad omnia pronus".</l>
+<l n="1169">Sic obsistentes plerique, nocere uolentes</l>
+<l n="1170">Sunt magis inde sibi peruersa mente nociui,</l>
+<l n="1171">Nec dominatoris metuunt se subdere loris,</l>
+<l n="1172">Ante manumissi noceant dum quislibet ipsi.</l>
+</lg>
+</div>
+<div type="sectio" n="36">
+<head>XXXIV. [De mulo, uulpe et lupo.]</head>
+<lg>
+<l n="1173">DVM mulus quidam prope siluam pascitur Idam,</l>
+<l n="1174">Nomen ei quod sit, uulpes audire poposcit.</l>
+<l n="1175">Respondisse datur, quod bestia uulgo uocatur.</l>
+<l n="1176">"Non" ait, "id quero te, sed de nomine uero;</l>
+<l n="1177">Quale sit, ignare michi deprecor vt fateare".</l>
+<l n="1178">"Nomen id inscriptum speciale, quod est michi dictum</l>
+<l n="1179">Tempore primeuo, latet hoc michi sub pede leuo.</l>
+<l n="1180">Hoc ibi nactus erit, quisquis sibi di[s]cere querit;</l>
+<l n="1181">Curque sit hoc gestum, non sit tibi nosse molestum:</l>
+<l n="1182">Matris in occasu, patris egri denique suasu</l>
+<l n="1183">Constat id inuentum, ne mox post fata parentum</l>
+<l n="1184">Tempus deleret proprium quod nomen inheret;</l>
+<l n="1185">Paruus enim pullus fueram sensusque nec ullus,</l>
+<l n="1186">Hoc stet ut in mente, priuatus utroque parente".</l>
+<l n="1187">Illa dolum talem sibi sentit ut exicialem,</l>
+<l n="1188">Ingrediens uicum, uidet haud procul hinc inimicum</l>
+<l n="1189">Forte iacere lupum quendam secus inuida lutum,</l>
+<l n="1190">Mole coartatum famis ac nimis attenuatum.</l>
+<l n="1191">Quem nunc ulcisci cum posse locusque sit ipsi</l>
+<l n="1192">Illius ad raptum, predae dulcedine captum</l>
+<l n="1193">Nititur urgeri sub amoris ymagine ueri;</l>
+<l n="1194">Quam dignus pastu sit et illius ammonet astu:</l>
+<l n="1195">"Erige te sursum, celer huc et dirige cursum,</l>
+<l n="1196">Hic quia prospexi, quod pinguis et optima uesci,</l>
+<l n="1197">Digna tuo uictu, sit belua miraque dictu".</l>
+<l n="1198">Surgit, ut audiuit, lupus huc et protinus iuit,</l>
+<l n="1199">Moxque, quod ignorat, sibi nomen ut indicet, orat.</l>
+<l n="1200">Hoc super, ut dixi, respondit prouidus ipsi:</l>
+<l n="1201">"Subscriptum leuo pede, primo quod sit ab aeuo,</l>
+<l n="1202">Hoc ibi querendum sit semper et inueniendum".</l>
+<l n="1203">Nescius hic fraudis tantae, quam quisque subaudis,</l>
+<l n="1204">Intima dum spectat, si nomen id ungula gestat,</l>
+<l n="1205">Verbere frons crebro fuso crepat icta cerebro.</l>
+<l n="1206">Quod dum tale uidet fieri, uulpecula ridet,</l>
+<l n="1207">Omnibus infestum merito sic ulta scelestum,</l>
+<l n="1208">Presumptor plecti quo debeat ordine recti.</l>
+<l n="1209">Qui legit haec, discat, ne tale quid ipse cupiscat,</l>
+<l n="1210">In se confisus, per quod sit ad ultima risus;</l>
+<l n="1211">Nam nimis est serum, post sumpta pericula, rerum</l>
+<l n="1212">Presumptiuarum stultum piguisse suarum.</l>
+</lg>
+</div>
+<div type="sectio" n="37">
+<head>XXXV. [De serpente et uiatore et uulpe iudice.]</head>
+<lg>
+<l n="1213">MOLIBVS exusta de more palude uetusta,</l>
+<l n="1214">Circumseptus ibi draco magnus in aggere limi,</l>
+<l n="1215">Per iusiurandum, si se sciat inde leuandum,</l>
+<l n="1216">Quicquid habent Mauri, dare se promiserat auri.</l>
+<l n="1217">Forte uiatoris foret his dum transitus horis,</l>
+<l n="1218">Munere ditari ratus hoc, cor ut optat auari,</l>
+<l n="1219">Hunc prius obnixe strictum, ceu iusserat ipse,</l>
+<l n="1220">Inpositum redae patria cito sistit in ede.</l>
+<l n="1221">Quo sic aduecto, fore ius ait ordine recto,</l>
+<l n="1222">Quęque spopondisset, resolutus ut ipse dedisset.</l>
+<l n="1223">Anguis ab antiquo uicio consuetus iniquo,</l>
+<l n="1224">Semper et infestus mortalibus, est ita questus:</l>
+<l n="1225">"Quid tibi mercedis me posse rependere credis,</l>
+<l n="1226">Vinxeris absque modo quem stricto tam male nodo?"</l>
+<l n="1227">"Sic te iussisti, cum perfidus ista petisti;</l>
+<l n="1228">Nec lamenteris nec sic, ingrate, mineris.</l>
+<l n="1229">Hisne tuis mendis mea tot benefacta rependis?"</l>
+<l n="1230">Cui tantae liti uulpes conata reniti,</l>
+<l n="1231">Fertur quesisse, strictus sit qualiter ipse.</l>
+<l n="1232">Quem mox artauit, dignum uir ut ipse putauit.</l>
+<l n="1233">Vulpes ingratum iubet inmemoremque probatum</l>
+<l n="1234">Fortiter astrictum uinclis, quibus est modo dictum,</l>
+<l n="1235">Huc fore censendum per eundem mox reuehendum,</l>
+<l n="1236">Vnde fuit uectus, limi prius aggere tectus,</l>
+<l n="1237">Sicque relinquendum penitusque nec inde mouendum,</l>
+<l n="1238">Iudicio ueri dignum satis ista mereri.</l>
+<l n="1239">Sic uideas plures, si tale quid amodo cures,</l>
+<l n="1240">Sumptis sepe bonis, ingrati more draconis,</l>
+<l n="1241">Emolumenta mali cupidos uice reddere tali,</l>
+<l n="1242">Tam male deceptos, penam sibi mortis adeptos.</l>
+</lg>
+</div>
+<div type="sectio" n="38">
+<head>[Epilogus: De ciconia stercorata.]</head>
+<lg>
+<l n="1243">Commaculare thorum ciconia sueta sororum,</l>
+<l n="1244">Dum prohiberetur, ne tale quid adgrederetur,</l>
+<l n="1245">Nec cuiusque minis foret huic ad talia finis,</l>
+<l n="1246">Cedat ut his causis tam turpiter [h]actenus ausis,</l>
+<l n="1247">Pellitur inmite stacionis ab arce potitae.</l>
+<l n="1248">Quae sibi fisa parum, petit agmina mox aliarum</l>
+<l n="1249">Vtque foret fessae locus hic, instante necesse.</l>
+<l n="1250">Quae grauior natu tunc fertur in hoc comitatu,</l>
+<l n="1251">Percunctabatur, quapropter id haec paciatur.</l>
+<l n="1252">Illa suae sordis stultique non inscia cordis,</l>
+<l n="1253">Imputat errori proprio, dum nec monitori</l>
+<l n="1254">Credidit, insanum nec et ipsa cohercuit anum.</l>
+<l n="1255">Queritur a multis, ibi secum mutuo iunctis,</l>
+<l n="1256">Huc si delatum uas hoc foret inmoderatum.</l>
+<l n="1257">Qua referente quidem sic esse, iubetur eidem</l>
+<l n="1258">Esse reportandum uas illud opusque nefandum</l>
+<l n="1259">Atque relinquendum sibi, denuo nec repetendum:</l>
+<l n="1260">Amodo sincere secum sic posse manere.</l>
+<l n="1261">Taliter obiectis sermonibus his sibi rectis,</l>
+<l n="1262">Deserit hunc morem post sumptum iure pudorem,</l>
+<l n="1263">Tota mente studens obiecta per hec fore prudens.</l>
+<l n="1264">Quod constat multis contingere quandoque stultis,</l>
+<l n="1265">Quos monitis blandis a factis ante nefandis</l>
+<l n="1266">Prorsus et obscenis cohibet uix suasio lenis,</l>
+<l n="1267">Donec eos uerbis uis durior artet acerbis,</l>
+<l n="1268">Finis ut erroris sit eis uel causa pudoris.</l>
+</lg>
+<lg>
+<l n="1269">Tres digiti scribunt, sic totum corpus laborat.</l>
+<l n="1270">Finis adest operis, mercedem posco laboris.</l>
+<l n="1271">Finiui librum, scripsi sine manibus istum.</l>
+</lg>
+</div>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
