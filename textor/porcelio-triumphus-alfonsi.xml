@@ -1,0 +1,854 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Triumphus Alfonsi regis Aragonei devicta Neapoli</title>
+    <author>Porcelio de’ Pandoni</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-28">Generato da Textor 3.0.2 il 2026-12-28</date>
+    <idno type="URI">https://www.cesura.info/textor/porcelio-triumphus-alfonsi</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <listWit>
+     <witness xml:id="wit_A" n="A">Napoli, BN, ms. V. E. 58</witness>
+     <witness xml:id="wit_F" n="F">Firenze, BNC, ms. Conv. Soppr. J. IX 10</witness>
+     <witness xml:id="wit_M" n="M">Madrid, BNE, ms. 7199</witness>
+     <witness xml:id="wit_N" n="N">Napoli, BN, ms. V. F. 26</witness>
+     <witness xml:id="wit_P" n="P">Paris, BnF, NAL 650</witness>
+    </listWit>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="iacono2023">Porcelio de’ Pandoni, Triumphus Alfonsi regis Aragonei devicta Neapoli, a cura di A. Iacono, Firenze, SISMEL - Edizioni del Galluzzo, 2023 (Edizione nazionale dei testi della storiografia umanistica, 15).</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Poema in esametri, in tre libri, sull’ingresso trionfale di Alfonso il Magnanimo a Napoli dopo la conquista della città (1442-1443), preceduto da una preghiera alla Vergine, le Laudes Virginis Mariae, aggiunta dall’autore nell’allestimento della copia offerta al re.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Si riproduce il testo latino dell’edizione di A. Iacono (Firenze 2023), con l’apparato critico e l’apparato delle fonti e dei loci similes, in nota al verso. Base dell’edizione è M, ultima fase redazionale. Sigle del Triumphus: A = Napoli, Biblioteca Nazionale Vittorio Emanuele III, ms. V. E. 58, cc. 86v-102r; F = Firenze, Biblioteca Nazionale Centrale, ms. Conv. Soppr. J. IX 10 (240), cc. 17r-35r; M = Madrid, Biblioteca Nacional de España, ms. 7199 (Usoz 17-7), cc. 3r-23v; N = Napoli, Biblioteca Nazionale Vittorio Emanuele III, ms. V. F. 26, cc. 180r-195v; P = Paris, Bibliothèque nationale de France, Nouvelles Acquisitions Latines, ms. 650, cc. 67r-82r. Restano fuori l’introduzione, la nota al testo, le note di commento, le tavole e gli indici. Il testo è stato ricavato dal livello di testo del PDF (cartella «Libri» di F. Delle Donne). I numeri di pagina rinviano all’edizione a stampa.</p>
+<p>Edizione di riferimento: Porcelio de’ Pandoni, <hi rend="italic">Triumphus Alfonsi regis Aragonei devicta Neapoli</hi>, a cura di A. Iacono, Firenze, SISMEL - Edizioni del Galluzzo, 2023 (Edizione nazionale dei testi della storiografia umanistica, 15).</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<div type="carmen" n="laudes"><head>Laudes Virginis Mariae<note type="apparato">Tit. Laudes Virginis Mariae] Porcelius in Beatissimae Virginis laudem F, titulus deest in M</note></head><lg>
+<l n="1"><pb n="105"/>Regum sancta parens altoque e sanguine ducis,<note type="fonti">1 altoque e sanguine ducis: cf. VERG. Aen. IV 230 et VI 500 alto a sanguine Teucri; Aen. V 45 alto in sanguine ducum</note></l>
+<l n="2">principium virtute potens, o pacis amatrix<note type="fonti">2 pacis amatrix: cf. WALAHFR. carm. XXIII 2, 13</note></l>
+<l n="3">et patriae coelestis honos, o vita salusque<note type="fonti">3 vita salusque: LUCR. IV 506; LUCAN. V 685; VII 639</note></l>
+<l n="4">spesque hominum, quam terra, poli, mare, sidera adorant,<note type="fonti">4 spesque hominum: OV. Met. XV 217 5 O requies tranquilla piis: cf. BOETH. cons. III 9, 27 Tu requies tranquilla piis</note></l>
+<l n="5">o requies tranquilla piis, o nata parentis</l>
+<l n="6">atque patris dilecta parens, 2 quae crimina falsi</l>
+<l n="7">sanguine in humana reparavit imagine mundi,</l>
+<l n="8">luce replens animas radiorum ardore tuorum,</l>
+<l n="9">his oculos inflecte tuae pietatis amore<note type="fonti">9 pietatis amore: TERT. adv. Marc. IV 36; DRAC. laud. Dei I 102; 692; VEN. FORT. carm. II 16, 61; VI 1A, 21 11 Exaudi regina: RUT. NAM. I 47 exaudi preces: cf. SEN. Phaedr. 636</note></l>
+<l n="10">votis; Virgo, libens et servi iusta precantis</l>
+<l n="11">exaudi, Regina, preces, quem criminis acti</l>
+<l n="12">poenitet et scelerum terrent monumenta priorum.<note type="fonti">12 monumenta piorum: PAUL. NOL. carm. XIX 18; 313</note></l>
+<l n="13"><pb n="106"/>Quamquam cuncta tuis speculeris ab aethere summo<note type="fonti">13 ab aethere summo: VERG. Aen. 12, 853; OV. Met. I 608</note></l>
+<l n="14">crimina luminibus pateatque ex ordine fati<note type="apparato">14 crimina] carmina F</note><note type="fonti">14 ex ordine fati: cf. STAT. Theb. II 169 ordine fati; CLAUD. XVII 339</note></l>
+<l n="15">quicquid agat mortale genus, tamen omnia nutu<note type="fonti">15 mortale genus: OV. Met. I 88; LUCAN. III 196; 319; STAT. Silv. II 1, 212</note></l>
+<l n="16">qualiacumque tenent peccantia corda resolvas.<note type="apparato">16 resolvas] resolvam P</note><note type="fonti">16 corda resolvas: cf. MARB. mauril. I 268 corda resolvit 20 furiis agitatus: VERG. Aen. III 331; STAT. Silv. III 3, 70</note></l>
+<l n="17">Me miserum malegrata viris, malegrata Deoque</l>
+<l n="18">detinuit totiens propulsa superbia coelo,<note type="apparato">18 detinuit] decrevit P detinuit … coelo] detinuit depulsa totiens propulsa superba coelo F</note></l>
+<l n="19">anguineas laniante comas Alectone 7 saeva.<note type="apparato">19 laniante] laniare F</note></l>
+<l n="20">Ipse ego saepe gravi Furiis agitatus et ira</l>
+<l n="21">non timui temptare nefas: virtutis amore<note type="fonti">21 virtutis amore: HOR. Epist. I 16, 52; SIL. XV 130; VEN. FORT. Carm. I 9, 13 temptare nefas: VAL. FL. I 834</note></l>
+<l n="22">semper avara manus, Veneris sub amore iocosae<note type="apparato">22 avara manus] avarus ego P</note><note type="fonti">22 semper avara: cf. HOR. Epist. I 2, 56 semper avarus</note></l>
+<l n="23">prodigus et Paphyae libuit sacra iura tenere.<note type="apparato">23 libuit] libui F</note><note type="fonti">23 libuit sacra iura tenere: cf. ALCUIN. Carm. 114, 3, 2 dedit sacra iura tenere</note></l>
+<l n="24">Nunquid ego Thyrsigeri contempsi dona Lyaei<note type="apparato">24 Thyrsigeri] Tirsigeri M, Trisigeri P</note><note type="fonti">24 Thyrsigeri … Lyaei: cf. SEN. Med. 110</note></l>
+<l n="25">luxuriante cibo et stomacho mittente vapores?</l>
+<l n="26">Ocia luctificam sumunt populantia mentem<note type="apparato">26 sumunt] summunt F</note></l>
+<l n="27">saepe meam et nulla misero virtute recedunt<note type="apparato">27 saepe … recedunt] saepe meam misero nulla virtute recedunt F</note></l>
+<l n="28">tempora; inextinctus quotiens per membra cucurrit<note type="fonti">28 per membra cucurrit: cf. LUCAN. VI 751 membra cucurrit</note></l>
+<l n="29">livor edax, populat calidas haec flamma medullas.<note type="fonti">29 livor edax: OV. Am. I 15, 1; LUCAN. I 288 flamma medullas: CATULL. 100, 7; VERG. Aen. IV 66</note></l>
+<l n="30">Nam dolui quando flatu dea caeca secundo</l>
+<l n="31"><pb n="107"/>prospexit Fortuna viros quotiensque sub astra<note type="fonti">31 sub astra: VERG. Aen. II 460; MANIL I 656; SIL. XII 73</note></l>
+<l n="32">substulit, ut casu caderent graviore profecto.</l>
+<l n="33">Laetus in empireo visus requiescere coelo,</l>
+<l n="34">Detinuit mentem tumidam et fera pectora inanis<note type="apparato">34 inanis] in annis F</note><note type="fonti">34 fera pectora inanis: cf. VAL. FL. V 533</note></l>
+<l n="35">gloria; saepe truces volui post dicta nefanda</l>
+<l n="36">commaculare manus; divina, heu, iura fidemque<note type="fonti">36 commaculare manus: VERG. Ecl. VIII 49 iura fidemque: VERG. Aen. II 541; LU CAN. VIII 450</note></l>
+<l n="37">amisi, quandoque, miser, pietatis imago<note type="fonti">37 pietatis imago: VERG. Aen. VI 405; IX 924, X 824; app. ciris 263; LUCAN. VII 320</note></l>
+<l n="38">nulla animo comperta meo est: tot crimina pungunt</l>
+<l n="39">sortis amarae animam bibulis quot inundat arenis<note type="fonti">39 bibulis-arenis: cfr. LUCR. II 376; VERG. Georg. I 114</note></l>
+<l n="40">aequor et aethereo quot sunt sub cardine pluviae,<note type="apparato">40 et aethereo] et thereo P</note></l>
+<l n="41">sidera quot claro fulgent rutilantia coelo.<note type="fonti">41 sidera quot: cf. MANIL III 276 sidera quotque sidera … rutilantia coelo: cf. AVIEN. Arat. 829 rutilantia sidera piscis; Carm. epigr. 544b, 5 rutilantia sidera coeli</note></l>
+<l n="42">Ergo parens et sponsa Dei quae sola favores<note type="fonti">42 parens sponsa Dei: cf. NIGELL. mirac. 308; 998 sponsa parensque Dei; et etiam BERN. Trin. 924; IOH. GARL. epithal. I 44 44 dulcedine mentem: cf. Carm. epigr. 480, 7 dulcedine mentis</note></l>
+<l n="43">concilias, quae sola meo medicina labori</l>
+<l n="44">esse potes, quae sola reples dulcedine mentem,</l>
+<l n="45">ad te confugio: servi miserere precantis,<note type="fonti">45 miserere precantis: VERG. Aen. X 598; Ilias Lat. 1032; AUSON. Cento 96 ad te confugio: VERG. Aen. I 666</note></l>
+<l n="46">ne miserum incaute superetque prematque gementem</l>
+<l n="47">hostis et ultrices lacerent mea pectora Dirae.<note type="fonti">47 et ultrices … Dirae: cf. STAT. Theb. XI 106; VERG. Aen. IV 473 pectora Dirae: OV. Met. VI 663 pectora Diras; STAT. Theb. I 52 pectora Diras</note></l>
+<l n="48">Admisi quodcunque nefas, quodcunque putavi</l>
+<l n="49">poenitet et diris quatiens mea pectora pugnis<note type="fonti">49 pectora pugnis: VERG. Aen. IV 673; XII 87 50-51 mihi frigidus horror / membra quatit: VERG. Aen. III 29-30</note></l>
+<l n="50">exclamo: «Miserere mei». Mihi frigidus horror<note type="apparato">50 exclamo] et clamo P</note></l>
+<l n="51">membra quatit, quotiens animo peccata revolvo.</l>
+<l n="52">Hanc animam tantis quae stat subiecta procellis</l>
+<l n="53">erige et obscuro, pia Virgo, e carcere solve;</l>
+<l n="54">livor et ira, malae fugiant de pectore curae.<note type="fonti">54 de pectore curae: cf. VERG. Aen. IV 448 pectore curae; V 701; LUCAN. III 52; SIL. XV 19</note></l>
+<l n="55"><pb n="108"/>Ad me oculos converte graves miserata labores<note type="fonti">55 miserata labores: VERG. Aen. V 597; VI 56; OV. Met. IV 531</note></l>
+<l n="56">usque hominum miserique preces ne despice servi.<note type="apparato">56 miserique] misererique F</note></l>
+<l n="57">Parce animum versare dolos; me pelle tremendis<note type="fonti">57 versare dolos: VERG. Aen. II 62; XI 704</note></l>
+<l n="58">pestibus; ardentes odiorum extingue favillas:</l>
+<l n="59">iamque animam commendo tibi cum corpore, Virgo</l>
+<l n="60">intemerata, meam divinae lucis egentem.<note type="fonti">60 divinae lucis egentem: cf. STAT. Silv. V 2, 16 priscae lucis egentem</note></l>
+</lg></div>
+<div type="liber" n="I"><head>Triumphus Alfonsi regis Aragonei devicta Neapoli, liber I<note type="apparato">Tit. Triumphus … Neapoli] Parthenope capta et Sforcigena debellato et Caldoria Parthenopen rediens sublimi curru triumphavit Alfonsus N, Triumphum (sic!) divi Alphonsi Regis devicta urbe Neapoli per Porcellium vatem Laureatum feliciter A, Triumphus Alfonsi regis Aragonei devicta Neapoli per Porcelium vatem Romanum incipit lege feliciter F, Poema in laudem Alphonsi Regis Aragoniae M, (sed hunc titulum manus recentior addidit: cf. supra Praef., p. 63), deest in P</note></head><lg>
+<l n="1"><pb n="109"/>Fert animus partum multo sudore triumphum<note type="apparato">1 multo sudore] magno sudore A</note><note type="fonti">1 Fert animus: OV. Ars III 467; PERS. IV 7; LUCAN. I 67; STAT. Silv. IV 4, 49 multo sudore: STAT. Theb. VIII 637; Ach. I 154</note></l>
+<l n="2">Regis Aragonei divorum e prole creati,</l>
+<l n="3">Post fessos bello populos proceresque ducesque<note type="fonti">3 proceresque ducesque: cf. VAL. FL. II 590 proceresque ducemque</note></l>
+<l n="4">Incipere et ventis intendere vela secundis.<note type="fonti">4 et … secundis: VERG. Aen. III 683</note></l>
+<l n="5">Tu vati, tu, sacra iugo venerata bicolli<note type="apparato">5 iugo] virgo AN</note><note type="fonti">5 Tu vati, tu: cf. VERG. Aen. VII 41 Tu vatem, tu</note></l>
+<l n="6">Musa, fave memoransque animis illabere nostris.<note type="apparato">6 memoransque] memorasque F</note><note type="fonti">6 animis … nostris: VERG. Aen. III 89</note></l>
+<l n="7">Postquam fata ducem solio exclusura Renatum</l>
+<l n="8">Instituunt regem Siculum dicione tenere</l>
+<l n="9"><pb n="110"/>Parthenopen longo fractam belloque fameque,<note type="fonti">9 fractam … fameque: cf. OV. Met. XIII 52 fractus belloque fameque</note></l>
+<l n="10">Extemplo rex ipse urbis circumdare muros<note type="fonti">10 urbis ... muros: VERG. Aen. IX 153 igni circumdare muros</note></l>
+<l n="11">Obsidione parat portasque et moenia circum<note type="apparato">11 portasque … circum] tentatque acies incessere martem F a</note><note type="fonti">11 obsidione parati: cf. LUCAN. III 343 obsidione paras moenia circum: Ilias Lat. 937</note></l>
+<l n="12">Castra locat tentantque acies incessere martem,<note type="apparato">12 locat] locant A</note><note type="fonti">12 castra locant: LUCAN. IV 169</note></l>
+<l n="13">Sed quae sancta Deum iamdudum adversa fuere</l>
+<l n="14">Numina, nunc adsunt et regia signa tuentur.<note type="fonti">14 numina nunc: Carm. epigr. 1262, 5</note></l>
+<l n="15">Namque Iovis fato et Divorum numine turmae<note type="fonti">15 Divorum ... turmae: cf. VERG. Aen. VI 366 sine numine divum</note></l>
+<l n="16"><pb n="111"/>Per loca senta situ subeunt tectasque cavernas<note type="fonti">16 Per loca … situ: VERG. Aen. VI 462</note></l>
+<l n="17">Hac caeci properant in udumque 5 per aethera tandem<note type="apparato">17 Hac …per aethera tandem] Hac caeci properant i nudumque per aethera tandem AFP, hac caeci properant et apertum in ecthera tandem N (quid scripserit M non liquet: cf. Praef. p. 81)</note><note type="fonti">17 et aethera tandem: cf. VERG. Aen. I 591 et in aethera purgat apertum</note></l>
+<l n="18">Dirupto ingentis ardentes obice saxi,<note type="fonti">18 ingentis ... obice saxi: cf. VERG. Aen. IV 422 vasti … obice saxi pare però che il riferimento al Iovis Fato et Divorum numine contenuto nel v. 15 possa giustificare una ispirazione divina dell’impresa in linea con quanto sostenuto più tardi da Alfonso, cioè di aver avuto in sogno dalla Vergine Maria l’indicazione per conquistare la città, come si evince dal diploma datato 1 gennaio 1446 con cui Alfonso accordava una serie di privilegi al Monastero di S. Maria della Pace in cambio dell’aiuto avuto nel corso della battaglia di conquista della città: «Huius civitatis victoriam qua totum hoc regnum obedientie nostre intra paucissimos dies ascivimus ipsa eius sanctissima virgine per somnum edocente intelleximus et continuo comperimus quo modo victoriam eiusdem assequi et quidem sine magno periculo poterimus» (MINIERI RIC CIO , p. 248). Per sciogliere il suo voto di gratitudine alla Madonna il sovrano fece costruire la Chiesa di santa Maria della Mercede. Le particolari circostanze che resero possibile ad Alfonso la conquista di Napoli dovettero essere oggetto di immediata divulgazione, se Bruni nell’inviare al Magnanimo la sua opera storica De bello Italico adversus Gothos gesto, proprio nella lettera di dedica, datata 16 ottobre 1442, stabiliva un parallelo tra Alfonso e Belisario, in quanto entrambi conquistatori di Napoli attraverso lo stesso particolare stratagemma, ed entrambi conquistatori capaci di usare clementia nei confronti della città ormai vinta. Nella lettera di Bruni, infatti, si legge: «ecce tua virtus admirabilis Neapolim coepit per eum maxime modum, ut audivimus, quo in eisdem libris describitur a Belisario fuisse captam. Itaque ego audiens haec obstupui post mille ferme annos eandem urbem eodem modo captam et servatam fuisse. Neque enim minorem humanitatem tuam fuisse audivimus in conservando cives, quam tunc fuerit Belisarii, neque minorem industriam in capiendo» (la lettera di Bruni fu pubblicata da DE MARINIS , La Biblioteca, II , p. 37). TATEO , pp. 151-152, ha analizzato il valore della dedica del De bello Italico di Bruni ad Alfonso nel panorama della produzione encomiastica rivolta al Magnanimo all’indomani della conquista di Napoli. Anche Enea Silvio Piccolomini nel suo profilo biografico di Alfonso (in De viris illustribus, p. 83) registra lo stratagemma con cui il Magnanimo riuscì a penetrare all’interno della città, mi pare secondo una versione vicina a quella seguita da Pandoni: «Exhinc per cloacam urbis quidam intrantes domum mulieris cuiusdam intrarunt, que mox capta est et observata, ne quid diceret. Ii postea noctu portam urbis invadunt datoque signo exercitum regis accersunt. Fit clamor in civitate certusque tumultus, sed improvisi cives ab previsis regis militibus facile vincuntur. Ac sic urbs capitur. Sed nec incendia ulla nec magne prede fiunt». Zurita, Anales de Aragón, XV 10, pp. 254-257, ripropone lo stratagemma, ma riferisce anche che Renato era stato informato della possibilità che gli aragonesi potessero penetrare in città attraverso gli sbocchi dell’acquedotto e che ebbe cura di porvi una stretta sorveglianza «el duque de Anjous […] mandò que se hiciese muy gran guardia a los pozos».</note></l>
+<l n="19"><pb n="112"/>Moenia complebant qua Carbonarius armis<note type="fonti">19 Moenia complent: VERG. Aen. IX 39</note></l>
+<l n="20">Campus et antiqua colitur pietate sacellum.<note type="fonti">20 colitur … sacellum: EUG. VULG. Calend. 152 colitur pietate patronus</note></l>
+<l n="21">Tunc omnes calefacti animi et furor additus ollis.<note type="apparato">21 additus] aditus N</note><note type="fonti">21 Tunc omnes: STAT. Silv. IV 1, 45 et furor additus ollis: cf. STAT. Theb. V 33 hic furor additus armis</note></l>
+<l n="22">Et qui castra prius vocemque tubamque tremebant.</l>
+<l n="23">Pro patria oppetere est animus, quando omnis et una<note type="fonti">23 omnis et una: VERG. Aen. IV 704</note></l>
+<l n="24">Turba ruunt martemque armis et voce lacessunt.<note type="fonti">24 turba ruunt: OV. Epist. I 88; XII 143 voce lacessunt: cf. VERG. Ecl. III 51 voce lacessas; Aen. X 644 voce lacessit</note></l>
+<l n="25">Aspirant primo Gallorum fata labori,<note type="fonti">25 fata labori: cf. SIDON. carm. v 103</note></l>
+<l n="26">At durum est quenquam adversis obsistere fatis.</l>
+<l n="27">Fortia Aragonei tentarunt proelia primum,<note type="fonti">27 Tentarunt ... primi: cf. VERG. Aen. II 334 primi proelia tentant</note></l>
+<l n="28">Mox pressi dant terga fugae murosque relinquunt<note type="fonti">28 dant … fugae: cf. OV. Met. XII 313 terga fugae dederas; XIII 879 terga fugae dederat</note></l>
+<l n="29">Quinque superstitibus, quos spes malesuada tuetur,<note type="fonti">29 Quinque superstitibus: OV. Met. III 126 spes male suada: cf. VERG. Aen. VI 276 male suada Fames</note></l>
+<l n="30">Et turris, quos Martis honos et gloria laudis;<note type="fonti">30 honos … laudis: VERG. Aen. XII 135 honos aut gloria monti</note></l>
+<l n="31">Sed tandem effuso cesserunt sanguine moesti.<note type="fonti">31 effuso … sanguine: cf. VERG. Aen. VII 788 effuso crudescunt sanguine pugnae 32 conspexit inermis: VERG. Aen. I 487</note></l>
+<l n="32">Hic Rex Magnanimus, postquam conspexit inermes</l>
+<l n="33">Et trepidare animos et turpi sanguine foedos,<note type="apparato">33 turpi … foedos] dulci sanguine foedos A</note><note type="fonti">33 turpi … foedos: cf. LUCR. I 85 Iphianassai turparunt sanguine foede</note></l>
+<l n="34">Sic coepit super his: «Quo nostri cura recessit?<note type="fonti">34 quo … recessit: VERG. Aen. II 595</note></l>
+<l n="35">Quos bello, quos pace meos terraque marique</l>
+<l n="36">Delegi comites? Ubi fama, ubi gloria et ingens</l>
+<l n="37">Vis animi, qua me, qua regia signa secuti<note type="fonti">37 signa secuti: VERG. Aen. VIII 52</note></l>
+<l n="38"><pb n="113"/>Iam ter in octenos 8 per mille pericula soles?<note type="apparato">38 Iam ...soles] om. A</note><note type="fonti">38 per mille … soles: VAL. FL. VI 143; SIL. XVII 561</note></l>
+<l n="39">State, viri; cohibete fugam. Mihi fata sequenti<note type="fonti">39 fata sequenti: LUCAN. VII 618 fata sequentem; SIL. VIII 38 fata sequentur</note></l>
+<l n="40">Audentique extrema iterum certare negatis?»</l>
+<l n="41">His dictis omnesque acies omnesque phalanges</l>
+<l n="42">Convocat hortaturque viros in proelia et acri<note type="fonti">42 hortatur viros: VERG. Aen. V 177 44 ex … turmas: STAT. Silv. IV 2, 39</note></l>
+<l n="43">Laetus equo sceptrumque gerens et lucidus armis</l>
+<l n="44">Edocet armatas quocumque ex ordine turmas</l>
+<l n="45">Adventasse diem, qua pellere ab urbe Renatum</l>
+<l n="46">Fata ducem dederant, 11 sed non sine sanguine muros<note type="fonti">46 sine sanguine muros: cf. SIL. XV 324 sine sanguine muris</note></l>
+<l n="47">Intrantem regno Siculum et simul urbe potiri.<note type="apparato">47 urbe] orbe A</note><note type="fonti">47 urbe potiri: cf. OV. Met. XV 406 urbe potitus</note></l>
+<l n="48"><pb n="114"/>Gallicus interea dux omnem circinat urbem,</l>
+<l n="49">Sed postquam hostiles acies clipeataque cernit</l>
+<l n="50">Agmina et aere cavo succendi in proelia martem,<note type="fonti">50 in proelia martem: VERG. Aen. VII 603</note></l>
+<l n="51">Continuo populum ac pedites defendere muros<note type="fonti">51 continuo populum: cf. MART. IX 48, 7 At tu continuo populum defendere muros: VERG. Aen. XII 586</note></l>
+<l n="52">Imperat ingentesque animos viresque secundas<note type="fonti">52 animos ... secundas: VERG. Aen. II 617</note></l>
+<l n="53">Sufficit; et «Si qua est – inquit – quae gloria tangat<note type="fonti">53 quae … tangat: cf. OV. Met. IV 639 seu gloria tangit</note></l>
+<l n="54">Fortia corda virum, si qua est mea gratia, si quis<note type="fonti">54 fortia … virum: cf. DRAC. Laud. Dei I 468 fortia corda viri</note></l>
+<l n="55">Vester honos, servate ducis mandata, cohortes,<note type="fonti">55 vester honos: OV. Fast. III 57 56 nemo recedat: VEN. FORT. carm. III 3, 21</note></l>
+<l n="56">Dispositi firmate animos et nemo recedat</l>
+<l n="57">Ordine, nemo locis, non si fera proelia muros<note type="apparato">57 non … proelia] non si ipsa proelia A</note><note type="fonti">57 proelia muros: VAL. FL. V 274</note></l>
+<l n="58">Exsuperent vestrasque domos arcemque tyranni».<note type="apparato">58 exsuperent] esuperint N</note><note type="fonti">58 arcemque tyranni: IUV. X 307</note></l>
+<l n="59">Advocat interea templi de culmine Mavors</l>
+<l n="60">Et Bellona acies hic accipit, omnia primum</l>
+<l n="61">Et sociis laetus iubet arma capessere Caesar.<note type="apparato">61 capessere Caesar] capessere martem A</note><note type="fonti">61 Et … laetus: cf. VERG. Aen. IX 818 Et laetum sociis arma capessere Caesar: cf. PAUL. NOL. carm. XV 102 arma capessere regis</note></l>
+<l n="62">Hoc viso iussuque Deum clipeata propinquant</l>
+<l n="63">Agmina quique agili liquerunt moenia saltu</l>
+<l n="64"><pb n="115"/>Affecti regis monitu motique pudore<note type="apparato">64 motique pudore] motoque pudore A</note></l>
+<l n="65">Magnamini dura veniunt in proelia primi.</l>
+<l n="66">Moenibus apponunt scalas pulsoque pavore<note type="fonti">66 pulsoque pavore: cf. OV. Met. VI 373 pulsoque pudore</note></l>
+<l n="67">Scandunt lunatis protecti corpora peltis.<note type="fonti">67 protecti … peltis: cf. VERG. Aen. VIII 662 scutis protecti corpora longis</note></l>
+<l n="68">Parthenope iaculis et longis eminus hastis,<note type="fonti">68 longis … hastis: Carm. Frid. 2321 69 lataque bipenni: cf. OV. Met. V 79 cui lata bipennis</note></l>
+<l n="69">Comminus ense ferit stricto lataque bipenni:</l>
+<l n="70">Undique contortis demittunt tela lacertis:<note type="fonti">70 tela lacertis: OV. Met. XII 79</note></l>
+<l n="71">Hic enses, hic saxa volant, genera omnia ferri.<note type="fonti">71 saxa volant: VERG. Aen. I 154</note></l>
+<l n="72">Porta illesa fuit Iano devota bifronti,<note type="apparato">72 Iano] Iarco A</note><note type="fonti">72 Iano…bifronti: cf. VERG. Aen. VII 180</note></l>
+<l n="73">Quam circum silices atque aerea claustra tuentur.</l>
+<l n="74">Hanc, quamquam fortis et bello clara iuventus<note type="fonti">74 bello … iuventus: cf. VERG. Aen. VIII 606 bello lecta iuventus</note></l>
+<l n="75">Observet, nullis potuit defendere telis:<note type="fonti">75 potuit ... telis: cf. VERG. Aen. II 445 parat defendere telis</note></l>
+<l n="76">Quin subeant magna vi hostes et Marte secundo<note type="fonti">76 hostes ... secundo: cf. VERG. Aen. XI 896 hostis et Marte secundo</note></l>
+<l n="77">Regia signa locent sublato in culmine turris.<note type="fonti">77 in culmine turris: OV. Met. V 289 e summae culmine turris</note></l>
+<l n="78">Interea clamore virum et clangore tubarum<note type="fonti">78 Interea ... tubarum: cf. VERG. Aen. II 313 Exoritur clamorque virum clangorque tubarum</note></l>
+<l n="79">Terra tonat silvaeque boant et consonat aether,<note type="fonti">79 terra tonat: cf. VERG. Georg. I 330 terra tremit silvae que boant: cf. VERG. Georg. III 223 reboant silvae insonat aether: VERG. Aen. VIII 239</note></l>
+<l n="80"><pb n="116"/>Cum sublimis equo et claris circumdatus armis<note type="apparato">80 circumdatus] circumdatis N</note><note type="fonti">80 circumdatus armis: cf. VERG. Aen. IX 462 armis circumdatus ipse</note></l>
+<l n="81">Dux bello, dux marte potens quem Gallica circum</l>
+<l n="82">Agmina sunt Ligurumque manus, ad proelia venit,</l>
+<l n="83">Quo furor hunc vocat atque ingens ad sidera clamor.<note type="fonti">83 ingens … clamor: Ilias Lat. 141 e 587</note></l>
+<l n="84">Quis stragem, lacrimasque virum et crudelia porro</l>
+<l n="85">Vulnera, quis tanto turbari moenia luctu<note type="fonti">85 Quis … luctu: cf. VERG. Aen. XII 620 Quid tanto turbantur moenia</note></l>
+<l n="86">Explicet et quanto maduerunt arma cruore?<note type="fonti">86 maduerunt arma cruore: cf. SIL. I 515 perfunditur arma cruore luctu arma cruore: VERG. Aen. X 907; XII 304</note></l>
+<l n="87">Huc coëunt inimicae acies martemque retractant,<note type="fonti">87 martemque retractant: cf. VERG. Aen. X 396 ferrumque retractant</note></l>
+<l n="88">Decertant mox arma armis pugnatque viro vir.<note type="fonti">88 arma armis: VERG. Aen. IV 429 viro vir: VERG. Aen. X 361 89 contusum … pectus: cf. LUCAN. IV 781 colliso pectore pectus</note></l>
+<l n="89">Nunc galeam galea et contusum pectore pectus,</l>
+<l n="90">Nunc clipeum clipeo quatiunt mortemque minantur<note type="fonti">90 mortemque minantur: STAT. Theb. VI 454</note></l>
+<l n="91">Alter in alterius iactatis corpora telis.<note type="fonti">91 alter … iactatis: cf. OV. Epist. III 7 alter in alterius iactantes corpora telis: OV. Epist. XII 39</note></l>
+<l n="92">Stant immotae acies: nulli fortuna secunda est.<note type="fonti">92 fortuna secunda est: VERG. Aen. IX 280; OV. Pont. II 3, 23; Trist.</note></l>
+<l n="93">Ora rigat salso permixtus sanguine sudor.<note type="fonti">93 ora rigat: Ilias Lat. 362 sanguine sudor: Ilias Lat. 741 I 1, 49 98 per medios hostes: OV. Met. VIII 83</note></l>
+<l n="94">Horrida puniceus percurrit proelia Mavors</l>
+<l n="95">Et Bellona furens medio sedet agmine, 20 nunc hos,<note type="apparato">95 nunc hos] manchos N</note></l>
+<l n="96">Nunc illos hortata viros. Stat Iuppiter aequus,</l>
+<l n="97">Dum properant data fata ducum saevitque Renatus</l>
+<l n="98">Per medios hostes, galeata per agmina, miles</l>
+<l n="99"><pb n="117"/>Ictus ab ense ducis sub tristia Tartara tendit,<note type="fonti">99 sub tristia … tendit: cf. VERG. Aen. IV 243 sub tristia Tartara mittit; VERG. Georg. II 292; Aen. IV 446 in Tartara tendit</note></l>
+<l n="100">Qualis ubi Libycus magnas leo concitat iras<note type="fonti">100 concitat iras: cf. VERG. Aen. II 594 excitat iras 101 lato … venabula ferro: cf. VERG. Aen. IV 131 lato venabula ferro</note></l>
+<l n="101">Et Mauri lato spernit venabula ferro,<note type="apparato">101 Mauri] Mauro A</note></l>
+<l n="102">Moxque viro super et trucibus secat unguibus ora.<note type="fonti">102 secat unguibus ora: Ilias Lat. 27 103 restau rat … pugnam: cf. Ilias Lat. 741 recreato milite pugnam</note></l>
+<l n="103">Pars utraque ardenti restaurat milite pugnam:</l>
+<l n="104">Ater ubique cruor, decurrunt sanguine rivi,<note type="apparato">104 ater] alter P</note></l>
+<l n="105">Candida puniceis rorantur marmora guttis.<note type="fonti">105 Candida … guttis: cf. OV. Met. II 608 Candida puniceo perfudit membra cruore</note></l>
+<l n="106">Hic clari periere viri, periere catervae</l>
+<l n="107">Intrepidae et vario languescunt vulnere turmae.<note type="fonti">107 vario…vulnere: OV. Met. X 368 108 tristia bella: cf. VERG. Aen. VII 323; Culex 79</note></l>
+<l n="108">Sed neque ferre moram, nec tristia bella manere</l>
+<l n="109">Rex patitur, quem fata Iovis, quem voce sub una<note type="fonti">109 fata Iovis: VERG. Aen. IV 612; VAL. FL. IV 126</note></l>
+<l n="110"><pb n="118"/>Numina cuncta vocant ad Caesaris arma futuri.</l>
+<l n="111">Mox regem auxilio subeuntem et bella novantem<note type="fonti">111 subeuntem … novantem: cf. VERG. Aen. II 215 subeuntem ac tela ferentem 112 Cernere erat: VERG. Aen. VI 595 dant tela locum: VERG. Aen. II 632 clamore secundo: VERG. Aen. V 40; X 261; OV. Met. VIII 420</note></l>
+<l n="112">Cernere erat; dant tela locum ut clamore secundo<note type="apparato">112 ut] et w</note></l>
+<l n="113">Gallica diverso praecingeret agmina calle,<note type="apparato">113 praecingeret] praecingerat N, praecingerant F agmina] agmine N</note></l>
+<l n="114">Sed vetuere Dei, ne rex Deus ille futurus<note type="fonti">114 Sed vetuere Dei: cf. OV. Met. IV 59 Sed vetuere Patres</note></l>
+<l n="115">Pollueret sanctam effigiem et sacra pectora, neve</l>
+<l n="116">Purpureas croceo macularet sanguine terras.<note type="fonti">116 sanguine terras: OV. Met. XIII 626; VAL. FL. I 520</note></l>
+<l n="117">Ergo ubi concipiunt non posse obsistere Galli,</l>
+<l n="118">Paulatim retrocedunt, et, ut agmine facto,<note type="fonti">118 ut agmine facto: VERG. Aen. I 82; 434; VIII 595</note></l>
+<l n="119">Cum duce magnanimo tutam referuntur ad arcem,</l>
+<l n="120"><pb n="119"/>Sed ducis occiso commoti milite dextra</l>
+<l n="121">Conanti dominum saevo deducere bello.</l>
+<l n="122">Post ubi tuta vident nullumque obstare furorem<note type="fonti">122 obstare furorem: VERG. Aen. IV 90</note></l>
+<l n="123">Omnes se praedae accingunt opibusque futuris,<note type="apparato">123 opibusque] dapibusque N</note><note type="fonti">123 omnes … futuris: cf. VERG. Aen. I 214 Illi se praedae accingunt dapibusque futuris</note></l>
+<l n="124">Percurrunt alacres moestam et sine viribus urbem<note type="apparato">124 percurrunt] praecurrunt N moestam] mentam A</note></l>
+<l n="125">Diripiuntque domos; lacrimae volvuntur inane<note type="fonti">125 Diripiunt domos: cf. VERG. Aen. III 227 Diripiunt dapes lacrimae volvuntur inanes: VERG. Aen. IV 447</note></l>
+<l n="126">Foeminae lacerantque genas passaeque capillos</l>
+<l n="127">Pectora contundunt pugnis, voce omnia replent.<note type="fonti">127 Pectora … pugnis: VERG. Aen. IV 672; XI 85; XII 869 voce omnia replent: cf. OV. Met. I 327 litora voce replent 128 Hic decus Hesperiae: cf. VERG. Aen. XI 508 O decus Italiae</note></l>
+<l n="128">Hic decus Hesperiae, rex clementissimus, urbi</l>
+<l n="129">Compatitur miserae rebusque imponere finem<note type="fonti">129 imponere finem: LUCAN. VIII 785; CALP. Ecl. VI 91</note></l>
+<l n="130">Imperat et pavida victor dominatur in urbe.<note type="fonti">130 pavida … in urbe: cf. VERG. Aen. II 327 incensa Danai dominatur in urbe stelnuovo fu consegnata dagli Angioini che la occupavano per tramite di Giovanni Cossa il 25 dicembre del 1442.</note></l>
+<l n="131"><pb n="120"/>Haec ubi iam firmata, urbem belloque fameque<note type="fonti">131 belloque fameque: CLAUD. XX 386</note></l>
+<l n="132">Consumptam instaurat pacisque opibusque fruentem.</l>
+<l n="133">Mox equitum armatas acies peditumque cohortes</l>
+<l n="134">Acer et indomitus dura inter proelia ducit.<note type="fonti">134 acer et indomitus: LUCAN. I 146; IUV. II 77 inter proelia ducit. OV. Met. XIII 82</note></l>
+<l n="135">Nam duces auxilio coiere in bella Renati:</l>
+<l n="136">Caldora de gente satus quem sponte sequuntur<note type="apparato">136 de gente] de genere P (quid scripserit M non liquet: cf. Praef. p. 81)</note></l>
+<l n="137">Mille virum populi, mille omni ex ordine turmae;<note type="fonti">137 ex ordine turmae: cf. VERG. Aen. I 453; V 772; VII 135 Annales, p. 151, precisa «Tribus horis direpta Urbs. Postea Alphonso iubente a rapinis cessatum»; e Tristano Caracciolo nella sua Vitae auctoris actae notitia (Napoli, Biblioteca Nazionale, ms. IX C. 25, c. 153r) narra: «Praefinierat enim (scil. Alfonsus) ipso direptionis die horam postquam neminem damno aut iniuria affici iubebat».</note></l>
+<l n="138">Hinc et Picenti laetus descendit ab agro<note type="apparato">138 et Picenti] Epicenti F</note></l>
+<l n="139">Sfortia, qui vetiti rupit confinia regni.<note type="apparato">139 vetiti] vetite M</note></l>
+<l n="140">Sic alacres coiere duces, sic marte feruntur</l>
+<l n="141">Intrepido regisque ferunt insignia Galli.</l>
+<l n="142">Carpenonum interea vi magna obsederat arcem</l>
+<l n="143">Rex Siculum martisque parens, ubi mille talenta</l>
+<l n="144">Sunt auri et gemmae et Caldoria gaza latebat.</l>
+<l n="145"><pb n="121"/>Huic subit auxilio propere et succurrere victis</l>
+<l n="146">Vano marte parat miles, qui iure tuetur</l>
+<l n="147">Cuncta, tenet montisque iugum et cum flumine valles.<note type="fonti">147 cum flumine valles: cf. OV. Met. II 254 sine flumine valles</note></l>
+<l n="148">«Sed quia stare diu regno te fata vetabant,<note type="fonti">148 te ... vetabant: cf. VERG. Aen. VIII 395 nec fata vetabant; OV. Met. III 543 si fata vetabant</note></l>
+<l n="149">Tentasti insignem ruiture invadere regem</l>
+<l n="150">Et bello conferre manus. Hic fortia victae</l>
+<l n="151">Terga dedere acies, et tu, devectus ab acri<note type="fonti">151 Terga dedere: STAT. Theb. II 5, 16; OV. Trist. III 5, 1; Fast. VI 519; Pont. III 2, 7 fu apparecchiato il desinare al Re; e poi levata la tavola essendo intorno una corona di Signori, di Cavalieri e di Capitani, il Re disse al Caldora che volea vedere quelle cose che avea guadagnate in quella giornata, cioè le suppellettili, ch’erano in quel Castello, ed in un momento furono portate alla sala tutte le cose più belle, e tra le altre una cassa di giusta grandezza di cristallo, dove erano ventiquattromila ducati d’oro, e oltre la cassa un numero infinito di bellissimi vasi che i Veneziani aveano mandati a presentare a Giacomo Caldora, suo padre; v’era una grande argenteria piuttosto Reale, che di Barone semplice, ancor che fosse grande; un canestro di gioie di gran valore; gran quantità di tappezzerie e d’armi, ed infinite cose belle e preziose». La battaglia tra le truppe del Caldora e quelle di Alfonso avvenne il 28 giugno del 1442 nella piana tra Carpenone e Sassano: RYDER , Alfonso the Magnanimous, pp. 247-248.</note></l>
+<l n="152">Moestus equo factique dolens in pulvere tetro</l>
+<l n="153">Captus es et media trepidans detrudere fossa».</l>
+<l n="154"><pb n="122"/>Sfortia sed postquam vidit socia agmina nullo<note type="fonti">154 socia … nullo: cf. VERG. Aen. II 370 socia agmina credens</note></l>
+<l n="155">Marte movere manus nullamque horrescere pugnam<note type="apparato">155 nullamque … pugnam] nullum arcessere pugnam A</note></l>
+<l n="156">Direptasque acies et debellata Renati<note type="apparato">156 direptasque] directasque A, diruptas P</note></l>
+<l n="157">Signa ducis solumque acres concurrere in hostes,<note type="apparato">157 acres concurrere] acrecõ cũrere P celebrandus] celebratus A</note><note type="fonti">157 Signa ducis: LUCAN. II 96</note></l>
+<l n="158">Paulatim retroflectit vestigia et alti</l>
+<l n="159">Summa petit montis; sic per declivia perque<note type="fonti">159 summa … montis: cf. VERG. Aen. V 178 summa petit scopuli</note></l>
+<l n="160">Devia silvarum et nemorum loca tuta petivit.</l>
+<l n="161">Rex ubi persensit iam proelia nulla parari,<note type="fonti">161 proelia … parari: cf. OV. Met. II 852 proelia nulla minetur</note></l>
+<l n="162">Hoste vacare suos nullumque insurgere martem,<note type="fonti">162 Hoste ... suos: cf. VERG. Aen. III 121 hoste vacare domum</note></l>
+<l n="163">Mox, omni magna comitante ex ordine turma,<note type="fonti">163 magna comitante …turma: cf. VERG. Aen. II 40 magna comitante caterva</note></l>
+<l n="164">Victor abit laetusque polis et numine dextro<note type="fonti">164 Victor abit: OV. Fast. V 649 et numine dextro: STAT. Silv. I 2, 31; Theb. VI 45 166 tecta subibat: VERG. Aen. VII 667</note></l>
+<l n="165">Et nimium forti quondam celebrandus ab hoste<note type="apparato">165 Et nimium … ab hoste] om. FP</note></l>
+<l n="166">Samnitum veteres populos et tecta subibat.</l>
+<l n="167">Parthenope interea remeantem laeta triumpho<note type="fonti">167 laeta triumpho: cf. OV. Met. I 560 laeto triumphum</note></l>
+<l n="168">Excipere instituit claraque admittere pompa.</l>
+</lg></div>
+<div type="liber" n="II"><head>Triumphus Alfonsi regis Aragonei devicta Neapoli, liber II</head><lg>
+<l n="1"><pb n="123"/>Dic iam, Musa, viros dic, quo fuit ordine regi</l>
+<l n="2">Alfonso servatus honos, quo plurima plausu</l>
+<l n="3">Gloria Teutonico non concessura tropheo,<note type="fonti">3-4 non concessura / … non concessura: cf. SIL. XVII 651-652 … non concessure Quirino / … non concessure Camillo</note></l>
+<l n="4">Gloria Caesareis non concessura triumphis.<note type="apparato">4 Gloria … triumphis] in int. F b</note></l>
+<l n="5">Iam Beneventanis victor rex cesserat arvis,</l>
+<l n="6">Conventum celebrare ratus, nova pectore versans<note type="fonti">6 nova … versans / consilia: cf. VERG. Aen. I 661 nova pectore ver10 tecta petebat: cf. VAL. FL. V 318 tecta petenda; OV. Met. XIII 637 tecta pesat / consilia tunt</note></l>
+<l n="7">Consilia, ut tuto firmaret robore regnum.</l>
+<l n="8">Venit et ad muros urbis comitatus Aversae</l>
+<l n="9">Principibus comitumque manu procerumque ducumque.</l>
+<l n="10">Mox et Parthenopen gaudens et tecta petebat<note type="apparato">10 tecta petebat] tecta subibat A</note></l>
+<l n="11">Regia; sed divi sacrata in sede resedit<note type="apparato">11 sed divi] sedivi A resedit] sedebat M 14 utraeque] utrinque F, utrenque P</note><note type="fonti">11 sacratam sede: VERG. Aen. I 677</note></l>
+<l n="12">Antonii, quam plebs miro celebrabat honore.<note type="fonti">12 celebrabat honore: cf. VERG. Aen. V 58 celebremus honorem; XII 838 celebrabit honores; OV. Fast. II 639 celebretur honore 14 acies ... solebant: VERG. Aen. II 29</note></l>
+<l n="13">Porta fuit bello nimium celebrata, quod illic</l>
+<l n="14">Pugnaces utraeque acies certare solebant.</l>
+<l n="15"><pb n="124"/>Hinc facile invadunt hostes, hinc agmina flectunt.</l>
+<l n="16">Nam neque praecipites cingebant moenia fossae,</l>
+<l n="17">Nec solido densi firmantur ab aggere valli.<note type="apparato">17 densi] sensi A aggere] agere F</note><note type="fonti">17 ab aggere valli: SIL. VII 536; LUCAN. VI 29</note></l>
+<l n="18">Arx templi vicina tamen quae saepe furores<note type="fonti">18 saepe furores: VERG. Aen. V 801</note></l>
+<l n="19">Carmelitana novos et proelia dura repressit:<note type="fonti">19 proelia dura: VERG. Aen. XI 45; PROP. III 5, 1</note></l>
+<l n="20">Eruit hanc iuxta muros et moenia pubes<note type="apparato">20 iuxta] iuxa P</note><note type="fonti">20-21 muros et moenia … / pandit: cf. VERG. Aen. II 234 muros et moenia pandimus urbis</note></l>
+<l n="21">Pandit ovans gaudetque manu librare bipennem<note type="fonti">21 librare bipennem: LUCAN. III 432</note></l>
+<l n="22">Et currus aptare novo et decorare triumpho.</l>
+<l n="23">Ingens currus erat ostro exornatus et auro<note type="apparato">23 ingens] inges A</note></l>
+<l n="24">Cuius in extremis surgebant ordine turres</l>
+<l n="25">Auratae atque auro media intervalla nitebant.</l>
+<l n="26"><pb n="125"/>Aureus ipse, tamen themo aureus, aureus axis,<note type="fonti">26 aureus axis: OV. Met. II 107</note></l>
+<l n="27">Quinetiam extrema est et curvatura rotarum</l>
+<l n="28">Aurea, sed thyrio totum intextura 6 tegebat</l>
+<l n="29">Murice. 7 Stat solium in medio – mirabile visu –<note type="fonti">29 mirabile visu: VERG. Aen. XII 251; STAT. Theb. I 533</note></l>
+<l n="30">Gemmatum sedesque horrens in fronte locata est</l>
+<l n="31">Eructans flammas atque aurea sidera lambens,<note type="apparato">31 eructans] eruptans ANFP</note><note type="fonti">31 sidera lambens: cf. VERG. Aen. III 570 sidera lambit</note></l>
+<l n="32">Principis illa quidem turbati insigne verendum.</l>
+<l n="33">Quatuor hinc acres tracturi e more quadrigam<note type="fonti">33-34 Quatuor … / … legati: cf. MART. CAP. II 189 quatuor alipedes dicunt te flectere habenis</note></l>
+<l n="34">Alipedes nivei stant curru rite legati,</l>
+<l n="35">Aurea qui mandunt spumantia frena pedesque<note type="fonti">35 spumantia fraena: cf. VERG. Aen. IV 134</note></l>
+<l n="36">Insignes alterna cavant tellure repulsa<note type="fonti">36 tellure repulsa: OV. Met. IV 706</note></l>
+<l n="37">Hinnituque alacri gaudent. Sunt serica lora<note type="apparato">37 hinnituque] ingnitique FP</note></l>
+<l n="38">Aurea intertexta et nodus qui necteret auri.<note type="apparato">38 necteret] necter et A</note></l>
+<l n="39"><pb n="126"/>Deserit interea templum clamore secundo<note type="fonti">39 clamore secundo: VERG. Aen. V 490; X 261; OV. Met. VIII 42; SIL. XVI 465 40 flectens … muros: cf. OV. Met. I 371 flectunt vestigia sanctae; SIL. V 535 flectit vestigia ductor 44 tenuere silenta cuncti: OV. Met. I 199</note></l>
+<l n="40">Caesar et ad ruptos flectens vestigia muros<note type="apparato">40 ad ruptos] aruptos P</note></l>
+<l n="41">Instituit rege quicquam et memorabile dignum</l>
+<l n="42">Dicere opusque tamen gratis superaddere verbis.</l>
+<l n="43">Ergo ubi signa manu data sunt et murmure presso<note type="apparato">43 murmure] murmur F</note></l>
+<l n="44">Extemplo taciti tenuere silentia cuncti.</l>
+<l n="45">Principio ante pedes generoso e sanguine nati<note type="fonti">45 e sanguine nati: VERG. Aen. II 550; STAT. Theb. XII 81; OV. Met. I 164</note></l>
+<l n="46">Conveniunt proceres et flexo Gaspare Aquino</l>
+<l n="47">Alloquitur puerum laetisque ita vocibus infit:<note type="fonti">47 vocibus infit: VERG. Aen. V 708</note></l>
+<l n="48">«Nos spectata fides et amor, nos fortia suadent</l>
+<l n="49">Facta patris nostram, quaeque est, fortunam secuti<note type="fonti">49 fortunam secuta: VERG. Aen. VI 62; OV. Met. VII 511</note></l>
+<l n="50">Pro meritis dono ingentes pensare labores.</l>
+<l n="51">Esto igitur patri similis et Marchio terrae</l>
+<l n="52">Piscariae, hanc patriam serves probitate fideque».</l>
+<l n="53">Inde ad Cantelmum facie vultuque sereno:<note type="fonti">53 facie … sereno: STAT. Theb. VIII 240 ferunt vultuque sereno; CLAUD. XXII 2, 9 rudem vultuque sereno; SIL. XVI 229 corpus vultuque sereno 54 plurima virtus: VERG. Aen. XI 312; SIL. V 268</note></l>
+<l n="54">«Dux Sorae sis urbi – ait – tua plurima virtus</l>
+<l n="55">Exigit atque fides tuaque observantia rerum».<note type="fonti">55 exigit atque: STAT. Theb. II 41</note></l>
+<l n="56">Mox et Cardonam, qui bello insignis et armis,<note type="fonti">56 bello … armis: cf. VERG. Aen. VI 403 pietate insignis et armis</note></l>
+<l n="57">Constituit Rhegii comitem comitemque Venafri,</l>
+<l n="58">Quo nemo est certe fidei praestantior alter,<note type="apparato">58 praestantior] servantior NAFP</note></l>
+<l n="59"><pb n="127"/>Pandonum Capuae genitum de stirpe vetusta.<note type="apparato">59 genitum] gentum A</note></l>
+<l n="60">Inde alios ac mille viros decorabat equestri.</l>
+<l n="61">Ordine: sic meritos insigni munere donat.<note type="fonti">61 insigni … donat: cf. VERG. Aen. V 282 promisso munere donat</note></l>
+<l n="62">Iamque triumphatam vectandus Caesar in urbem</l>
+<l n="63">Laetus erat: clamant alacres clamore cohortes<note type="apparato">63 alacres] alacri P</note><note type="fonti">63 clamore cohortes: LU CAN. I 578</note></l>
+<l n="64">Et populi victique duces iuvenesque senesque,<note type="apparato">64 et] e P</note><note type="fonti">64 iuvenesque senesque: OV. Met. VIII 526; MART. I 3, 5; VII 71, 5; IX 7, 9</note></l>
+<l n="65">Et pueri et laetae matres facilesque puellae.<note type="fonti">65 facilesque puellae: MART. III 69, 5</note></l>
+<l n="66">Hac cum laetitia populorum et voce triumphi</l>
+<l n="67">Conscendit currum et solio sedet altus eburno.<note type="fonti">67 solio … eburno: cf. VERG. Aen. XI 725 summo sedet altus Olym po</note></l>
+<l n="68">Centum hunc patricii circum, quibus ordine longo<note type="fonti">68 ordine longo: VERG. Aen. I 393; SIL. VI 563; VII 75; XI 295; XIII 809; XIV 643</note></l>
+<l n="69">Pallia cura viris struere et praetendere in altum,</l>
+<l n="70">In quorum extremis circumpendere videbas<note type="apparato">70 in quorum extremis] horum in extremis N</note></l>
+<l n="71">Caesaris et Siculi praeclara insignia regni</l>
+<l n="72">Et tua Parthenope, regni caput; omnia ventis<note type="fonti">72 omnia ventis: Culex 342; 376</note></l>
+<l n="73">Mota superradiat Titan et lumina turbat,</l>
+<l n="74">Hic coelum terraque boant clangore tubarum<note type="fonti">74 clangore tubarum: LUCAN. IV 749 82 de more capillos: VERG. Aen. X 830</note></l>
+<l n="75">Et quem dat rauco sonitu cava buccina, quem dant</l>
+<l n="76">Cornua, piniferi colles silvaeque resultant.</l>
+<l n="77">Ecce vehebatur curru sublimis 13 et omnes</l>
+<l n="78">Plaudebant laeta pompa miroque triumpho.</l>
+<l n="79">Serica laena deo est, tyrio nitet illa superbo</l>
+<l n="80">Murice contexta demisso margine tracto</l>
+<l n="81">Per terram, fertur nudo sed vertice Caesar.</l>
+<l n="82">Nam neque sacra humiles lustrat de more capillos<note type="apparato">82 lustrat] lustret N</note></l>
+<l n="83">Laurea, nec flavo praecingit circulus auro:<note type="fonti">83 circulus auro: VERG. Aen. X 132 85 tremere … nutu: cf. VERG. Aen. IX 106 nutu tremefecit Olympum</note></l>
+<l n="84">Non sibi debetur victoris gloria, sed Diis</l>
+<l n="85">Auspicibus, dixit, quorum tremere omnia nutu<note type="apparato">85 nutu] mutu A</note></l>
+<l n="86"><pb n="128"/>Constat et alternis vicibus subvertere pompas.</l>
+<l n="87">Hic genus omne virum non unum insigne ferentum</l>
+<l n="88">Caesaris illustres pompas currumque praeibant.</l>
+<l n="89">Quisque suo gaudet plausu, non omnibus una est<note type="fonti">89 omnibus … est: VERG. Georg. IV 212</note></l>
+<l n="90">Vox populis ducibusque tamen: «Salve, inclyte Caesar</l>
+<l n="91">Et decus Hesperiae» clamant, «Salve, inclyta regum<note type="apparato">91 Hesperiae] Experiae P</note></l>
+<l n="92">progenies» alii «et tantis defuncte periclis,</l>
+<l n="93">Salve iterum», atque alii pacato Marte salutant.</l>
+<l n="94">Sed tua Parthenope regum certissima sedes</l>
+<l n="95">Quae tibi Romanos dederit servata triumphos,<note type="apparato">95 dederit] deserit F</note></l>
+<l n="96">Hanc cecinit regis memorandam in saecula laudem:<note type="fonti">96 in saecula laudem: cf. TIB. II 3, 33 saecula laudem</note></l>
+<l n="97"><pb n="129"/>«Rex, decus Hesperiae, genus alto e sanguine regum<note type="fonti">97 genus … sanguine Divum: VERG. Aen. V 45; PROP. III 9, 1</note></l>
+<l n="98">Innumeros populos et regna ingentia centum<note type="apparato">98 innumeros] in numeros N</note><note type="fonti">98 regna … centum: cf. OV. Fast. II 657 regna ingentia finis</note></l>
+<l n="99">Qui subigis, proavos imitatus et alta parentum<note type="apparato">99 subigis] subigit A</note></l>
+<l n="100">Nomina, quo incolumi nullum sperare timorem<note type="fonti">100 sperare timorem: VERG. Aen. IV 419 104 vota secundet: cf. LUCAN. IX 1098 vota secundis</note></l>
+<l n="101">Possumus, o Siculi, spes tandem et gloria, salve.</l>
+<l n="102">Salve iterum dive Caesar 16 , salve omnibus une,</l>
+<l n="103">Une tamen dilecte Deis. Tibi sidera et auster</l>
+<l n="104">Militet aethereus, tua Mars, tua vota secundet,<note type="apparato">104 tua vota] tibi vota ANF b P (= w ?)</note></l>
+<l n="105">Fortunetque armatus iter seu laetus ad Indos,<note type="apparato">105 laetus] littus A</note></l>
+<l n="106">Ad Thetidis seu pergis aquas gelidosque Triones,</l>
+<l n="107">Seu Libyem irrigui terres trepida ostia Nili,<note type="apparato">107 ostia] hostia FP</note><note type="fonti">107 trepida ostia Nili: VERG. Aen. VI 798 contiene perfettamente definito uno dei motivi più fortunati del mito del Magnanimo, quello del re pacificatore e garante di pace. Motivo che trova riscontro in FACIO , Gesta, X , § 140, in cui Alfonso dichiara «in bello pacem, non in pace bellum quaerere soleo», come nelle pagine iniziali del De bello Neapolitano di Pontano ( I 1, 10, p. 198): «Hoc regnante, Italiae res maxime floruere: nam et bella multa fortissime gesta sunt et bellis partim compositis, partim etiam confectis, pax secuta est tranquillitatis atque opulentiae plena». Anche l’iconografia alfonsina acqui sì questo motivo, al punto che nelle medaglie coniate da Pisanello il ritratto di Alfonso è accompagnato dall’epigrafe Triumphator et pacificus: cfr. PONTIERI , Alfonso il Magnanimo, p. 173; BARRETO , Pisanello graveur monétaire à la cour d’Alphonse, pp. 61-75; nelle iscrizioni dell’arco di trionfo Alfonso volle che fosse posta l’epigrafe «Alphonsus rex hispanus, siculus, italicus, pius, clemens, invictus»; e nel ms. 831 della Biblioteca Riccardiana di Firenze, contenente i Gesta di Bartolomeo Facio nella pagina iniziale splendidamente miniata campeggia affianco alla figura di un guerriero su un cavallo bardato di rosso la scritta «Alfonsus rex pacis»: cfr. PIETRAGALLA , “In honorem regis edidit”, pp. 36-38.</note></l>
+<l n="108">ut tua Caesareis veneremur gesta triumphis.</l>
+<l n="109"><pb n="130"/>Te mage nemo pius, bello nec clarior; adde</l>
+<l n="110">Iustitiam sanctamque fidem et moderamina rerum.</l>
+<l n="111">Dicam equidem in medium felicia tempora, dicam<note type="fonti">111 felicia tempora: IUV. II 38</note></l>
+<l n="112">Felicem hanc patriam et qui te sub Caesare vivunt.</l>
+<l n="113">Te duce, parta quies populis, te pacis amatae<note type="fonti">113 parta quies: VERG. Aen. VII 598 119 tibi … triumphos: MART. VII 6, 7; CLAUD. XXI 1, 385</note></l>
+<l n="114">Auctoremque ferunt; duce te, virtusque pudorque</l>
+<l n="115">Iam subeunt; periere simul scelus omne nefasque</l>
+<l n="116">Et scelerum damnata fides, periere tyramni,</l>
+<l n="117">Et, duce te, fulvi redierunt saecla metalli.<note type="apparato">117 saecla] sella A</note></l>
+<l n="118">Tu pacis fundator ades, nisi numina fallant,</l>
+<l n="119">Laeta vetus veteres faciet tibi Roma triumphos</l>
+<l n="120">Altaque Caesareas statuent Capitolia pompas».<note type="fonti">120 Capitolia pompas: OV. Met. I 560</note></l>
+<l n="121">Felicem faustumque diem iuvenesque senesque<note type="fonti">121 iuvenesque senesque: OV. Met. VIII 526; MART. I 3,5; VII 71, 5; IX 7, 9 122 clamore salutat: SIL. IV 213</note></l>
+<l n="122">Univocant laetoque suum clamore salutat</l>
+<l n="123">Pompa ducem palmamque gerit pallentis olivae.<note type="fonti">123 pallentis olivae: Ciris 146 pallentis olivae</note></l>
+<l n="124">Sacra canunt funduntque preces et thure vaporant<note type="fonti">124 sacra canunt: VERG. Aen. II 238</note></l>
+<l n="125">Numina et Eois saturantur odoribus arae.</l>
+<l n="126">Praetereo illustres gemmis auroque rigentes<note type="fonti">126 gemmis auroque rigentes: cf. VERG. Aen. I 640 signis auroque rigentem; I 643 gemmis auroque coronam so più ampio, esso potrebbe essere interpretato come allusione alle imprese militari sostenute dal Magnanimo in Castiglia negli anni che vanno dal 1424 al 1432. Chiara risulta invece l’allusione contenuta nel v. 107 («Seu Libyem irrigui terres trepida ostia Nili») alle spedizioni condotte da Alfonso contro gli stati musulmani dell’Africa settentrionale nel 1424 e nel 14341-32: cfr. PON TIERI , Alfonso il Magnanimo, pp. 257-60; ASHTOR , pp. 3-29.</note></l>
+<l n="127">Urbis honoratae cultus gentisque superbae,</l>
+<l n="128"><pb n="131"/>Quam sola absque ullo potuit summittere virtus<note type="apparato">128 sola] tua absque] sine N</note></l>
+<l n="129">Auxilio, cum paene omnes iurata pararent</l>
+<l n="130">Arma Itali et regem materno extrudere regno.<note type="apparato">130 extrudere] excludere A</note><note type="apparato">130 extrudere] excludere P</note></l>
+<l n="131">Ecce Fluentini 20 iuvenes in honore triumphi<note type="fonti">131 in honore triumphi: cf. STAT. Silv. III 3, 135 honore tiumphi</note></l>
+<l n="132">Procedunt ludis miris et vestibus usi.</l>
+<l n="133">Nam neque sedebant in equis, nec crura premebant</l>
+<l n="134">Alipedes alacris; stat pes firmatus in orbe;<note type="apparato">134 alacris] alicris F</note></l>
+<l n="135">Dextera crispabant interdum hastile rotarum<note type="apparato">135 crispabant] firmabat P a 145 firmatus] firmatur P</note></l>
+<l n="136">Per caput, interdum praetenta cuspide fulget<note type="fonti">136 praetenta … fulget: cf. OV. Met. I 461 cuspide fulget aucta</note></l>
+<l n="137">Inque comis sertum est et lamina concolor auro.<note type="fonti">137 concolor auro: SIL. I 231; STAT. Silv. IV 7, 13</note></l>
+<l n="138">Hoc divo coram deponunt Caesare idemque</l>
+<l n="139">Illustrat crines iterum, quos omnis euntes</l>
+<l n="140">Hesperiae mirata manus Italumque phalanges.</l>
+<l n="141">Hos sequitur numquam constans Fortuna beatis</l>
+<l n="142">Sublata in bigis. Stant passi a fronte capilli,<note type="fonti">142 passi … capilli: cf. OV. Am. I 7, 49 raptis a fronte capillis; Met. II 468 prensis a fronte capillis, X 136 pendebant fronte capilli; LUCAN. X 128 gerens a fronte capillos; SIL. VII 446 comebat fronte capillos</note></l>
+<l n="143">Occipite est, sed calva, tamen fuit aurea et ingens</l>
+<l n="144">Sub pedibus pila, quam parvi praetensa regebat<note type="fonti">144 sub pedibus: LUCR. III 25; V 1136; VERG. Aen. II 225; IV 487; VI 252</note></l>
+<l n="145">Palma Dei liquidis firmatus Spiritus undis.</l>
+<l n="146"><pb n="132"/>Sectatur parvo Fortunam intervallo</l>
+<l n="147">Virtutum spectata cohors. 23 His more vetusto<note type="fonti">147 his … vetusto: cf. VERG. Aen. XI 142 de more vetusto</note></l>
+<l n="148">Vestis erat, stratis in equis devectae sedebant<note type="apparato">148 devectae sedebant] devecta sedebat w</note></l>
+<l n="149">Sex numero gestantque suis insignia palmis:<note type="apparato">149 palmis] plamis A</note></l>
+<l n="150">Gemmatam ex auro defert Spes prima coronam,<note type="apparato">150 gemmatam] gemi natam N</note></l>
+<l n="151">Sancta Fides calicem, nudum ostentabat alumnum</l>
+<l n="152">Post Pietas, manibus quarta ordine clara columnam</l>
+<l n="153">Fert Dea magnanimis phyalisque Modestia vinum<note type="apparato">153 fert] ferte F</note></l>
+<l n="154">Miscet aquis speculumque tenet Prudentia dextra,</l>
+<l n="155">Laeva gravem populo porrectum ostenderat anguem,</l>
+<l n="156">Nata sed Astrei, tamquam regina sororum,</l>
+<l n="157">Iustitia insignis aderat cultuque decoro.<note type="apparato">157 insignis] sublimis NAF</note></l>
+<l n="158">Conspicua haec nudum dextra praestrinxerat ensem<note type="apparato">158 haec] om. N</note><note type="apparato">158 praestrinxerat] praecinxerat N</note></l>
+<l n="159">Et firmata pares librabat laeva bilances.</l>
+<l n="160">Hanc iuxta solium est auroque ostroque decorum,<note type="fonti">160 auro … decorum: cf. VERG. Aen. XII 126 auro ostroque decori coli lungo tutto il Quattrocento: cfr. CALLMANN , pp. 24-31; e più recente DISTASO , p. 25. Pandoni non utilizza mai il termine angelus (cfr. PANHORMITAE , De dictis IV 1), ma sempre il termine spiritus (cfr. II 242), a mio avviso, sulla base di ISID. Etym. VII 5, 3: «Semper enim spiritus sunt, sed cum mittuntur, vocantur angeli», e di UGUCC. Derivationes, S 287, 4 «Item a spiro his spiritus -tus, idest flatus vel angelus vel anima, qui facit spirare vel quia spirat in corpore».</note></l>
+<l n="161">Ternus ubi e summo visus considere coelo</l>
+<l n="162"><pb n="133"/>Spiritus et triplicem imperio spondere coronam.<note type="apparato">162 triplicem] tripicem F</note><note type="fonti">162 Spiritus et: VERG. Ecl. IV 54; Aetna 294; Moret. 108; OV. Trist. I 5, 11; III 3, 62; Stat. Silv. II 6, 23</note></l>
+<l n="163">Hanc sedem innumerae peditumque equitumque catervae</l>
+<l n="164">Sectantur populique leves iuvenesque senesque.<note type="fonti">164 iuvenes senesque: OV. Met. VIII 526; MART. I 3, 5; VII 71, 5; IX 7, 9 165 pompamque triumphi: cf. LUCAN. I 286 pompa triumphi; VIII 733 pompa triumphos; SIL. VIII 673 pompa triumphi</note></l>
+<l n="165">At personati regem pompamque triumphi,</l>
+<l n="166">Quos regio Hispana et generosa Valencia misit,</l>
+<l n="167">Veste tamen varia romano more praeibant.<note type="apparato">167 varia] vario P</note></l>
+<l n="168">Hic fictis in equis concurrit laeta iuventus:<note type="fonti">168 concurrit … iuventus: Laus Pis. 84 169 Nunc … fugae, nunc vertunt spicula et hostem: cf. VERG. Aen. V 586 et nunc terga nudant, nunc spicula vertunt</note></l>
+<l n="169">Nunc dant terga fugae, nunc vertunt spicula et hostem</l>
+<l n="170">Percutiunt martisque cient simulacra severi,<note type="apparato">170 percutiunt ... severi] om. A</note></l>
+<l n="171">Mox saliunt laudesque canunt et pace fruuntur.<note type="fonti">171 et pace feruntur: cf. VERG. Aen. V 587 nunc pace feruntur</note></l>
+<l n="172">Praecedunt regni proceres sine mora quaterni<note type="apparato">172 praecedunt] procedunt F</note></l>
+<l n="173">Celtiberaeque manus. 26 Postrema in sorte leguntur</l>
+<l n="174"><pb n="134"/>Orator Libyci regis 27 princepsque Tarenti</l>
+<l n="175">Nolanusque comes idem princepsque Salerni<note type="apparato">175 Nolanusque …Salerni] om. M</note></l>
+<l n="176">Et Ferdinandus, rex et Deus ille futurus,</l>
+<l n="177">Ad quem spectat honos et patris tanta triumphi</l>
+<l n="178">Gloria, qui quanto superantur sidera Phoebo,<note type="fonti">178 sidera Phoebo: MART. CAP. Nupt. II 98, 2</note></l>
+<l n="179">Ausoniam tanto vincit virtute iuventam.</l>
+<l n="180">Regius ille puer, seu flectat cornua nervis,<note type="fonti">180 flectat . nervis: cf. OV. Met. I 455 flectantem cornua nervo</note></l>
+<l n="181">Sive idem miris quondam experiatur in armis<note type="apparato">181 experiatur] experiantur A</note><note type="fonti">181 experiatur in armis: VERG. Aen. VII 434</note></l>
+<l n="182">Miles in hoste furens galeaque insignis et hasta,<note type="fonti">182 insignis et hasta: Ilias Lat. 282</note></l>
+<l n="183">Seu tenet orbe pedes et equo sua lora ministret,</l>
+<l n="184">Torqueat aut pulchrum validis hastile lacertis<note type="fonti">184 validis … lacertis: cf. VERG. Georg. II 447 validis hastilibus</note></l>
+<l n="185"><pb n="135"/>Seu rotet, aut patria quem fallat in arte palestra,</l>
+<l n="186">Vincit eques vincitque pedes armatus inermis<note type="fonti">186 armatus inermis: PAUL. NOL. carm. XV 147 armatus inermi</note></l>
+<l n="187">Viribus, arte pia simul et probitate fideque.</l>
+<l n="188">Dant animos natura potens et regia virtus,<note type="fonti">188 dant … potens: cf. VERG. Aen. VII 383 dant animos plagae</note></l>
+<l n="189">Vita eadem ut reddat regemque per omnia patrem.</l>
+<l n="190">Insignem sequitur currum plebs omnis et omni</l>
+<l n="191">E regione patres, et quos dedit Apula tellus,<note type="apparato">191 dedit] misit N</note></l>
+<l n="192">Aprutiumque rigens nivibus, quos Terra Laboris<note type="apparato">192 Aprutiumque … Terra Laboris] Aprutium ingens quos pridem Terra Laboris A</note></l>
+<l n="193">Fertilis et Calaber montosus, perdita luxu<note type="apparato">193 montosus] montosas A, montesus F</note></l>
+<l n="194">Iampridem Campana manus, et mille cohortes,<note type="fonti">194 et mille cohortes: DRAC. Orest. 813 195 arma canentes. OV. Am. II 18, 35 arma canenti</note></l>
+<l n="195">Ingentis laudes et Caesaris arma canentes.</l>
+<l n="196">Qualis ubi Phoebus Lycios et flumina Xanthi<note type="apparato">196 Xanthi] venti P</note><note type="fonti">196-197 Qualis … / … Deli: cf. VERG. Aen. IV 143</note></l>
+<l n="197">Deserit, ut patriae visat sua moenia Deli,<note type="apparato">197 Deli] dedi M</note></l>
+<l n="198">Quem satyri et Panes et numina sacra lucorum</l>
+<l n="199"><pb n="136"/>Semidei et Sylvana cohors comitantur, 36 et omnes</l>
+<l n="200">Hinc atque hinc populi laetum peana canentes,<note type="apparato">200 populi] om. A</note><note type="fonti">200 laetum ... canentes: cf. VERG. Aen. VI 657 laetumque paeana canentes 202 camposque patentes: VERG. Georg. IV 77</note></l>
+<l n="201">Ille tamen laetus graditur nemora ardua Cynthi,<note type="apparato">201 nemora] iuga N</note></l>
+<l n="202">Praeteriens vallesque humiles camposque patentes,</l>
+<l n="203">Talis erat Caesar, talem se laetus agebat<note type="fonti">203 talis erat Caesar: cf. VERG. Aen. I 505 Talis erat Dido</note></l>
+<l n="204">Per medios proceres, populum sua gesta canentem.<note type="apparato">204 populum] et populum N</note></l>
+<l n="205">Ecce inter plausus et gaudia clara triumphi</l>
+<l n="206">Caesar Iuleus, 38 evinctus tempora lauro<note type="fonti">206 tempora lauro: VERG. Aen. III 81</note></l>
+<l n="207">Visus adesse pater, solio sublimis avito:<note type="fonti">207 visus adesse: VERG. Aen. II 271; 732; OV. Met. XV 32 solio sublimis avito: cf. OV. Met. VI 650 solio Tereus sublimis avito (solio sublimis: cf. STAT. Theb. XI 720)</note></l>
+<l n="208">Arma gerens sceptrumque potens sua dextra gerebat,<note type="fonti">208 dextra gerebat: OV. Fast. I 177</note></l>
+<l n="209">Laeva orbem mundi speciemque visa moveri</l>
+<l n="210">Sub pedibus, tandem placido sic ore profatur:<note type="fonti">210 sub pedibus: LUCR. III 27; V 1139; VERG. Georg. I 244; Aen. IV 491; VI 256; OV. Met. XIV 490 placido sic ore fatur: IUVENC. evang. II 365</note></l>
+<l n="211"><pb n="137"/>«Alfonse, armipotens rex, o clarissime regum,</l>
+<l n="212">Quem iam Roma vocat ad sancti iura Senatus,</l>
+<l n="213">Accipe quae peragenda quibus tua facta triumphos<note type="fonti">213 accipe … peragenda: VERG. Aen. VI 136</note></l>
+<l n="214">Imperiumque dabunt nomenque ad sidera tollent.<note type="fonti">214 nomenque … tollunt: cf. CLAUD. XXIV 196 (ad sidera tollunt: VERG. Aen. X 262; XI 37; 878)</note></l>
+<l n="215">Est Dea quae celeri properat cursuque rotisque;</l>
+<l n="216">Fortunam dixere patres. Ea mille per artes<note type="fonti">216 ea mille per artes: cf. MANIL IV 128 et mille per artes</note></l>
+<l n="217">Quicquid habet mundus, quicquid nigra tartara, quicquid</l>
+<l n="218">Pontus habet, per inane levat ducitque sub astra,</l>
+<l n="219">Ut casu maiore ruat. Tu despice caecam,</l>
+<l n="220">Dive, Deam rerumque vices contemne superbas.</l>
+<l n="221">Virtuti te crede tuae: premit omnia virtus.<note type="apparato">221 premit … virtus] domat omnia virtus A</note></l>
+<l n="222">Si tibi magnanimo dederit prudentia centum</l>
+<l n="223">Regna, scias regi, non haec servire tyranno.<note type="apparato">223 regi] regino F</note><note type="fonti">223 servire tyranno: PROP. II 25, 11; MART. IX 65, 5; CLAUD. V 390</note></l>
+<l n="224">Sit pietas, sit sancta fides ordoque modusque<note type="fonti">224 sit pietas: LUCAN. X 196</note></l>
+<l n="225">Iustitiamque colas, qua gens humana tenetur.<note type="apparato">225 qua] om. N</note></l>
+<l n="226">Abs te dira sitis humani sanguinis absit.<note type="apparato">226 abs te] absit A</note></l>
+<l n="227">Supplicibus dato veniam, frenare superbos<note type="apparato">227 supplicibus] supplicibusque P</note><note type="fonti">227 frenare superbos: VERG. Aen. I 526</note></l>
+<l n="228">Sis memor et populos tranquilla in pace teneto.<note type="fonti">228 sis memor et: VERG. Aen. XII 439; OV. Trist. III 6, 21 populos … teneto: cf. VERG. Aen. VIII 325 placida populos in pace regebat</note></l>
+<l n="229">Impia corda gerunt nec saevi prisca tyranni</l>
+<l n="230">Iura colunt nullaque fide sine pace sequuntur<note type="apparato">230 fide] fides A</note></l>
+<l n="231">Castra premuntque pios et ferrea pectora laudant,<note type="fonti">231 ferrea … laudant: cf. IUV. VII 150 ferrea pectora Vetti</note></l>
+<l n="232">Depopulant trepidum atque pavens miserabile vulgus.<note type="fonti">232 miserabile vulgus: VERG. Aen. II 798; LUCAN. VI 110</note></l>
+<l n="233">Ista tibi natura potens et regius usus</l>
+<l n="234">Abstulit; antiquos mores retinebis avorum».</l>
+<l n="235">Hoc ait et tenui sese promiscuit aurae.</l>
+<l n="236"><pb n="138"/>Obstupuit mixtaque ingens per pectora regis<note type="apparato">236 obstupuit] obstupui A [quid scripserit M male legitur (obstupuit?)] mixtaque] mista P</note></l>
+<l n="237">Laetitia et stupidi mox rupta silentia vulgi.</l>
+<l n="238">Iamque vehebatur sublatae machina turris<note type="apparato">238 machina] maxima P</note></l>
+<l n="239">Lignea, quam stricto servabat spiritus ense</l>
+<l n="240">Bisque duae super hanc virtutum turba sororum.<note type="apparato">240 bisque] bis N</note><note type="fonti">240 virtutum …. sororum: cf. OV. Met. V 305 stolidorum turba sororum 246 auctoremque … quietis: cf. STAT. Theb. X 684 autorem pavis servatoremque deumque 249 famam aequabis Olympo: cf. VERG. Aen. VI 782 animos aequabit Olympo</note></l>
+<l n="241">Hae sedem populis incendia dira minantem</l>
+<l n="242">In medium tenuere, horrenda insignia. Tum sic</l>
+<l n="243">Spiritus alloquitur divino carmine regem:</l>
+<l n="244">«Rex pie, rex fortis, rex praestantissime, quo dat<note type="apparato">244 praestantissime] constantissime N</note></l>
+<l n="245">Munera liberius nemo, quem iure vocamus</l>
+<l n="246">Auctorem pacis fundatoremque quietis,</l>
+<l n="247">Hanc tibi sublatam trado super aethera turrim,</l>
+<l n="248">Et quas insuesti colere et servare sorores</l>
+<l n="249">Sume Deas comites: his famam aequabis Olympo».<note type="apparato">249 sume] summe A</note></l>
+<l n="250">Caesare dehinc coram processit turba dearum<note type="apparato">250 processit … dearum] praecessit turba dearum A</note></l>
+<l n="251">Et numeris, quae cuique placent, sua carmina cantat<note type="apparato">251 placent] placet N</note><note type="fonti">251 carmina cantat: Moret. 29</note></l>
+<l n="252">In regis laudes horrendaque Caesaris arma.<note type="fonti">252 Cae saris arma: OV. Am. I 2, 51; LUCAN. V 803; VI 71; VII 196; VIII 325</note></l>
+<l n="253">Haec te magnanimum reddit subigitque tyrannos</l>
+<l n="254">Et te dura trahit per mille pericula, cuius</l>
+<l n="255">Alma soror tristisque tamen Constantia casus<note type="fonti">255 alma soror: cf. VENANT. FORT. carm. XI 13, 2</note></l>
+<l n="256">Hortatur varios ferre et tolerare labores.<note type="fonti">256 tolerare labores: OV. Met. IX 289; XV 121; LUCAN. IX</note></l>
+<l n="257"><pb n="139"/>Est fortis magnique animi superare sinistram</l>
+<l n="258">Fortunam, si quando venit; patientia vincit<note type="fonti">258-259 patientia vincit / omnia: cf. VERG. Ecl. x 69 omnia vincit amor</note></l>
+<l n="259">Omnia virtutumque parens et consulit irae».</l>
+<l n="260">Nec minus illa alacri vultu Clementia: «Dive<note type="apparato">260 illa] om. A</note></l>
+<l n="261">Caesar, – ait – quamquam bello tibi serviat uni<note type="apparato">261 Caesar] Dive Caesar F a M a P a</note></l>
+<l n="262">Quicquid in occasu est et gentis quicquid in ortu,<note type="apparato">262 est et gentis] genus est A</note></l>
+<l n="263">Quicquid habent Lybies bibulae sitientis arenae,<note type="apparato">263 habent] habet F</note><note type="fonti">263 Lybies … sitientis harenae: LUCAN. I 368 bibulae sitientis arenae: cf. VERG. Georg. I 114 bibulae deducti arenae</note></l>
+<l n="264">Axe sub Hesperio quicquid iacet, at memor esto<note type="fonti">264 axe sub Hesperio: OV. Met. IV 214 at memor esto: cf. de ros. nasc. 50</note></l>
+<l n="265">Parcere, ne inficias humano sanguine pectus.<note type="fonti">265 humano … pectus: cf. OV. Met. IX 194 humano sanguine pingues; XIV 168 humano sanguine rictus</note></l>
+<l n="266">Par fies, o bone rex, diis immortalibus, una<note type="apparato">266 Par fies] Par eris N 881; CLAUD. carm. I 131</note></l>
+<l n="267">Servata pietate tamen dirosque tyrannos</l>
+<l n="268">Ac populum ignavum, quacumque ex gente rebellem<note type="apparato">268 ignavum] ignavium F</note></l>
+<l n="269">Concilia: hoc satius quam bello vincere et armis».<note type="apparato">269 satius] sautius F</note></l>
+<l n="270">Sic ait et subito successit quarta sororum,</l>
+<l n="271">In populum effundens pretioso ex aere monetam.<note type="apparato">271 pretioso] preciso A</note></l>
+<l n="272">Illam despiciunt reges, quos gloria rerum<note type="fonti">272 gloria rerum: VERG. Aen. IV 232; 272; OV. Met. IV 649; XV 748</note></l>
+<l n="273">Gestarum accendit, populi favor; haec Dea largas<note type="apparato">273 Favor] om. M</note></l>
+<l n="274">Libera spargit opes et te, clarissime regum,</l>
+<l n="275">Edocet appetere memorandam in saecula laudem.</l>
+<l n="276"><pb n="140"/>Labitur interea currus, quem voce sequuntur<note type="fonti">276 Labitur interea: LUCR. IV 1123 quem voce sequuntur: cf. CLAUD. carm. X 172 cum voce sequuntur</note></l>
+<l n="277">Mille virum populi, in bello aut sponte subacti,</l>
+<l n="278">Cum quini venere viri, delecta propago,<note type="apparato">278 delecta] electa M</note></l>
+<l n="279">Patritii, clarae totidem ex regionibus urbis.<note type="fonti">279 regionibus urbs: cf. VERG. Aen. I 549 regionibus urbes 285-287 ibant … / …/ numero: cf. VERG. Aen. XII 131-133 Tum studio effusae matres et vulgus inermum / Inva lidique senes turris ac tecta domorum / Obsedere</note></l>
+<l n="280">Hi summa gravitate patres, hi fraena vicissim,<note type="apparato">280 fraena vicissim] summa vicissim A</note></l>
+<l n="281">Cornipedes turbamque regunt currumque ministrant,</l>
+<l n="282">Coccinea clamide induti, quibus omnia parent.</l>
+<l n="283">Agmina tot populi stabant per culmina perque</l>
+<l n="284">Atria et ingentes replebat turba fenestras.</l>
+<l n="285">Omnia plena vides; ibant per tecta puellae</l>
+<l n="286">Obstupidae et matres, et pressi ad pectora nati,<note type="apparato">286 obstupidae] obstupitae N</note><note type="fonti">286 pectora nati: Ilias Lat. 95 287 invalidique senes: VERG. Aen. XII 132 ceu cetera nusquam: VERG. Aen. II 438 288 resonat clamoribus aether: OV. Ars III 375 regem, licet plurimis et populis et nationibus imperaret ac pace ocioque permulto frueretur, faciendis tamen ingentissimis sumptibus, edendis magnificentissimis ludis spectaculisque et omnis generis rerum effusionibus eo processisse, ut, conflato ingenti aere alieno, cum satisfacere creditoribus nequiret, tandem decoxerit; ac dolore iraque permotus, regii census ministros plerosque multae nomine pene bonis omnibus spoliaverit». Una lunga serie di osservazioni sulla liberalitas di Alfonso è contenuta ancora in De liberalitate X , XIV ; XVII , XX , XXI , XXIV ; XXX ; XXXI ; XXXIII : cfr. PONTANO , I libri delle virtù sociali, pp. 62-68, 78-81, 84-85, 88-95, 98-99, 106-109, 110-113.</note></l>
+<l n="287">Invalidique senes numero, ceu cetera nusquam</l>
+<l n="288">Turba foret; laetis resonat clamoribus aether 47 ,</l>
+<l n="289">Perque vias campumque fori, perque omnia ducunt</l>
+<l n="290">Rite triumphantem regem divumque futurum.</l>
+<l n="291">Quinque tenent urbem totidemque sedilia partes,</l>
+<l n="292">Quos habitare locos nulli de plebe licebit:<note type="apparato">292 locos] lucos F</note></l>
+<l n="293">Nobilitas haec sola colat; veneratur ab omni</l>
+<l n="294"><pb n="141"/>Principe, vadentes nuda cervice salutant.</l>
+<l n="295">Haec loca praecipue decorantur murice et auro:</l>
+<l n="296">Floribus et fronde viridi pavimenta teguntur<note type="fonti">296 floribus et fronde: cf. VERG. Aen. I 694 floribus et dulci</note></l>
+<l n="297">Et miro auleis varioque labore superbis,</l>
+<l n="298">Regifico luxu et quam digna Caesare pompa.<note type="fonti">298 Regifico luxu: VERG. Aen. VI 604</note></l>
+<l n="299">Hic aetas matura viris nuptaeque puellae,</l>
+<l n="300">Hic matres socrusque simul, quas purpura et omne</l>
+<l n="301">Aurum intertextum exornat gemmaeque decore,<note type="apparato">301 intertextum] iter textum F gemmaeque] gemineque N</note></l>
+<l n="302">Conveniunt aetate pari generosa iuventus.</l>
+<l n="303">Plausus ubique sonant, dulces cytharaeque lyraeque<note type="fonti">303 plausus ubique sonant: cf. MART. XII 50, 6 fluctus ubique sonat 305 Pars … cantant: cf. VERG. Aen. VI 644 pars pedibus choreas et carmina dicunt</note></l>
+<l n="304">Tibicenque cavo reddet modulamina busso.<note type="apparato">304 reddet] redolet w</note></l>
+<l n="305">Pars pedibus ducunt choreas, pars carmina cantant</l>
+<l n="306">Caesaris in decus aeternum pompamque triumphi;</l>
+<l n="307">Pars manibus iunctis et flexo poplite coram<note type="fonti">307 et … coram: ANTH. I 807, 3 vel flexo poplite turba</note></l>
+<l n="308">Te regem divumque vocant patriaeque parentem</l>
+<l n="309">Et conservati ducunt pia fata pudoris;<note type="apparato">309 ducunt] dicunt N</note><note type="fonti">309 fata pudoris: LUCAN. VIII 678 310 omnisque iuventus: VERG. Aen. II 394</note></l>
+<l n="310">Parte alia fessique senes omnisque iuventus,</l>
+<l n="311">Pro vita et rebus servatis laeta, triumphum</l>
+<l n="312">Rite colit, divum laeto clamore salutat.<note type="fonti">312 divum … salutat: cf. SIL. IV 315 patrio divos clamore salutat</note></l>
+<l n="313">Hoc primum Nova Porta 52 facit, contermina Plebi,</l>
+<l n="314"><pb n="142"/>Vicinusque mari Portus, 53 generosa propago,</l>
+<l n="315">Effrenisque itidem Nidi 54 fecere theatra,</l>
+<l n="316">Fecit idem Montana vetus collique propinqua</l>
+<l n="317">Et quae praeradiat cunctis Capuana superbo</l>
+<l n="318">Ore, parens comitum pariter procerumque ducumque.<note type="apparato">318 ducumque] decumque F</note></l>
+<l n="319">Mens eadem est cunctis, eadem observantia et idem<note type="fonti">319 Mens …. cunctis: cf. VERG. Aen. X 182 mens omnibus una</note></l>
+<l n="320">Plausus, honor cultusque locis, cantusque iocique:<note type="apparato">320 honor] amor A</note></l>
+<l n="321">Pone tibi ante oculos nullo discrimine agi rem.<note type="fonti">321 nullo discrimine: LUCR. V 1314; VERG. Aen. I 574; X 108; XII 498; 770 nullo discrimine agi rem: cf. VERG. Aen. V 574 mihi nullo discrimine agetur</note></l>
+<l n="322">Ibat in aurato idem aureus undique caelo<note type="apparato">322 idem] rex A</note><note type="apparato">322 idem] rex P</note><note type="fonti">322 ibat in: VERG. Aen. IX 424; OV. Met. VIII 403; XI 513; Fast. V 713</note></l>
+<l n="323">Caesar et in solio currus spectabilis auro.<note type="apparato">323 et] om. A</note><note type="apparato">323 Caesar … solio] Caesar in solio P</note><note type="fonti">323 spectabilis auro: OV. Epist. IX 127; XII 201; XIII 57; Met. VI 166 seggio degli Acciapacci e quello dei Costanzi. Il suo stemma era rappresentato da una Porta d’oro in campo azzurro: cfr. DE LUTIO , I sedili, pp. 80-81; LENZO , p. 176.</note></l>
+<l n="324">Illustres interque viros populosque canentes</l>
+<l n="325">Ad templum Iani patris se laetus agebat.</l>
+<l n="326"><pb n="143"/>Hic primum Caesar solio descendit ab alto</l>
+<l n="327">Et templum plausu, qualem decet esse triumphi,<note type="fonti">327 et templum: ANTH. I 689C, 8 qualem decet esse triumphi: cf. OV. Met. II 14 qualem decet esse sororum</note></l>
+<l n="328">Ingreditur magna procerum stipante cohorte:<note type="fonti">328 magna … cohorte: cf. VERG. Aen. IV 136 magna stipante caterva</note></l>
+<l n="329">Expectant alii atque alii comitantur euntem.<note type="apparato">329 comitantur] comitanter M</note></l>
+<l n="330">Tum pius illacrimans, solemnem flexus ad aram<note type="apparato">330 tum] tu ne A</note><note type="fonti">330 tum pius: VERG. Aen. V 26; 685; X 783; XII 175; OV. Met. XIII 640; SIL. VII 474</note></l>
+<l n="331">Talibus orabat depresso murmure supplex:<note type="fonti">331 talibus orabat: VERG. Aen. IV 437; VI 124; X 96</note></l>
+<l n="332">«Christe, hominum rerumque sator, quem credimus unum<note type="fonti">332 hominumque rerumque sator: cf. VERG. Aen. I 258 hominum sator atque deorum 334 Frigida qui calidis contraque humentia siccis: cf. OV. Met. I 19 Frigida pugnabant calidis, humentia siccis</note></l>
+<l n="333">Esse Deum, quem terra, poli, mare, sidera adorant</l>
+<l n="334">Frigida qui calidis contraque humentia siccis</l>
+<l n="335">Aeterna sub lege ligas, qui fulmine caeco<note type="fonti">335 qui fulmine caeco: cf. VERG. Aen. I 234 et fulmine terres</note></l>
+<l n="336">Humanos terres animos, cui gratia soli</l>
+<l n="337">Semper agenda Deo, cui tanta pompa triumphi,</l>
+<l n="338">Cui laudes et honos et regni gloria victi</l>
+<l n="339">Danda patri, miserere, precor, pia vota precantis.<note type="fonti">339 vota precantis: SIL. IV 696</note></l>
+<l n="340">Respice et urentes odiorum extingue favillas;</l>
+<l n="341">Da, pater omnipotens, da bellum evadere regno:<note type="apparato">341 Da, pater] quaesumus N 326 descendit ad alto. VERG. Aen. VIII 423</note></l>
+<l n="342">Sat fuerit potuisse capi et concludere legi<note type="fonti">342 potuisse capi: cf. VERG. Aen. VII 295 potuere capi</note></l>
+<l n="343">Regnorumque magna pater, quae multa dedisti.<note type="fonti">343 regnorumque: STAT. Theb. XII 508</note></l>
+<l n="344">Erige iustitiam, Deus, et pacem, erige sanctam<note type="fonti">344 erige ... sanctam: cf. VEN. FORT. carm. VII 24, 15 erige iustitiam, sere pacem, dilige Christum</note></l>
+<l n="345">Ecclesiam fidemque tuam et me hoc omine firma.<note type="fonti">345 et me … firma: cf. VERG. Aen. II 691 atque haec omina firma</note></l>
+<l n="346">Si meliora peto, si toti congrua mundo,<note type="fonti">346 si meliora peto: cf. VEN. FORT. carm. VI 3, 26 tu meliora petis</note></l>
+<l n="347">Sacra tibi instituam solemnia sacra quotannis<note type="fonti">347 sollemnia sacra: LUCR. V 1163; LUCAN. V 401 sacra quotannis: VERG. Aen. V 59; STAT. Theb. I 666</note></l>
+<l n="348">Marmoreumque tibi sacrabo e more sacellum».</l>
+<l n="349"><pb n="144"/>Haec ait et templi flectens vestigia valvis,<note type="fonti">349 Haec ait: VERG. Georg. IV 415 ; Aen. I 297; IV 630; X 285; 444; OV. Met. XI 658 etc. flec tens vestigia valvis: cf. OV. Met. I 372 flectunt vestigia sanctae; SIL. V 538 flectit vestigia auctor</note></l>
+<l n="350">Ordine Iannotium Pictum decoravit equestri</l>
+<l n="351">Conscenditque iterum currum et Caesaris arma.<note type="apparato">351 conscenditque] conseditque N</note><note type="fonti">351 Caesaris arma: OV. Am. I 2, 51; LUCAN. V 803; VI 71; VII 196; VIII 325 352 Phoebus … oras: cf. CLAUD. V 104 Phoebi properabat ad ortus properabat in oras: cf. SIL. VI 493 properabat ad oras</note></l>
+<l n="352">Interea occiduas Phoebus properabat in oras</l>
+<l n="353">Et soror alterne lucem de more parabat,<note type="fonti">353 Et soror: VERG. Aen. I 47; OV. Am. I 8, 91; Epist. XVI 121; Met. III 266; Fast. II 629; III 861; STAT. Silv. I 1, 98</note></l>
+<l n="354">Dum pompa ingenti Caesar miroque triumpho</l>
+<l n="355">Regalem laetus tandem pervenit ad arcem.<note type="apparato">355 regalem … tandem] regalem tandem laetus A pervenit] perveni F</note><note type="apparato">355 regalem … tandem] regalem tandem laetus A</note><note type="fonti">355 pervenit ad arcem: DRAC. Or. 672 356 Nox erat: VERG. Aen. III 147; IV 522; VIII 26 etc. impresserat artus: cf. REPOS. conc. 120 presserat artus</note></l>
+<l n="356">Nox erat atque hominum somnus compresserat artus<note type="apparato">356 erat] era F</note></l>
+<l n="357">In quavis regione poli, sed laeta triumphis<note type="fonti">357 regione poli: LUCAN. III 254</note></l>
+<l n="358">Parthenope excubias colit immunesque sopores.</l>
+<l n="359">Incendunt urbem percisis robore silvis<note type="fonti">359 percisis robore silvis: cf. VERG. Aen. VIII 233 percisis undique saxis nalzare nel 1450 la Chiesa di Santa Maria della Pace nei pressi dell’Annunziata, in Campovecchio (nell’area dell’attuale via Tribunali, subito dopo la piazzetta Sedil Capuano), e istituì una processione che commemorasse la sua entrata in Napoli, la quale si snodava dal Duomo alla Chiesa suddetta. MINIERI RICCIO , pp. 417-418, dalle cedole della tesoreria ricava la descrizione di tale celebrazione: la processione incominciava con otto uomini vestiti al costume de’ turchi che portavano lo stendardo di S. Giorgio con la croce vermiglia, indi 210 balestrieri della confrateria di San Giorgio, i quali tutti con i ceri accesi in mano accompagnavano re Alfonso unitamente all’arcivescovo e a tutti gli ordini ecclesiastici in questa processione generale, che uscendo dal Duomo della città andava a terminare nella Chiesa di Santa Maria della Pace o Campo Vecchio, dove giunti il re donava una coppa d’argento dorata, dentro e fuori, alla detta confrateria per darsi a quello dei balestrieri che avrebbe fatto il miglior tiro al giuoco della balestra. Indi il re, avendo fatto preventivamente preparare pane, vino frutta e altro in abbondanza permetteva che i balestrieri e tutta la gente che l’aveva accompagnato si ristorassero». La chiesa con annesso ospedale sorse intorno ad un antico palazzo nobiliare costruito da Giovanni Caracciolo agli inizi del XV e solo a partire dal 1629, fu chiamata Santa Maria della Pace perché fu ultimata nell’anno in cui venne sancita la pace tra Luigi XIV di Francia e Filippo IV di Spagna: PANE , Il Rinascimento, I , pp. 255-256.</note></l>
+<l n="360"><pb n="145"/>Et facibus vincunt atram funalia noctem,<note type="fonti">360 Et … noctem: cf. VERG. Aen. I 731 et noctem flammis funalia vincunt 363 sine nubibus aer: OV. Ars III 173</note></l>
+<l n="361">Quinetiam si quando alia sua lumina utrinque</l>
+<l n="362">Effundere poli, si quando lucidus aether</l>
+<l n="363">Ante fuit, si quando atris sine nubibus aër</l>
+<l n="364">Lunaque si quando praefulsit clara sereno</l>
+<l n="365">Lumine, nunc omnes effundunt sidera vires,<note type="fonti">365 sidera vires: MANIL. IV 386; 700</note></l>
+<l n="366">Decertant splendore faces et candida coeli<note type="apparato">366 candida] fulgentia N</note><note type="fonti">366 splendore faces: MAR. VICTOR. aleth. III 552</note></l>
+<l n="367">Lumina luminibus respondent sidera terris;<note type="fonti">367 lumina luminibus: LUCR. III 364 sidera terris: MANIL. IV 585</note></l>
+<l n="368">Laetitia ingenti et flammarum ardore novarum</l>
+<l n="369">Aspirant flammis aurae ventique secundi.<note type="fonti">369 ventique secundi: HOR. Epist. II 1, 102</note></l>
+<l n="370">Namque ferunt crebras Zephyri super astra favillas.<note type="fonti">370 Namque ferunt: CATULL. LXIV 212; VERG. Aen. VII 765; V 189; PROP. I 20, 17; STAT. Theb. VII 319 super astra favillam: cf. STAT. Silv. IV 6, 53 in astra favillis</note></l>
+<l n="371">Ardescunt urbes, ardescunt oppida et arces</l>
+<l n="372">Innumerae, ardescunt repleto in litore classes.<note type="fonti">372 in litore classes: VERG. Aen. X 36</note></l>
+<l n="373">Certe erat et curvo coelo superisque timendum</l>
+<l n="374">Ne ruat et totus neve exardesceret axis.<note type="fonti">374 exardesceret axis: OV. Met. I 254</note></l>
+<l n="375">Ah, nimium delecte Deo, tibi militat omnis<note type="fonti">375 tibi … omnis: SIDON. carm. V 478</note></l>
+<l n="376">Flamma, poli terraeque favent et numina ponti!<note type="fonti">376 poli … favent: cf. MAR. VICTOR. aleth. I 49 poli terraeque iacentes numina ponti: OV. Met. V 369; 370; Trist. I 4, 25</note></l>
+<l n="377">Praeterea docti patres gentesque togatae</l>
+<l n="378">Flammarum ad regem veniunt longo ordine bini<note type="fonti">378 longo … bini: cf. VERG. Aen. II 766 longo ordine matres; VI 482 longo ordine cernens; VI 754 longo ordine posset; VIII 722 longo ordine gentes</note></l>
+<l n="379">Atque triumphantem praeclara laude salutant,</l>
+<l n="380">Sublatis facibus; quos rex humanus ovantes<note type="apparato">380 humanus] humanissimus A</note></l>
+<l n="381"><pb n="146"/>Dulcibus excepit verbis et fronte serena,<note type="fonti">381 Dulcibus … verbis: cf. OV. Ars II 152 fronte serena: CALP. Ecl. V 46; SIL. III 298 383 honore triumphi: STAT. Silv. III 3, 140</note></l>
+<l n="382">Inde abeunt alacres totamque vagantur in urbem</l>
+<l n="383">Caesaris in laudes magnoque in honore triumphi.<note type="apparato">383 laudes] laudem A</note></l>
+<l n="384">Iamque dies alterque dies consumptus ubique<note type="fonti">384 Iamque ... dies: VERG. Aen. III 356 386 numina regni: LUCAN. 7, 169; VAL. FL. IV 411</note></l>
+<l n="385">Laetitia ac cantu, choreis ludisque iocisque,</l>
+<l n="386">Quarta aderat, qua rex Siculi sua numina regni</l>
+<l n="387">Convocat ad sacram Laurenti innoxius aedem.</l>
+<l n="388">Consedere omnes primum, proceresque ducesque,<note type="fonti">388 proceresque ducesque: cf. VAL. FL. II 590 proceresque ducemque</note></l>
+<l n="389">Inde suo regni considunt ordine patres,<note type="fonti">389 ordine patres: SIL. VIII 471</note></l>
+<l n="390">Cum solio ex alto rex prudentissimus infit:<note type="apparato">390 ex alto] et alto A</note></l>
+<l n="391">«Confiteor, proceres, quod me fortuna benignis,<note type="apparato">391 Confiteor] Profiteor N</note><note type="fonti">391 fortuna benignis: STAT. Silv. V 1, 75 Fortuna benigno; VAL. FL. V 113 Fortuna benigno</note></l>
+<l n="392">Iampridem adversata oculis et fronte serena<note type="apparato">392 serena] secunda P (quid scripserit M non liquet: cf. Praef. p. 81)</note></l>
+<l n="393">Aspicit et rebus gaudet mutata secundis,</l>
+<l n="394">Ad me, post multos terrae pelagique labores,<note type="fonti">394 terrae … labores: CLAUD. carm. min. XXX 25</note></l>
+<l n="395">Et post consumptos regnorum in fortia septem</l>
+<l n="396">Arma viros, fusis auri argentique talentis<note type="fonti">396 arma viros: VERG. Aen. IX 57</note></l>
+<l n="397">Millibus, atque iterum totidem totidemque per omnes</l>
+<l n="398">Militiae armorumque duces, classesque refectas</l>
+<l n="399">Et tandem dulcis diffuso sanguine fratris,<note type="apparato">399 fratris] patris MP (cf. supra, Praef., p. 92)</note><note type="fonti">399 sanguine fratris: STAT. Theb. XI 153; SIL. XVII 468</note></l>
+<l n="400"><pb n="147"/>Fortunata redit, volui mea regna parentis,<note type="fonti">400 regna parentis: OV. Met. VII 38; MANIL. III 9</note></l>
+<l n="401">Cui subii auxilio, volui mea iura tueri.<note type="apparato">401 subii] subui N</note></l>
+<l n="402">Haec sacra sponte mihi confecta aetate reliquit<note type="apparato">402 haec] nec A</note></l>
+<l n="403">Regna parens rerumque omnes dimisit habenas.<note type="fonti">403 dimisit habenas: cf. VERG. Aen. VII 599 reliquit habens</note></l>
+<l n="404">Non ignota loquor nec vestrae incognita menti.<note type="fonti">404 Non ignota loquor: cf. VERG. Aen. II 90 Haud ignota loquor</note></l>
+<l n="405">Nunc vos qui bello nimium valuistis et armis,</l>
+<l n="406">Postquam una Siculi parta est victoria regni,<note type="fonti">406 victoria regni: OV. Met. IX 49</note></l>
+<l n="407">Consulite in medium quonam fortuna rebellis<note type="fonti">407 Consulite in medium: VERG. Aen. XI 335 409 afflictis … succurrere rebus: cf. OV. Met. XV 632 miseris … succurrere rebus sparato dalla chiesa di Santa Maria del Carmine. Il corpo fu posto in una bara e custodito a Castel dell’Ovo per poter avere magnifiche esequie Cfr. FACIO , Gesta, VI , §§ 37-39; PANHORMI TAE De dictis, III 41. Nei Diurnali del Duca di Monteleone, p. 152, è descritta la reazione, piena di pathos e di disperazione, di Alfonso dinanzi al cadavere del fratello: «Tutto lo campo fu in gran bisbiglio, che parea andasse tutto sotto sopra piangendo. Re de Rahona stava a vedere la messa, et fole detto et fino non vede la messa non se volse partire, po venne et vede l’infante steso morto. Lacrimò et disse benedicendolo et fatoli la croce, dio te perdone mio buon germano, Dio sia laudato, io aspettava vedere di te bene, et mo te vegio morto de colpo de bombarda». In pieno accordo con questa testimonianza risulta ZURITA , Anales, XIV 50, p. 180: «Sucedió que un dia a 17 del mes de octubre, poco después de salido el sol, yendo el infante don Pedro a caballo hacia la parte donde tenía su estancia contra los enemigos para combatirlos, fue herido de un tiro de una lombarda y le hirió sobre la siniestra parte dela cabeza y le llevó la metad della y le esparció el celebro. Estaba el rey en aquella sazón en la iglesia de la Magdalena oyendo misa; y viendo muerto a su hermano a quien amaba estrañamente, lloró, y benediciéndolo dijo: “Dios te perdone hermano, que yo esperaba de ti otro placer que verte destra manera muerto. Sea Dios loado que hoy murió el mejor caballero que salió de España”. Y mandó llevar el cuerpo al castill del Ovo; y aunque quedó como atónito de tan desastrado caso, pues así plugo dello a nuestro Señor, recibiólo con la paciencia que debía como católico principe».</note></l>
+<l n="408">Conservanda modo vel qua virtute regenda est,</l>
+<l n="409">Ut possim afflictis melius succurrere rebus.</l>
+<l n="410"><pb n="148"/>Vincere fortunae est, victos servare meum sit.</l>
+<l n="411">Quandoquidem longo sunt defessa omnia bello</l>
+<l n="412">Et sacra praepetibus tranavit ad aethera pennis<note type="fonti">412 ad aethera pennis: VERG. Georg. I 406; 409; Aen. XI 272; Ciris 541; OV. Met. II 835 425 iura fidemque: VERG. Aen. II 541</note></l>
+<l n="413">Iustitia et terras trepidae liquere sorores,</l>
+<l n="414">Danda opera est populos tranquilla sistere pace:<note type="apparato">414 sistere] quiescere N</note></l>
+<l n="415">pacem Phoebus amat, pacem Dea frugis et ipse</l>
+<l n="416">Iuppiter aeternamque colunt coelestia pacem.</l>
+<l n="417">Hanc facile assequimur revocato iure sacraque<note type="apparato">417-418 revocato … sacraque / iustitia] revocato iure sacroque / iustitiaeque A: cf. supra, Praef., p. 89</note></l>
+<l n="418">Iustitia et solito servatis de more tributis,</l>
+<l n="419">Ut possim populos urgenti a mole tueri.<note type="apparato">419 a mole] a molle A, a niole N</note></l>
+<l n="420">Sit meus iste labor, Diis auxiliantibus, ut sit</l>
+<l n="421">Cuique suum et iuris violet pia vincula nemo.</l>
+<l n="422">Nam velut in bello fortem, sic pace necesse est</l>
+<l n="423">Praecensere ducem iustumque fidumque piumque.</l>
+<l n="424">Et vos, si quis amor, si gloria vera triumphi</l>
+<l n="425">Reddita, iurati servetis iura fidemque.</l>
+<l n="426">At de reddendis solita ratione tributis</l>
+<l n="427">Consulite, o proceres, quaeso, et decernite, patres.</l>
+<l n="428">Nam quis iustitiam ferro ferrumque tributo</l>
+<l n="429">Indiguisse neget? Stant rerum robora in armis</l>
+<l n="430">Et fortes enses sunt vectigalia nervi.</l>
+<l n="431">Haec sunt quae volui, proceres, meminisse, patresque».</l>
+<l n="432">Haec postquam Caesar dulci sermone locutus</l>
+<l n="433">Conticuit, proceres numero complectitur omnes<note type="apparato">433 proceres] procere P</note></l>
+<l n="434">Una manus, statuunt solito e more tributa<note type="fonti">434 una manus: OV. Rem. 44</note></l>
+<l n="435"><pb n="149"/>Annua; mox adeunt regem; dehinc talia fatur<note type="apparato">435 adeunt] addeunt N</note><note type="fonti">435 dehinc talia fatur: VERG. Aen. I 260</note></l>
+<l n="436">Fundorum Comes et regni Logotheta subacti:</l>
+<l n="437">«Rex, decus Ausoniae, 70 rex o iustissime regum,<note type="apparato">437 decus] deus F</note><note type="fonti">437 Rex decus Ausoniae: cf. SIL. X 572 I, decus Ausoniae</note></l>
+<l n="438">Quem Deus et iusti tituli, quem regia virtus</l>
+<l n="439">Et data fata simul nostras regnare per urbes,</l>
+<l n="440">Immo tuas voluere, patrum nunc accipe mentes,<note type="fonti">440 patrum ... mentes: cf. VERG. Aen. I 680 nostram nunc accipe mentem 441 sit ... dicam: cf. VERG. Aen. III 59 sit sententia posco</note></l>
+<l n="441">Et procerum regni quae sit sententia dicam:</l>
+<l n="442">Quod victor poscis, victos servare necesse est;</l>
+<l n="443">Accedit sincerus amor. Quis iura negare</l>
+<l n="444">Audeat aut malit tam iusto obsistere regi?</l>
+<l n="445">Annua constituere focis e more tributa<note type="apparato">445 constituere] construere A</note><note type="apparato">445 e more] ex mente A</note></l>
+<l n="446">Auratamque volunt persolvat quisque monetam.</l>
+<l n="447"><pb n="150"/>Haec sunt vel decies ferme centena tributa</l>
+<l n="448">Milia, quis ferro possis tua regna tueri</l>
+<l n="449">Et populos bello fessos in pace tenere».</l>
+<l n="450">His dictis regni proceres urbesque ducesque<note type="apparato">450 urbesque] regesque A</note></l>
+<l n="451">Militiae sacris pedibus dant oscula, et omnes<note type="apparato">451 Militiae….omnes] in mg. dx. F</note><note type="fonti">451 pedibus … oscula: cf. SIL. XI 331 pedibus crebro pavida oscula figens</note></l>
+<l n="452">Iurati servare fidem gnatoque patrique.<note type="fonti">452 servare fidem: cf. LUCAN. IV 351; VIII 547 voce Bilancio si registra: «La maiestà del re ha de intratta delo reame de Napoli ogni anno; primo per uno ducato per fogo de intra’ ogni anno, ciò è che ogni famelya che fazia fogo paga uno ducato al re ogni anno de honoranza e, fuora dele terre e cità del domanio, che sono cità et terre subiecte ala corona del re e non a principo né conte alguno, se trova fogi quatro cento milia in terre che non sono de domanio, che soo in castelli e cità subiecte ala maiestà del re e principi, duca, conte, marchixi e baroni e signori delo reame, per li quali luogi, castelle, terre e citade nele quale sono li ditti quatrocento milia fogi, ne ha de intrà quatrocento milia ducati ogni anno».</note></l>
+</lg></div>
+<div type="liber" n="III"><head>Triumphus Alfonsi regis Aragonei devicta Neapoli, liber III</head><lg>
+<l n="1"><pb n="151"/>Nunc, age, magnanime princeps atque inclyta regum<note type="apparato">1 Magnanime] Magnanimi FM a</note><note type="fonti">1 Nunc age: VERG. Aen. VI 756</note></l>
+<l n="2">Progenies, longo Italia exoptare frementi</l>
+<l n="3">Tempore quem regni proceres populique ducesque,<note type="fonti">3 populique ducesque: LUCAN. V 65</note></l>
+<l n="4">Sponte colunt divumque vocant; rex inclyte, tandem</l>
+<l n="5">Post fessas hominum mentes variosque labores,<note type="fonti">5 variosque labores: MARB. carm. II 41, 24</note></l>
+<l n="6">Postque triumphatos Francorum e sanguine reges</l>
+<l n="7">Victor ades; dant fata vias; extende secundis<note type="fonti">7 fata vias: cf. VERG. Aen. X 112 Fata viam</note></l>
+<l n="8">Vela Notis: cessit sicula a ditione Renatus.<note type="apparato">8 cessit] tessit A</note></l>
+<l n="9">Si te fata vocant, si regna ingentia septem,<note type="fonti">9 Si te fata vocant: VERG. Aen. VI 147</note></l>
+<l n="10">Si tituli sunt mille patrum, si nomina mille,</l>
+<l n="11">Mille potestates et clari mille triumphi,</l>
+<l n="12">Quae mora iam tutum vel te quae causa moratur</l>
+<l n="13">Culmen ad imperii tranquilla in pace vel in armis</l>
+<l n="14">Ferre pedem et totum submittere legibus orbem,<note type="fonti">14 ferre pedem et: cf. SIL. III 515 ferre pedem ac submittere legibus orbem: cf. MANIL. II 817 componere legibus orbem</note></l>
+<l n="15">Praecipue insignis dum servat causa triumphi,</l>
+<l n="16">Sola tui imperium dederat cui femina nomen,<note type="apparato">16 dederat] dedera A 18 Quid … memorem] Quid tibi Celtiberos nomen F a Hiberos] Hibreos A</note></l>
+<l n="17">Inclyta Parthenope, regni caput?</l>
+<l n="18">Quid tibi Celtiberos memorem, quid, Caesar, Hiberos<note type="fonti">18 Quid … memorem, quid: cf. VERG. Aen. VIII 483</note></l>
+<l n="19"><pb n="152"/>Ausoniosque duces atque omni ex ordine pubem,</l>
+<l n="20">Quos ego vel nulli dederim virtute secundos,<note type="apparato">20-22 quos ... / movere] quos ego vel nulli dederim nova bella movere P: cf. supra Praef., p. 82</note><note type="fonti">20 virtute secundos: cf. VERG. Aen. V 258 virtute secundum; VI 441 virtute secundus 21 Seu pacem, seu bella geras: VERG. Aen. IX 279</note></l>
+<l n="21">Seu pacem, seu bella geras intusque forisque?</l>
+<l n="22">Hanc si fata manum dederint nova bella movere,<note type="fonti">22 nova bella movere: cf. OV. Am. II 12, 21 (cf. VERG. Aen. VI 820 nova bella moventis)</note></l>
+<l n="23">Quas gentes, quaeve arma tuos animabit in hostes?</l>
+<l n="24">Adde acies, adde arma virum, qui signa sequuntur<note type="fonti">24 signa sequuntur: MANIL. III 516 28 decus omne coronae: cf. CLAUD. XXIV 319 decus omne timorque</note></l>
+<l n="25">Regia, sub cuius gremio considere sanctum</l>
+<l n="26">Pontificem decet et Latios requiescere cives.</l>
+<l n="27">Quod te si videat secum sentire monarcha,<note type="apparato">27 secum] se eum M</note></l>
+<l n="28">Principio triplicis dabitur decus omne coronae</l>
+<l n="29">Imperio ut duris indicas proelia Mauris</l>
+<l n="30">Et tua barbaricos percurrant agmina campos,<note type="apparato">30 percurrant] percurrunt N</note><note type="fonti">30 percurrant … campos: cf. CLAUD. XXIV 263 percurritis agmine montes agmina campos: SIL. XII 429; XV 540</note></l>
+<l n="31">Unde iterum et varia Caesar regione triumphes,</l>
+<l n="32"><pb n="153"/>Quinetiam auxilio ponti regina subibit</l>
+<l n="33">Ianua, 6 quae Anguigeri sceptrumque iugumque ferebat<note type="fonti">33 anguigeri: cf. ANTH. I 761, 49</note></l>
+<l n="34">Sponte ducis nunquam submissi Caesaris armis,<note type="apparato">34 submissi] submisi N</note><note type="fonti">34 Caesaris armis: OV. Am. I 2, 51; LUCAN. V 803; VI 71; VII 196; VIII 325</note></l>
+<l n="35">At nunc certa sequi pro libertate tuenda<note type="fonti">35 pro libertate tuenda: PRUD. Psych. I 9</note></l>
+<l n="36">Qualiacumque voles praeclara insignia, Caesar.</l>
+<l n="37">Annua namque dabit, servata lege, tributa</l>
+<l n="38">Et tibi velivolum lustrabit classibus aequor,<note type="fonti">38 velivolum aequor: cf. VERG. Aen. I 228 mare velivolum</note></l>
+<l n="39">Laurea rostrato decorans sua serta triumpho.<note type="apparato">39 rostrato] lustrato F</note><note type="apparato">39 rostrato … triumpho] rostrato … tua serta triumpho NAP (lustrato … sua serta triumpho F)</note></l>
+<l n="40">Illud praeque aliis, rex invictissime regum,</l>
+<l n="41">Et meminisse velis et commemorare iuvabit,<note type="fonti">41 commemorare iuvabit: cf. VERG. Aen. I 207 meminisse iuvabit fin dai primi tempi del suo governo su Napoli prese una serie di iniziative diplomatiche sul versante balcanico e bizantino in chiave antiturca: cfr. RYDER , Alfonso the Magnanimous, pp. 252-305.</note></l>
+<l n="42">Ut cum sis sacri complexus regna parentis</l>
+<l n="43">Innocuus tamquam et verus successor et heres,</l>
+<l n="44">Accipe magnanimus rex 8 sceptra et iura coronae,</l>
+<l n="45"><pb n="154"/>Accipe, ut in solio titulis videaris eburno.</l>
+<l n="46">Postquam sceptra manum, caput et diadema decorum</l>
+<l n="47">Lustrabit iusta servato regna bilance</l>
+<l n="48">Et populos fortis tranquilla in pace teneto:<note type="fonti">48 tranquilla … teneto: cf. LUCR. I 31 tranquilla pace iuvare; VI 78 tranquilla pace valebis; CLAUD. V 159 tranquilla pace fruatur</note></l>
+<l n="49">Id rogitant populi maiestatemque verendam</l>
+<l n="50">Inclyta Parthenope exorat rogitantque potentes<note type="apparato">50 rogitantque] rogitatque F</note></l>
+<l n="51">Regnicolae: pereant veterum monumenta malorum!<note type="apparato">51 pereant ] pareant A</note><note type="fonti">51 veterum ... malorum: VERG. Aen. VI 527</note></l>
+<l n="52">Est fortis magnique animi defendere regnum,</l>
+<l n="53">Parcere subiectis et ponere frena superbis.<note type="fonti">53 Parcere subiectis et ponere fraena superbos: cf. VERG. Aen. VI 854 Parcere subiectis et debellare superbos</note></l>
+<l n="54">At memor esto tamen qui te coluere futurum<note type="fonti">54 At memor esto: cf. De ros. nasc. 50 Et memor esto 56 Unam … praeque omnibus unam: cf. VERG. Aen. III 435 Unum…praeque omnibus unum 57 Hac tibi commendo: OV. Trist. III 14, 15 fessas res aspice nostras: cf. VERG. Aen. I 526 et proprius res aspice nostras</note></l>
+<l n="55">Resque tibi posuere suas gnatosque patresque.</l>
+<l n="56">Unam praeque aliis patriam, praeque omnibus unam,</l>
+<l n="57">Hanc tibi commendo et fessas res aspice nostras,</l>
+<l n="58">Quos bellum, quos atra fames oppressit et error<note type="fonti">58 atra fames: CLAUD. XXVIII 322 et error: OV. Trist. II 207 61 serventur … leges: cf. LUCAN. III 140 serventur leges</note></l>
+<l n="59">Humanus: miserere urbis, miserere, precamur,</l>
+<l n="60">Afflictae: sit Parthenope, sit regia sedes;<note type="apparato">60 sit] sci A</note></l>
+<l n="61">Serventur veterum leges, serventur honores,</l>
+<l n="62"><pb n="155"/>Sintque habitus, sit lingua prior cultusque virorum<note type="fonti">62 cultusque virorum: STAT. Theb. I 482</note></l>
+<l n="63">Sitque tui caput imperii sitque altera Roma.</l>
+<l n="64">Namque triumphatum tibi diva subegerit orbem</l>
+<l n="65">Instituetque novas divo sub Caesare pompas.</l>
+<l n="66">At me quem multos iam Roma antiqua per annos</l>
+<l n="67">In gremio complexa suo est et fronte benigna<note type="fonti">67 in gremio: OV. Am. II 18, 6; STAT. Theb. V 126; SIL. III 678</note></l>
+<l n="68">Detinuit quive usque tuo sub nomine vixi,</l>
+<l n="69">Accipe, rex sacer, et numero connecte tuorum.</l>
+<l n="70">Tempus erit, si quando volent tua numina, Caesar,<note type="fonti">70 Tempus erit: OV. Medic. 47; Ars III 69; Met. XIV 147; Fast. I 529; STAT. Theb. I 32; XII 408; SIL. XVI 273 tua numina, Caesar: VERG. Aen. I 666; VIII 78; OV. Epist. VII 87; Trist. II 273</note></l>
+<l n="71">Cum mea Castalio diffundent labra liquore</l>
+<l n="72">Thespiades viridique ornabit tempora lauro<note type="fonti">72 viridique … lauro: cf. VERG. Aen. V 246 viridique advelat tempora lauro</note></l>
+<l n="73">Turba novem venietque polo delapsus ab alto<note type="apparato">73 venietque] veniet P ut] et A</note><note type="fonti">73 delapsus ab alto: OV. Trist. III 4, 19</note></l>
+<l n="74">Spiritus ut regis vitam a puerilibus annis<note type="apparato">74 Spiritus] Tempus F a</note><note type="fonti">74 puerilibus annis: OV. Epist. V 157; Met. II 55; Fast. VI 417; MANIL. II 847; SIL. XI 145; MART. VI 52, 1</note></l>
+<l n="75">Et sua gesta canam. 13 Decertent carmine vates</l>
+<l n="76">Materiave, licet cantarint arma poëtae</l>
+<l n="77">Caesaris et magni, cantarint bella subactis</l>
+<l n="78">Regibus et totum quem Roma subegerit orbem,</l>
+<l n="79">Non eris inferior ducibus, quos pertulit aetas<note type="fonti">79 pertulit aetas: STAT. Theb. VII 745 80 dicere facta. VERG. Ecl. IV 54; VIII 8; TIB. I 10, 31</note></l>
+<l n="80">Prisca, 14 modo liceat tua fortia dicere facta</l>
+<l n="81"><pb n="156"/>Vel me, vel Siculae vatem telluris alumnum.<note type="apparato">81 vel … alumnum] post hoc versum in N legitur quem sequar et celebrem serva mea musa poetam: cf. supra, Praef., pp. 86-88 98-100 Quid contraxisti … / De animos pietas … / Dent animos rex ipse … / Calliope…] Quid contraxisti … / Calliope … / Dent animos rex … / Dent animos pietas NAFP [M x id est manus recentior quae cum litteris (ACbD) versuum ordinem correxit] Post finem poematis in NA legitur epigramma (inc. sunt tua gesta licet maiori digna coturno; expl. deprecor aut taceat aut meliora canat): cf. supra Praef., pp. 88-89</note><note type="fonti">81 telluris alumnum: PROP. IV 3, 67; STAT. Theb. X 900; Silv. III 2, 62; SIL. III 40; IV 275; VIII 172; XIV 342</note></l>
+<l n="82">Nam si fata volent, si sit mihi gratia tanti</l>
+<l n="83">Principis, arma, duces, classem partosque triumphos,<note type="apparato">83 partosque] patrosque A</note></l>
+<l n="84">Qui tecum pacem, qui contra bella tulere,</l>
+<l n="85">Ordiar ut, si quid vati pia turba ministrat<note type="fonti">85 pia turba ministrat: cf. OV. Fast. II 507 pia turba Quirinum; LUCAN. VIII 79 pia turba senatus</note></l>
+<l n="86">Si quid Apollo sacer, si quid mea carmina possunt.<note type="apparato">86 si quid] si quod A</note><note type="fonti">86 si quid … possunt: VERG. Aen. IX 444</note></l>
+<l n="87">Posteritas te grata colat pietate vel armis,<note type="fonti">87 pietate aut armis: cf. VERG. Aen. VI 769 pietate vel armis</note></l>
+<l n="88">Et nisi me superi fallant, tua gesta legentur</l>
+<l n="89">Inclyta, Romuleos inter celebrabere reges.</l>
+<l n="90">Musa 15 peracta mihi est duro evigilata labore<note type="apparato">90 evigilata] vigilata A</note><note type="fonti">90 evigilata labore: cf. Ciris 46 vigilata labore 92 sidera mundo: OV. Fast. V 545; MANIL. I 259; 276; II 728; 836; IV 744; V 409</note></l>
+<l n="91">Nec peritura tamen, non si fera fulmina mittat</l>
+<l n="92">Iuppiter aut lapso concurrant sidera mundo,</l>
+<l n="93">Nec te livor edet. Tantum concede Maroni,</l>
+<l n="94">Qui tibi monstrat iter dicenda in carmina regum,<note type="fonti">94 monstrat iter: STAT. Ach. I 231; cf. VERG. Aen. II 388; SIL. XV 514 carmina regum: cf. OV. Ib. 307 carmina regis</note></l>
+<l n="95">Cui cessere omnes divina lege poetae,</l>
+<l n="96">Et pia turba Deum celebrat, veneratur, adorat.</l>
+<l n="97">Quid contraxisti dura in certamina frontem?</l>
+<l n="98">Dent animos pietas et Caesaris arma futuri,<note type="fonti">98 Caesaris arma: LUCAN. II 246; V 493</note></l>
+<l n="99">Dent animos rex ipse potens et regia virtus:</l>
+<l n="100">Calliope, sume arma, tuas et collige vires.<note type="apparato">100 sume] summe M a</note></l>
+</lg></div>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
