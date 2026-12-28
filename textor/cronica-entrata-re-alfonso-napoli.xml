@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Cronica dell’entrata del re Alfonso di Aragona in Napoli</title>
+    <author>Anonimo</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-28">Generato da Textor 3.0.2 il 2026-12-28</date>
+    <idno type="URI">https://www.cesura.info/textor/cronica-entrata-re-alfonso-napoli</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="dimarzo1864">Delle origini e vicende di Palermo di Pietro Ransano e dell’entrata di re Alfonso in Napoli. Scritture siciliane del secolo XV pubblicate e illustrate su’ codici della Comunale di Palermo da G. Di Marzo, Palermo, Stamperia di Giovanni Lorsnaider, 1864.</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Relazione anonima in volgare siciliano, datata da Palermo nel maggio 1442 nel manoscritto, sul ritorno di Alfonso il Magnanimo a Napoli, sul trionfo e le feste che lo accolsero e sul parlamento di Benevento.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Si riproduce il testo pubblicato da G. Di Marzo (Palermo 1864). Restano fuori la lettera di dedica, le annotazioni e la tavola delle voci dell’editore. Il testo è stato ricavato con un nuovo riconoscimento ottico della copia digitale (cartella «Libri» di F. Delle Donne); sono stati tolti i richiami alle annotazioni e possono restare refusi. I numeri di pagina rinviano all’edizione a stampa.</p>
+<p>Edizione di riferimento: <hi rend="italic">Delle origini e vicende di Palermo di Pietro Ransano e dell’entrata di re Alfonso in Napoli. Scritture siciliane del secolo XV pubblicate e illustrate su’ codici della Comunale di Palermo</hi> da G. Di Marzo, Palermo, Stamperia di Giovanni Lorsnaider, 1864.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="it" type="testo"><body>
+<div type="textus" n="1">
+<div type="opus" n="1"><head>Cronica dell’entrata del re Alfonso di Aragona in Napoli</head>
+<p n="1"><pb n="101"/>En nome de Dio en Palerm a xx de may 1442. Havuto lo re Napoli, sindi andau in Abruzzo per havere l'avanzu di lu riame, et poi, tornandu in versu Napoli, sequio a lo modu sequenti.</p>
+<p n="2">Primu tornandu de le terre de Abruzzu et de Puglia, merci a Deu odie su’ ttuti a sua manu, venni a Beneventu, et in locu applicati tutti li baroni di lo regno di Napoli, illocu proposse suo parlamento. Et fatta la propositione, parteru de la dicta cita et vi-. nero ad Aversa, chi è appresso di Napuli miglia; et illocu stette ben giorni. Et poi partio de lo dictu locu et venesene apresso Napuli ad una ecclesia, et fu là giorno di sabbatu a 23 de frebraro, et stette fino al martedi, spetandu la festa la qualle preparavano li citattini. Et lo dictu jorno di martedì, alli 26 di febraro, si partio de la dicta stantia et vene alla porta de lo mercatu di Napuli, lo qualli à apresso lo conventu di lo Carmene; et illoco trovao chi haviano rottu et dirrupato de lu muro de la cita .3. o .4. canne? et havianoli preparatu un caru trionphalle di rotte 3, tutto deoratu; supra lo qualle caru ci venne un vestimentu afforatu et un cathafalcu cum catregi; et a ciescaduna ci era una thore deorata; et allo mezu di lo cathafalcu era una bella seggia coperta de un solenne pannu brocatu di oro, et alli pedi era stesso lo drappu hrocatu di oro, lo qualle tenia lo duca Raineri per sopra cellu quandu lo recippero. Et da nanti lo dictu signore, era la sua divisa, appelata lo seggio periculosu 5. Et in locu lo dictu Re scavalcau; et, innanti che andassi in caro, fece multi Conti di gente noStra et multi cavaleri; et dapoi montao sopra lo caru et assetaosi sopra la ditta seggia; et, avanti chi il dictu caro si movessi, li venne dinanti una bella tramessa et festa fatta per li mercanti fiorentini in la forma sequente:</p>
+<p n="3">In primis xi; homini a cavallu vestutti di giupponi carmexini eum sollecti di violatu inbrudati de perni cum grandi punti ben tratti senza altra roba; la qualli chasquiduno tinia una verga in la manu manca, di uno dardu di colori violatu. Et apressu era un altro catafalcu ?, sopra lo qualli era uno bastimentu factu, in lo qualli era <pb n="102"/>unu infanti chi stava sopra lo capu di un altro; et lu supranu stava in forma de una dongela scapilata cum una curona la qualli tinia a la manu: a la qualli dongela dichianu Furtuna 8. Appressu era un altro catafalcu, sopra la porta de lo qualle era un'altra dongela soto forma di Iusticia, et de la parte da rieri era una segia molto ben arnesata di brocato di oro; sopra lo qualli erano angeli constitutti in molta bona manera, la qualle mostravano che teniano una corona imperiale; et, in la manera che stavano, tuthomo giudichava che quelli tenessero la dicta corona; e, si cosi fussi statto che l’ havessero tenuta, non forono stati infanti carnali così como erano, che non l’haveriano potutto tenire, chi la vertü de li brazza non lo haveriano potuto comportare il carigo ; peró chi tuthomo chi li guardava si maravigliava de la dicta manera de tenéra li dicti infanti la dicta corona et non mostrare haverne passione, né fatiga; anzi stavano a tutto loro dilecto. Apresso de lo dicto catafalco erano dongele soto forma et significanza di virtuti cardinali. Et apresso era uno altro catafalco, sopra lo qualli era un perno; et sopra lo dicto perno era un pomo in significancía de lo mondu; et sopra lo dictu pomu ci era un altro perno , sopra lo qualli ci era piccola seggia. Solamente ci stava un homo inpedi, quassi che scassamente ‘° se potia refermare. Et lu dictu homo, chi stava di sopra, era tutto armato et tenia un sceptro in manu , et havia una girlanda di lauru supra la testa per arme, et stava soto forma di Cesaro; et como fu dinanti lu ditu Signore, li disse le paroli sequente #1;</p>
+<p n="4">Eccelsu re e Cesare novellu,</p>
+<p n="5">Tusticia, cum forteza et temperantia, Prudentia, charitate, fede e spiranza</p>
+<p n="6">Vi favorano triunphari supra altu bellu, Si histi donni tirrai in consello !?, Questa sedia hanno fattu per tua stancia; Coli coroni poterasti far dissensa,</p>
+<p n="7">Si la justicia torci al sigillo;</p>
+<p n="8">E la ventura, si ti possa al clino,</p>
+<p n="9">Non ti dà rota; l'ey quelle fallaci #3,</p>
+<p n="10">Me, que triunfay, mes' a declino.</p>
+<p n="11">Ecce mundo vidi que mutacion fassi; Que non sta firmo; et questo predestino, Et questo volle Dio, perhi li placi #5. Alfonso re di pace,</p>
+<p n="12">Cristo te salve in gran prosperitate et grandiza; La bella Florenzia in sua libertate.</p>
+<p n="13"><pb n="103"/>Et dictu questu, passaron innanti li dicti intramisi. Et vene un altro jocu fattu per li mercanti Cattallani, lo qualle era in la forma sequente; videlicet : uno catafal, supra lo qualle era facta la divisa di lu dictu Re, scilicet lu seiu periculosu. Lu qualli catafal era circundatu di v. virtuti; ziò : alla ponta di lu dictu catafalcu era unu angelu con una spata nuda in manu et intornu donzelli subta forma di Forteza, Prudencia, Caritate et Fede. Et lu dictu angelu, stava per Iusticia, si era lu quintu. Et lu dictu angelu disse a lu Re certi paroli, laudando li supradicti virtuti. Et la donzela hi era in significanza di Charitate continue gictava muneta bona. Et apressu vinianu multi cavaleri, li qualli andavanu dananti lu dictu catafal, combatendu con homini vistutti ala turchisca. Et, ananti lu dictu catafalcu et lu carru triunphali de lo dictu signore, andavano li mercanti Catalani vistutti di grana et florentini facti ala curtapisa di argentaria. Et apressu, lu dittu signore venia, supra lu ditu caru, in la forma sequenti. '</p>
+<p n="14">Vinia la sacra Maiestati sopra lo caru, lo qualli tirravanu cinqu cavalli blanchi; et li cordi che se tirava lu dictu caru erano di setta ialna et rossa cumsimili ali armi di Aragona. Et lu dictu signore andava vistitto di una robba di carmixino chi la pudia strassinava per terra; la qualli era inforatta di gebillini, sidendu in la magnifica seia in cappilli. Et havia per supracello uno magnificu drappu brocatu di oro cum 24 curdoni; lu qualli drappu portavanu 24 citatini li plu antiqui di Napuli. Et ciasquidunu de li dicti cavalli era destratu et minatu per dui nobili citatini de la dicta citatte. Et di la parte dareru di lu dictu Re viniano li conti, baroni, et signori infrascripti : declarandu che lo drappu di oro hi tinia per supracelu custao milli et trichentu docati et plui.</p>
+<p n="15">Questi sono li Baroni, videlicet :</p>
+<p n="16">Don Ferando de Aragona, figlio de lo signori Re supraditu. Lo Principe di Tarrantu, gran contestabille.</p>
+<p n="17">Lo Principe di Salerno, mastro justicieri.</p>
+<p n="18">Lo ambasciature di lo re di Tunigi.</p>
+<p n="19">Duca di Sessa. Duca di san Marcu. Duca di Melfi.</p>
+<p n="20"><pb n="104"/>Conte di Alif, figliu di lu ducha di Sessa, generu di lo signore Re.</p>
+<p n="21">Duca d'Andria. Duca di Vinosa. Duca di Curci.</p>
+<p n="22">Marchesi del Guasto.</p>
+<p n="23">Marchesi di Cutroni.</p>
+<p n="24">Conte di lu Ritu, carmerlingu.</p>
+<p n="25">Conte di Fondi, prothonotaru.</p>
+<p n="26">Perfectu di Roma, conte di Conversanu. Conte di Calacoczu.</p>
+<p n="27">Conte di Muntoru, gran senescalcu. . Ursino de Ursinis, cancheleri.</p>
+<p n="28">Conte di Sano.</p>
+<p n="29">Conte di Burgensa.</p>
+<p n="30">Conte di s. Angelu.</p>
+<p n="31">Conte di Muntoriczo.</p>
+<p n="32">Conte di Rigiu, Don Alfonso di Cardona. Conte di Ariano, misser Enrigo.</p>
+<p n="33">Conte di Capachi.</p>
+<p n="34">Conte de Campobasso.</p>
+<p n="35">Conte de Girachi.</p>
+<p n="36">Conte di Trivento, Antoni Caldora.</p>
+<p n="37">Conte di Bonafro.</p>
+<p n="38">Conte di s. Valentinu.</p>
+<p n="39">Conte di Matera.</p>
+<p n="40">Conte di Luria.</p>
+<p n="41">Ramondu Caldora.</p>
+<p n="42">Iacopu di Leoniza.</p>
+<p n="43">Carlo di Campo baxo.</p>
+<p n="44">M. Iacobu Gaytanu.</p>
+<p n="45">Francesco di Montargu, viceré di Beneventu.</p>
+<p n="46">Conte de Olivitto.</p>
+<p n="47">Conte de Arena.</p>
+<p n="48">Conte de Buxemo.</p>
+<p n="49">Conte Giliberto.</p>
+<p n="50">Conte de Caserta.</p>
+<p n="51">Conte de Sinopoli.</p>
+<p n="52">Conte Iacomo, filio de Nicolo Picinino.</p>
+<p n="53"><pb n="105"/>Conte de Calatanixecta.</p>
+<p n="54">Conte de Aternò.</p>
+<p n="55">Conte de Calatabellota.</p>
+<p n="56">Gonte de Troia, Garzia di Cabagnellis. Conservatore de Sicilia.</p>
+<p n="57">La miraglia d'Aragona "?. La almiraglia di Sicilia.</p>
+<p n="58">Mastro Portullano.</p>
+<p n="59">Imbascidore di Florenzia.</p>
+<p n="60">Imbaxador de Genovesi, ch'era venutto per liberar lo Castello novo. Imbaxadore de Ll'Aigola.</p>
+<p n="61">Imbaxador de Gacta.</p>
+<p n="62">Gasto de Moncada.</p>
+<p n="63">Ramondo de Cavrera.</p>
+<p n="64">Merino Boffo.</p>
+<p n="65">Et multi altri sindachi et cavaleri, li qualli foro in molta quantità, che saria troppo scriverlo; li qualli andavano bene arnexati di multi solenni brocatti d'oro et d'argento et multi carmixini senza numero.</p>
+<p n="66">Et, andando lo dicto Signore per questo camino ordinatamente, si partio del preditto logo tirando per la via deli Banchi, dove trovao li citatini de lo toco '8 di la Porta nova; lo qualle lo recipero, et destraro li cavalli passando per lo ditto toco, undi erano molti belle dame et cittelle de la ditta citate, unde in cessanti danczavano. Et in la dita forma quilli de l'altro toco de Porto et veniro danzando, similmente et di ciascadauno toco; li qualli lo distravano fina allo mezo camino de lo altro toco. Et son cinque tochi in cinque palacy, li qualli sun dotatti di multi eccelenti ‘et dignitati, chi in questi placi et tochi veniano a solazare li citatini. Et illoco danzavano li preditti citatini et done: et doraro li dicti danzi et festi, di lo lunidi per tuto lo jovedi. Et ciascaduno giorno, dapoi chi il ditto Signore fu intratto, esso andava visitando li dicti .tochi cum li soi figli et filio, et cum li baroni, chi tutti danzavano. Di poi fece duca di Calabria lo dicto don Ferando; et fu de accordio cum li baroni, chi ogni anno li haggiano di dare quatrocento millia ducati, et esso Signore li haggia a dare un tomino di salle per foco; et have levato li colti. Et questa è stata una <pb n="106"/>de le parte de la preposicione fatta a Beneventu in lo parlamentu che fece con tutti li baroni. Et, si chi considerati, ogni uno fa gran festa e gaudio. Et, si particulari di tutti cose volessi scrivere , a mi seria grande fatiga et a voi grande noia di legere. Et così pregamo el nostro signor lesu Xpo, che lo salvi et mantenga.</p>
+</div>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
