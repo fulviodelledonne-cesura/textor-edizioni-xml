@@ -1,0 +1,1184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>El Giardeno, parte prima, canti I-VII</title>
+    <author>Marino Jonata</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-28">Generato da Textor 3.0.2 il 2026-12-28</date>
+    <idno type="URI">https://www.cesura.info/textor/jonata-el-giardeno-canti-i-vii</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="giornalenap1884">«El Giardeno di Marino Jonata agnonese», in «Giornale napoletano di filosofia e lettere, scienze morali e politiche», n. s., 9 (1884), pp. 772-842 (Parte quarta: Saggio del poema, pp. 807-837).</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Poema sacro in terza rima di Marino Jonata da Agnone, in tre parti (sulla morte e le pene dei dannati, sull’inferno, sulla gloria dei beati), composto a imitazione della Commedia e stampato a Napoli nel 1490. Il saggio del 1884 pubblica i primi sette canti della prima parte dal codice autografo della Biblioteca Nazionale di Napoli, con le glosse latine dell’autore; tra queste, la descrizione dell’ingresso trionfale di Alfonso d’Aragona a Napoli (1443), di cui Jonata fu testimone.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Si riproducono i canti I-VII della prima parte, con le glosse latine dell’autore in nota al verso cui si riferiscono, secondo il «Saggio del poema» pubblicato nel «Giornale napoletano» del 1884, che non ha apparato critico. Restano fuori la parte bibliografica e lo studio introduttivo dell’articolo, i passi citati nel corso dello studio e la tavola dei capitoli. Il testo è stato ricavato dal livello di testo del PDF (cartella «Libri» di F. Delle Donne); possono restare errori del riconoscimento ottico, specie nelle glosse latine. I numeri di pagina rinviano al fascicolo della rivista.</p>
+<p>Edizione di riferimento: «El Giardeno di Marino Jonata agnonese», in «Giornale napoletano di filosofia e lettere, scienze morali e politiche», n. s., 9 (1884), pp. 772-842 (Parte quarta: Saggio del poema, pp. 807-837).</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="it" type="testo"><body>
+<div type="textus">
+<div type="canto" n="1"><head>Comensa la prima parte del Giardeno compilato et composto dal Angionese Marino ad devoti Cristiani de fugire leterna morte. Canto primo dove induce el gipzo per soa guida.</head><lg>
+<l n="1"><pb n="807"/>Ducto al stremo del passar dun monte</l>
+<l n="2">el sol velato et la luce ascosa</l>
+<l n="3">havendo ognun trascorso oltral ponte</l>
+<l n="4">Nocte era obscura et tenebrosa</l>
+<l n="5">jo solecto montato in timore</l>
+<l n="6">dubitay al tucto dover qui far posa</l>
+<l n="7">Levato dunche da me ogne furore</l>
+<l n="8">in agero locchy divotamente fissi</l>
+<l n="9">dando la mente al summo redemptore</l>
+<l n="10">O dio eterno divotamente dissi</l>
+<l n="11">stendi la to mano ad me che prego</l>
+<l n="12">dal fango levarme siano li to missi</l>
+<l n="13">In darme to luce non me far nego</l>
+<l n="14">et chio non pera in tal duro calle</l>
+<l n="15">qual tu vidi ove amaro so et sego</l>
+<l n="16">Di po ala terra dedi le mie spalle</l>
+<l n="17">chel sol tornasse dubitoso stava</l>
+<l n="18">che illustrasse tucti munti et valle</l>
+<l n="19">Laffandati penseri poy qui posava</l>
+<l n="20">la nocte trascorrendo fe suo corso</l>
+<l n="21">apresso di ley el di se dimostrava</l>
+<l n="22">Como quilluy che da tavani e morso</l>
+<l n="23">da vespe da mosconi et serpentelli</l>
+<l n="24">tal stimulato sostineval mio dorso</l>
+<l n="25">Non altrimenti se torcon li zitelli</l>
+<l n="26">mirando lo magistro lor saguacta</l>
+<l n="27">con gran timore vando davanto elli<note place="margin">I Montein i&gt;onit prò imentute.</note></l>
+<l n="28"><pb n="808"/>Tal mia mente al tucto era macta</l>
+<l n="29">mirando dyana subito confortay</l>
+<l n="30">corno da matre chel filgiol allacta</l>
+<l n="31">Li membri da terra presto su levay</l>
+<l n="32">non sensa dubio prisi un camino</l>
+<l n="33">ove senteri ne luce yo trovay</l>
+<l n="34">Non credo che fortuna ne destino</l>
+<l n="35">ma solo al salvatore che non volse</l>
+<l n="36">io tornasse al tucto qui tapino</l>
+<l n="37">La scurita davanti messe tolse</l>
+<l n="38">locchy volvendo vidi un gran piano</l>
+<l n="39">tornay giocundo ove prima me dolse</l>
+<l n="40">Et quantunche fosse da me ancho lontano</l>
+<l n="41">lo camin trascorsi al più quanto possecti</l>
+<l n="42">ad voler del rocti sensi farme sano</l>
+<l n="43">Quanno gionto fuy un pocho ristecti</l>
+<l n="44">ad mirar me pussi tra quella verdura</l>
+<l n="45">che tucto con gioia al cor messi mecti</l>
+<l n="46">Più de mille in mezo tal pianura</l>
+<l n="47">odorifer arboscelli se mirava</l>
+<l n="48">vera mostrava de giocundita figura</l>
+<l n="49">Li mie occhy tra larbori voltava</l>
+<l n="50">gente felice con belli adornamenti</l>
+<l n="51">con gran feste ad tal onbre dimorava</l>
+<l n="52">Dubitoso restay trai quel tante genti</l>
+<l n="53">et per saper alcun di quey chi fosse</l>
+<l n="54">in ver di loro fuy coi passi spenti</l>
+<l n="55">Parol qui se faceva alte et grosse</l>
+<l n="56">di chose mundane, el più di fortuna</l>
+<l n="57">subito il penso al cor me percosse</l>
+<l n="58">Inver quiluy che mecho sempre bruna</l>
+<l n="59">haverla secho infelice et torta</l>
+<l n="60">diceva che may nel mundo una</l>
+<l n="61">Felicita non haveva ancho morta</l>
+<l n="62">al tucto opposita era verso luy</l>
+<l n="63">sequir pero voleva la so sorta</l>
+<l n="64">Locchy volveva se qui era quistuy</l>
+<l n="65">pero che cognito mecho era molto</l>
+<l n="66">quanto altri sia con qualunca altruy</l>
+<l n="67">Et quando ad uno arbor dedi el volto</l>
+<l n="68">io el vidi giocundo et festizare</l>
+<l n="69">fui allora del primo timor tolto.</l>
+<l n="70">Non dubitay alloro mapropinquare</l>
+<l n="71">davanto me fi. allny me mostray</l>
+<l n="72">dedi sosta al mio duro andare<note place="margin">1 Seu in corde.</note></l>
+<l n="73"><pb n="809"/>Luy in me et io luy miray</l>
+<l n="74">sicud infantem cernit eius mater</l>
+<l n="75">senza restare alluy cosi parlay</l>
+<l n="76">Conqueror tecum Nicolae dulcis frater</l>
+<l n="77">ut bene nosti, observare jam denegas</l>
+<l n="78">res que fuere promisse ter et quater</l>
+<l n="79">Memini me ergo cum tua mente pergas</l>
+<l n="80">pluries dississe, amica mea fortuna</l>
+<l n="81">modo sub umbra ipsius fata peregas</l>
+<l n="82">Qual signo di stelle over di luna</l>
+<l n="83">qui ducto te ave, te prego me chiara,</l>
+<l n="84">che sempre expulisti soa veste bruna</l>
+<l n="85">Più volte mecho la nominasti amara</l>
+<l n="86">lamentandote de ley te sforsavi</l>
+<l n="87">non esser da ley più portato in guarà</l>
+<l n="88">Como quilloro che son posti in navi</l>
+<l n="89">trascorrendo il mare per venir in terra</l>
+<l n="90">et ad mirarla tucti se fan savi</l>
+<l n="91">Tal qui Cola ad mirar se afferra</l>
+<l n="92">voleva di me prender maravelge</l>
+<l n="93">io credendo trascorsa haver la guerra.</l>
+<l n="94">Inver di luy volgi le mie celge</l>
+<l n="95">folli da me noto corno pervenuto</l>
+<l n="96">quivi era secundo ho facto velge</l>
+<l n="97">Allora luy. or qual pregio, or qual tributo</l>
+<l n="98">qui ducto tave ad mirar me che sego</l>
+<l n="99">tra tante genti di tal caro in perduto</l>
+<l n="100">Quistoro tucti che in tal piano vego</l>
+<l n="101">sonno errati pero non til mostrare</l>
+<l n="102">ca dogne verità te fareben nego</l>
+<l n="103">Allor me spinsi per volerme propinquare</l>
+<l n="104">la man me stese et la mia li porsi</l>
+<l n="105">ognun nel volto volemoli basare</l>
+<l n="106">Per non restare subito me accorsi</l>
+<l n="107">che qui se faceva, mossi tal dimando</l>
+<l n="108">et in quistoro lo mio aspecto scorsi</l>
+<l n="109">Et luy ad me. qui se parla de landò</l>
+<l n="110">secundo ale fiate ho techo dicto</l>
+<l n="111">et per partire da qui quistor non stando</l>
+<l n="112">Narrar te vo di quel che tu may scripto</l>
+<l n="113">opinion de vulgo e fortuna sola</l>
+<l n="114">pero fa mecho parlanno vegni stricto<note place="margin">1 Iste fuit Nicolaus Giptius de Maccla et notarius ad seculum, 2 Ilic demostrat qnod isti hic existentes loquebantur de rebus mundanis et erant in mundo miserie et imo noluit ut se ostènderet eia quum verba melliflua habebant intus vero amara ut pi'imum in orbem rebus mundanis. 3 Fortuna nil aliud est nisi opinio vulgi.</note></l>
+<l n="115"><pb n="810"/>Non vasta al cello solo per che vola</l>
+<l n="116">sei frncto non prendesse per cevarse</l>
+<l n="117">notrirse non porey di quel chenuola</l>
+<l n="118">Volse da tal locho poy assentarso</l>
+<l n="119">per un mino el dolce passo prese</l>
+<l n="120">per nisun modo da me volse cessarse</l>
+<l n="121">Dimenticho quistoro qui star in palese</l>
+<l n="122">vende ad me dicendo ora me sequi</l>
+<l n="123">retro li tindi per farme qui cortese</l>
+<l n="124">Io dubitay non ritrovasse Strequi</l>
+<l n="125">che dispiacioto in terra non mabesse</l>
+<l n="126">al desiderio suo come Birequi</l>
+<l n="127">Ma soa volunta mavea si messe</l>
+<l n="128">cai mundo non vorey altro compagno</l>
+<l n="129">se quii chel tucto po mei concidesse</l>
+<l n="130">Trascurse el piano et un sentier silvagno</l>
+<l n="131">cbe trovato, et qui presto si caccia</l>
+<l n="132">tal che un pocho rimorsi el mio lagno</l>
+<l n="133">Et ansi che movesse altra traccia</l>
+<l n="134">fortuna dixe de vitro ave substansa</l>
+<l n="135">se ben se guarda, allora ben se straccia</l>
+<l n="136">Cognosco quiluy che la voi per mansa</l>
+<l n="137">esser necato da medicho imperito</l>
+<l n="138">venir cecho, se di ley ben avansa</l>
+<l n="139">In quel or ti narro fa che si ardito</l>
+<l n="140">bestiai vita nominar si po fortuna</l>
+<l n="141">po che nisun fermabil mante sito</l>
+<l n="142">Alcun che la pella esser necta o bruna</l>
+<l n="143">movese contra le delicie superne</l>
+<l n="144">po che nulla se appella socio luna</l>
+<l n="145">Con sapiensa manteni tal caverne</l>
+<l n="146">con virtù lei vencer tu porrai</l>
+<l n="147">finche dato serai in cose eterne</l>
+<l n="148">Se pur ti scalda el cocenti rai</l>
+<l n="149">lassa il vulgo prender tal novelle</l>
+<l n="150">lo qual al fine decepto mirarai</l>
+<l n="151">Tucti piacente meran tal favelle</l>
+<l n="152">et mirando quistui per lasper diserto</l>
+<l n="153">ove sentier non era ne signo di stelle<note place="margin">1 Strequi et Birequi erant duo germani. Volentes dividere hereditatem et non easent similiter concordes Strequis dolose duxit Birequem ad quemdam sapientem prò habendo Consilio. Quo habito redeuntes venerunt per viam quamdam ubi erat quoddam magnum precipitium per quod inten - dentea predictus Strequis fecit eumdem Birequem precipitare. Itaque idem Birequis fractia capite et cruribus mortuus fuit. Et strequis rediens et volens totam habere hereditatem captus a judice suspensus est patibulo.</note></l>
+<l n="154"><pb n="811"/>Veloce giva multo docto et aperto</l>
+<l n="155">io retro stanco del camin umbroso</l>
+<l n="156">volsi chiarirme di quel che mera oferto</l>
+<l n="157">Gipso dixi ti prego famme gioso</l>
+<l n="158">ritornamo in dietro lassando tal camino</l>
+<l n="159">lo qual al tucto facto me e noioso</l>
+<l n="160">Grispar mi fa del dorso il mio crino</l>
+<l n="161">po vogliam andar a nostra stansa</l>
+<l n="162">lassando el scuro tornem al serino</l>
+<l n="163">Secundo che in nuy stato ce usanza</l>
+<l n="164">parlarimo in prosa et quando in versi</l>
+<l n="165">comò el tempo che trascorre avansa</l>
+<l n="166">Lassarci quistoro che vando qui perversi</l>
+</lg></div>
+<div type="canto" n="2"><head>Canto ij. dove dice che cosa e morte et donne vende.</head><lg>
+<l n="1">Silentio fi et lui ad me fo volto</l>
+<l n="2">fratel me disse par che tu ignorante</l>
+<l n="3">si de quel per che tu qui mai colto</l>
+<l n="4">Prima pero de qui ce partam davante</l>
+<l n="5">sappi che! mio officio ministrando</l>
+<l n="6">ove tu sai per tornar aiutante</l>
+<l n="7">Da quilor che andaro me persequitando</l>
+<l n="8">la morte iongendo el corpo lassar me fe</l>
+<l n="9">in dilicito posai ogne affando</l>
+<l n="10">Or pensa quale io tornai ver me</l>
+<l n="11">credendo me esser con persona viva</l>
+<l n="12">et non con morto comò qui conve</l>
+<l n="13">Da longe el denti bacter se udiva</l>
+<l n="14">tremante lagrimante angoscioso smorto</l>
+<l n="15">credendo di luce far mia vita priva</l>
+<l n="16">Non pensava più aver di salute porto</l>
+<l n="17">el Gipzo che mi vede di sensi tolto</l>
+<l n="18">aiuto prestarne fo presto accorto</l>
+<l n="19">Pero che de virtù ilgera tucto folto</l>
+<l n="20">fe mie sensi alquanto viconfortare</l>
+<l n="21">et in miration era tucto involto</l>
+<l n="22">Mosse la voce tremante ad parlare</l>
+<l n="23">ca lui tornare al mundo non posseva</l>
+<l n="24">et dissi o morte corno ardisti fare</l>
+<l n="25">Quale accasone in te se volveva</l>
+<l n="26">el Gipso levato aver di questa vita</l>
+<l n="27">che non venire a te ancho diveva</l>
+<l n="28">Tu si fallace ingorda et tradita</l>
+<l n="29">velatrice del ochi el mundo scoprenti</l>
+<l n="30">dogni scureza si facta infinita</l>
+<l n="31">El Gipso ad me con tal rasonamenti</l>
+<l n="32">in ver di lei trascurrer non volere</l>
+<l n="33">a la tua voglia non dar tanti spenti</l>
+<l n="34"><pb n="812"/>So pur di lei tu voj ben sapere</l>
+<l n="35">felice e beata et gloriosa</l>
+<l n="36">iustamente menestra suo potere</l>
+<l n="37">Non dir pero lei sia ingiuriosa</l>
+<l n="38">cha non averisti via di ventate</l>
+<l n="39">farisei tua mente in ciò tenebrosa</l>
+<l n="40">lo dico che non dico vanitate</l>
+<l n="41">risposio ancho parlo et dico vero</l>
+<l n="42">lei raay porto presto de sanitate</l>
+<l n="43">Sempre dimora in color scuro et negro</l>
+<l n="44">come latra non se sape ove sia</l>
+<l n="45">ne saper se po alcuno suo sentero</l>
+<l n="46">Et mai alcuno possecte aver via</l>
+<l n="47">mirarla un poco per parlar seco</l>
+<l n="48">a darli lode o dirli villania</l>
+<l n="49">Pero se al presente l.u la lodi meebo</l>
+<l n="50">maravegla me non do cha si suo servo</l>
+<l n="51">non porgetai ad me algio per fecho</l>
+<l n="52">Allor lui che coguobe el mio nervo</l>
+<l n="53">essere alterato me parlo et disse</l>
+<l n="54">se pur voli inquesto io ti servo</l>
+<l n="55">Tu parli che mai se vede ne se scrisse</l>
+<l n="56">alcun che la mirasse pero se tu voi</l>
+<l n="57">quel che al mundo fe nisun che visse</l>
+<l n="58">Io ti mostraro lei se tu poi</l>
+<l n="59">un poco più avanti spenger tuo passi</l>
+<l n="60">che chiarirte porrai ben di tanti loi</l>
+<l n="61">Et io con mie pensier rocti et lassi</l>
+<l n="62">corno poro quistei tal mirare</l>
+<l n="63">che non sian membri' de spirito cassi</l>
+<l n="64">Et lui con parole dolce ad replicare</l>
+<l n="65">non dubitar che lei e si benigna</l>
+<l n="66">più bella che donna si possa trovare</l>
+<l n="67">Credo che lei ad te si farà degna</l>
+<l n="68">parlar li porai da lei chiarirte</l>
+<l n="69">pero sequire in tua volunta vegna</l>
+<l n="70">Et se udir vorai lei pora dirte</l>
+<l n="71">pero che in me non darisci credensa</l>
+<l n="72">di quel che porei nel mundo venire</l>
+<l n="73">Et io che sentecti intrare ad mensa</l>
+<l n="74">volsi chiarirme che cosa quistei era</l>
+<l n="75">lui rispose et io ad audiensa</l>
+<l n="76">Segregamento del cose in lumera</l>
+<l n="77">et congionte se appella sol questei</l>
+<l n="78">non si movendo bassa ne altera</l>
+<l n="79">De ciò sirai chiarito pur da lei</l>
+<l n="80">se mirar la voi da facia ad facia</l>
+<l n="81">vere terai le opinioni mei</l>
+<l n="82"><pb n="813"/>Et io or per che lei abe tal tracia</l>
+<l n="83">venir al mundo e non so suo nascimenti)</l>
+<l n="84">et continuamente ognomo atacia</l>
+<l n="85">Mosse lui ad me tal rasonamento</l>
+<l n="86">la morte al mundo per invidia vende</l>
+<l n="87">di quelui che mai trovase contento</l>
+<l n="88">El dimonio lomo ad tentar tende</l>
+<l n="89">el qual tentato alora prese alel</l>
+<l n="90">prendendol morte nel mundo sue calemle</l>
+<l n="91">Si corno tu ben sai tucto ciò vale</l>
+<l n="92">per le parol diete da lalto factore</l>
+<l n="93">alomo di sua vita el corno el quale</l>
+<l n="94">Et volendome cavar ancho derrore</l>
+<l n="95">alui parlai et dissi ormi chiara</l>
+<l n="96">pero che senti unde ve cotal amore</l>
+<l n="97">Ala mia mente chilge tanto amara</l>
+<l n="98">accurri con verità per darli aita</l>
+<l n="99">et di saperlo ad me non e discara</l>
+<l n="100">Unde tal morte la qual e infinita</l>
+<l n="101">esorta qui fo nel cose terrene</l>
+<l n="102">da qual prese al inicio sua partita</l>
+<l n="103">Procese da quillui che tucto bene</l>
+<l n="104">fe di nulla creando luniverso</l>
+<l n="105">over da quillui che labisso tene</l>
+<l n="106">Et se da quelei che dal summerso</l>
+<l n="107">tentata fo et lei di quel magnao</l>
+<l n="108">facendo el mandato tornar riverso</l>
+<l n="109">Over da quilluy che non curao</l>
+<l n="110">magnar tornando poi inobediente</l>
+<l n="111">ove non veniva alora ingolao</l>
+<l n="112">Lui alora con vulto soridente</l>
+<l n="113">a tal dimanda risposta non si tarda</l>
+<l n="114">quantunche credo in te ciò sia lucente</l>
+<l n="115">Pero mira col to intellecto et guarda '</l>
+<l n="116">che ley non vende dal divin pastore</l>
+<l n="117">de ciò la scriptura non aver busarda</l>
+<l n="118">Qui te chiara di quel che se quotai core</l>
+<l n="119">et de sapere toa volunta dicesti</l>
+<l n="120">benché più alto portarebe fiore</l>
+<l n="121">Dal dimonio comò prima intendesti</l>
+<l n="122">questey aperse qui nel mundo lala</l>
+<l n="123">ciò per scriptura chiarirte ben potresti<note place="margin">1 Declarat quod a deo ista mors esorta non fuit. Sapientia 1. mortem non fecit, nec letatur in perditione morientium. 2 Dicitur hic quod primo fuit mors esorta a diabulo invidente. pienza 2. Deus creavit hominem inexterminabilem. Invidia uutem diabul travit mors in orbem terrarum. Itaque a muliera superbiente volente</note></l>
+<l n="124"><pb n="814"/>Ancho questey ebe so secunda scala</l>
+<l n="125">dala prima donna in alterecza lata</l>
+<l n="126">che da ley in qua nisun se dismala</l>
+<l n="127">Ancho da quiluy che gran calata</l>
+<l n="128">fe al magnare di quel pomo veto</l>
+<l n="129">al cuy fo poy tal porta serrata</l>
+<l n="130">Ad te pero non e questo secreto</l>
+<l n="131">el vero parlo, et busia non ce entra</l>
+<l n="132">quii che va pur ansi, non po dir areto</l>
+<l n="133">Omay al tucto fa to mente sveltra</l>
+<l n="134">cava da ley qualunca pensier greve</l>
+<l n="135">qui non volere urdir tela feltra</l>
+<l n="136">Dogni broctura fa la facci lieve</l>
+<l n="137">venirne sequi che tu lamiraray</l>
+<l n="138">tal esser liale che ognun riceve</l>
+<l n="139">Non fare corno lamico che tu say</l>
+<l n="140">incredulo dimora de veder questey</l>
+<l n="141">non se accorge che serra posto allay</l>
+<l n="142">Rimossi allora tucti pensier mey</l>
+<l n="143">sintendo da quistuy esser ripreso</l>
+<l n="144">et pentuto con mie colpe me rendey</l>
+<l n="145">Et dixi. del to dire non sto sospeso</l>
+<l n="146">se stato ci so mende rendo in colpa</l>
+<l n="147">per che credo aver aley offeso</l>
+<l n="148">Aley porgo le mie ossa et polpa</l>
+<l n="149">esserli servo et socto posto al tucto</l>
+<l n="150">pero te prego a ley fa me scolpa</l>
+<l n="151">Et per poter qui prender alcun fructo</l>
+<l n="152">piace ad te volerme ley mostrare</l>
+<l n="153">et ancho ad me, pero che so qui conducto</l>
+<l n="154">Or cha te piace, te intendo sequitare</l>
+<l n="155">per dio ti prego ansi che me lassi</l>
+<l n="156">mica in timore volerme lassare</l>
+<l n="157">Ove te piace moviro mie passi</l>
+<l n="158">po che massecuri, techo securo vegno</l>
+<l n="159">la ove dici che non dimora fassi</l>
+<l n="160">Moviti oro chio retro te tegno</l>
+</lg></div>
+<div type="canto" n="3"><head>Canto iij. dove vede la morte in figura. et ley. e. soa guida, et donna et magestra.</head><lg>
+<l n="1">Sole el sacerdote in sii laltare</l>
+<l n="2">signar el populo del signo beato</l>
+<l n="3">et benediction da luy fa portare<note place="margin">dea. Ecclesiaste 25. A inuliere initiuiu peccati et per ipsam oranes raoriuntur Itaque ab hac inobediente. Roraatiis 5. Unius hominis delieto mora regnavit etc. 1 quod dicit Munda animam tuara de peccatis et habebis moitem felicem.</note></l>
+<l n="4"><pb n="815"/>Tal el Gipzo sensa far altro meato</l>
+<l n="5">in me volto, tre fiate me signao</l>
+<l n="6">et poscia me ebe sul volto basato</l>
+<l n="7">Cognobi che dio de ciò rengratiao</l>
+<l n="8">ebeme poy preso con giocunda vista</l>
+<l n="9">et dolcemente che] sequisse parlao</l>
+<l n="10">Io non volendo più lanima trista</l>
+<l n="11">sconsular di quello che ley desira</l>
+<l n="12">pero che la sento de gererchia mista</l>
+<l n="13">Luy se mosse, et trai buscho se tira</l>
+<l n="14">et yo retro comò persona viva</l>
+<l n="15">per veder melgio quel che qui se mira</l>
+<l n="16">El buscho trascorrendo un pogio saliva</l>
+<l n="17">spengendo i passi sensa dir parole</l>
+<l n="18">tinche arrivo di sopra lalta riva</l>
+<l n="19">Spargeva so ragi per luniverso il sole</l>
+<l n="20">quando sul pogio il mio ducha si pone</l>
+<l n="21">et yo qui fermo corno quistuy vole</l>
+<l n="22">Mossi el viso et vidi più persone</l>
+<l n="23">qui dimorar cantando averso averso</l>
+<l n="24">chel vivente in secula allor perdoue</l>
+<l n="25">Porse il Gipzo la mano di traverso</l>
+<l n="26">et dixe. mira Johanni. mira Martino</l>
+<l n="27">et vidi Bonifatio quii converso</l>
+<l n="28">Foron quistoro del officio divino</l>
+<l n="29">con lor compagna quale Hi dimora</l>
+<l n="30">la chiesa ebero da sera in raatino</l>
+<l n="31">Quistor dalaltro lato fanno aurora</l>
+<l n="32">son qu illoro che ebero nostro regno</l>
+<l n="33">ancho multo se riverisce et honora</l>
+<l n="34">Un de quilloro scolpito in un legno</l>
+<l n="35">laltro in lapida, laltro in scriptura</l>
+<l n="36">et laltro e quilluy del pil sanguegno</l>
+<l n="37">Mirati hay et posti in to cura</l>
+<l n="38">quistaltri son principi, ducha, et baroni</l>
+<l n="39">chel universo ebero in armadura.</l>
+<l n="40">Gentili, villani, ricchi et beffimi</l>
+<l n="41">la morte qui al suo voler li porta</l>
+<l n="42">quantunche faccia in bene o mal sermoni</l>
+<l n="43">Non creder pero in te sia cosa torta</l>
+<l n="44">quanno te cavara de mundana vita</l>
+<l n="45">ca ley el fa sensa altra scorta</l>
+<l n="46">Et yo che cognobi aver qui salita</l>
+<l n="47">dixi. o morte quanno quistor accidisti</l>
+<l n="48">pero che Ili era compagna infinita</l>
+<l n="49">Ove dissi poy quel che tu dissisti</l>
+<l n="50">o vero Gipzo chiarame sei te piace</l>
+<l n="51">mostrarne queley per la qual venisti</l>
+<l n="52"><pb n="816"/>Mossesi un poco et in suo dir tace</l>
+<l n="53">po dixe. mira che ad te ven queley</l>
+<l n="54">venir la vidi poy multo vivace</l>
+<l n="55">Levay locchy a volere mirar ley</l>
+<l n="56">pero che da longi apparme disformata</l>
+<l n="57">et dubitoso subito me rendey</l>
+<l n="58">Multo mia persona resto affandata</l>
+<l n="59">lassa et stancha me fe venir male</l>
+<l n="60">quanto may fosse poy che fo formata</l>
+<l n="61">Io non vidi may un corpo tale</l>
+<l n="62">ne may mirare lo possecte altruy</l>
+<l n="63">ne il simile viventi mirar vale</l>
+<l n="64">Al tucto me firmay in ver quistuy</l>
+<l n="65">che qui ad mirare ducto me aveva</l>
+<l n="66">fin che ad questey apropinquata fuy</l>
+<l n="67">Poy assecurato li occhy scorgeva</l>
+<l n="68">ad tal figura che me fe tremare</l>
+<l n="69">et in so corpo duy vulti se videva</l>
+<l n="70">Lun era lucente che ragi solea dare</l>
+<l n="71">laltro era scuro con occhy di focho</l>
+<l n="72">che ogne vidente faceva lacrimare</l>
+<l n="73">A la nera bocha vidi aver locho</l>
+<l n="74">uno acuto cortello per lanciare</l>
+<l n="75">ad torre li sensi, non micha per iocho</l>
+<l n="76">A la felice vista vidi portare</l>
+<l n="77">una giorlanda de olenti rose</l>
+<l n="78">et ala nera di serpe amare</l>
+<l n="79">Unala lucente di penne pretiose</l>
+<l n="80">et una nera in color di carbone</l>
+<l n="81">che may credo mirassese tal cose</l>
+<l n="82">Haveva in so mano un gran falcione</l>
+<l n="83">dal cosse in giù un vento se mirava</l>
+<l n="84">che in questey ad portar se pone</l>
+<l n="85">Dal lato giocundo felice se portava</l>
+<l n="86">era obscura dalaltro nero colore</l>
+<l n="87">secundo li vulti duy colur mostrava</l>
+<l n="88">Cognobi questey aver di gran valore</l>
+<l n="89">et Boa possa sparge in tucto il mondo</l>
+<l n="90">ove sempre dimora con grande amore</l>
+<l n="91">Voltose el Gipzo con volto giocondo</l>
+<l n="92">parla me dice, se da ley desiri</l>
+<l n="93">saper el vero et alleviar el pondo</l>
+<l n="94">Ft yo carchato de dol sensa martiri</l>
+<l n="95">nel volto me signay di santa croce</l>
+<l n="96">non sensa pena, lacreme et sospiri</l>
+<l n="97">La morte che avanti erame feroce</l>
+<l n="98">mirandome signare in cotal riva</l>
+<l n="99">prima chio parlasse mosse tal voce</l>
+<l n="100"><pb n="817"/>Come qui venuta si anima viva</l>
+<l n="101">qual mosso e stato senza io portarti</l>
+<l n="102">over ti facta del tuo corpo priva</l>
+<l n="103">Voluto hai qui ad me avecinarti</l>
+<l n="104">ove mai vende alcun col suo dosso</l>
+<l n="105">et di santa croce to visto signarti</l>
+<l n="106">La qual in beateza fe suo mosso</l>
+<l n="107">da cecità del error te liberao</l>
+<l n="108">ancho in luce el tenebre dir ti posso</l>
+<l n="109">El debellati quieti te adunao</l>
+<l n="110">et fe a dio congionte multe gente</l>
+<l n="111">di ben di pace firmamento presentao</l>
+<l n="112">In ciò pero sei tuo sensi non son lenti</l>
+<l n="113">ben fai dando al creator la mente</l>
+<l n="114">ove il perduti diventan contenti</l>
+<l n="115">Parevamo qui dimorar con stente</l>
+<l n="116">si la parola et sensi se dilongaro</l>
+<l n="117">non conoscendo passato ne presente</l>
+<l n="118">Tornato mera ogni dolce amaro</l>
+<l n="119">ma el gipzo che me guarda dice</l>
+<l n="120">quel che miri mi par ti sia discaro</l>
+<l n="121">Non far ti prego de pigricia radice</l>
+<l n="122">parla con audacia et non timore</l>
+<l n="123">se tornar voi in piano tue pendice</l>
+<l n="124">Alora tremante parlai con potere</l>
+<l n="125">el terrore et amareza di questei</l>
+<l n="126">occupa li sensi volunta el videre</l>
+<l n="127">Tu non ben parli dice ad me quelei</l>
+<l n="128">giocunda so benigna et gratiosa</l>
+<l n="129">tanto che misun fuge al occhi miei</l>
+<l n="130">Et per confortare la mente tenebrosa</l>
+<l n="131">lassai timore pur col senso rocto</l>
+<l n="132">dissi quel che parlo non e nova cosa</l>
+<l n="133">Che per farme al tue parol disocto</l>
+<l n="134">dico che gran terrore da te discerno</l>
+<l n="135">aver crudel et terribil condocto</l>
+<l n="136">Mino non veni di state ne di verno</l>
+<l n="137">el tue ale spandi in ogni parte</l>
+<l n="138">esser terrosa io sempre te discerno</l>
+<l n="139">Non vorria se dicesse da calda arte</l>
+<l n="140">io mi mova tal cosa rasonare</l>
+<l n="141">et ancho di ciò voler domandarte</l>
+<l n="142">Certe ben comprendo lomo dubitare</l>
+<l n="143">arme cortello naufragio et focho</l>
+<l n="144">pero che soli terrore sempre dare</l>
+<l n="145">Parerne pero non si amara pocho</l>
+<l n="146">et quantunche qui poco cosa sacia</l>
+<l n="147">ti prego prendi mie parole agiocho</l>
+<l n="148"><pb n="818"/>El tuo terrore ognaltro fora cacia</l>
+<l n="149">sete ultimo pero me pari crudele</l>
+<l n="150">de ti prego benigna mostrar ti piacia</l>
+<l n="151">El tuo cerebro mi pare ora di fele</l>
+<l n="152">movi el tue parole pur di vento</l>
+<l n="153">tornaroctel presto in sapor di mele</l>
+<l n="154">Fo prima chiaro tuo posto argumento</l>
+<l n="155">el timor mio e ultimo a quiloro</l>
+<l n="156">che infidelita hano in lor talento</l>
+<l n="157">Ancho al peccatori senza dimoro</l>
+<l n="158">per lo dubio di la soctana riva</l>
+<l n="159">ca sonno fora del eterno consistoro</l>
+<l n="160">Non possendo fare lor anima viva</l>
+</lg></div>
+<div type="canto" n="4"><head>Canto iiij. dove exclama contra la morte. et fa certe declarationi.</head><lg>
+<l n="1">Ascoltando dimorava con lochio fiso</l>
+<l n="2">questei che sito in terra non faceva</l>
+<l n="3">che pur mirava sempre nel mio viso</l>
+<l n="4">Sio so amara con sue parol diceva</l>
+<l n="5">per liniusti dir si po che son dannati</l>
+<l n="6">levati da terra che lor possediva</l>
+<l n="7">Felice so a iusti fideli et beati</l>
+<l n="8">il qual al mundo non dubita morire</l>
+<l n="9">pero che di me securi son trovati</l>
+<l n="10">Ama el beato sua vita finire</l>
+<l n="11">per essere valente al eterna vita</l>
+<l n="12">si comò al fatigante suo servire</l>
+<l n="13">Se duncha per me non si fa tal partita</l>
+<l n="14">nisun porrà videre divinitate</l>
+<l n="15">ne al summo bene avere salita</l>
+<l n="16">Per me si va al eterna raaiestate</l>
+<l n="17">si son felice ora un podio pensa</l>
+<l n="18">per me lanime a dio son presentate</l>
+<l n="19">Porterò ancho più cibo a tua mensa</l>
+<l n="20">per farte sicuro et tu discoltar degno</l>
+<l n="21">ti fa che di fructo non sera senza</l>
+<l n="22">El mio Gipzo di ciò ti fe segno</l>
+<l n="23">io sia spartimento di chi se congionte</l>
+<l n="24">pero chiarirte al presente vegno</l>
+<l n="25">Pensa un poco et toccha tua fronte</l>
+<l n="26">che quactro vere rason qui si porta</l>
+<l n="27">abundevel più che aqua in fonte</l>
+<l n="28">La prima rason colli santi fo orta</l>
+<l n="29">et loro dicti qui tucti maita</l>
+<l n="30">me acompagnando fano vera scorta</l>
+<l n="31">Do ala secunda naturai sua vita</l>
+<l n="32">lautorita de artisti che suave</l>
+<l n="33">qui se duce et sempre e udita</l>
+<l n="34"><pb n="819"/>Non bisogna per la terza andar in nave</l>
+<l n="35">ca iphjlosophi dicon tanto aperto</l>
+<l n="36">che qui per dechiareza non e grave</l>
+<l n="37">Faroete ancho de la quarta certo</l>
+<l n="38">al dyalogo la trovi de san Agustino</l>
+<l n="39">fa che si chiarito tra piano et erto</l>
+<l n="40">Cha li bruti finisce il suo camino</l>
+<l n="41">la carne more el spirito non fa vivo</l>
+<l n="42">delomo non canon finisce suo distino</l>
+<l n="43">Non fare di tal dicto ne si privo</l>
+<l n="44">firma la mente assai et non poco</l>
+<l n="45">cha tu ancho de ciò sera passivo</l>
+<l n="46">Tornome il vulto in color di focho</l>
+<l n="47">pensando che diveva lassar mia carne</l>
+<l n="48">lassare il mundo tornar in altro loco</l>
+<l n="49">Pero de più cose volse domandare</l>
+<l n="50">et dissi o donna che mi tene il freno</l>
+<l n="51">chel spirito da me vorrai cavarne</l>
+<l n="52">Chiamarte itnpia non posso far meno</l>
+<l n="53">quantunche a me el tue rason piace</l>
+<l n="54">panne il tuo falcion porte veleno</l>
+<l n="55">Le signe o menacce che vui se face</l>
+<l n="56">ne pregi ne doni ne promissioni</l>
+<l n="57">fare porebe tra vui porte pace</l>
+<l n="58">Da te nisuno prende guiderdone</l>
+<l n="59">ioveni prendi vetrani et ogne gente</l>
+<l n="60">si tucti son pazi o vero salamone</l>
+<l n="61">Ad ogni uno tu ti fai presente</l>
+<l n="62">di persona vai senza missagi</l>
+<l n="63">cave del mundo sempre ogni vivente</l>
+<l n="64">Corpi humani di te non fan sagi</l>
+<l n="65">non porta premio chi di te si fida</l>
+<l n="66">ca sempre spingi con tucto toi ragi</l>
+<l n="67">Operar si non potè altra recida</l>
+<l n="68">el tuo veleno porgei sepultura</l>
+<l n="69">contra la vita si fallace guida</l>
+<l n="70">Gemai non trovo de nisun ventura</l>
+<l n="71">chabesse date poi che lai portato</l>
+<l n="72">la ove hai et manteni tua cura</l>
+<l n="73">Che fosse al mundo un poco tornato</l>
+<l n="74">adir qual sia lacason che vuy</l>
+<l n="75">del mundo ove so labij levato</l>
+<l n="76">Tanta crudelita non credo fa altrui</l>
+<l n="77">quanta vui usate con larga fronte</l>
+<l n="78">et ogni di più farla non te frui</l>
+<l n="79">In te de misericordia non e fonte</l>
+<l n="80">perduto ne e ogne braccio et ramo</l>
+<l n="81">di crudelita mi pare si fermo ponte</l>
+<l n="82"><pb n="820"/>Ognun tu prindi conio pesce alamo</l>
+<l n="83">in un momento tucti li fay morti</l>
+<l n="84">et factay da la creation dadamo</l>
+<l n="85">Guardome alora con so occhy accorti</l>
+<l n="86">un pocho lo falcion mosse che credecti</l>
+<l n="87">debesse i mie sensi fare scorti</l>
+<l n="88">Obidiente me dedi quanto possecti</l>
+<l n="89">più chel peccator non fa ad penitensa</l>
+<l n="90">et genochiato davanti un peczo stecti</l>
+<l n="91">Accurri dixi per dio con to clemensa</l>
+<l n="92">famme chiaro et tramme da pagura</l>
+<l n="93">ansi che portare me volgi ad to mensa</l>
+<l n="94">Pietà usa et abij di me cura</l>
+<l n="95">volunta me scorre, pero noi mirare</l>
+<l n="96">ca duro me pare star in sepultura</l>
+<l n="97">Volendome ley allora confortare</l>
+<l n="98">mirandome tremante a gran pagura</l>
+<l n="99">con soa boccha comincio cotal parlare</l>
+<l n="100">Exalta qui da terra la to cura</l>
+<l n="101">intendi et odi non far lo to cor sasso</l>
+<l n="102">et de star mecho al tucto (assicura</l>
+<l n="103">Non ti faro pero nisun fracasso</l>
+<l n="104">di quel che ansi bay di me parlato</l>
+<l n="105">se veloce vado, o con lento passo</l>
+<l n="106">Et vo che prima si da me chiarato</l>
+<l n="107">lultima dimanda che hay qui preposta</l>
+<l n="108">dicendo che da me e nisun tornato</l>
+<l n="109">Ora per te stesso pensa la resposta</l>
+<l n="110">che farti bisogna del soprano chiostro</l>
+<l n="111">et ancho del soptano con vela nascosta</l>
+<l n="112">Cha se lagente ignora lesser nostro</l>
+<l n="113">da nuy volendo aspectar messagi</l>
+<l n="114">in vanita se leva lo penser vostro</l>
+<l n="115">La vera scriptura spande li so ragi</l>
+<l n="116">et li propheti ne parla tanto chiaro</l>
+<l n="117">che ben lontende quillor che son sagi</l>
+<l n="118">Et ancho de Epulon non e divaro</l>
+<l n="119">la risposta che ebe da quii patriarcha</l>
+<l n="120">quando yhesu li mostro lo bon Lazaro<note place="margin">1 respondet mora. 2 Dicit quod a morte nullus revertitur ut diceret nobis ea qua ibi aguntui-, linde dicitur de epulone qui rogavit abraam patriareham ut mie ter et lazarum ad annuuziandum de eis fratribus suis. Qui noluit. sed ait. liabet Moysen et prophetas. audiant illos Et ita dicit hie quod scriptura dofet cuncta nofessarin</note></l>
+<l n="121"><pb n="821"/>Ad che bisogna da me nisun travarcha</l>
+<l n="122">ca p&gt;ovidensa già e stata grande</l>
+<l n="123">da quilor che seppe ben menar lavarcha</l>
+<l n="124">In un vento pero la to vita se spande</l>
+<l n="125">la qual te falle, et non yo verace</l>
+<l n="126">tucte do ad un sapor mie vivande</l>
+<l n="127">Po me rivolto al toe parol mordace</l>
+<l n="128">del quale maravelgia non ne prendo</l>
+<l n="129">ca dentillecto non si ancho vivace</l>
+<l n="130">Saper lo divi, et con risposta tresendo</l>
+<l n="131">dal mio iudicio declinar non se potè</l>
+<l n="132">con losegne ne con doni promectendo</l>
+<l n="133">Levo ad ognuno de so carne gote</l>
+<l n="134">et iustamente non lassando etate</l>
+<l n="135">el mio falcione ogne erba percote</l>
+<l n="136">Or pensa un pocho ala deitate</l>
+<l n="137">che cristo yhesu da terra yo levay</l>
+<l n="138">non lassando pero chera di vini tate</l>
+<l n="139">Impia me dice Bernardo tu ben say</l>
+<l n="140">et micha dignità yo pretermecto</l>
+<l n="141">ad nisun lontana may me troveray</l>
+<l n="142">Chi iniusta me dice falsificai decto</l>
+<l n="143">fallace serey se lassasse alcuno</l>
+<l n="144">pero che ne tolci cristo benedecto</l>
+<l n="145">Non voler più parlare in color bruno</l>
+<l n="146">non far la mente si di calda cera</l>
+<l n="147">chel papiro consuma a uno a uno</l>
+<l n="148">Felice quiluy per cui fine vera.</l>
+</lg></div>
+<div type="canto" n="5"><head>Canto v. dove declara la generatione de morti. et se lanime de morti se potè liberar da pena.</head><lg>
+<l n="1">Leterno factor de le create cose</l>
+<l n="2">largitor per gratia li soy doni</l>
+<l n="3">dimora spedando al soe pose<note place="margin">1 Job. 7. Memento quia ventus est vita mea. et non revertetur ocuus mena ut videat bona. 2 Non possumus declinare a mortis iudirio prece, nec forte, nec munere. nec promissione, nec adulatione. 3 Dicit etiam Bernardus. in cartula. Nulli more impia parcit. tam juvenes rapit quam senes. nullius miseietur. non parcit sexui. non parcit etati, sed falce sua omnes ut erbam secat. nec christus sibi ipsi. nec pro prio filio pepercit propter quod dicit propheta in psalmo. Quia est homo qui vivet et non videbit mortem eruet animam suam de marni inferi. 4 Quidquid deus nobis largitnr. non dat ex debito sed de singulari gratia et ad nostrani salutem.</note></l>
+<l n="4"><pb n="822"/>Lanime vada ali superni boni</l>
+<l n="5">ala cui fine fe creando loro</l>
+<l n="6">et non mirasse giù li scori soni</l>
+<l n="7">Se altro divaro procede tra loro</l>
+<l n="8">augumento gli ve de magior pena</l>
+<l n="9">caminar volendo tra altro lavoro</l>
+<l n="10">Et ca speczar non cura tal forte catena</l>
+<l n="11">firmata et a coniontion ricolta</l>
+<l n="12">in dannatione perde sangue et vena</l>
+<l n="13">In toe opre fa sempre dedi volta</l>
+<l n="14">cai peccato cavaray di to fronte</l>
+<l n="15">et lanima de luy serra sciolta</l>
+<l n="16">Fa la firmi in la dolcezza fonte</l>
+<l n="17">et bianche torneray le brune pende</l>
+<l n="18">per melgior salire al superno monte</l>
+<l n="19">In chiarirte mia volunta saccende</l>
+<l n="20">et darte ^a per la quale quando</l>
+<l n="21">da qui levartè mia volunta comprende</l>
+<l n="22">Possi al celo caminar cantando</l>
+<l n="23">fervente sappi ad cristo sol servire</l>
+<l n="24">tucte opre aluy solo dando</l>
+<l n="25">Et luy el merito sol retribuire</l>
+<l n="26">el delitie tra langeli beati</l>
+<l n="27">che in eterno non curan fenire</l>
+<l n="28">Se del mundo prendisci soi meati</l>
+<l n="29">decepto restaria il to dosso</l>
+<l n="30">ca del so doni merita soi nati</l>
+<l n="31">Veramente dicho quanto dirti posso</l>
+<l n="32">sei peccatore pecca mortalmente</l>
+<l n="33">oxpecta più che altril mio mosso<note place="margin">1 Est notum quod ubi major est coniunctio ibi maior est pena, linde ni ai or pena est dividere brachium a corpore quatti digitum a manu. quia ibi est maior coniunctio. Et quia inter animarti et corpus maxima est co niunctio. ideo in separatone anime a corpore est maxima pena, linde ergo quia cum inter deum et animam sit maxima coniuntio ideo in separatione anime a deo erit dampnatis maxima pena. 2 Ecclesiaste. 7. In omnibus operibus tuis memorare novissima tua. et in eternum non peccabis. 3 Qui in vita ista prò cbristo laborant , a christo sunt premiandi. Et qui laborant prò mundo, sunt a mundo premiandi, prò quibus christus ait.</note><note place="margin">Receperunt mercedem suam.</note></l>
+<l n="34">In mundo Bpes nulla boni, spes nulla salutis<note place="margin">Sola salus servire deo, sunt cetera fraudes.</note><note place="margin">4 Dicit bic si homo peccat mortaliter, meretur mortem, non tantum corporis, sed etiam anime, ymmo meretur dampnationem, quia offendit deum qui est bonuui infìnitum. Et cum deus expectat et substinet patienter.</note></l>
+<l n="35"><pb n="823"/>Et non solo del corpo qui presente</l>
+<l n="36">ma bisogna che lanima ne vada</l>
+<l n="37">a gastigarse con la perduta gente</l>
+<l n="38">Ca non curo de driczar soa strada</l>
+<l n="39">offender a quii suo summo bene</l>
+<l n="40">bisogna pero ale stride cada</l>
+<l n="41">Et dio eterno che mente in ciò tene</l>
+<l n="42">con patiensa dimora chel peccato</l>
+<l n="43">millato sia, et tome in far bene</l>
+<l n="44">Et con gratia, ancho con suo mandato</l>
+<l n="45">che con virtute del spirito santo</l>
+<l n="46">sia de tal fango necto levato</l>
+<l n="47">Queto un poco, et yo dalaltro canto</l>
+<l n="48">nel volto del Gipzo pussi a mirare</l>
+<l n="49">lo qual con ley era qui davanto</l>
+<l n="50">Et soridendo comincio a parlare s</l>
+<l n="51">se a me parea cotal rason vere</l>
+<l n="52">et comò era in questey mirare</l>
+<l n="53">Ancho se me parean bianche o nere</l>
+<l n="54">et corno me gratavan tal favelle</l>
+<l n="55">et se ancho udir voleva o vedere</l>
+<l n="56">Et yo che sentiva ognora più belle</l>
+<l n="57">sentense venire pur da queley</l>
+<l n="58">et multiplicare cornai cel le stelle</l>
+<l n="59">Mirava el Gipzo et mirava ley</l>
+<l n="60">al cui parlar volesse non sapeva</l>
+<l n="61">sci eran da longi li pensier mey</l>
+<l n="62">Poy con lenta voce me moveva</l>
+<l n="63">al Gipzo dixi che tal rasonamenti</l>
+<l n="64">multo mia mente in alto scorgeva</l>
+<l n="65">Ancho mie sensi tornavan contenti</l>
+<l n="66">pero più in parlar massecurava</l>
+<l n="67">linflammati damor ragi cocenti</l>
+<l n="68">Con umil cervice parlar cominciava</l>
+<l n="69">et dixi o donna con riverensa grande</l>
+<l n="70">la qual in eterno li fedii tamava</l>
+<l n="71">Mea volunta altucto se spande</l>
+<l n="72">poy che del star techo so sicurato</l>
+<l n="73">et volerme qui ionto al to bande</l>
+<l n="74">Mecho stesso già so deliberato</l>
+<l n="75">dalcune verità che me son prive</l>
+<l n="76">voler da to sentensa esser chiarato</l>
+<l n="77">Lequalen vuy sempre se fan vive</l>
+<l n="78">pero dir mia lengua già comensa</l>
+<l n="79">di quel che ley tucte son passive<note place="margin">1 Dicit quod deus jubet sua gratia et potestate peccatorum vincola solvi virtute spiritus sancti. 2 loquitur Giptius.</note></l>
+<l n="80"><pb n="824"/>Chiarame primo dicho con ri vere risa</l>
+<l n="81">quante generation son di morti</l>
+<l n="82">famme de ciò udire toa sentensa</l>
+<l n="83">Guardommi la donna con so occhy accorti</l>
+<l n="84">dicendo ! or vegio ca te fay vivace</l>
+<l n="85">voler chiarire li to sensi torti</l>
+<l n="86">Farocte pero de tucto aver pace</l>
+<l n="87">scopri la mente et fa labi aperta</l>
+<l n="88">ca ben scolta quilluy che ben tace</l>
+<l n="89">Non voler con occhy star socto coverta</l>
+<l n="90">nel volto me mira che seray chiarito</l>
+<l n="91">et to dimanda farro presto erta</l>
+<l n="92">Tu voy sapere ho da te odito</l>
+<l n="93">de nostri morti lor generationi</l>
+<l n="94">se in bene, o male trovase finito</l>
+<l n="95">Sappi che son quatro lor sermoni</l>
+<l n="96">secundo verità che a ciò in also</l>
+<l n="97">li primi sonno sopra ogni boni</l>
+<l n="98">Chengratia et gloria tenno il valso</l>
+<l n="99">laltri son sempre sopra tucti mali</l>
+<l n="100">sensa gratia in colpa anno rivalso</l>
+<l n="101">Sappi chel tersi sonno quillor cotali</l>
+<l n="102">che in bontà sonno di mezo grado</l>
+<l n="103">non in gloria ma in gratia anno ali</l>
+<l n="104">Di mezo mali laltri sonno in guado</l>
+<l n="105">che sensa gratia et colpa actuale</l>
+<l n="106">vanno ad visitar lo tuo Corado</l>
+<l n="107">Vo che sappi secundo che ciò vale</l>
+<l n="108">che tucto boni sonno al paradiso</l>
+<l n="109">et tucti mali vanno al gran male<note place="margin">Hic queritur. Quot sunt genera mortuorum.</note><note place="margin">2 Respondet domina mora. 3 Dicit quod genera mortuorum sunt 4.°* 4 primi sunt valde boni, et isti sunt qui decedunt in gratia et in gloria. 5 secundi sunt valde mali, et isti sunt qui decedunt sine gratia et in actuali culpa. 6 tertii sunt mediocriter boni, seu qui in gratia et non in gloria decedunt. 7 quarti sunt mediocriter mali, seu qui decedunt sine gratia et sine culpa aotuali. 8 Sequitur et dicit. quod omnis in gratia bonus, et omnis sine gratia malus. Ideo secundum hoc. Valde boni in paradiso. Valde mali in inferno sunt. Mediocriter boni in purgatorio. Et mediocriter mali in limbo. De istis ultimis et dampnatis dicit in psalmo. Collocavit me in obscuris sicut mortuos seculi.</note></l>
+<l n="110"><pb n="825"/>Li raezi boni purga el so viso</l>
+<l n="111">et mezo mali in lim anno riparo</l>
+<l n="112">cosi e germinato tal reciso</l>
+<l n="113">Fa pero non si in ciò aversaro</l>
+<l n="114">teni chiara et lucida to mente</l>
+<l n="115">sempre fora cava ogne amaro</l>
+<l n="116">Magiure securta ebi qui presente</l>
+<l n="117">comò ignaro di voler sapere</l>
+<l n="118">et da obscuro tornar voler lucente</l>
+<l n="119">Et dixi o donna chiara il mio volere</l>
+<l n="120">se lamine de passasti se pon salvare</l>
+<l n="121">el comò el quale in ciò se voi tenere</l>
+<l n="122">Volseme presto ley de ciò chiarare</l>
+<l n="123">et dixe. ciò e assay legiero</l>
+<l n="124">tale sentensa voler ad te trovare</l>
+<l n="125">Agostino sia lo tuo argenterò</l>
+<l n="126">ad bonifatio soa pistola scripse</l>
+<l n="127">tal punto dicendo a tucto il vero</l>
+<l n="128">In quatro modi tal anime disse</l>
+<l n="129">da lor pena liberar se poranno</l>
+<l n="130">non pero se dampnati lor morisse</l>
+<l n="131">Per la oblation chel sacerdoti fanno</l>
+<l n="132">che rimedio e a vuy di sopra</l>
+<l n="133">per oration di santi che stanno</l>
+<l n="134">For de vuy, magnifica lor opra</l>
+<l n="135">et per quilloro che e di vostra pianta</l>
+<l n="136">far limosina ogne di sadopra</l>
+<l n="137">Et per deiunij de quillor savanta</l>
+<l n="138">circa vuy voler esser coniunti</l>
+<l n="139">oration vera spande so pianta<note place="margin">.1 Coradus antedictus fuit secretarius Regis Roberti potest&amp;tem habuit disponere de officiis et domo regia ad libidum. Devenit ad tepiditatem et tantam grossitudinem , quod in rebus gestis non placuit regi , nec alicui , neque sibi ipsi, propter quod idem Rex mandavit illuni capi et in foveam turris reciudi obschurissimam. In qua positus, nunquam postea exinde exivit, nec demum Regem vidit, neque creaturam aliquam. 2 Queritur si anime defunctorum possunt a pena liberari. 3 Respondet. 4 Augustinus in epistola ad Bonifacium dicit quod anime defuncto rum quatuor solvuntur a pena aut seu oblationibus sacerdotum. et istud remedium est de bonis qui sunt super nos. aut orutionibus sanctorum. et istud remedium est de hijs qui sunt extra nos. Aut helemosinis carorum. et istud remedium est de illis qui sunt infra nos. Aut jeiuniis cognatorum et istud remedium est de illis qui sunt circa nos.</note></l>
+<l n="140"><pb n="826"/>Odi che la secunda ha veri punti</l>
+<l n="141">con acto de latria e stimma virtute</l>
+<l n="142">et in missa sparge tucti so funti</l>
+<l n="143">La lemosina mostra soe vedute</l>
+<l n="144">col moral inferiori qui nel basso</l>
+<l n="145">ove lanime da corpi son possedute</l>
+<l n="146">Have il dejunio mosto il so passo</l>
+<l n="147">accompagnato con temperansa bella</l>
+<l n="148">con linfimi morali da so casso</l>
+<l n="149">Ritorna lanima lucente più che stella</l>
+<l n="150">cavata di pena fase amica dio</l>
+<l n="151">chiamata dal factor veni sorella</l>
+<l n="152">Levato e de ciò ogne desio</l>
+<l n="153">dal tirando rubator che dir se potè</l>
+<l n="154">ad me lo portiro al voler mio</l>
+<l n="155">Quanno noi pensa traciara so gote</l>
+<l n="156">dignità chiama et ley el confonda</l>
+<l n="157">mote già sonno le volventi rote</l>
+<l n="158">Vialmandare corno darbor fronda</l>
+</lg></div>
+<div type="canto" n="6"><head>Canto vi. dove dice dei, predicti rimedij li quali giova ali morti.</head><lg>
+<l n="1">Se del dimando non si ancho chiarito</l>
+<l n="2">non prender maravelge che ciò procede</l>
+<l n="3">in dir non posser tucto a dito a dito</l>
+<l n="4">Ma quii che tucto po et tucto vede</l>
+<l n="5">te dricze in salute la tua vita</l>
+<l n="6">che neleterna gloria vegni rede</l>
+<l n="7">Del toe dimande non farro uscita</l>
+<l n="8">ancho dirro et ritorniro ad esse</l>
+<l n="9">che ben farro to mente rivestita</l>
+<l n="10">Et se ogne persona creder me volesse</l>
+<l n="11">non seria barbachato in frode</l>
+<l n="12">non dubitara de locho yo cadesse</l>
+<l n="13">Fanno te dicho dicti rimedij prode</l>
+<l n="14">ali morti che purga lor peccati</l>
+<l n="15">sei tre diete invita lanima gode<note place="margin">1 2.° Oblatio que est actus latrie que est auraraa inter virtutes morales. et istud est adhuc magie prestantissimi™ in missa, cum ibi concurrat actus cari tatù et actus latrie. 2 helemosina qua est actus misericordie que est de inferioribus moralibus. 3 Jeiunium quod est actus temperante, que est de inflmis virtutibus moralibus, circa pax ione* bestiales. 4 Sequitur dicens quod remedia supra in precedenti canto posita proficiunt mortuis ad penara purgatory precavendam ut si ante mortem oblationes elemosine et jeiuoia multipliciter unde Isaias 48 ante ibit faciem tuam iustitia tua et gloria domini colliget tu. 5 Sei tre: sunt oblationes, helemosine et jeiunia.</note></l>
+<l n="16"><pb n="827"/>Et se pur piccoli son qui operati</l>
+<l n="17">giovan multo a mitigar la pena</l>
+<l n="18">la ove a purgar son deputati</l>
+<l n="19">Et quando in pocho sparge lor vena</l>
+<l n="20">el tempo lungo torna breviare '</l>
+<l n="21">non possendal tucto levar tal catena</l>
+<l n="22">Et quando son grandi multo sol giovare</l>
+<l n="23">ad retrarli et darli luce viva</l>
+<l n="24">tal che lanima al tucto po salvare</l>
+<l n="25">Pensar deve pero lanima passiva</l>
+<l n="26">chel voler passar di quel duro seno</l>
+<l n="27">non deve di vera luce farse priva</l>
+<l n="28">Ancho più giova et fanno alto sereno</l>
+<l n="29">li bon rimedia che to prima dicti</l>
+<l n="30">a quilor che vita e tornata meno</l>
+<l n="31">Prima comò sonno versi scripti</l>
+<l n="32">quanto al mundo utilità temporale</l>
+<l n="33">giova, giovara, et seran benedicti</l>
+<l n="34">Le parol del salvatore multo qui vale</l>
+<l n="35">ca opu e di quella summaltecza</l>
+<l n="36">misericordia che tolge ogne male</l>
+<l n="37">Et voler dare a quistor gravecza</l>
+<l n="38">di nego a noi voler mandar suso</l>
+<l n="39">barbachato e de crudeltà ruzecza</l>
+<l n="40">Or non avere il tuo cor chiuso</l>
+<l n="41">ca tal doni giova ' al faciente</l>
+<l n="42">più che per quiloro donase qui iuso</l>
+<l n="43">Leva solo la pena eternalmente</l>
+<l n="44">alor per cui se fa lanima bella</l>
+<l n="45">ma gratia et gloria equalmente<note place="margin">1 2.° prosunt ad illam penam mitigandam scilicet quando sunt ita parva quod non possunt ea totaliter tollera. 2 3.° prosunt ad illam breviandam Bcilicet quando sunt ita pauca quod non possunt ea totaliter rescindere. 3 4." prosunt ad illam totaliter auferendam. ut quando sunt ita in tensa et multa quod penam merentur ultimate auferre. 4 Dicit quod predicta remedia prosunt mortuia primo quantum aliqua utilitas temporali» posset in hoc mundo prodesse quum ilta pena secundum Agostinum est omnibus penis temporalibus acerbior et remedium est utilius. 5 Est opus summe misericordie. Quanto est calamita» gravior, tanto miseratio floridior. teste domino. 6 3* quod negare talia suffragia est opus maxime crudelitatis : quum quanto afflictio maior, tanto non compatiens est crudelior. 7 4.° quod talia suffragia plus prosunt facientibus digne, quam illis prò qui bus flunt quum illis solum temporaliter ad penam istis ad gratiam et gloriam. Sicut elemosina paupero prodest temporaliter, et facienti eternaliter.</note></l>
+<l n="46"><pb n="828"/>Al distributor sabraccia et fa sorella</l>
+<l n="47">amico se danno alalto factore</l>
+<l n="48">eternai vive ogne limosinella</l>
+<l n="49">Mover la voce allora volsi fore</l>
+<l n="50">per voler rimembrar li mie sensi</l>
+<l n="51">de una verità che me venne al chore</l>
+<l n="52">Ma ley me guardo et disse che pensi</l>
+<l n="53">non parlar anchora odi et scolta</l>
+<l n="54">ca più che te con mie occhy vensi</l>
+<l n="55">Pocho ho dicto et tu con to rivolta</l>
+<l n="56">cridi passare dila soctal bucha</l>
+<l n="57">pensando avere finita ricolta</l>
+<l n="58">Fermaime allora versoi mio ducha</l>
+<l n="59">che qui maveva driczatol camino</l>
+<l n="60">dimora danno che la luce luca</l>
+<l n="61">Et la donna che qui erame vecino</l>
+<l n="62">volenno di salute danne via</l>
+<l n="63">con so dire maccosto al so sino</l>
+<l n="64">Vo che sappi da so bocha uscia</l>
+<l n="65">ca lanime che purga lor peccati</l>
+<l n="66">la ove te parlay un pocho pria</l>
+<l n="67">Sonno in gratia primo confìrmati</l>
+<l n="68">che li farra andar suso al celo</l>
+<l n="69">et po di gloria son certificati</l>
+<l n="70">Àffection di iusticia hanno zelo</l>
+<l n="71">et imfiammati di carità perfecta</l>
+<l n="72">che indulceria ogne duol del gelo</l>
+<l n="73">Cosi e germinata tal virtù necta</l>
+<l n="74">ma qui più vo che sappi tu anchora</l>
+<l n="75">non pero te movere con gran frecta</l>
+<l n="76">Ghel doni del quali e facta aurora</l>
+<l n="77">non giova ad quilloro che son digni</l>
+<l n="78">chel paradiso possedir dimora<note place="margin">1 Dicit quod anime existentes in purgatorio sunt primo confirmati in gratia prò qua non amictenda sunt tollerata suplicia. 2 2.» sunt certificati de gloria cum habeant gratiam confirmatam. quae est anima glorie. 3 3." sunt affectati iustitia, cum zelo iustitie patienter substineantur. 4 4.° sunt infiammati cari tate perfecta cum qua pena inferni esset amena unde dicit Ugo de Anima spirituali, quae fortis est ut mortis dilectio et dura, sicut inferum emulatio. 5 Dicit quod predicta remedia primo non prosunt illis qui sunt in paradiso quia sunt valde boni. Et miseri non possunt beatis subvenire. Unde augustinus ad Januarium. Iniuriam facit martiri qui orat prò martire.</note></l>
+<l n="79"><pb n="829"/>Ali gran mali delinferno maligni</l>
+<l n="80">mica giova ne po prender fructo</l>
+<l n="81">ne ancho a quiloro che anno signi</l>
+<l n="82">Che de mezo mali prende lor lucto</l>
+<l n="83">ca son privati de divina luce</l>
+<l n="84">ma solo ad quilor che hanno il ducto</l>
+<l n="85">Che lamita di boni " qui li duce</l>
+<l n="86">ad purgare le lor commesse colpe</l>
+<l n="87">uscita del corpo che Hi se conduce</l>
+<l n="88">Fanno felice le lor bructe polpe</l>
+<l n="89">che giuso al fango anno avuta cura</l>
+<l n="90">et priso exempio de lupi et volpe</l>
+<l n="91">Fo ancho luce a toa testa dura</l>
+<l n="92">che per quiloro oration facendo</l>
+<l n="93">che delinferno anno lor mistura</l>
+<l n="94">Al tribuente torna non sapendo</l>
+<l n="95">et si scienter per tali se orasse</l>
+<l n="96">. anderia pur peccati accomulendo</l>
+<l n="97">■ Et se orare per quillor se pensasse</l>
+<l n="98">che del paradiso son posseditori</l>
+<l n="99">pur alor peccata conven che andasse</l>
+<l n="100">Et si ignoranter, movesse lor calori</l>
+<l n="101">per lor pregare li corpi terreni</l>
+<l n="102">in loro torna corno a terrin fiori</l>
+<l n="103">Fanse i peccata dulce et ameni</l>
+<l n="104">in quel tempo che lanima se purga</l>
+<l n="105">giovan multo in tornar sereni<note place="margin">1 2." non prosunt valde malis qui sunt in inferno quum de ipsis non est memoria in conspectu dei. 2 3.° non mediocriter malis : quia illi puniuntur sola pena dampni : quae est carestia visionis divine ideo nullatenus potes relevari nisi beatificiter per divinam potentiam. 3 4.° prosUnt illis qui sunt mediocriter boni: qui sunt in purgato rio: quum non est defectus ex parte ipsorum cum sint membra corporis christi mistici: nec est ex parte nostra: cum unum membruto alteri sub venire possit secundum doctiinam apostoli. 4 Dicit quod quum ignorantiter oratur prò ilio qui est in inferno , totum bonum revertitur ad sanitatem secundum iltud evangelium ad vos revertetur pax vestra si ibi non fuerit filius pacis. Quando autera scienter quis prò tali oraret peccaret: quum illis non est compatiendum sed malediceudum qui semper deum blasfemant. 5 Quando autem prò illis qui, sunt in paradiso aliquis scienter oraret, peccat: quia qui miser reputatur si non ignoratilimultum prodest oranti quum videt affectum orantis. Ideo dicit secundum macteum Res sancta et salubris est cogitatio prò defunctis exorare ut a peccatis solvantur. 6 predicta remedia prosunt eo tempore quo auima est in purgatorio.</note></l>
+<l n="106"><pb n="830"/>Ma ansi chel tao animo insurga</l>
+<l n="107">in altro dar penso intendi prima</l>
+<l n="108">quel che hora dire in te mengurga</l>
+<l n="109">Ca de gran confusion serebe cima</l>
+<l n="110">se non seray di tal tempi chiarito</l>
+<l n="111">pero indirtelo spande mia lima</l>
+<l n="112">Odi et sempre sta fermo et ardito</l>
+<l n="113">che quatro tempi sonno già trovati</l>
+<l n="114">del anime purgare ogne partito</l>
+<l n="115">Luno de innocensa con li tre stati</l>
+<l n="116">pero chel qnarto era sempre pieno</l>
+<l n="117">eran tucte al secundo abitati</l>
+<l n="118">Pero che misericordia mosse il freno</l>
+<l n="119">el terzo di gratia el tempo prova</l>
+<l n="120">che de lor una non avera sireno</l>
+<l n="121">Al quarto ' fotura gloria se rinova</l>
+<l n="122">che sol del diete duy abitaranno</l>
+<l n="123">non volendo che laltre duy se mova</l>
+<l n="124">Allora li mie modi se staranno</l>
+<l n="125">in alto se cantaro, et giù nel basso</l>
+<l n="126">con lamenti et stride tormenteranno</l>
+<l n="127">Poy me guardo, et mirandome lasso</l>
+<l n="128">et stencho corno se portasse some</l>
+<l n="129">me disse: or su ferma lo tuo passo</l>
+<l n="130">Ca dir volisti pria, non so come</l>
+<l n="131">ne quale mover volisti to parole</l>
+<l n="132">dimanda di qual voli saper il nome</l>
+<l n="133">Assecurato quanto possecti co le</l>
+<l n="134">mie mano me frecay el viso</l>
+<l n="135">corno che il resvelgiato far sole</l>
+<l n="136">El dimando poy mossi preciso</l>
+<l n="137">saper da vuy vorey tal tracto</l>
+<l n="138">per al mundo non tornar voler deriso<note place="margin">dicit quod quatuor sunt tempora purgatorij.</note><note place="margin">2 Primum est tempo» inucentie. Et tunc in inferno erant tre» mansiones vacue seu sinus abbracciai^ purgatorium et Iimbum quia in istis non erant bomines... quarta non piena seu infernus quia ibi erant demones. g Sive sinus abracciana purgatorium et limbum. 4 seu infernus. 5 seu in tempore misericordie. Secundum fuit tempus misericordie: in quo omnes quatuor fuerunt habitate ab hominibuc Cuna patres ad sinum. imperfecti ad purgatorium parvuli ad limbum, et peccatore» ad infernum discenderant. 6 tertium est tempus gratie : in quo tres habitantur comuniter cum sinus abracciana fuit totaliter evacuatimi. 7 quartum vero tempus est future glorie in quo solum due babitabuntur: quia tunc purgatorium totale cessabit unde apocalisses 21 dicit quod mors non erit ultra neque luctU3 in electis.</note></l>
+<l n="139"><pb n="831"/>Se giova tal solennità al facto</l>
+<l n="140">che al sepulture sol contribuire</l>
+<l n="141">al morti da viventi con alcun pacto</l>
+<l n="142">Non me lasso ultra parlar me dire</l>
+<l n="143">anclio fe segno oh io stesse queto</l>
+<l n="144">et con riverensa pussime a udire</l>
+<l n="145">Formose allora al so locho secreto</l>
+<l n="146">et nel volto me guardo tanto fervente</l>
+<l n="147">che me fe del mio dubio tornar leto</l>
+<l n="148">Tu voy sapere qui disse presente</l>
+<l n="149">el giovamento di cotal chosecte</l>
+<l n="150">qual qui se fa tra la pomposa gente</l>
+<l n="151">Per dar salute al anime poverecte</l>
+<l n="152">che son private de la mia versara</l>
+<l n="153">credendosel tornare bianche et necte</l>
+<l n="154">Quella stulta e persona amara</l>
+<l n="155">chel soy prossimi cognoscer non potè</l>
+<l n="156">più stulta e ancho più divara</l>
+<l n="157">Non dando al domestici vere note</l>
+<l n="158">et multo più quiluy che se stesso</l>
+<l n="159">cognoscer non se vole nel so rote</l>
+<l n="160">Ritornando la broctura pur con esso</l>
+</lg></div>
+<div type="canto" n="7"><head>Canto vii. dove dice lo iuvamento dei, anime de morti dele solemnita et cerimonie che se fanno a lor corpi.</head><lg>
+<l n="1">Sensa pace quilor che sonno al mundo</l>
+<l n="2">vive duro corno aceto et fele</l>
+<l n="3">tal chel porrà giù mandar al fundo</l>
+<l n="4">Trovase da cristo facto se crudele</l>
+<l n="5">cai suo legato caccia et abandona</l>
+<l n="6">che qui lo lasso con saporose vele</l>
+<l n="7">vivente che tu porisci bona</l>
+<l n="8">prender salute che te dimostrata</l>
+<l n="9">et tuctol di la santa chiesa sona<note place="margin">1 tilt, solemnitates qua fiunt sepulture prosunt defunctis. 2 Respondet. 3 seu vite, quod mora et vita sunt contrarie. 4 Stultus indicatur qui nescit cognoscere proxlmos suo?. 5 Stultior qui non domesticos suos. 6 Rtultissimus qui non seraetipsum. 7 Nam Christus ex hoc mundo recedens, pacem nobis prò legato re liquia Unde qui pacem renuunt eius coheredes non sunt. diciate domino</note></l>
+<l n="10">Matthaei Beati pacifici qui filii dei vocabuntur.</l>
+<l n="11"><pb n="832"/>Per posar to capo non e calata</l>
+<l n="12">melgior se provede volpe et ucelli</l>
+<l n="13">et tuctanimali de bruta briata</l>
+<l n="14">Non move lor penser li tapinelli</l>
+<l n="15">in farsi belli di tanta lordura</l>
+<l n="16">qual fasciate hanno ossa et pelli</l>
+<l n="17">Aspecta pur yo sia su le mura</l>
+<l n="18">a volerli portare tra laltre genti</l>
+<l n="19">et la mundana luce farli scura</l>
+<l n="20">Et in cantilena sonno lor parenti</l>
+<l n="21">chi un modo et chi unaltro prende</l>
+<l n="22">sonno con schori panni in lamenti</l>
+<l n="23">Et al sepulture usa far calende</l>
+<l n="24">di cera, di pompe, et de solemnitate</l>
+<l n="25">in modi diversi tucti lor saccende</l>
+<l n="26">Or vo che to dimande sian chiarate</l>
+<l n="27">che cura pompe et conditione</l>
+<l n="28">al sepellir di morti già trovate</l>
+<l n="29">Fanno al vivi lor consolatione</l>
+<l n="30">al morti non e subsidio alcuno</l>
+<l n="31">et quatro difficulta qui fa sermone</l>
+<l n="32">Odi et non fare lo cerebro bruno</l>
+<l n="33">se per poveri se opra tal spese</l>
+<l n="34">o in subsidio de chiesa far duno</l>
+<l n="35">Averebbe con lemosene lor prese</l>
+<l n="36">et vo che sappi se giova quii locho</l>
+<l n="37">ove quiloro sepellir son paleso</l>
+<l n="38">Agostin te chiara ben di tal giocho</l>
+<l n="39">et chiaro ti fo calaccorrente colpa</l>
+<l n="40">del operanti, al morti non da focho<note place="margin">1 Vulpes foveas habent : et volncres celi nidos. Alias autem hominis non habet ubi caput suum reclinet: lucas. 9. e. 2 Respondet ad interrogationem supra dictara. Augustinus da civitate dei ibi dicit quod curatio funeris. conditio sepulture. pompa exequiarum, magia sunt vivorum solatia, quam defunctorura subsidia. 3 Occurrunt li quatuor difficultates. 4 1* Si talea sumptus fiant ut inde pauperes' vel ecclesie subatentarentur dicit quod tunc prosunt sieut alie belemosine. 5 2.* difficultas est. si locus sepulture prodest dicit etiam Augu stinus in libro de cura quod non prodest per se sed bene mentis sunt eoruni ibi sepultorum aut suffraggiorum quae ibi fiunt. 6 3* difficultas est si peccata parentum in pompa talium nocent de111tu to. dicit quod non : quia pater non portat iniquitatem tilii nec filius iniquitatem patria Ezeccbielis 18. Si tamen aliquis talia ordinaret ut que ponerentur iuxta corpus mortia. tunc obesset illa ordinatio quamvis non sequitur intentio.</note></l>
+<l n="41"><pb n="833"/>Loro il fanno et loro si se involpaN^</l>
+<l n="42">et mino al passato se noi menda noce</l>
+<l n="43">sei so potere fece con soa polpa</l>
+<l n="44">Pensa ed odi ben la mia voce</l>
+<l n="45">che questa non e arte andar cantando</l>
+<l n="46">ne sensa retinerlo farne foce</l>
+<l n="47">Non se camina da qui poetando</l>
+<l n="48">che la natura muta in altra forma</l>
+<l n="49">con novi colori novità trovando</l>
+<l n="50">Li gran possenti sempre trova norma</l>
+<l n="51">con drappi pompe et con magne spese</l>
+<l n="52">mostrandol volto che non par più dorma</l>
+<l n="53">Se giovassen sereben più cortese</l>
+<l n="54">el sumpto farebe si grande et tale</l>
+<l n="55">che pocho avansarebe in lor prese</l>
+<l n="56">Levarebe del paradiso el serrale</l>
+<l n="57">lor se fareben citadin di sopra</l>
+<l n="58">el poveri nandareben soctol male</l>
+<l n="59">La vera iustitia ognun scopra</l>
+<l n="60">ove vorrà el merito redare</l>
+<l n="61">al iusti el bene, al dampnati lopra</l>
+<l n="62">A la superna cita qualunche andare</l>
+<l n="63">merita et abia dio servoto</l>
+<l n="64">fructifero triunfo vorrà mirare</l>
+<l n="65">Da le superne luce ben rivestoto</l>
+<l n="66">dal choro angelicho sempre riverito</l>
+<l n="67">da dio eterno serra rivedoto</l>
+<l n="68">Non chomo Cesari in roma fe il sito</l>
+<l n="69">over Antonio et roman assay</l>
+<l n="70">ne chomo lo bon Vespatian et Tito</l>
+<l n="71">Non chomo Alfonso re che tu say</l>
+<l n="72">in napoli riceppe il triunfale</l>
+<l n="73">del qual magiore tu mirasti may<note place="margin">1 quarta defficultas est. si defunctis fora l'acta: non emendarent: si obest dicit quod non. dum cum vivens fecit quod potuit. quia istud non est malum suum sed flliorum. Ezecchielis 18. 2 Nana divi tea et potentes magnos sumptus in exequiia faciunt mortuorum. Et si talia juvarent mortuis, cogerentur adhuc facere raajora. Ita que propter pompas in paradisum ascenderent et pauperes : quia talia facere non possint, descenderent ad inferna. sed non est ita. quia secundum justitiam judicabuntur. 3 Nam prò istis ad eorum memoriam sunt archus triumphales in urbe romana. 4 Dicit hic de Rege Alfonso qui intravit Neapolim cum curru triumpbali. Nam primo veniebant et antecedebant juvenes XIJ solo giploy de vel luti rubri induti: decalciatique calligas scarulaticas : argento et perilis rachamatas et contestas : cum aliquibus literis et versibus habebant diete caiGiorn. Napol. Voi, IX. — Novembre 1884 (Nuova Serie). 53</note></l>
+<l n="74"><pb n="834"/>Li cavaleri andare corno et quale</l>
+<l n="75">foron li gioveni acti al destrero</l>
+<l n="76">se ognun mostrando angel sensuale</l>
+<l n="77">Mirasti le gran donne a tal mistero</l>
+<l n="78">in signo de virtù bene adobate</l>
+<l n="79">et lindrappati carri in tal sintero<note place="margin">lige puntas acutas et longas. Ibant equitati et recti in equis pulcerrime ornatis: in sella: non sedendo: et in raanu dextra tenentes quamdam lanceam rubeam coloratam: sine ferro: ornatam. vero quadam franosa de seta. Quibus precedebant tubécte tres equitati et bene ornati. Et hoc de primo. Sequebantur postea tubecte tres alie similiter ornate. Et veniebat quidam thalamus omni ornamento fulcitus, manualiter fulcitus in quo ordinatus et positus erat quidam iuvenis more angelico indutus habens et gestans pallam auream in manu et super euradera quidam alter angelus ordinatus et positus erat quamdam córonam auream mire pulcritudinis manu gestans. Demum vero post duas tubectas, septem juvenss: babitu et indumento mu liebri induti: in signo et figura septem virtutum: omni pulchritudine pieni: pandis scarulaticis et sericis induti: equitati equis seta et velluto ornatis : sequebantur. Quarum una erat manu gestans coronam auream: secunda calicem unum aurei coloris, tertiam quamdam figuram seu imaginem quarta quandam columpnam argentei coloris. quinta carrafam unam plenam vino, et aliam plenam acqua, sesta erat portans quemdam speculum in quo se con tinuo mirabatur. septima vero non eques erat sed veniebat in quodam curru seu thalamo: miro modo ornata: non humana creatura visa: sed angelica formata, quae justitiam representabat : ensem in destra, et belancias in si* nistra gestans. Non sedens: sed quasi de sua sede expulsa in fine talami pedes stabat. In medio vero talami erat sedilis: seu segia regia pannis aureis et omni pulciitudine ornata: nemo in ea sedens. Super quam in alto erant tres angeli: creature viventes in modum angelorum, angelico modo artate et indute, habentes alas pulcherrimas et mire magnitudinis : manibus te nentes magnam coronam, omni ornatu et pulcritudine plenam: triplici serto seu gradu ornatam in auro colore. Et cum obiam fuit regi, rogavit eum: ut ipsam tanquam incognitam et expulsam in suo deberet ponere sedile. Veniebant postea persone duodecim equis transformati et induti in signo et figura duodecim prophetarum. Et postea ethyopi duo similiter equitati se quebantur, erat autem et veniebat post bec thalamus unus ornatus omni pulcritudine: super quem erat modio ordinatus mundus in rotundo et pulcherrime depictus: nunquam sistena: sed continuo volvens. Super quem mundum quidem juvenis positus erat totaliter omni arma copertus et armatus: huius in manu dextera quoddam sceptrum regale seu baculum: et in sini stra pallam unam auream. In signo et figura magni regie Alexandri qui totum mundum dominatus fuit: seu Imperatoris Cesaris. Et satis metrico yulgariter fuit Regem allocutus. Deinde sequebatur quidam alius thalamus omni pulcritudine ornatus. In medio cuius posita et ordinata erat devisia cjicti domini regis videlicet quedam segia anrea , infochata , quam quatuor angeli viventes creature, angelico more ordinati retinebant et procurabant.</note></l>
+<l n="80"><pb n="835"/>Mirasti le gran piacze de persoti charcate</l>
+<l n="81">el gran soni el grandi adobamenti</l>
+<l n="82">li momenti, acti. partiti et posate</l>
+<l n="83">El signior tucti in assembiamenti</l>
+<l n="84">in procession di po lo carro tende</l>
+<l n="85">fulciti di drappi et de illustre genti</l>
+<l n="86">Mundana gloria ansi et poi vende</l>
+<l n="87">illustra et excelsa più quanto possecte</l>
+<l n="88">quii popul fe a tal segnor calende</l>
+<l n="89">El cielo più et magior gloria mecte</l>
+<l n="90">quando lanima beata voi trasire</l>
+<l n="91">tal che mundana a vile in terra gecte</l>
+<l n="92">Ben deveristi tu o peccator venire</l>
+<l n="93">ad contemplar gloria excelsa tanta</l>
+<l n="94">qual sol per me lanima ricepire</l>
+<l n="95">Langel tucti et del ciel compagna santa</l>
+<l n="96">sonno giocundi et vendo in compangia</l>
+<l n="97">per lanima faro del paradiso pianta</l>
+<l n="98">Cogita dunche et mira la mia via</l>
+<l n="99">sio dicho il vero non venir busardo</l>
+<l n="100">di qual volgia grande o poverel sia</l>
+<l n="101">Non bisogna in funeral esser gaiardo</l>
+<l n="102">pompe mundane ca non giovaltucto</l>
+<l n="103">fare se derrebe dogne vitio codardo<note place="margin">Unus autem angelus antecedebat eam in dicto tbalamo ensem habens in manu. Postea veniebant multi trausformati in habitu: et facie velati; aliqui pedes: et aliqui equis artifieialiter factis : qui simul rissantes: ad hoc ut nemo currui regio se appropinquasset. Sequebatur post hec multitudo maxima tubectarum eorum officium operantium et tubectantium. Demum veniebat curro* triumphalis aurey coloris ordinatus huius rotas quatuor auro cobopertas. Super quem dictus dominus rex residebat. Indutus veste regia: in quadam segia, miro modo et omni ornatu et puleritudine constructa: tota auro contesta : coscinis et pannis aureis ornata. Erat in pede ipsius currus ante faciem regis ordinata et posita eius derisa : videlicet la segia infochata: aurei coloris: ut condecens erat. Erat dictus currus per neapolitanam civitatem ductus, seu tractus, ab equis sex albis, cordulis, seta crocea et rubra mistis, ductis a nobitibus de nobilioribus et principalibus neapolitanis. Cohoperebantur omnes principes, duces, comites, barones, magnati et domini regnicoli, et qui cum dicto domino rege erant. Et quocumque ibat currus ibant et domini : qui a rege vieti et subditi. Intravit autem di» ctus dominus Rex modo predicto in dieta civitate Neapolis juxta camminum: non per portas: sed fracto muro iuxta portam. Et sic honorifice et triumpbaliter totam ambulavit civitatem. Usquedum venit et intravit Castroni Ca puane: In quo pacifico quievit. Et hoc in anno domini MCCCCXXXXIIJ die martis XXVJ menses februarij VI indictione. Ego antequam librum compi lavi et composui in dieta civitate presens fui et predicta propriis oculis vidi.</note></l>
+<l n="104"><pb n="836"/>Già era del color quasi destructo '</l>
+<l n="105">giovani! etate al tucto passata</l>
+<l n="106">di quel che hora lachiesa fa gran mucto</l>
+<l n="107">De Bernardin dicho che lanima levata</l>
+<l n="108">ho da soa carne, che aquila possedè</l>
+<l n="109">al premio eterno e per me andata</l>
+<l n="110">Quiluy che del cielo diventa herede</l>
+<l n="111">sei mio aiuto li mancha nulla fora</l>
+<l n="112">a quiluy mirare che semprel tucto vede</l>
+<l n="113">Era sci el mio intellecto ora</l>
+<l n="114">di color naturai altucto privo</l>
+<l n="115">che de ogne luce tracto era fora</l>
+<l n="116">De ansietà ferventera paxivo</l>
+<l n="117">a pena labocchapersi et dixi donna</l>
+<l n="118">che spero per te altucto tornar vivo</l>
+<l n="119">Lamente te prego fa chiara et monna</l>
+<l n="120">che me sveluppel core dai laccioli</l>
+<l n="121">che volubil mi porta corno fronna</l>
+<l n="122">Dimme donna sei cerimonie fa voli</l>
+<l n="123">ad nectar lanima che la porti altrove</l>
+<l n="124">et se giocunda torna di soi doli</l>
+<l n="125">Sei mie parole turbide se move</l>
+<l n="126">leffecto prindi et porgi la chiarecza</l>
+<l n="127">chio porte di te sempre nove nove</l>
+<l n="128">Non e dissella questo in altecza</l>
+<l n="129">ca luce, et luce in lucente spera</l>
+<l n="130">bense humilia chi non a grossecza</l>
+<l n="131">Se tu lintellecto porti in lumera</l>
+<l n="132">con patiensa lanima possideray</l>
+<l n="133">la mia risposta serra ora vera</l>
+<l n="134">Tal ciromonia che già viste bay</l>
+<l n="135">son da primitiva eclesia trovate</l>
+<l n="136">de la cui prima se trovaro may</l>
+<l n="137">Impero giova al vitia levate</l>
+<l n="138">per fede sincera del vero operante</l>
+<l n="139">per la cui se fanno lanime beate<note place="margin">1 dicit de Sancto Bernardino qui non juvenis seti senes obiit apud civitatem Aquile, in Anno domini MCGCCXXXXIIIJ die XX Maij. 2 Utrum Cerimonie que fiunt circa defunctoa perficiunt eis. 3 Respondet. 4 In patientia vostra possidebitis animam vestram Luca 21. 5 Dicit quod tales cerimonie sunt rationabiliter a prima ecclesia institute. Ut primum per dyonisium de ecclesiastica Jererchia 7. Et ideo prosunt ex fide operantium talia. Iste cerimonie sunt. Aque benedicte aspersio. Thurificatio. crucis signatio et luminum appositio. Que omnia pertinent ad virtutem latrie.</note></l>
+<l n="140"><pb n="837"/>Non che sia di tal secul galante</l>
+<l n="141">et abial salvatore in servitore</l>
+<l n="142">et deluy sia per proprio zelante</l>
+<l n="143">La concupiscentia general dolore</l>
+<l n="144">et quando concepe mostra il peccato</l>
+<l n="145">occulto, dimora cavai poy fore</l>
+<l n="146">Poy che al tucto serra consumato</l>
+<l n="147">serro da luy eterna generata</l>
+<l n="148">con lor trovandose pur avoluppato</l>
+<l n="149">Ad me da po colpa lanima mal nata</l>
+<l n="150">dal peccata non se leva qui nel mundo</l>
+<l n="151">finche la carne lave in se serrata</l>
+<l n="152">Diceme crudele quii vagabundo</l>
+<l n="153">mundano scioccho plin di gabamenti</l>
+<l n="154">havendo se de peccata facto fundo</l>
+<l n="155">Ben son carchati di van sentimenti</l>
+<l n="156">di me sparlando loro se incolpa</l>
+<l n="157">in offender sempre dio sonno spenti</l>
+<l n="158">Fin chio ne levo tucta carne et polpa.<note place="margin">1 Mundum amantium : deum in servitore habentiura : cumque prò utilitate propria diligentium cerimonie defunctis non proficiunt. 2 Jacomus in cantica sua. Concupiscentia , cum conceperit parit peo catum. peccatimi vero: cum consumatum fuerit generai mortem. seu eternam.</note></l>
+</lg></div>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
