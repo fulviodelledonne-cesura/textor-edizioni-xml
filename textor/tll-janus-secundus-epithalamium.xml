@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Epithalamium</title>
+    <author>Ianus Secundus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-29">Generato da Textor 3.0.2 il 2026-12-29</date>
+    <idno type="URI">https://www.cesura.info/textor/tll-janus-secundus-epithalamium</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="tll-janus-secundus-epithalamium">The Latin Library, Epithalamium, https://www.thelatinlibrary.com/janus2.html.    <ref target="https://www.thelatinlibrary.com/janus2.html"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Epitalamio in endecasillabi di Giovanni Secondo.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo è ripreso dalla pagina della Latin Library <ref target="https://www.thelatinlibrary.com/janus2.html">https://www.thelatinlibrary.com/janus2.html</ref>, che non indica l’edizione da cui il testo deriva. Non ha apparato critico. Si riproduce soltanto il testo latino con le divisioni della pagina, conservandone grafia e numerazione; sono omessi titoli, indici, note e avvertenze moderni.</p>
+<p>Edizione di riferimento: The Latin Library, <hi rend="italic">Epithalamium</hi>, https://www.thelatinlibrary.com/janus2.html.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<lg>
+<l n="1">Hora suauicula, et uoluptuosa,</l>
+<l n="2">Hora blanditiis, lepore, risu,</l>
+<l n="3">Hora deliciis, iocis, susurris,</l>
+<l n="4">Hora suauiolis, parique magnis</l>
+</lg>
+<lg>
+<l n="5">Cum Diis et Ioue transigenda forte;</l>
+<l n="6">Hora qua poterat beatiorem</l>
+<l n="7">Nec Gnydi Dea sancta polliceri;</l>
+<l n="8">Nec qui cum pharetra pererrat orbem,</l>
+<l n="9">Curis gaudia delicata iniscens,</l>
+</lg>
+<lg>
+<l n="10">Penna splendidus aurea Cupido;</l>
+<l n="11">Magni pronuba nec soror Tonantis;</l>
+<l n="12">Nec qui floridulas Hymen puellas</l>
+<l n="13">Raptas e gremio tenace matrum</l>
+<l n="14">Inuoluit cupidis uiri lacertis</l>
+</lg>
+<lg>
+<l n="15">Rupis incola floriger canorx,</l>
+<l n="16">Aduecta est, serie rotante caeli.</l>
+<l n="17">O felix iuuenis, puella felix!</l>
+<l n="18">Felix sponse, cul cupita flamma</l>
+<l n="19">Iam nunc in geminis quiescet ulnis,</l>
+</lg>
+<lg>
+<l n="20">Puella aetheria beata forma,</l>
+<l n="21">Qualem magna Venus, uelitque Iuno,</l>
+<l n="22">Et quae casside Martia refulget</l>
+<l n="23">Sancto uertice procreata Pallas,</l>
+<l n="24">Si iunctae statuant adire ualles</l>
+</lg>
+<lg>
+<l n="25">Umbrosas iterum uirentis Idae,</l>
+<l n="26">Qua spectanda uel haec, uel húc, uel illa,</l>
+<l n="27">Quouis iudicio superba malum</l>
+<l n="28">Victrix aureolum reportet astris.</l>
+<l n="29">O felix iuuenis, puella felix!</l>
+</lg>
+<lg>
+<l n="30">Felix sponsa, cui cupitus ardor</l>
+<l n="31">Affusus modo lectulo in beato,</l>
+<l n="32">Stringet colla tenacibus lacertis,</l>
+<l n="33">Insigni iuuenis uenustus ore,</l>
+<l n="34">Istis qui roseis tuis labellis,</l>
+</lg>
+<lg>
+<l n="35">Istis qui niueis tuis papillis,</l>
+<l n="36">Isto qui rutilante crine tactus,</l>
+<l n="37">Isto lumine qui loquace uictus,</l>
+<l n="38">Iampridem tacito uoratur igni,</l>
+<l n="39">Lentumque increpat usque et usque solem,</l>
+</lg>
+<lg>
+<l n="40">Tardamque inuocat usque et usque lunam.</l>
+<l n="41">O felix iuuenis, puella felix I</l>
+<l n="42">Votis feruide sponse, parce uotis,</l>
+<l n="43">Et suspiria mitte, mitte questus,</l>
+<l n="44">Tempus accelerat suaue : mitis</l>
+</lg>
+<lg>
+<l n="45">Exaudit gemitus Venus suorum ;</l>
+<l n="46">Condit Cynthius ora, condit ora,</l>
+<l n="47">Seque gurgite perluens Ibero</l>
+<l n="48">Cedit noctiuagú locum Sorori.</l>
+<l n="49">Et quo gratior haud relucet ignis</l>
+</lg>
+<lg>
+<l n="50">Coniunctis animis amore dulci,</l>
+<l n="51">Producit caput, emicatque caelo</l>
+<l n="52">Ductor Hesperus aureae cateruie.</l>
+<l n="53">O felix iuuenis, puella felix</l>
+<l n="54">Iam uirgo thalamum subibit, unde</l>
+</lg>
+<lg>
+<l n="55">Ne uirgo redeat, marite, cura.</l>
+<l n="56">Iam uirgo niueis locata fulcris</l>
+<l n="57">Aduentum cupiet tuum, tremetque,</l>
+<l n="58">Perfusa ingenuo rubore malas</l>
+<l n="59">Forsan et lacrymis genx madebunt,</l>
+</lg>
+<lg>
+<l n="60">Et suspiria fundet, et querelas.</l>
+<l n="61">At tu nil remoratus, et querelas,</l>
+<l n="62">Et suspiria, lacrymasque tolles,</l>
+<l n="63">Abstergens oculos tuo ore, dulce</l>
+<l n="64">Murmur pro querimoniis reponens.</l>
+</lg>
+<lg>
+<l n="65">O felix iuuenis, puella felix!</l>
+<l n="66">Ergo, membra ubi uirginis decorae</l>
+<l n="67">Felix candida lectulus fouebit,</l>
+<l n="68">Membra languidulo parata somno,</l>
+<l n="69">Et molli quoque te toro locatum,</l>
+</lg>
+<lg>
+<l n="70">Supra purpureos beata reges,</l>
+<l n="71">Supra constituet Iouem Dione;</l>
+<l n="72">Mox te blandidicis parare rixis,</l>
+<l n="73">Mox te molliculae parare pugnae,</l>
+<l n="74">Motus occipies calore iusto</l>
+</lg>
+<lg>
+<l n="75">Belli prospera signa non cruenti</l>
+<l n="76">Figens mille proteruus hic et illic,</l>
+<l n="77">Collo basia multa, multa malis,</l>
+<l n="78">Labris basia plura, plura ocellis.</l>
+<l n="79">Repugnabit, et improbum uocabit,</l>
+</lg>
+<lg>
+<l n="80">Et dicet : « Satis est » tremente uote,</l>
+<l n="81">Arcebitque manu proterua labra,</l>
+<l n="82">Propelletque manu manum proteruam.</l>
+<l n="83">O noctem ter, et amplius beatam!</l>
+<l n="84">Pugnet strenua, pugnet illa! pasci</l>
+</lg>
+<lg>
+<l n="85">Pugnando teneri uolunt Amores.</l>
+<l n="86">Pugnando tibi duplicatus ardor</l>
+<l n="87">Vires sufficiet nouas in arma;</l>
+<l n="88">Tune per candida colla, tune per illud</l>
+<l n="89">Quod certat ebori nitore pectus,</l>
+</lg>
+<lg>
+<l n="90">Tune per crura tenella, perque uentrem,</l>
+<l n="91">Et quae proxima sunt et huit et illis,</l>
+<l n="92">Saltu uolue agili manum salacem,</l>
+<l n="93">Et tot millia iunge basiorum,</l>
+<l n="94">Quod caelum rutilos tenebit ignes.</l>
+</lg>
+<lg>
+<l n="95">O noctem quater et quater beatam!</l>
+<l n="96">Nec desint tibi blandulaeque uotes,</l>
+<l n="97">Et quzecunque iuuant perita uerba</l>
+<l n="98">Nec cum murmure sibili suaues,</l>
+<l n="99">Quales dant Zephyro sonante blandum</l>
+</lg>
+<lg>
+<l n="100">Frondes; quale columba, quale cycnus</l>
+<l n="101">Annosus moriente spirat ore,</l>
+<l n="102">Donec uicta potentibus sagittis,</l>
+<l n="103">Et cúco Pueri uolantis igne,</l>
+<l n="104">Paulatim minus et minus seuera,</l>
+</lg>
+<lg>
+<l n="105">Ponet purpureum toro pudorem,</l>
+<l n="106">Collum in brachia nexuosa dedens,</l>
+<l n="107">Collo brachia nexuosa stringens.</l>
+<l n="108">O noctem quater, o quater beatam!</l>
+<l n="109">Tune, tune oscula delicata sumes,</l>
+</lg>
+<lg>
+<l n="110">Nullis contemerata quae rapinis</l>
+<l n="111">Haerebunt uario morata nexu.</l>
+<l n="112">Tune lusus similes, paresque uirgo</l>
+<l n="113">Reddet delicias, et os hiulcum</l>
+<l n="114">Iampridem patulo licenter ori</l>
+</lg>
+<lg>
+<l n="115">Committens. animae libidinoso</l>
+<l n="116">Fragrantis cupidum beabit haustu.</l>
+<l n="117">Mox Insu quoque molliore ludens,</l>
+<l n="118">Dicet blanditias suauiores,</l>
+<l n="119">Emittet digitos licentiores,</l>
+</lg>
+<lg>
+<l n="120">Finget nequitiam salaciorem.</l>
+<l n="121">O noctem nimis et nimis beatam!</l>
+<l n="122">Tune arma expedienda, tune ad arma</l>
+<l n="123">Et Venus uocat, et uocat Cupido.</l>
+<l n="124">Tune in uulnera grata proruendum.</l>
+</lg>
+<lg>
+<l n="125">Huc, illuc agilis feratur hasta,</l>
+<l n="126">Quam crebro furibunda uerset ictu</l>
+<l n="127">Non Martis soror, ast amica Martis,</l>
+<l n="128">Semper laeta nouo cruore, Cypris.</l>
+<l n="129">Nec quies lateri laborioso</l>
+</lg>
+<lg>
+<l n="130">Detur, mobilibus nec ulla coxis,</l>
+<l n="131">Donec deficiente uoce anhela,</l>
+<l n="132">Donec deficientibus medullis,</l>
+<l n="133">Membris languidulis, madens uterque</l>
+<l n="134">Sudabit uarii liquoris undas.</l>
+</lg>
+<lg>
+<l n="135">O noctem nimis, o nimis beatam!</l>
+<l n="136">Sudate ut libet, et diesque longas,</l>
+<l n="137">Noctesque exigite impotente lusu ;</l>
+<l n="138">Et breui date liberosque dulces,</l>
+<l n="139">Et longo ordine blandulos nepotes,</l>
+</lg>
+<lg>
+<l n="140">Qua uobis senii minuta turba</l>
+<l n="141">Olim sollicitos leuabit annos,</l>
+<l n="142">Arcebit querulos toro dolores,</l>
+<l n="143">Languentum tremulos fouebit artus,</l>
+<l n="144">Componet tumulo pios parentes.</l>
+</lg>
+<lg>
+<l n="145">O felix iuuenis, puella felix!</l>
+</lg>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
