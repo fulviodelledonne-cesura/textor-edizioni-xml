@@ -1,0 +1,534 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>De Phillide et Flora</title>
+    <author>Anonymus (Gualterus Map attr.)</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-29">Generato da Textor 3.0.2 il 2026-12-29</date>
+    <idno type="URI">https://www.cesura.info/textor/tll-de-phillide-et-flora</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="tll-de-phillide-et-flora">The Latin Library, De Phillide et Flora, https://www.thelatinlibrary.com/mapps2.html.    <ref target="https://www.thelatinlibrary.com/mapps2.html"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Contrasto ritmico goliardico tra Fillide e Flora sui meriti del chierico e del cavaliere come amanti, un tempo attribuito a Walter Map.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo è ripreso dalla pagina della Latin Library <ref target="https://www.thelatinlibrary.com/mapps2.html">https://www.thelatinlibrary.com/mapps2.html</ref>, che non indica l’edizione da cui il testo deriva. Non ha apparato critico. Si riproduce soltanto il testo latino con le divisioni della pagina, conservandone grafia e numerazione; sono omessi titoli, indici, note e avvertenze moderni.</p>
+<p>Edizione di riferimento: The Latin Library, <hi rend="italic">De Phillide et Flora</hi>, https://www.thelatinlibrary.com/mapps2.html.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<lg>
+<l n="1">Anni parte florida, coelo puriore,</l>
+<l n="2">picto terrae gremio vario colore,</l>
+<l n="3">dum fugaret sidera nuncius Aurorae,</l>
+<l n="4">liquit sompnus oculos Phillidis et Florae.</l>
+</lg>
+<lg>
+<l n="5">Placuit virginibus ire spaciatum;</l>
+<l n="6">nam soporem rejicit pectus sauciatum</l>
+<l n="7">aequis ergo gressibus exeunt in pratum,</l>
+<l n="8">ut et locus faciat ludum esse gratum.</l>
+</lg>
+<lg>
+<l n="9">Eunt ambae virgines et ambae reginae,</l>
+<l n="10">Phillis coma libera, Flora compto crine,</l>
+<l n="11">non sunt formae virginum, sed formae divinae,</l>
+<l n="12">et respondet facies luci matutinae.</l>
+</lg>
+<lg>
+<l n="13">Nec stirpe nec facie nec ornatu viles,</l>
+<l n="14">et annos et animos habent juveniles;</l>
+<l n="15">sed sunt paros inpares, et pares hostiles,</l>
+<l n="16">nam huic placet clericus, illi placet miles.</l>
+</lg>
+<lg>
+<l n="17">Non est differentia corporis aut oris,</l>
+<l n="18">omnia similia sunt intus et foris;</l>
+<l n="19">sunt ejusdem habitus et ejusdem moris;</l>
+<l n="20">sola differentia modus est amoris.</l>
+</lg>
+<lg>
+<l n="21">Susurrabat modico ventus tempestivus,</l>
+<l n="22">locus erat gramine viridi festivus,</l>
+<l n="23">et in ipso gramine defluebat rivus,</l>
+<l n="24">vivus atque garrulo murmure lascivus,</l>
+</lg>
+<lg>
+<l n="25">Ut puellis noceat calor solis minus,</l>
+<l n="26">fuit juxta rivulum spaciosa pinus,</l>
+<l n="27">venustata foliis lato pandens sinus,</l>
+<l n="28">nec intrare poterat calor peregrinus.</l>
+</lg>
+<lg>
+<l n="29">Consedere virgines, herba sedem dedit;</l>
+<l n="30">Phillis prope rivulum, Flora longe sedit;</l>
+<l n="31">et dum sedit utraque, et in sese redit,</l>
+<l n="32">amor corda vulnerat et utramque laedit.</l>
+</lg>
+<lg>
+<l n="33">Amor est interius latens et occultus,</l>
+<l n="34">et corde certissimo elicit singultus;</l>
+<l n="35">pallor genus inficit, alternantur vultus,</l>
+<l n="36">sed in verecundia furor est sepultus.</l>
+</lg>
+<lg>
+<l n="37">Phillis in suspirio Floram deprehendit;</l>
+<l n="38">istam de consimili Flora reprehendit;</l>
+<l n="39">altera sic alteri mutuo rependit,</l>
+<l n="40">tandem morbum detegit et quid sit ostendit.</l>
+</lg>
+<lg>
+<l n="41">Ille sermo mutuus multum habet more,</l>
+<l n="42">et est quidem series tota de amore;</l>
+<l n="43">amor est in animis, amor est in ore;</l>
+<l n="44">tandem Phillis incipit, et arridet Florae:</l>
+</lg>
+<lg>
+<l n="45">" Miles," inquit, "inclite, mea cura, Paris</l>
+<l n="46">ubi modo militas? Ubi nunc moraris?</l>
+<l n="47">O vita militiae, vita singularis,</l>
+<l n="48">sola digna gaudiis Dionei laris!"</l>
+</lg>
+<lg>
+<l n="49">Dum puella militem recolit amicum,</l>
+<l n="50">Flora ridens oculos jacit in obliquum,</l>
+<l n="51">et in risu loquitur verbum inimicum,</l>
+<l n="52">"Amas et quem poteras dicere mendicum.</l>
+</lg>
+<lg>
+<l n="53">Sed quid Aristoteles facit mea cura</l>
+<l n="54">res creata pulchrior omni creatura,</l>
+<l n="55">quem beavit omnibus gratiis natura;</l>
+<l n="56">o sola felicia clericorum jura!"</l>
+</lg>
+<lg>
+<l n="57">Floram Phillis arguit de sermone duro,</l>
+<l n="58">et sermone loquitur Floram commoturo;</l>
+<l n="59">nam "Ecce virguncula,' inquit, "corde puro,</l>
+<l n="60">cujus pectus nobili servit Epicuro.</l>
+</lg>
+<lg>
+<l n="61">Surge," inquit, "misera de furore foedo;</l>
+<l n="62">solum esse clericum Epicurum credo;</l>
+<l n="63">nihil elegantiae clerico concedo,</l>
+<l n="64">cujus implent latera moles et pinguedo.</l>
+</lg>
+<lg>
+<l n="65">A castris cupidinis cor habet remotum,</l>
+<l n="66">qui sompnum desiderat, et cibum et potum;</l>
+<l n="67">o puella nobilis omnibus est notum,</l>
+<l n="68">quod est longo militis ab hoc voto votum.</l>
+</lg>
+<lg>
+<l n="69">Rebus militaribus miles est contentus</l>
+<l n="70">sompno, cibo, potui, non vivit intentus;</l>
+<l n="71">amor ille prohibet ne sit sompnolentus</l>
+<l n="72">potus, cibus militis, amor et juventus.</l>
+</lg>
+<lg>
+<l n="73">Quos amicos copulet nostros loro pari,</l>
+<l n="74">lex naturae prohibet illos copulari</l>
+<l n="75">meus novit ludere, tuus epulari;</l>
+<l n="76">meo semper proprium dare, tuo dari."</l>
+</lg>
+<lg>
+<l n="77">Haurit Flora sanguinem vultu verecundo,</l>
+<l n="78">et apparet pulchrior in risu secundo;</l>
+<l n="79">tandem in eloquio reserat facundo,</l>
+<l n="80">quae corde conceperat artibus fecundo.</l>
+</lg>
+<lg>
+<l n="81">Satis," inquit, "libere, Phillis, es locuta;</l>
+<l n="82">Multum es eloquio velox et acuta;</l>
+<l n="83">sed non efficaciter verum prosecuta,</l>
+<l n="84">dicis quod praevaleat lilio cicuta.</l>
+</lg>
+<lg>
+<l n="85">Dixisti de clerico quod indulget sibi,</l>
+<l n="86">servum, sompni nominas, et potus, et cibi</l>
+<l n="87">sic solet ab invido probitas describi;</l>
+<l n="88">ecce parum tolera, respondebo tibi.</l>
+</lg>
+<lg>
+<l n="89">Tot et tanta fateor sunt amici mei,</l>
+<l n="90">quae nunquam incogitat alienae rei;</l>
+<l n="91">vasa mellis, tritici, olei, Lyei,</l>
+<l n="92">aurum, gemmae, pocula famulantur ei.</l>
+</lg>
+<lg>
+<l n="93">In tam dulci copia vitae clericalis,</l>
+<l n="94">quod non potest aliquis voce pingi talis;</l>
+<l n="95">volat et duplicibus amor plaudit alis,</l>
+<l n="96">amor indeficiens, amor inmortalis.</l>
+</lg>
+<lg>
+<l n="97">Sentit tela Veneris et amoris ictus;</l>
+<l n="98">non est tamen clericus macer aut afflictus,</l>
+<l n="99">quippe nulla gaudii parte derelictus,</l>
+<l n="100">cui respondet animus domino non fictus.</l>
+</lg>
+<lg>
+<l n="101">Macer est et pallidus tuus praeelectus,</l>
+<l n="102">pauper et vix pallio sine pelle tectus,</l>
+<l n="103">non sunt artus validi, nec robustum pectus</l>
+<l n="104">nam cum causa deficit et deest effectus.</l>
+</lg>
+<lg>
+<l n="105">Turpis est pauperies imminens amanti;</l>
+<l n="106">quid praestare poterit miles postulanti?</l>
+<l n="107">Sed dat multa clericus et ex abundanti,</l>
+<l n="108">tanta, sunt divitiae redditusque tanti."</l>
+</lg>
+<lg>
+<l n="109">Florae Phillis objicit, "Multum es perita</l>
+<l n="110">in utroque studio vel utraque vita;</l>
+<l n="111">satis probabiliter et pulcre mentita,</l>
+<l n="112">sed hoc altercatio non quiescit ita.</l>
+</lg>
+<lg>
+<l n="113">Cum orbem laetificat hora lucis festae,</l>
+<l n="114">tum apparet clericus satis inhoneste,</l>
+<l n="115">in tonsura capitis et in atra veste,</l>
+<l n="116">portans testimonium voluntatis maestae.</l>
+</lg>
+<lg>
+<l n="117">Non est ullus adeo fatuus et caecus,</l>
+<l n="118">cui non appareat militare decus;</l>
+<l n="119">tuus est in otio, quasi brutum pecus;</l>
+<l n="120">meum tegit galea, meum portat equus.</l>
+</lg>
+<lg>
+<l n="121">Miles minis dissipat inimicas sedes,</l>
+<l n="122">et si forte proelium meus init pedes,</l>
+<l n="123">dum tenet quadrupedem suus Ganimedes,</l>
+<l n="124">me saepe commemorat inter ipsas caedes.</l>
+</lg>
+<lg>
+<l n="125">Redit fusis hostibus, et pugna confecta,</l>
+<l n="126">et me saepe respicit galea rejecta;</l>
+<l n="127">ex hiis et ex aliis ratione recta</l>
+<l n="128">est vita militiae mihi praeelecta."</l>
+</lg>
+<lg>
+<l n="129">Novit iram Phillidis et pectus anhelum,</l>
+<l n="130">et remittit multiplex ei Flora telum;</l>
+<l n="131">"Frustra," inquit, "loqueris, os ponens in caelum,</l>
+<l n="132">et per acum niteris trahere camelum.</l>
+</lg>
+<lg>
+<l n="133">Mel pro felle deseris et pro falso verum,</l>
+<l n="134">quod probas militiam inprobando clerum;</l>
+<l n="135">facit amor militem strenuum aut ferum?</l>
+<l n="136">Non, immo pauperies et defectus rerum.</l>
+</lg>
+<lg>
+<l n="137">Pulcra Phillis, utinam sapienter ames,</l>
+<l n="138">nec meis sententiis amplius reclames;</l>
+<l n="139">tuum domat militem et sitis et fames,</l>
+<l n="140">quibus mortis petitur et Inferni trames.</l>
+</lg>
+<lg>
+<l n="141">Militis calamitas multum est attrita;</l>
+<l n="142">sors illius dira est et in arcto sita;</l>
+<l n="143">cujus est in dubio penduloque vita,</l>
+<l n="144">ut habere valeat vitae requisita.</l>
+</lg>
+<lg>
+<l n="145">Non dicas obprobrium si cognoscas morem,</l>
+<l n="146">vestem nigram clerici, comam breviorem;</l>
+<l n="147">habet ista clericus ad summum hononem,</l>
+<l n="148">ut sese significet omnibus majorem.</l>
+</lg>
+<lg>
+<l n="149">Universa clerico constat esse prona,</l>
+<l n="150">et signum imperii portat in corona;</l>
+<l n="151">imperat militibus et largitur dona,</l>
+<l n="152">famulante major est imperans persona.</l>
+</lg>
+<lg>
+<l n="153">Otiosum clericum semper esse juras;</l>
+<l n="154">viles spernit opera fateor et dunas;</l>
+<l n="155">sed dum ejus animus evolat ad curas,</l>
+<l n="156">coeli vias dividit et rerum naturas.</l>
+</lg>
+<lg>
+<l n="157">Meus est in purpura, tuus in lorica;</l>
+<l n="158">tuus est in praelio, meus in lectica;</l>
+<l n="159">ubi gesta principum relegat antiqua,</l>
+<l n="160">scribit, quaerit, cogitat, totum de amica.</l>
+</lg>
+<lg>
+<l n="161">Quid Diana, valeat et amoris deus,</l>
+<l n="162">primum novit clericus et amicus meus;</l>
+<l n="163">factus est per clericum miles Cythareus,</l>
+<l n="164">illis et hiis modis est tuus sermo reus."</l>
+</lg>
+<lg>
+<l n="165">Liquit Flora pariter vocem et certamen,</l>
+<l n="166">et sibi cupidinis exigit examen;</l>
+<l n="167">Phillis primum obstrepit, adquiescit tamen,</l>
+<l n="168">et, probato judice, redeunt per gramen.</l>
+</lg>
+<lg>
+<l n="169">Totum in cupidine certamen est situm,</l>
+<l n="170">suum dicunt judicem verum et peritum,</l>
+<l n="171">qui et vitae noverit uniusque ritum,</l>
+<l n="172">et jam sese praeparant ut eant auditum,</l>
+</lg>
+<lg>
+<l n="173">Pari forma virgines et pari pudore;</l>
+<l n="174">pari voto militant, et pari colore;</l>
+<l n="175">Phillis vesto candida, Flora bicolore,</l>
+<l n="176">mulus vector Phillidis erat, equus Florae.</l>
+</lg>
+<lg>
+<l n="177">Mulus quidem Phillidis mulus erat unus,</l>
+<l n="178">quem creavit, aluit, domuit Neptunus,</l>
+<l n="179">quem post apri rabiem, post Adonis funus,</l>
+<l n="180">misit in solatium Cythereae munus.</l>
+</lg>
+<lg>
+<l n="181">Pulcrae matri Phillidis et probae reginae</l>
+<l n="182">illum tandem praebuit Venus Yberinae;</l>
+<l n="183">ei quod indulserat opere divine,</l>
+<l n="184">ecce Phillis possidet illum dato fine.</l>
+</lg>
+<lg>
+<l n="185">Congruebat nimium virginis personae,</l>
+<l n="186">pulcher fuit, habilis, et staturae bonae;</l>
+<l n="187">bonum morem docuit quem de regione</l>
+<l n="188">tam longinqua miserat Neneus Dyone.</l>
+</lg>
+<lg>
+<l n="189">Qui de superpositis vel de freno quaerunt,</l>
+<l n="190">quod totum argenteum dentes muli terunt,</l>
+<l n="191">sciant quod haec omnia talia fuerunt.</l>
+</lg>
+<lg>
+<l n="192">Non decore caruit illa Phillis hora,</l>
+<l n="193">sed multum apparuit dives et decora;</l>
+<l n="194">et non minus habuit utriusque Flora,</l>
+<l n="195">nam aeque praedivitis freno domat ora.</l>
+</lg>
+<lg>
+<l n="196">Equus fuit domitus Pegaseis loris,</l>
+<l n="197">multum pulchritudinis habet et valoris,</l>
+<l n="198">pictus artificio varii coloris;</l>
+<l n="199">nam mixtus nigredini candor est oloris.</l>
+</lg>
+<lg>
+<l n="200">Pulchre fuit habilis, aetatis primevae,</l>
+<l n="201">et respexit paululum munde non saeve;</l>
+<l n="202">cervix fuit ardua, sparsa coma leve,</l>
+<l n="203">auris parva, prominens pectus, caput breve.</l>
+</lg>
+<lg>
+<l n="204">Dorso pardo jacuit virgini cessurae</l>
+<l n="205">spina quae non senserat aliquid pressurae;</l>
+<l n="206">pede cavo, tibia recta, largo crure,</l>
+<l n="207">totus fuit sonipes studium naturae.</l>
+</lg>
+<lg>
+<l n="208">A quo supraposita congruebat sella,</l>
+<l n="209">ebur enim medium claudit auri cella;</l>
+<l n="210">et cum essent quatuor cellae capitella,</l>
+<l n="211">venustavit cingulum gemma tanquam stella.</l>
+</lg>
+<lg>
+<l n="212">Multa de praeteritis rebus et ignotis</l>
+<l n="213">erant mirabilibus ibi sculpta notis;</l>
+<l n="214">nuptiae Mercurii superis admotis,</l>
+<l n="215">faedus, matrimonium, plenitudo dotis.</l>
+</lg>
+<lg>
+<l n="216">Nullus ibi locus est vacuus aut planus;</l>
+<l n="217">erat plusquam capiat animus humanus;</l>
+<l n="218">solus illa sculpserat aurifex Vulcanus,</l>
+<l n="219">vix haec suas credidit condidisse manus.</l>
+</lg>
+<lg>
+<l n="220">Praetermisso clipeo Mulciber Achillis</l>
+<l n="221">fabricavit phaleras, et indulsit illis</l>
+<l n="222">ferraturam pedibus et frenum maxillis,</l>
+<l n="223">et habenas addidit de sponsae capillis.</l>
+</lg>
+<lg>
+<l n="224">Sellam texit purpura subinsuta bisso,</l>
+<l n="225">quam Minerva, reliquo studio dimisso,</l>
+<l n="226">de arante texerat et flore narcisso,</l>
+<l n="227">et per partes margine fimbria inciso.</l>
+</lg>
+<lg>
+<l n="228">Equitabant pariter duae domicellae,</l>
+<l n="229">vultus verecundi sunt, et genae tenellae;</l>
+<l n="230">sic erumpunt lilia, sic rosae novellae,</l>
+<l n="231">sic decurrunt pariter duae coeli stellae.</l>
+</lg>
+<lg>
+<l n="232">Ad amoris destinant ire paradisum,</l>
+<l n="233">dulcis ira commovet utriusque visum;</l>
+<l n="234">Phillis Florae, Phillidi Flora movet risum;</l>
+<l n="235">fert Phillis accipitrem manu, Flora nisum.</l>
+</lg>
+<lg>
+<l n="236">Parvo tractu temporis nemus est inventum,</l>
+<l n="237">ad ingressum nemoris murmurat fluentum;</l>
+<l n="238">ventus inde redolet myrrhis et pigmentum,</l>
+<l n="239">audiuntur tympana cytharaeque centum.</l>
+</lg>
+<lg>
+<l n="240">Quicquid potest hominis comprehendi mente,</l>
+<l n="241">totum ibi virgines audiunt repente;</l>
+<l n="242">vocum differentiae sunt illic inventae,</l>
+<l n="243">sonat diatessaron, sonat diapente.</l>
+</lg>
+<lg>
+<l n="244">Tympanum, psalterium, lyra, symphonia</l>
+<l n="245">sonat et mirabili plaudit harmonia;</l>
+<l n="246">sonant ibi phialae voce valde pia,</l>
+<l n="247">et buxus multiplici movet vitae via.</l>
+</lg>
+<lg>
+<l n="248">Sonant omnes volucrum linguae voce plena,</l>
+<l n="249">vox auditur merulae dulcis et amoena;</l>
+<l n="250">corydalus garrulus, turtur, philomena,</l>
+<l n="251">quae non cessat conqueri de transacta poena,</l>
+</lg>
+<lg>
+<l n="252">Instrumento musico vocibus canoris,</l>
+<l n="253">tum diversi specie contemplata floris,</l>
+<l n="254">tum odoris gratia redundante foris,</l>
+<l n="255">conjectatur teneri thalamus Amoris.</l>
+</lg>
+<lg>
+<l n="256">Virgines introeunt modico timore;</l>
+<l n="257">et eundo proprius crescunt in amore;</l>
+<l n="258">sonant quaeque volucrum proprio rumore,</l>
+<l n="259">accenduntur animi vario clamore.</l>
+</lg>
+<lg>
+<l n="260">Immortalis fieret ibi manens homo;</l>
+<l n="261">arbor ibi quaelihet suo gaudet pomo;</l>
+<l n="262">viae myrrha, cinnamo fragrant, et amomo;</l>
+<l n="263">conjectari poterat dominus ex domo.</l>
+</lg>
+<lg>
+<l n="264">Vident choros juvenum et domicellarum</l>
+<l n="265">singulorum corpora, corpora stellarum;</l>
+<l n="266">capiuntur subito corda puellarum</l>
+<l n="267">in tanto miraculo rerum novellarum.</l>
+</lg>
+<lg>
+<l n="268">Sistunt equos pariter et descendunt, pene</l>
+<l n="269">oblito propositi sono cantilenae;</l>
+<l n="270">sed auditur iterum cantus philomenae,</l>
+<l n="271">et statim virgineae recalescunt venae.</l>
+</lg>
+<lg>
+<l n="272">Circa silvae medium locus est occultus,</l>
+<l n="273">ubi viget maxime suus deo cultus;</l>
+<l n="274">fauni, nymphae, satyri, comitatus multus,</l>
+<l n="275">tympanizant, concinunt, ante dei vultus.</l>
+</lg>
+<lg>
+<l n="276">Portant thyma manibus et coronas florum;</l>
+<l n="277">Bacchus nymphas instruit et choros faunorum;</l>
+<l n="278">servant pedum ordines et instrumentorum,</l>
+<l n="279">sed Silenus titubat et salit in chorum.</l>
+</lg>
+<lg>
+<l n="280">Sompnes urget senior asino pervectus,</l>
+<l n="281">et in risus copiam solvit dei pectus;</l>
+<l n="282">clamat "Io," remanet sonus imperfectus,</l>
+<l n="283">viam vocis impedit vinum et senectus.</l>
+</lg>
+<lg>
+<l n="284">Inter haec aspicitur Cythareae natus,</l>
+<l n="285">vultus est sidereus, vertex est pennatus,</l>
+<l n="286">arcum leva possidet et sagittas latus,</l>
+<l n="287">satis potest conjici potens et elatus.</l>
+</lg>
+<lg>
+<l n="288">Sceptro puer nititur floribus perplexo,</l>
+<l n="289">stillat odor nectaris de capillo pexo;</l>
+<l n="290">tres assistunt Gratiae digito connexo,</l>
+<l n="291">et amoris calicem tenent genu flexo.</l>
+</lg>
+<lg>
+<l n="292">Appropinquant virgines et adorant tutae</l>
+<l n="293">deum venerabili cinctum juventute;</l>
+<l n="294">gl[ori]antur numinis in tanta virtute;</l>
+<l n="295">quas deus considerans praevenit salute.</l>
+</lg>
+<lg>
+<l n="296">Causam viae postulat; aperitur causa;</l>
+<l n="297">et laudatur utraque tantum pondus ausa;</l>
+<l n="298">ad utramque loquitur, modo parum pausa,</l>
+<l n="299">donec res judicio referetur clausa.</l>
+</lg>
+<lg>
+<l n="300">Deus erat, virgines norunt deum esse;</l>
+<l n="301">retractari singula non fuit necesse;</l>
+<l n="302">equos suos deserunt et quiescunt fessae,</l>
+<l n="303">Amor suis imperat, judicent expressae.</l>
+</lg>
+<lg>
+<l n="304">Amor habet judices, Amor habet jura;</l>
+<l n="305">sunt Amoris judices Usus et Natura;</l>
+<l n="306">istis tota data est curiae censura,</l>
+<l n="307">quoniam praeterita sciunt et futura.</l>
+</lg>
+<lg>
+<l n="308">Eunt et justitiae ventilant vigorem;</l>
+<l n="309">ventilant et retrahunt curiae rigorem;</l>
+<l n="310">secundum scientiam et secundum morem,</l>
+<l n="311">ad amorem clericum dicunt aptiorem.</l>
+</lg>
+<lg>
+<l n="312">Conprobavit curia ditionem juris;</l>
+<l n="313">et teneri voluit etiam futuris;</l>
+<l n="314">parum ergo praecavent rebus nocituris,</l>
+<l n="315">qui sequuntur militem et fatentur pluris.</l>
+</lg>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
