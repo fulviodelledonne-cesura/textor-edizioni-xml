@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>In taberna quando sumus (Carmina Burana 196)</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-29">Generato da Textor 3.0.2 il 2026-12-29</date>
+    <idno type="URI">https://www.cesura.info/textor/tll-carmina-burana-in-taberna</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="tll-carmina-burana-in-taberna">The Latin Library, In taberna quando sumus (Carmina Burana 196), https://www.thelatinlibrary.com/carm.bur.html.    <ref target="https://www.thelatinlibrary.com/carm.bur.html"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Il canto conviviale In taberna quando sumus della raccolta dei Carmina Burana (CB 196).</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo è ripreso dalla pagina della Latin Library <ref target="https://www.thelatinlibrary.com/carm.bur.html">https://www.thelatinlibrary.com/carm.bur.html</ref>, che non indica l’edizione da cui il testo deriva. Non ha apparato critico. Si riproduce soltanto il testo latino con le divisioni della pagina, conservandone grafia e numerazione; sono omessi titoli, indici, note e avvertenze moderni.</p>
+<p>Edizione di riferimento: The Latin Library, <hi rend="italic">In taberna quando sumus (Carmina Burana 196)</hi>, https://www.thelatinlibrary.com/carm.bur.html.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<lg>
+<l n="1">In taberna quando sumus,</l>
+<l n="2">non curamus, quid sit humus,</l>
+<l n="3">sed ad ludum properamus,</l>
+<l n="4">cui semper insudamus.</l>
+<l n="5">Quid agatur in taberna,</l>
+<l n="6">ubi nummus est pincerna,</l>
+<l n="7">hoc est opus, ut queratur,</l>
+<l n="8">sed quid loquar, audiatur.</l>
+</lg>
+<lg>
+<l n="9">Quidam ludunt, quidam bibunt,</l>
+<l n="10">quidam indiscrete vivunt;</l>
+<l n="11">sed in ludo qui morantur,</l>
+<l n="12">ex his quidam denudantur,</l>
+<l n="13">quidam ibi vestiuntur,</l>
+<l n="14">quidam saccis induuntur.</l>
+<l n="15">Ibi nullus timet mortem,</l>
+<l n="16">sed pro Baccho mittunt sortem.</l>
+</lg>
+<lg>
+<l n="17">Primo pro nummata vini,</l>
+<l n="18">ex hac bibunt libertini,</l>
+<l n="19">semel bibunt pro captivis,</l>
+<l n="20">post hec binbunt ter pro vivis,</l>
+<l n="21">quater pro Christianis cunctis,</l>
+<l n="22">quinquies pro fidelibus defunctis,</l>
+<l n="23">sexies pro sororibus vanis,</l>
+<l n="24">septies pro militibus silvanis.</l>
+</lg>
+<lg>
+<l n="25">Octies pro fratribus perversis,</l>
+<l n="26">novies pro monachis dispersis,</l>
+<l n="27">decies pro navigantibus,</l>
+<l n="28">undecies pro discordantibus,</l>
+<l n="29">duodecies pro penitentibus,</l>
+<l n="30">tredecies pro iter agentibus.</l>
+<l n="31">Tam pro papa quam pro rege</l>
+<l n="32">bibunt omnes sine lege.</l>
+</lg>
+<lg>
+<l n="33">Bibit hera, bibit herus,</l>
+<l n="34">bibit miles, bibit clerus,</l>
+<l n="35">bibit ille, bibit illa,</l>
+<l n="36">bibit servus cum ancilla,</l>
+<l n="37">bibit velox, bibit piger,</l>
+<l n="38">bibit albus, bibit niger,</l>
+<l n="39">bibit constans, bibit vagus,</l>
+<l n="40">bibit rudis, bibit magus.</l>
+</lg>
+<lg>
+<l n="41">Bibit pauper et egrotus,</l>
+<l n="42">bibit exul et ignotus,</l>
+<l n="43">bibit puer, bibit canus,</l>
+<l n="44">bibit presul et decanus,</l>
+<l n="45">bibit soror, bibit frater,</l>
+<l n="46">bibit anus, bibit mater,</l>
+<l n="47">bibit ista, bibit ille,</l>
+<l n="48">bibunt centum, bibunt mille.</l>
+</lg>
+<lg>
+<l n="49">Parum centum sex nummate</l>
+<l n="50">so durant, ubi immoderate</l>
+<l n="51">bibunt omnes sine meta,</l>
+<l n="52">quamvis bibant mente leta.</l>
+<l n="53">Sic nos rodunt omnes gentes</l>
+<l n="54">et sic erimus egentes.</l>
+<l n="55">Qui nos rodunt, confundantur</l>
+<l n="56">et cum iustis non scribantur.</l>
+</lg>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
