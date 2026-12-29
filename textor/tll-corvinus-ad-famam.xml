@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Ad Famam</title>
+    <author>Laurentius Corvinus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-29">Generato da Textor 3.0.2 il 2026-12-29</date>
+    <idno type="URI">https://www.cesura.info/textor/tll-corvinus-ad-famam</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="tll-corvinus-ad-famam">The Latin Library, Ad Famam, https://www.thelatinlibrary.com/corvinus1.html.    <ref target="https://www.thelatinlibrary.com/corvinus1.html"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Carme di Laurentius Corvinus sulle nozze del re Sigismondo di Polonia.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo è ripreso dalla pagina della Latin Library <ref target="https://www.thelatinlibrary.com/corvinus1.html">https://www.thelatinlibrary.com/corvinus1.html</ref>, che non indica l’edizione da cui il testo deriva. Non ha apparato critico. Si riproduce soltanto il testo latino con le divisioni della pagina, conservandone grafia e numerazione; sono omessi titoli, indici, note e avvertenze moderni.</p>
+<p>Edizione di riferimento: The Latin Library, <hi rend="italic">Ad Famam</hi>, https://www.thelatinlibrary.com/corvinus1.html.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<lg>
+<l n="1">Ut Serenissimi Regis SIGISMUNDI</l>
+<l n="2">celeberrimas nuptias ubique terrarum</l>
+<l n="3">divulget in splendidissimi nominis</l>
+<l n="4">sui maiorem amplitudinem.</l>
+</lg>
+<lg>
+<l n="5">Fama! Peregrinis quae velox nuper ab oris</l>
+<l n="6">Venisti indocte ciclopea moenia Croce</l>
+<l n="7">Sarmatici regis faustos visura himeneos.</l>
+<l n="8">Quos in sublimi celsis cum moenibus arce</l>
+<l n="9">Splendidus Ausonia iam cum consorte peregit ‚</l>
+<l n="10">Conscia nunc veri pernicibus indue pennis</l>
+<l n="11">Remigium alarum, celerique hinc mota volatu</l>
+<l n="12">Primum finitimas perfer tibi visa per urbes.</l>
+<l n="13">Deinceps nubiferum pennis elata sub Austrum</l>
+<l n="14">Pannoniae genti, quae fulvum ex montibus aurum</l>
+<l n="15">Atque racemiferis tollit de collibus uvas.</l>
+<l n="16">Haec refer Austriacas, mox te vehat Hister, ad oras,</l>
+<l n="17">Hister ab Alpino delapsus vertice, donec</l>
+<l n="18">Spumeus Euxinas quino fluit ore sub undas.</l>
+<l n="19">Solis ad occasum clarae pete celsa Viennae</l>
+<l n="20">Moenia. Slesiacis hinc te contermina terris</l>
+<l n="21">Audiat, umbrosis circum munita latebris</l>
+<l n="22">Hircinei nemoris Nemaeeo et chara leoni</l>
+<l n="23">Baemia, magnanimaeque parens Praga fulgida gentis.</l>
+<l n="24">Ignotum tibi iter Germanas pandet in oras.</l>
+<l n="25">Praepetibus volita hinc pennis, ubi pistifer Albis</l>
+<l n="26">Gurgite praeclaras sinuoso praeterit urbes,</l>
+<l n="27">Vitiferosque inter curvans sua flumina colles</l>
+<l n="28">Radit. Ab Ausonio decurrens culmine Rhenus,</l>
+<l n="29">Rhenus et arctoum te lassam ducat in aequor</l>
+<l n="30">Ad septem gemino demersos axe Britannos.</l>
+<l n="31">Hic tibi, continuo fueris si fessa meatu,</l>
+<l n="32">Riphaeo gelidus Boreas demissus ab antro</l>
+<l n="33">Spirabit vivas placidi recreaminis auras</l>
+<l n="34">Si qua fatigatis aderit tibi penna lacertis,</l>
+<l n="35">Ipse pruinosas etiam dabit obvius alas.</l>
+<l n="36">Deinceps terna redi spumantis ad hostia Rheni.</l>
+<l n="37">Hinc quoque trans Rhodanum te Gallicus audiat axis</l>
+<l n="38">Et postquam auriferos clamore impleris Hiberos,</l>
+<l n="39">Audax hesperium conscende in navibus aequor</l>
+<l n="40">Praeter et Herculeam Calpen, post torrida Cancri</l>
+<l n="41">Brachia retrogradi, atque expertem frigoris orbem.</l>
+<l n="42">Naviga ad insignem stellis radiantibus aram,</l>
+<l n="43">Donec ad oppositi nobis concesseris astrum</l>
+<l n="44">Segne poli. Hinc Indum te caerula ducat in aequor</l>
+<l n="45">Navis, ad extremas Bromii patris usque columnas.</l>
+<l n="46">Sed non ante redi quam te diffuderis omnes</l>
+<l n="47">Per maris et terrae tractus et splendida regis</l>
+<l n="48">Facta SIGISMUndi et regali himeneon honore.</l>
+<l n="49">Magna quoque edideris largae convivia mensae,</l>
+<l n="50">Extulerisque BONAM Latia de sede profectam</l>
+<l n="51">Laudibus egregiis nulli in bonitate secundam</l>
+<l n="52">Reginam, et magno passim memoraveris ore.</l>
+<l n="53">Quo redimita modo? Et quanto regina triumpho?</l>
+<l n="54">Quo splendore potens Cracovinam ingressa sit urbem</l>
+<l n="55">Rudolfi Agricolae disces de carmine vatis.</l>
+</lg>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
