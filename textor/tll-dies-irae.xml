@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Dies irae</title>
+    <author>Anonymus (Thomas de Celano attr.)</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-29">Generato da Textor 3.0.2 il 2026-12-29</date>
+    <idno type="URI">https://www.cesura.info/textor/tll-dies-irae</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="tll-dies-irae">The Latin Library, Dies irae, https://www.thelatinlibrary.com/diesirae.html.    <ref target="https://www.thelatinlibrary.com/diesirae.html"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Sequenza sul giudizio finale, tradizionalmente attribuita a Tommaso da Celano.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo è ripreso dalla pagina della Latin Library <ref target="https://www.thelatinlibrary.com/diesirae.html">https://www.thelatinlibrary.com/diesirae.html</ref>, che non indica l’edizione da cui il testo deriva. Non ha apparato critico. Si riproduce soltanto il testo latino con le divisioni della pagina, conservandone grafia e numerazione; sono omessi titoli, indici, note e avvertenze moderni.</p>
+<p>Edizione di riferimento: The Latin Library, <hi rend="italic">Dies irae</hi>, https://www.thelatinlibrary.com/diesirae.html.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<lg>
+<l n="1">Dies irae, dies illa</l>
+<l n="2">solvet saeclum in favilla:</l>
+<l n="3">teste David cum Sibylla.</l>
+</lg>
+<lg>
+<l n="4">Quantus tremor est futurus,</l>
+<l n="5">quando judex est venturus,</l>
+<l n="6">cuncta stricte discussurus!</l>
+</lg>
+<lg>
+<l n="7">Tuba mirum spargens sonum</l>
+<l n="8">per sepulcra regionum,</l>
+<l n="9">coget omnes ante thronum.</l>
+</lg>
+<lg>
+<l n="10">Mors stupebit et natura,</l>
+<l n="11">cum resurget creatura,</l>
+<l n="12">judicanti responsura.</l>
+</lg>
+<lg>
+<l n="13">Liber scriptus proferetur,</l>
+<l n="14">in quo totum continetur,</l>
+<l n="15">unde mundus judicetur.</l>
+</lg>
+<lg>
+<l n="16">Judex ergo cum sedebit,</l>
+<l n="17">quidquid latet apparebit:</l>
+<l n="18">nil inultum remanebit.</l>
+</lg>
+<lg>
+<l n="19">Quid sum miser tunc dicturus?</l>
+<l n="20">Quem patronum rogaturus,</l>
+<l n="21">cum vix justus sit securus?</l>
+</lg>
+<lg>
+<l n="22">Rex tremendae majestatis,</l>
+<l n="23">qui salvandos salvas gratis,</l>
+<l n="24">salva me fons pietatis.</l>
+</lg>
+<lg>
+<l n="25">Recordare, Jesu pie,</l>
+<l n="26">quod sum causa tuae viae:</l>
+<l n="27">ne me perdas illa die.</l>
+</lg>
+<lg>
+<l n="28">Quaerens me, sedisti lassus:</l>
+<l n="29">redemisti Crucem passus:</l>
+<l n="30">tantus labor non sit cassus.</l>
+</lg>
+<lg>
+<l n="31">Juste judex ultionis,</l>
+<l n="32">donum fac remissionis</l>
+<l n="33">ante diem rationis.</l>
+</lg>
+<lg>
+<l n="34">Ingemisco, tamquam reus:</l>
+<l n="35">culpa rubet vultus meus:</l>
+<l n="36">supplicanti parce, Deus.</l>
+</lg>
+<lg>
+<l n="37">Qui Mariam absolvisti,</l>
+<l n="38">et latronem exaudisti,</l>
+<l n="39">mihi quoque spem dedisti.</l>
+</lg>
+<lg>
+<l n="40">Preces meae non sunt dignae:</l>
+<l n="41">sed tu bonus fac benigne,</l>
+<l n="42">ne perenni cremer igne.</l>
+</lg>
+<lg>
+<l n="43">Inter oves locum praesta,</l>
+<l n="44">et ab haedis me sequestra,</l>
+<l n="45">statuens in parte dextra.</l>
+</lg>
+<lg>
+<l n="46">Confutatis maledictis,</l>
+<l n="47">flammis acribus addictis:</l>
+<l n="48">voca me cum benedictis.</l>
+</lg>
+<lg>
+<l n="49">Oro supplex et acclinis,</l>
+<l n="50">cor contritum quasi cinis:</l>
+<l n="51">gere curam mei finis.</l>
+</lg>
+<lg>
+<l n="52">Lacrimosa dies illa,</l>
+<l n="53">qua resurget ex favilla</l>
+<l n="54">judicandus homo reus.</l>
+</lg>
+<lg>
+<l n="55">Huic ergo parce, Deus:</l>
+<l n="56">pie Jesu Domine,</l>
+<l n="57">dona eis requiem. Amen.</l>
+</lg>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
