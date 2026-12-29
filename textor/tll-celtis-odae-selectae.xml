@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Odae selectae</title>
+    <author ref="https://www.mirabileweb.it/author/conradus-celtis-n-1-2-1459-m-4-2-1508-author/22861 https://www.wikidata.org/wiki/Q60625 https://viaf.org/viaf/64142723 https://portail.biblissima.fr/ark:/43093/pdata32b79220f73049c9e762b1536f106c9e25c60374">Conradus Celtis</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-29">Generato da Textor 3.0.2 il 2026-12-29</date>
+    <idno type="URI">https://www.cesura.info/textor/tll-celtis-odae-selectae</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="tll-celtis-odae-selectae">The Latin Library, Odae selectae, https://www.thelatinlibrary.com/celtis.odes.html.    <ref target="https://www.thelatinlibrary.com/celtis.odes.html"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Due odi del libro III di Corrado Celtis (3, 8 e 3, 9): contro l’inventore della bombarda e sull’arte della stampa.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo è ripreso dalla pagina della Latin Library <ref target="https://www.thelatinlibrary.com/celtis.odes.html">https://www.thelatinlibrary.com/celtis.odes.html</ref>, che non indica l’edizione da cui il testo deriva. Non ha apparato critico. Si riproduce soltanto il testo latino con le divisioni della pagina, conservandone grafia e numerazione; sono omessi titoli, indici, note e avvertenze moderni. La pagina offre soltanto una parte dell’opera.</p>
+<p>Edizione di riferimento: The Latin Library, <hi rend="italic">Odae selectae</hi>, https://www.thelatinlibrary.com/celtis.odes.html.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<div type="sectio" n="1">
+<head>Ode 3,8</head>
+<lg>
+<l n="1">Exsecrat</l>
+<l n="2">Germanum inventorem</l>
+<l n="3">Bombardae,</l>
+<l n="4">cuius pila paene traiectus fuisset.</l>
+</lg>
+<lg>
+<l n="5">Primus per auras saxa volantia</l>
+<l n="6">Ardente torquens concita  pulvere</l>
+<l n="7">Quique igne sternaci  sonoro</l>
+<l n="8">Aera commovefecit ictu,</l>
+<l n="9">Is regis  olim ficta tonitrua</l>
+<l n="10">Et vera struxit cum Iove  fulmina,</l>
+<l n="11">Dum  mille momento per unam</l>
+<l n="12">Corpora comminuit  ruinam.</l>
+<l n="13">Uno tumulto fortia moenia</l>
+<l n="14">Molitur urbes celsa culmina</l>
+<l n="15">Cum turribus casura, tristes</l>
+<l n="16">Machina dum iaculatur orbes.</l>
+<l n="17">Nostro sub axe indignus erat mori</l>
+<l n="18">Germana nullis nomina saeculis</l>
+<l n="19">Laturus, indignus scelestam</l>
+<l n="20">Carminibus meruisse vitam,</l>
+<l n="21">Riphaea dignus frigora perpeti</l>
+<l n="22">Et saxa semper ferre natantia</l>
+<l n="23">Symplegadum vel distrahendus</l>
+<l n="24">Caucasiis scopulis sub Arcto</l>
+<l n="25">Aut Sisypheum impellere montibus</l>
+<l n="26">Saxum relabens impetuosius</l>
+<l n="27">Aut Siculis urenda flammis</l>
+<l n="28">Corpora contumulare in aevum.</l>
+<l n="29">Traiectus essem quam prope plumbea</l>
+<l n="30">Pila, furentum nuper ut agmina</l>
+<l n="31">Suevorum inarmatus viderem</l>
+<l n="32">Vindelicis recubare campis,</l>
+<l n="33">Fatalis olim qui fuerat locus</l>
+<l n="34">Varo perempto cum legionibus</l>
+<l n="35">Hunisque torvis, quos cruento</l>
+<l n="36">Karolus edomuit triumpho.</l>
+<l n="37">Quam laeta prisco tempore saecula</l>
+<l n="38">Ignara belli, cum neque vulnera</l>
+<l n="39">Norant viri nec saevus ensis</l>
+<l n="40">Pendiderat lateri minaci!</l>
+<l n="41">Tunc nulla stabant moenia machinis</l>
+<l n="42">Oppleta nec tormenta furentibus</l>
+<l n="43">Funesta longis explicabant</l>
+<l n="44">Cornibus ignivomum foramen,</l>
+<l n="45">Felix sed agris turba novalibus</l>
+<l n="46">Errabat aptans vimina vitibus,</l>
+<l n="47">Muris nec ullis implicati</l>
+<l n="48">Pervigiles timuere noctes.</l>
+<l n="49">Sed praeda postquam mentibus impiis</l>
+<l n="50">Incessit, arces mox sibi condidit</l>
+<l n="51">Et montium praerupta scandens</l>
+<l n="52">Insidias struit et rapinas.</l>
+<l n="53">Hinc nostra cernens saecula Iuppiter,</l>
+<l n="54">Quod tela tractent iam sua caelica,</l>
+<l n="55">Nostram deus vitam perosus</l>
+<l n="56">Proelia continuata versat</l>
+<l n="57">Et bella saevis Martia regibus</l>
+<l n="58">Inspirat, orbem qui rabidum movent,</l>
+<l n="59">Nullamque servant inde sanctam</l>
+<l n="60">Saecula deteriora pacem.</l>
+</lg>
+</div>
+<div type="sectio" n="2">
+<head>Ode 3,9</head>
+<lg>
+<l n="61">Laudat</l>
+<l n="62">Germanum inventorem</l>
+<l n="63">artis impressoriae.</l>
+</lg>
+<lg>
+<l n="64">Quid tantis strepidat Graecia laudibus</l>
+<l n="65">Invenisse suis ingeniis canens,</l>
+<l n="66">Qua natura potens lege coerceat</l>
+<l n="67">Caeli fulgida sidera?</l>
+<l n="68">Non est inferior, credite, Daedalo</l>
+<l n="69">Aut, qui Cecropias protulerat notas,</l>
+<l n="70">Ex Monguntiacis civibus editus,</l>
+<l n="71">Nostri gloria nominis,</l>
+<l n="72">Qui sculpsit solidos aere characteres</l>
+<l n="73">Et versis docuit scribere litteris,</l>
+<l n="74">Quo nasci utilius non potuerat magis</l>
+<l n="75">Cunctis, credite, saeculis.</l>
+<l n="76">Iam tandem Italici non poterunt viri</l>
+<l n="77">Germanos stolida carpere inertia,</l>
+<l n="78">Cum nostris videant crescere ab artibus</l>
+<l n="79">Romanis saecula litteris.</l>
+<l n="80">Quae tand(em) Aemilio gratia Maximo</l>
+<l n="81">Solvenda (e)st, genitus qui patre Caesare,</l>
+<l n="82">Sub quorum imperio creverat inclito</l>
+<l n="83">Nostris ingenium viris.</l>
+</lg>
+</div>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
