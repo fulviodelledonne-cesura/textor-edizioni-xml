@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Ferraria</title>
+    <author>Nicolaus Borbonius</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-29">Generato da Textor 3.0.2 il 2026-12-29</date>
+    <idno type="URI">https://www.cesura.info/textor/tll-borbonius-ferraria</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="tll-borbonius-ferraria">The Latin Library, Ferraria, https://www.thelatinlibrary.com/ferraria.    <ref target="https://www.thelatinlibrary.com/ferraria"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Poemetto in esametri di Nicolas Bourbon sull’arte del ferro, scritto, come dichiara il titolo, a quattordici anni.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo è ripreso dalla pagina della Latin Library <ref target="https://www.thelatinlibrary.com/ferraria">https://www.thelatinlibrary.com/ferraria</ref>, che non indica l’edizione da cui il testo deriva. Non ha apparato critico. Si riproduce soltanto il testo latino con le divisioni della pagina, conservandone grafia e numerazione; sono omessi titoli, indici, note e avvertenze moderni.</p>
+<p>Edizione di riferimento: The Latin Library, <hi rend="italic">Ferraria</hi>, https://www.thelatinlibrary.com/ferraria.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<lg>
+<l n="1">Nox hyemalis erat, densis obscura tenebris,</l>
+<l n="2">Aëre commoto, pluuiosaque flantibus austris,</l>
+<l n="3">Cum defessa sopor mea membra profundus haberet:</l>
+<l n="4">Ecce mihi in somnis offert se Mulciber atro</l>
+<l n="5">Terribilis uultu, uelut è fornace reuertens,</l>
+<l n="6">Perfusus sudore artus, ferrugine crinem,</l>
+<l n="7">Puluerea facie atque oculis flammantibus horrens:</l>
+<l n="8">Treis secum famulos immania corpora habebat,</l>
+<l n="9">Nudos membra, atque unoculos , uulgoque Cyclopas</l>
+<l n="10">Recte appellatos, Steropes à fulgure, Brontes</l>
+<l n="11">A tonitru, nomen sortitur ab igne Pyragmon:</l>
+<l n="12">His comitatus erat, cum me somno usque grauatum</l>
+<l n="13">Talibus increpuit: Puer (inquit) inique, patrisque;</l>
+<l n="14">Immemor et patriae, cur tempus segniter istud</l>
+<l n="15">Conteris? Et pulchrum sine fructu prodigis aeuum?</l>
+<l n="16">Et patris interea retices nomenque, decusque,</l>
+<l n="17">Ingeniumque tui fabros qui in pace gubernat</l>
+<l n="18">Accingitque suos ad opus, moderatur, alitque</l>
+<l n="19">Prouidus, et laetus sua reddere praemia cuique:</l>
+<l n="20">Infelix patrij cur non reminisceris agri?</l>
+<l n="21">Vnde tibi haec nemorum tam dira obliuio? Quae te</l>
+<l n="22">Aequaleisque simul toties, mixtasque puellas</l>
+<l n="23">Ludenteis habuere? Omnis cum frondibus arbos</l>
+<l n="24">Luxuriat, uarijsque adrident floribus agri?</l>
+<l n="25">Num fontem et riuos per amoena uireta fluenteis,</l>
+<l n="26">Queis sine tota tui patris Ferraria friget,</l>
+<l n="27">Num loca es oblitus, queis diuum lumina gaudent?</l>
+<l n="28">Quaeque homines mage miranturque Thessala Tempe?</l>
+<l n="29">Quam suum et Elysium manes? Clementia coeli</l>
+<l n="30">Illhic tanta, et fertilitas, et copia rerum:</l>
+<l n="31">Siccine contemnis patriam, patriosque penates,</l>
+<l n="32">Infelix puer? Haec Musis dignissima sedes</l>
+<l n="33">Incelebris semper, semperque ignota iacebit?</l>
+<l n="34">Audi agendum, quae pauca tibi curanda relinquo:</l>
+<l n="35">Si sapis haec memori mea pectore dicta reconde:</l>
+<l n="36">Est scribenda tibi Ferraria carmine, cunctis</l>
+<l n="37">Quo ferri ignaris ars innotescat habendi:</l>
+<l n="38">Ferri, inter tanta multa metalla bonique malique</l>
+<l n="39">Fructum et perniciem, uitam exitiumque ferentis:</l>
+<l n="40">Quippe rudis tellus incultaque scinditur illo,</l>
+<l n="41">Aptaque fit segetes homini praebere quotannis:</l>
+<l n="42">Plantaeque et uites omni squalore resecto</l>
+<l n="43">Annua cum folijs iuuenescunt dona ferentes.</l>
+<l n="44">Ferro aedes tolluntur, et aspera saxa secantur.</l>
+<l n="45">Humanos omneis ferrum conducit ad usus:</l>
+<l n="46">Illo etiam ad caedes hominum et funebria bella,</l>
+<l n="47">Vindictamque et iter mortis praesentius atrae</l>
+<l n="48">Vtimur excusso tormentis, atque lacertis,</l>
+<l n="49">Pennatoque etiam: nullum non robore ferri</l>
+<l n="50">Patratur facinus, uis, stuprum, furta, rapinae:</l>
+<l n="51">Nec tamen in culpa est ferrum, set caeca libido</l>
+<l n="52">Impietasque hominum insignis, qui sponte ruentes</l>
+<l n="53">In scelus omne, nouos astus artesque nocendi</l>
+<l n="54">Inducunt, furijs genijsque hortantibus atris.</l>
+<l n="55">Quod si forte neges nobis parere superbus,</l>
+<l n="56">Nosti quid patrijs mea possit in aedibus ira,</l>
+<l n="57">Expertus satis es nostrum dudum ipse furorem,</l>
+<l n="58">(Si memores) tua cum flamma Bacchante cremaui</l>
+<l n="59">Carmina, flagraruntque domus pia tecta paternae</l>
+<l n="60">Funditus, atque ubi nunc Ferraria cresceret herba,</l>
+<l n="61">Ni pius aetherei uetuisset rector Olympi,</l>
+<l n="62">Deuictus lachrymisque tuis et amore parentis.</l>
+<l n="63">Audistin'quae te iandudum scire uolebam?</l>
+<l n="64">Dixit, et in densas noctis se condidit umbras</l>
+<l n="65">Cum famulis. Animo fuerat quae dicta uoluto,</l>
+<l n="66">Attonitus tanto monitu, et parere iubenti</l>
+<l n="67">Constitui, idque hodie, neque enim rem longius istam</l>
+<l n="68">Differri patiar, non quod tua Mulciber arma</l>
+<l n="69">Vel tonitrum metuam tempestatesque sonoras:</l>
+<l n="70">At quia sopitum iuuat hoc recreare parumper</l>
+<l n="71">Ingenium, et me tollere humo, atque adsuescere Musis,</l>
+<l n="72">Et puerilem animum inflammare, et ludere uersu.</l>
+<l n="73">Accingor, Tu summe faue pater optime rerum,</l>
+<l n="74">Qui solus potis es nutu imperioque fauere,</l>
+<l n="75">Nempe deus, puero uires mentemque ministra.</l>
+<l n="76">VANDOPERAE locus est cuius Ferraria nomen,</l>
+<l n="77">Incumbens Barsæ fluuio, septusque uiretis,</l>
+<l n="78">Haud procul à turri, quam quondam Vandala pubes</l>
+<l n="79">Struxit, ut historiae et ueterum monimenta loquuntur:</l>
+<l n="80">Hinc et Vandoperæ facta adpellatio terrae:</l>
+<l n="81">Hic nostra est (inquam) Ferraria: præsidet illi</l>
+<l n="82">BORBONIVS genitor, pia quem mihi numina seruent:</l>
+<l n="83">Is primum perquirit eos qui cædere ligna</l>
+<l n="84">Et sudare diu, et norunt uibrare securim.</l>
+<l n="85">Conducti in syluam ueniunt, hic fissile Robur</l>
+<l n="86">Diuiditur cuneis, Acer, Ornus, Fraxinus, Ilex,</l>
+<l n="87">Et Picea, et Fagus ueterum altrix, ingemit EchÚ</l>
+<l n="88">Per syluam, struibus late loca plena tumescunt.</l>
+<l n="89">Qui uero catus est lignator, quercubus omnis</l>
+<l n="90">Abstinet, et Larice indomita, Buxoque rebelli,</l>
+<l n="91">Quandoquidem his carbo semper sit inutilis, et qui</l>
+<l n="92">Accensus crepitat lauri instar, et exilit ardens,</l>
+<l n="93">Mox moritur, frigescit opus, faber aestuat ira.</l>
+<l n="94">Postquam magna satis lignorum copia uisa est,</l>
+<l n="95">Est gens syluestris tenuisque et paupere cultu,</l>
+<l n="96">Sorte sua contenta tamen, patiensque laborum:</l>
+<l n="97">Hi quadam  quasi censura ac ratione recensent</l>
+<l n="98">Lignatoris opus, seriatimque omnia lustrant,</l>
+<l n="99">Et numero accipiunt, nec uel fallantur in ipso</l>
+<l n="100">Reddendo carbone patri, ne uel pater illis</l>
+<l n="101">Plus pendat quam sint meriti: dein quisque patentem</l>
+<l n="102">Vestigat sedem, prorsumque humore carentem,</l>
+<l n="103">Nam bene non coquitur carbo tellure in aquosa,</l>
+<l n="104">Set fugit in cineres: quo fit sibi summa locorum</l>
+<l n="105">Eligat ut prudens: sua sicco denique credat</l>
+<l n="106">Ligna solo, qui deinde pyram lateque patentem</l>
+<l n="107">Congeriem fruit et patula radice rotundam,</l>
+<l n="108">Culmine pyramidi similem, mox fronde uirenti</l>
+<l n="109">Faginea quernaque tegit, cineresque nigranteis</l>
+<l n="110">Et pingues spargit, nec tum obruta ligna patescunt,</l>
+<l n="111">Atque ubi tempus adest quo uult immittere flammam,</l>
+<l n="112">Rima latet subtus certa atque angusta, subestque</l>
+<l n="113">Hac iter in medium struis, atque hac mittitur ignis.</l>
+<l n="114">Mox iterum rima haec folijs terraque tenaci</l>
+<l n="115">Vndique stypatur, uento uia nulla, nec aurae</l>
+<l n="116">Linquitur, ipse intus frustra permurmurat ignis</l>
+<l n="117">Aera disquirens, magnoque fragore minatur.</l>
+<l n="118">Hinc simul erumpunt tanta caligine fumi,</l>
+<l n="119">Tam graue spirantes, quam qui de faucibus Orci:</l>
+<l n="120">Aut illi, quos (ut fama est) perterritus olim</l>
+<l n="121">Misit in Alciden Cacus Vulcania proles,</l>
+<l n="122">Raptor Auentino iamiam moriturus in antro.</l>
+<l n="123">Huic operi septem sols totidemque necesse est</l>
+<l n="124">Imperidat noctes uigilans, imbresque futuros</l>
+<l n="125">Praecauerat, flatusque Austri coelique figuram</l>
+<l n="126">Obseruet Pliadasque nihil pigra plaustra Bootis</l>
+<l n="127">Hunc fallunt, nihil hunc fallit nimbosus Orion:</l>
+<l n="128">Instabilem Lunae faciem percallet ad unguem.</l>
+<l n="129">Interea coquitur carbo, ipse subinde quiescit</l>
+<l n="130">Carbonarius: hunc coniunx ubi Martius ales</l>
+<l n="131">Praecinuit lucem, uisit, soletur ut aegrum,</l>
+<l n="132">Alliaque et cepas adfert oleumque, salemque,</l>
+<l n="133">Atque cadum uilli plenum, pinguemque suillam:</l>
+<l n="134">Haec etiam noctes aliquot plerunque marito</l>
+<l n="135">Cum fesso uigilat, nec pernoctare grauatur</l>
+<l n="136">Vna, pulmentumque coquens, renouansque cubile,</l>
+<l n="137">Euerrensque casam, hanc humilem sibi strauerat ante:</l>
+<l n="138">Hanc habitat laetus, laeta cum coniuge, ibique</l>
+<l n="139">Coenitat, à coena fabellas audit, et utrem</l>
+<l n="140">Inflat, praerudibusque modos integrat agresteis</l>
+<l n="141">Articulis: stupefactarum tum densa ferarum</l>
+<l n="142">Agmina conueniunt, hominemque audire canentem</l>
+<l n="143">Syluestrem Musam (dictu mirabile) gaudent:</l>
+<l n="144">Capreoli, ceruique leues, damaeque fugaces,</l>
+<l n="145">Raptoresque lupi, uillisque horrentibus ursi,</l>
+<l n="146">Et uulpes, curuisque timendi dentibus apri,</l>
+<l n="147">Arrectis omnes mirabundae auribus astant,</l>
+<l n="148">concordesque ferae, et cantu fera pectora mulcent:</l>
+<l n="149">Non secus ac lenissetigres Rhodopeius Orpheus</l>
+<l n="150">Amphion ue sono blandae testudinis olim</l>
+<l n="151">Dicitur, et lapides duxisse in moenia duros.</l>
+<l n="152">Quin etiam nigris cum pallet nubibus aer,</l>
+<l n="153">Cum tenebris media obscuris in nocte perhorret</l>
+<l n="154">Telluris facies, tunc exaudire luporum</l>
+<l n="155">Caecorum rabiem solet, et diros ululatus:</l>
+<l n="156">Deniqud ramatim uolitant lugubre canentes</l>
+<l n="157">Foeda et lucifugae uolucres, striduntque per umbram.</l>
+<l n="158">Ille nihil motus, comprensa lampade, diuos</l>
+<l n="159">Inuocat, et sanctum Christi super omnia nomen,</l>
+<l n="160">Adgrediturque feras: fugiunt, perque inuia lustra</l>
+<l n="161">Attonite sua tecta petunt, notasque cauernas.</l>
+<l n="162">Quid memorem fossas et retia, se quibus ille</l>
+<l n="163">Cum libet exercet? Ceruus se hic implicat, illhic</l>
+<l n="164">Incidit in fossam uulpes male uafra, lupusque</l>
+<l n="165">Pernicies ouium, aeternus pastoribus hostis.</l>
+<l n="166">Quid modulos auium dicam, quos tempore uerno</l>
+<l n="167">Audire est operae pretium: Philomela serenam</l>
+<l n="168">Flet noctem, ramoque sedens quos forte uiator</l>
+<l n="169">Astraxit, queritur foetus, et flebile carmen</l>
+<l n="170">Integrat, et moestis implet nemus omne querelis.</l>
+<l n="171">felix uulgus nimium, sua si bona norit,</l>
+<l n="172">Aerumnasque graues animo tolerauerit aequo.</l>
+<l n="173">uulgus fucis longe felicius illis</l>
+<l n="174">Qui nos compilant, et quos immanis habendi</l>
+<l n="175">Est amor argenti, quos mundi gloria uexat,</l>
+<l n="176">Qui carnis desiderium sensumque sequuntur,</l>
+<l n="177">Qui spernunt inopes, condemnant uera locutos.</l>
+<l n="178">gens, o cunctis Erebi dignissima poenis:</l>
+<l n="179">Quid nostro hoc seclo, quid tempore spurcius isto?</l>
+<l n="180">Nempe gregem summa debent qui pascere cura,</l>
+<l n="181">Doctrinaque decet quos praelucere popello,</l>
+<l n="182">Ii uerum ignorant, uiolant, gaudentque rapinis:</l>
+<l n="183">Egregie imponunt nobis, animalia uentris,</l>
+<l n="184">Et portenta hominum, qui foedo mascula miscent</l>
+<l n="185">Corpora concubitu, et uetitis complexibus ardent.</l>
+<l n="186">Quis dormire Orcum dubitet? Qui talia monstra</l>
+<l n="187">Non uoret? O homines, o fors, o tempora nostra,</l>
+<l n="188">furor irati et comptenti numinis: o quam</l>
+<l n="189">Multas tecum animas pessum das foeda meretrix</l>
+<l n="190">Purpurea: o infelix seclum, o lachrymabilis aetas</l>
+<l n="191">Ferrea, uel ferro peior quia durior ipso.</l>
+<l n="192">Quo rapior demens? Quo me furor impulit? Ad rem</l>
+<l n="193">Vt redeam, septem interiectis carbo diebus</l>
+<l n="194">Percoctus trahitur, fumusque ignisque residunt:</l>
+<l n="195">Tum pyra detegitur rastris, mutata uideres</l>
+<l n="196">Ligna, ut quae fuerant paulo prius humida et alba,</l>
+<l n="197">Arida et atra patent, nec sunt tamen igne minuta,</l>
+<l n="198">Tanta manent, solumque nouum sortita colorem</l>
+<l n="199">Ingegniumque nouum: superest auriga repente</l>
+<l n="200">Adcurrat, (nam carboni nocet imber) equisque</l>
+<l n="201">Adiunctis plaustro uectet sub tecta fabrorum.</l>
+<l n="202">De carbone satis: Nunc de fossoribus ordo</l>
+<l n="203">Postulat ut dicam, set quæ puer ipse notaui.</l>
+<l n="204">Ii sunt qui cura multa multoque labore</l>
+<l n="205">Materiem ferri effodiunt, et uiscera terræ</l>
+<l n="206">Ictibus inuadunt crebris, uenasque requirunt</l>
+<l n="207">Abstrusas, tornoque trahunt et fune sub auras.</l>
+<l n="208">Quod si forte roges, quanam cognoscitur arte</l>
+<l n="209">Materiem quæ terra habeat, ferrique fodinam</l>
+<l n="210">Contineat: norunt pueri, nouÍre bubulci,</l>
+<l n="211">Indicat ipsa soli facies subrufa, nec usquam</l>
+<l n="212">Tam regio infelix ferrum quæ non ferat ulla est.</l>
+<l n="213">At quæ materies solita est excellere, disce.</l>
+<l n="214">Pondere quæ grauis est, sulumque imitata colorem</l>
+<l n="215">Emicat, haec certa est, haec raro fusa fefellit:</l>
+<l n="216">Hinc tibi fertilitas ferri promittitur ingens.</l>
+<l n="217">Quæ uero leuis est pallensque absumitur igni</l>
+<l n="218">Persimilis limo, et fornaci congerit atram</l>
+<l n="219">Colluuiem, missa frustra de follibus aura.</l>
+<l n="220">Denique materies omnis de more lauanda est,</l>
+<l n="221">Et quæ crassa nimis, quæque indigesta uidetur</l>
+<l n="222">Subijcitur prunis, coquitur, contusa minutim</l>
+<l n="223">Abluitur lymphis apto currentibus alueo,</l>
+<l n="224">Hinc ad fornacis radicem et limina fertur.</l>
+<l n="225">Quadrata est ingens Barsæ prope fluminis undam</l>
+<l n="226">Infabricata quidem moles, quam nomine dicunt</l>
+<l n="227">Fornacem, structa est saxis uulgaribus, intus</l>
+<l n="228">Sunt silices duri, quibus est mirabile robur</l>
+<l n="229">Visque resistendi flabris ignique uoraci:</l>
+<l n="230">Hic gemini folles à tergo immania spirant</l>
+<l n="231">Terga boum, uibrante rota, quam uersat aquarum</l>
+<l n="232">Impetus adsidue, motantur, flantque uicissim,</l>
+<l n="233">Et flant, et reflant, alternis motibus æqui.</l>
+<l n="234">Adcubat hÓc Fusor, sic illum nomine dicunt,</l>
+<l n="235">Excipit hic solers massam, quod fusile ferrum</l>
+<l n="236">Dicitur, atque regit uentos, lituisque prehensis</l>
+<l n="237">Ferreis emungit squamas, et perdomat ignes:</l>
+<l n="238">Seligit impurum puro, noctesque diesque</l>
+<l n="239">Peruigilans, homo durus, et omnia ferre paratus:</l>
+<l n="240">Hunc uix sesquihoram toto dormire bimestri</l>
+<l n="241">Continuum esse nefas perhibent, quo tempore fornax</l>
+<l n="242">Visceribus manet integris, follesque supersunt</l>
+<l n="243">Fortes, qui fessis succurrant fratribus, et qui</l>
+<l n="244">Fornacem renouent, atque ignis ut acrior instet:</l>
+<l n="245">Hic riuis fluitat ferrum, sæuoque boatu</l>
+<l n="246">Stricturas uomit, et piceo cum turbine flammas,</l>
+<l n="247">Ingenteisque globos, quos lambere sydera credas:</l>
+<l n="248">Haud aliter quàm sulphureis ardoribus Aetna</l>
+<l n="249">Cum fessum latus incassum sub pondere tanto</l>
+<l n="250">Nititur Enceladus motare, atque impos anhelat,</l>
+<l n="251">Fit tonitru, exuperant flammæ, circunfremit æquor.</l>
+<l n="252">Carbonem interea qui materiemque ministret</l>
+<l n="253">Fornaci, simul ac uasto decreuit hiatu,</l>
+<l n="254">Fusori comes est, is in ipso culmine custos</l>
+<l n="255">Vir stabulat uigilax, uultuque habituque Charonti</l>
+<l n="256">Persimilis, qui cum artifices qui plurima fingunt</l>
+<l n="257">Vasa luto primum tornatim: denique formis</l>
+<l n="258">Infundunt ferrum: quin et (mirabile uisu)</l>
+<l n="259">Bombardas conflant, ita enim monstra illa uocantur,</l>
+<l n="260">Dæmonis inuentum stygij, furor iraque diušm.</l>
+<l n="261">Mulciber his primos dum Teuthonas instruit armis:</l>
+<l n="262">Atque pilas, quibus et muri quatiuntur, et urbes</l>
+<l n="263">Aequantur turresque solo, robusta teruntur</l>
+<l n="264">Corpora, flammiferi nimirum fulminis instar</l>
+<l n="265">Hæc tormenta uolant, referuntque tonitrua bombo.</l>
+<l n="266">Exin massa recens quæ de fornace petita est,</l>
+<l n="267">Germanum ferrum nondum meret illa uocari:</l>
+<l n="268">Est igitur qui mox recoquat, uastaque secundo</l>
+<l n="269">Fornace emendet, faciatque plicatile ferrum</l>
+<l n="270">Congestum in globulos: succedunt protinus acres</l>
+<l n="271">Ipsum qui extenuent poliantque his ferreus ille</l>
+<l n="272">Malleus est ingens, quem maxima tollit aquæ uis.</l>
+<l n="273">Calfaciunt iterum impigri, uersantque per ignes</l>
+<l n="274">Forcipibus duris ferrum, candensque paratis</l>
+<l n="275">Immergunt lymphis: Chalybes imitantur, apud quos</l>
+<l n="276">Bilbilis est amnis, qui ferrum temperat, et qui</l>
+<l n="277">Ductilius reddit, fabricandisque ensibus aptum.</l>
+<l n="278">Perdomitum flammis rapiunt, portantque sub ictus</l>
+<l n="279">Terrificos, quibus et regio strepit omnis, et aether,</l>
+<l n="280">Et montes circum, et late nemora alta resultant.</l>
+<l n="281">Mirifice hic massam extendi, ducique uideres</l>
+<l n="282">In tenues longasque trabes, ceram esse putares.</l>
+<l n="283">Egregie uero contusum et rite politum</l>
+<l n="284">Officium patris est æqua perpendere lance</l>
+<l n="285">Exacta hebdomade. Adcurrunt lignator et unà</l>
+<l n="286">Carbonarius, et fossor, fusorque fabrique:</l>
+<l n="287">Conueniunt hilares omnes, ut certa laborum</l>
+<l n="288">Præmia percipiant, contenti à patre recedunt.</l>
+<l n="289">Is ne quem imprudens fraudet mercedis honore,</l>
+<l n="290">Scripta habet in libro rationum cuncta suorum</l>
+<l n="291">Nomina, se falli non uult, nec fallere quenquam:</l>
+<l n="292">Sic habet in promptu quod quisque labore meretur</l>
+<l n="293">Vt digitos unguesque suos: glomerantur in unum</l>
+<l n="294">Mox illi aere graues, exhaustaque membra labore</l>
+<l n="295">Solantur dapibus, ludo uinoque calescunt:</l>
+<l n="296">Præbibit hic socio rodenti turpiter ossa,</l>
+<l n="297">Ille iacet somno pressus, uinoque sepultus,</l>
+<l n="298">Mixta uomens misero ac eructans allia Baccho:</l>
+<l n="299">Implentur clamore aedes, confusa profecto</l>
+<l n="300">Colluuio, simul hic omnes uario ore loquuntur:</l>
+<l n="301">Hic cernas Lapithas, pateras cursare, manusque,</l>
+<l n="302">Subuerti mensas, effundi saepe cruorem:</l>
+<l n="303">Sic post uina solet saeuire ignobile uulgus:</l>
+<l n="304">Ac ita fit tendem, ut quod uel sudoribus illi</l>
+<l n="305">Nocturnis peperere sibi, peperere diurnis,</l>
+<l n="306">Hauriat una dies, et multa sequatur egestas.</l>
+<l n="307">Quid mirum? Procerum uitam moresque sequuntur,</l>
+<l n="308">Sopitis etenim sic grex pastoribus errat.</l>
+<l n="309">Ne tamen hic peccem, sopitos dicere nolim</l>
+<l n="310">Esse istos uentres, nam quid uigilantius illis</l>
+<l n="311">Redditu in augendo, defendendisque suarum</l>
+<l n="312">Rerum imposturis? Inculcandisque popello</l>
+<l n="313">Deliramentis hominum, tricisque dolisque?</l>
+<l n="314">me imprudentem nimium, cur talia dico?</l>
+<l n="315">Inconsultus homo temere molitur, et audet</l>
+<l n="316">Omnia, prudentem facti non poenitet unquam:</l>
+<l n="317">Horrida nil timeo metuendae fulmina Lernae,</l>
+<l n="318">Nil metuo longas graueolentis carceris umbras,</l>
+<l n="319">Nil metuo flammam, qualem nec Mulciber unquam</l>
+<l n="320">Viderit: o miserum atque infaucto sydere natum</l>
+<l n="321">Borbonium, o miserum puerum, quid uera profarsi?</l>
+<l n="322">Cur non dissimulas? Cur tam libera lingua est?</l>
+<l n="323">Cur non conniues? Cur non blandiris ubique?</l>
+<l n="324">Cur non das operam lucrando stulte fauori</l>
+<l n="325">Istorum procerum? Cur non te respicis ipsum?</l>
+<l n="326">Cur non Hippocrati, cur non das legibus amens</l>
+<l n="327">Humanis operam, utpossis euadere diues?</l>
+<l n="328">Viuere securus, preciosa ueste nitere?</l>
+<l n="329">me infelicem puerum, quem nulla cupido</l>
+<l n="330">Vexat opum, quem nullus amor sceleratus habendi</l>
+<l n="331">Sollicitat: satis est Virtus, satis unica Virtus:</l>
+<l n="332">Vna satis Virtus, et mens sibi conscia recti:</l>
+<l n="333">Praeterit ut uentus mundi illectantis imago,</l>
+<l n="334">Transuersosque agit, et secie deludit inani.</l>
+<l n="335">Hactenus est perstricta breui Ferraria tractu:</l>
+<l n="336">Multa ego de ferro prudens miranda reliqui,</l>
+<l n="337">Plurima subticui, quae prouectum ipsa poetam</l>
+<l n="338">Poscere sunt mihi uisa, et sesquipedalem uolumen:</l>
+<l n="339">Quod lusi pueris lusi, meliora supersunt</l>
+<l n="340">Quae premimus, nec (spero) bonis ingrata futura.</l>
+<l n="341">Interea sciolique susurronesque nefandi,</l>
+<l n="342">Qui cum nil praestare queant, aliena reprendunt,</l>
+<l n="343">Arcadica peduces, et pondus inutile terrae,</l>
+<l n="344">Rumpantur, patremque suum te Zoile uisant.</l>
+<l n="345">Vos igitur pueri per summum obsecro tonantem,</l>
+<l n="346">(Qui natum in terras coelo demisit ab alto,</l>
+<l n="347">ut nos mortifera primorum labe parentum</l>
+<l n="348">Ablueret foedos. Et libertate bearet:</l>
+<l n="349">Vtque suo nostras animas à faucibus Orci</l>
+<l n="350">Sanguine seruaret moriens, coeloque locaret,</l>
+<l n="351">Et faceret reges, fidei per nobile donum.)</l>
+<l n="352">Vos (inquam) o pueri ueniam date, parcite uestro</l>
+<l n="353">BORBONIO, paruumque boni et puerile poema</l>
+<l n="354">Consulite, haec fuerint nostrae praeludia Musae.</l>
+</lg>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
