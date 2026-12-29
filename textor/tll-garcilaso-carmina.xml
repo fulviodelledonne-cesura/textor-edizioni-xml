@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Carmina Latina</title>
+    <author>Garcilasus de la Vega</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-29">Generato da Textor 3.0.2 il 2026-12-29</date>
+    <idno type="URI">https://www.cesura.info/textor/tll-garcilaso-carmina</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="tll-garcilaso-carmina">The Latin Library, Carmina Latina, https://www.thelatinlibrary.com/garcilaso.html.    <ref target="https://www.thelatinlibrary.com/garcilaso.html"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>I quattro componimenti latini del poeta castigliano Garcilaso de la Vega.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo è ripreso dalla pagina della Latin Library <ref target="https://www.thelatinlibrary.com/garcilaso.html">https://www.thelatinlibrary.com/garcilaso.html</ref>, che non indica l’edizione da cui il testo deriva. Non ha apparato critico. Si riproduce soltanto il testo latino con le divisioni della pagina, conservandone grafia e numerazione; sono omessi titoli, indici, note e avvertenze moderni.</p>
+<p>Edizione di riferimento: The Latin Library, <hi rend="italic">Carmina Latina</hi>, https://www.thelatinlibrary.com/garcilaso.html.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<div type="sectio" n="1">
+<head>I. AD THYLESIUM.</head>
+<lg>
+<l n="1">Uxore, natis, fratribus, et solo</l>
+<l n="2">exul relictis, frigida per loca</l>
+<l n="3">mussarum alumnus, barbarorum</l>
+<l n="4">ferre superbiam et insolentes</l>
+</lg>
+<lg>
+<l n="5">mores coactus, iam didici, invia</l>
+<l n="6">per saxa, voces ingeminantia</l>
+<l n="7">fletusque, sub rauco querelas</l>
+<l n="8">murmure Danubii levare.</l>
+</lg>
+<lg>
+<l n="9">O nate tristem sollicitudine</l>
+<l n="10">lenire mentem et rebus atrociter</l>
+<l n="11">urgentibus fulcire amici</l>
+<l n="12">pectora docte manu, Thylesi,</l>
+</lg>
+<lg>
+<l n="13">iam, iam sonantem Delius admovet,</l>
+<l n="14">dexter tacentem barbiton antea:</l>
+<l n="15">cantare Sebethi suadent</l>
+<l n="16">ad vaga flumina cursitantes</l>
+</lg>
+<lg>
+<l n="17">nymphae;  iam amatis moenibus inclyte</l>
+<l n="18">non urbis, amnis quam Tagus aureo</l>
+<l n="19">nodare nexu gestit, ultra</l>
+<l n="20">me lacerat modum amor furentem;</l>
+</lg>
+<lg>
+<l n="21">sirenum amoena iam patria iuvat</l>
+<l n="22">cultoque pulchra Parthenope solo,</l>
+<l n="23">iuxtaque manes considere</l>
+<l n="24">vel potius cineres, Maronis.</l>
+</lg>
+<lg>
+<l n="25">Aegro deorum quis tulerit rogas</l>
+<l n="26">herbis repostis, auxilium potens</l>
+<l n="27">mentisque consternationem</l>
+<l n="28">cantibus et fidibus levarit:</l>
+</lg>
+<lg>
+<l n="29">idem sonanti ciu vaga flumina</l>
+<l n="30">sistunt, silentes margine vortices</l>
+<l n="31">ventosque narratur frementes</l>
+<l n="32">per nermora ardua conquiesse.</l>
+</lg>
+<lg>
+<l n="33">Hic nam revinxit me tibi vinculo</l>
+<l n="34">gratis Camoenae quod mihi nexibus</l>
+<l n="35">texere, praelargus;  quid ultra</l>
+<l n="36">me miserum potuit iuvare?</l>
+</lg>
+<lg>
+<l n="37">Imbrem beatis nubibus aureum</l>
+<l n="38">vivaque talum compede candidum</l>
+<l n="39">nexam puellam coniungemque</l>
+<l n="40">languidulis oculis querentem,</l>
+</lg>
+<lg>
+<l n="41">carmen canentis sic animum rapit</l>
+<l n="42">mentemque ut omnes subiaceant graves</l>
+<l n="43">curae et labores evolenque</l>
+<l n="44">aliger his super elevatus.</l>
+</lg>
+<lg>
+<l n="45">Te, mi Thylesi, te comite obtulit</l>
+<l n="46">sese parentis quem veneror loco,</l>
+<l n="47">cui dulce pignus nostri amoris</l>
+<l n="48">non animum pigeat patere:</l>
+</lg>
+<lg>
+<l n="49">arcana divum dum reserat, novus</l>
+<l n="50">huic pectus alte sollicitat furor,</l>
+<l n="51">curare seu mortalium res</l>
+<l n="52">coelicolas grave sive monstrat</l>
+</lg>
+<lg>
+<l n="53">natos parentum crimina ob impia</l>
+<l n="54">vexari, ut, auras carpere dum licet,</l>
+<l n="55">nec luxui ipsi indulgeant, nec</l>
+<l n="56">poena parentibus ulla desit.</l>
+</lg>
+<lg>
+<l n="57">Haec aure cuncti praecipue imbibunt</l>
+<l n="58">alte silentes et Marius meus</l>
+<l n="59">rerumque multarum refertus</l>
+<l n="60">atque memor Placitus bonarum.</l>
+</lg>
+<lg>
+<l n="61">Honesta cunctos hinc domus accipit</l>
+<l n="62">liberque sermo nascitur, haud tamen</l>
+<l n="63">impune, nam si tortuosis</l>
+<l n="64">nexibus implicitum quid audes</l>
+</lg>
+<lg>
+<l n="65">suadere, sperans ingeniosius</l>
+<l n="66">quam verius nos pertrahere ad tuum</l>
+<l n="67">sensum statim aggressa est cohors te,</l>
+<l n="68">ut ciconum irruit in canentem.</l>
+</lg>
+<lg>
+<l n="69">Num tu fluentem divitiis Tagum,</l>
+<l n="70">num prata gyris uvida roscidis</l>
+<l n="71">mutare me insanum putabas,</l>
+<l n="72">dulcibus immemoremque amicis?</l>
+</lg>
+</div>
+<div type="sectio" n="2">
+<head>II. AD GENESIUM SEPULVEDAM.</head>
+<lg>
+<l n="73">Arcum quando adeo relligionis et</l>
+<l n="74">saevae militiae ducere longius,</l>
+<l n="75">ut curvata coire</l>
+<l n="76">inter se capita haud negent,</l>
+</lg>
+<lg>
+<l n="77">uni musa tibi, docte Sepulveda,</l>
+<l n="78">concessit:  pariter dicere et Africam</l>
+<l n="79">incumbit pavitantem</l>
+<l n="80">sub rege intrepido et pio,</l>
+</lg>
+<lg>
+<l n="81">qui insigni maculis vectus equo citos</l>
+<l n="82">pravertit rapidus densa per agmina</l>
+<l n="83">ventos, fervidus hastam</l>
+<l n="84">laetalem quatiens manu;</l>
+</lg>
+<lg>
+<l n="85">dat cui non aliter turba locum leves</l>
+<l n="86">quam flammis stipulae per nemus aridum</l>
+<l n="87">aut coelum per apertum</l>
+<l n="88">ventis dant nebulae vagis.</l>
+</lg>
+<lg>
+<l n="89">Pugnas perpetuo dum trepidos agit</l>
+<l n="90">giro, saevus uti Massylias leo</l>
+<l n="91">per silvas, Nomadasve</l>
+<l n="92">imbelles agitat feras,</l>
+</lg>
+<lg>
+<l n="93">suspirant timido pectore turribus</l>
+<l n="94">ex altis aciem lata per aequora</l>
+<l n="95">campi tendere suetae,</l>
+<l n="96">sponsae nuper amoribus</l>
+</lg>
+<lg>
+<l n="97">orbatae:  Heu!, iuvenes, Caesaris, inquiunt,</l>
+<l n="98">vitate imparibus viribus armaque</l>
+<l n="99">congressusque nefandos.</l>
+<l n="100">Quando nomina posteris</l>
+</lg>
+<lg>
+<l n="101">mater caesa dedit, dum puerum student</l>
+<l n="102">languentem eruere e visceribus, genus</l>
+<l n="103">hinc est caesarum, hinc est</l>
+<l n="104">gaudens caede nova.  Putas</l>
+</lg>
+<lg>
+<l n="105">saevum funere limine qui pedem</l>
+<l n="106">ad vitam imposuit, non ferat indidem</l>
+<l n="107">ingeneretque furorem</l>
+<l n="108">et caedis calidae sitim?</l>
+</lg>
+</div>
+<div type="sectio" n="3">
+<head>III.</head>
+<lg>
+<l n="109">Sedes ad cyprias Venus,</l>
+<l n="110">cui centum redolent usque calentia</l>
+<l n="111">thure altaria sacro,</l>
+<l n="112">sertis vincta comas, nuda agitans choros</l>
+<l n="113">gaudebat, cum puer appulit,</l>
+<l n="114">depromptis iaculis e pharetra aureis,</l>
+<l n="115">depromptis quoque plumbeis,</l>
+<l n="116">queis terras violens subdit et aequora,</l>
+<l n="117">queis coeleste sibi genus.</l>
+<l n="118">Tum mater, miserans terrigenum simul</l>
+<l n="119">divorumque vicem, prior</l>
+<l n="120">demulcens leviter caesariem auream</l>
+<l n="121">melliti pueri, incipit:</l>
+<l n="122">Heu!, nate, usque adeo flagitiis eris</l>
+<l n="123">istis insatiabilis,</l>
+<l n="124">non tantum ut miserum perditum eas genus</l>
+<l n="125">humanum, excrucians modis</l>
+<l n="126">indignis homines, verum etiam in deos</l>
+<l n="127">ausis stringere spicula?</l>
+<l n="128">Impulsu altitonans saepe tuo induit</l>
+<l n="129">quam turpem deo imaginem!</l>
+<l n="130">Nunc taurus nivea conspicuus nota</l>
+<l n="131">frontem, caetera candidus,</l>
+<l n="132">imber nunc liquido virgineum aureus</l>
+<l n="133">fluxu per gremium micat.</l>
+<l n="134">Lunam per tacitum saepe silentium</l>
+<l n="135">saxis sub Iove latmiis</l>
+<l n="136">sopiti rapidis ignibus exscitam</l>
+<l n="137">coeli culmine devocas.</l>
+<l n="138">Cessare ad Clymemem crinigerum facis</l>
+<l n="139">Phoebum, qui quasi negligens</l>
+<l n="140">terris officium solvere debitum,</l>
+<l n="141">auriga est habitus piger.</l>
+<l n="142">In me si sceleris quid meditabere</l>
+<l n="143">matrem, ut mos tibi, perfide, est,</l>
+<l n="144">non aegre aut graviter perpetiar modo</l>
+<l n="145">figas nequitiae modum.</l>
+<l n="146">Sed quid, cum dominam figere Dindymi</l>
+<l n="147">laetaris tibi vis, puer?</l>
+<l n="148">Longeva atque parens pene deum omnium</l>
+<l n="149">cum sit, nec iodo idonea,</l>
+<l n="150">illam caecus eo perpulit at furor.</l>
+<l n="151">Attyn perdite ut arserit.</l>
+<l n="152">Cumque ignes penitus viscera permeent,</l>
+<l n="153">iunctis vecta leonibus</l>
+<l n="154">Idae per nemorum saxa virentium</l>
+<l n="155">fertur;  quam volitans cohors</l>
+<l n="156">recta consequitur parsque micantibus</l>
+<l n="157">palmis tympana verberat</l>
+<l n="158">ingentique sonat voce nemus virens</l>
+<l n="159">cunctorumque simul fera</l>
+<l n="160">insanum rabies pectus agit.  Proin</l>
+<l n="161">... ... ... ... ... ... ... ... ...</l>
+<l n="162">mater cuncta timens (omen inane sit!)</l>
+<l n="163">tristi discrucior metu,</l>
+<l n="164">ne forte Cybele, si resipiscat aut</l>
+<l n="165">haec pergat potius suo</l>
+<l n="166">insanire modo, saeva leonibus</l>
+<l n="167">te natum tenerum imperet</l>
+<l n="168">se coram ut lacerent namque erit aut sui</l>
+<l n="169">vindex aut animi impotens.</l>
+<l n="170">Praesenti esto animo, mater, ait puer,</l>
+<l n="171">nec te sollicitet metus,</l>
+<l n="172">mitescunt adeo namque mihi feri</l>
+<l n="173">isti, quos metuis, juba ut</l>
+<l n="174">prensa ritu equitis non trepide insidens</l>
+<l n="175">tergis hos agitem vagus,</l>
+<l n="176">caudis incipiunt, auribus et mihi</l>
+<l n="177">adblandirier interim,</l>
+<l n="178">dumque ori digitos, dumque manum insero,</l>
+<l n="179">reddunt innocuam mihi.</l>
+<l n="180">Postremo quid ego pecco tibi, aut aliis</l>
+<l n="181">cum res sedulus offero</l>
+<l n="182">pulcras ante oculos monstrosque lucidis</l>
+<l n="183">pictas usque coloribus?</l>
+<l n="184">Vos iam desinite aut appetere omnia haec</l>
+<l n="185">aut sic obicere id mihi.</l>
+<l n="186">Num vis, mater, uti, Mars tuus haud te amet</l>
+<l n="187">posthac?  nec redames eum?</l>
+<l n="188">Natus sum atque potens;  impera et obsequar.</l>
+<l n="189">Nulla ut non superans, pues,</l>
+<l n="190">in re es, quim celebri bile etiam tumes,</l>
+<l n="191">nostro haud subtrahe te, puer,</l>
+<l n="192">amplexu;  peto nil praeter id amplius.</l>
+</lg>
+</div>
+<div type="sectio" n="4">
+<head>IV. AD FERDINANDUM DE ACUÑA, EPIGRAMMA.</head>
+<lg>
+<l n="193">Dum Reges, Fernande, canis, dum Caesaris altam</l>
+<l n="194">progeniem nostri, claraque facta ducum,</l>
+<l n="195">dum Hispana memoras fractas sub cuspide gentes,</l>
+<l n="196">obstupuere homines, obstupuere Dei:</l>
+<l n="197">extollensque caput sacri de vertice Pindi</l>
+<l n="198">Calliope blandis vocibus haec retulit;</l>
+<l n="199">Macte, puer, gemina praecinctus tempora lauro,</l>
+<l n="200">qui nova nunc Martis gloria solus eras;</l>
+<l n="201">hec tibi dat Bacchusque pater, dat Phoebus Apollo,</l>
+<l n="202">Nympharumque leves Castalidumque chori,</l>
+<l n="203">ut quos divino celebrasti carmine Reges,</l>
+<l n="204">teque simul curva qui canis arma lyra,</l>
+<l n="205">saepe legant, laudent, celebrent post fata Nepotes:</l>
+<l n="206">nullaque perpetuo nox fuget atra dies.</l>
+</lg>
+</div>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
