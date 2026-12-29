@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>De puella infelici</title>
+    <author>Petrus Lotichius Secundus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-29">Generato da Textor 3.0.2 il 2026-12-29</date>
+    <idno type="URI">https://www.cesura.info/textor/tll-lotichius-de-puella-infelici</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="tll-lotichius-de-puella-infelici">The Latin Library, De puella infelici, https://www.thelatinlibrary.com/lotichius.html.    <ref target="https://www.thelatinlibrary.com/lotichius.html"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Elegia di Petrus Lotichius Secundus.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo è ripreso dalla pagina della Latin Library <ref target="https://www.thelatinlibrary.com/lotichius.html">https://www.thelatinlibrary.com/lotichius.html</ref>, che non indica l’edizione da cui il testo deriva. Non ha apparato critico. Si riproduce soltanto il testo latino con le divisioni della pagina, conservandone grafia e numerazione; sono omessi titoli, indici, note e avvertenze moderni.</p>
+<p>Edizione di riferimento: The Latin Library, <hi rend="italic">De puella infelici</hi>, https://www.thelatinlibrary.com/lotichius.html.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<lg>
+<l n="1">Abditus arboribus secreto nuper in horto</l>
+<l n="2">solus amans virgo dum quereretur, eram.</l>
+<l n="3">dum legit hic violas, dum fletibus irrigat illas,</l>
+<l n="4">auribus haec hausi tristia verba meis:</l>
+<l n="5">ab nimis infidum genus, et crudele virorum,</l>
+<l n="6">sic igitur falli digna puella fui?</l>
+<l n="7">mater io, si quid post fata novissima sentis,</l>
+<l n="8">quae mala, morte tua sola relicta fero?</l>
+<l n="9">deseror infelix, alias monitura puellas,</l>
+<l n="10">non iuvenum verbis semper inesse fidem.</l>
+<l n="11">cui tamen has violas? cui serta miserrima virgo?</l>
+<l n="12">an dabis haec illi munus? an ipsa geres?</l>
+<l n="13">finge dari, renuit: florum me dedecet usus:</l>
+<l n="14">tam cito sic igitur spernor amata diu?</l>
+<l n="15">nunc odii fingit causas, nunc perfida dicor,</l>
+<l n="16">nunc omnes clamant: culpa puella tua est.</l>
+<l n="17">iuro tibi mea lux, nihil te mihi dulcius uno,</l>
+<l n="18">nunc etiam, quamvis sim tibi vilis ego.</l>
+<l n="19">hactenus, et repetens suspiria lumina tersit.</l>
+<l n="20">o numquam vacuo pectore quisquis amat.</l>
+</lg>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
