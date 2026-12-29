@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Colloquia familiaria (excerpta)</title>
+    <author ref="https://www.mirabileweb.it/author/erasmus-roterodamus-n-27-28-10-1466-1469-m-11-12-7-author/22387 https://www.wikidata.org/wiki/Q43499 https://viaf.org/viaf/87673996 https://portail.biblissima.fr/ark:/43093/pdatac772b24614ec7d256b661ee1d07289a379d76719">Erasmus Roterodamus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-29">Generato da Textor 3.0.2 il 2026-12-29</date>
+    <idno type="URI">https://www.cesura.info/textor/tll-erasmus-colloquia</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="tll-erasmus-colloquia">The Latin Library, Colloquia familiaria (excerpta), https://www.thelatinlibrary.com/erasmus/coll.shtml.    <ref target="https://www.thelatinlibrary.com/erasmus/coll.shtml"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Brano dei Colloquia familiaria di Erasmo, dialoghi scolastici accresciuti in molte edizioni dal 1518 in poi; la pagina ne riporta soltanto la sezione iniziale sulle formule di saluto.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo è ripreso dalla pagina della Latin Library <ref target="https://www.thelatinlibrary.com/erasmus/coll.shtml">https://www.thelatinlibrary.com/erasmus/coll.shtml</ref>, che non indica l’edizione da cui il testo deriva. Non ha apparato critico. Si riproduce soltanto il testo latino con le divisioni della pagina, conservandone grafia e numerazione; sono omessi titoli, indici, note e avvertenze moderni. La pagina offre soltanto una parte dell’opera.</p>
+<p>Edizione di riferimento: The Latin Library, <hi rend="italic">Colloquia familiaria (excerpta)</hi>, https://www.thelatinlibrary.com/erasmus/coll.shtml.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<div type="sectio" n="1">
+<head>In Primo Congressu</head>
+<p n="1">Non temere docet quidam, ut salutemus libenter. Comis enim et blanda salutatio saepe conciliat amicitiam, inimicitiam diluit: certe mutuam benevolentiam alit augetque. Quidam usque adeo Demeae sunt, ingenioque agresti, ut vix salutati resalutent.</p>
+<p n="2">Nonnullis hoc vitii conciliavit educatio verius, quam natura.</p>
+<p n="3">Urbanitatis est, salutare obvios, aut eos, qui nos adeunt, aut quos adimus ipsi colloquendi gratia. Item operis aliquid agentes, coenantes, oscitantes, singultientes, sternutantes, tussientes. In ructu crepituve ventris salutare, hominis est plus satis urbani.</p>
+<p n="4">Sed incivilius etiam, eum salutare, qui reddit urinam, aut alvum exonerat.</p>
+<p n="5">Salve pater, salve matercula, salve mi frater, salve praeceptor observande, salve multum, mi patrue, salve dulcissime nepos.</p>
+<p n="6">Urbanum est, addere cognationis aut affinitatis titulum, nisi quum habent aliquid odii: tum enim praestat abuti minus quidem propriis, sed plausibilioribus: veluti, quum novercam salutamus matrem; privignum, filium; vitricum, patrem; sororis maritum, fratrem; fratris uxorem, sororem. Idem in aetatis aut officiorum titulis faciendum. Gratius enim fuerit, si senem patrem, aut virum eximium salutes, quam aetatis cognomine; etiamsi olim honoris causa dicebatur, W)= GE/RON. Salve praefecte, salve tribune. Non autem, salve caligarie, aut calcearie. Salve adolescens, salve iuvenis. Senes ignotos adolescentes filiorum cognomento salutant, adolescentes vicissim illos patres aut dominos.</p>
+</div>
+<div type="sectio" n="2">
+<head>Auspicanti quippiam</head>
+<p n="7">Sit felix et faustum reipublicae. Bono sit omnibus, quod instituis. Bene vertat, quod agis. Bene fortunet Deus tuos labores. Faveant superi tuis conatibus. Quaeso, ut, quod instituisti, superis bene fortunantibus, feliciter absolvas. Bene fortunet Christus opt. max. quod in manibus est. Feliciter cedat, quod instituisti. Feliciter exeat, quod aggressus es. Rem sanctam aggressus es; precor, ut felix sit exitus, ac prosperum numen adspiret pulcherrimis coeptis. Christus bene coepta secundet. Prospere succedat, quod auspicatus es. Deum opt. maximumque precor, ut istud consilium, quam est honestum, tam sit et felix. Bonis avibus coepta res est, melioribus exeat. Precor, ut bonis avibus Italiam adeas, melioribus redeas. Opto tibi felicem cursum, et recursum feliciorem. Faxit Deus, ut, itinere hoc feliciter peracto, brevi tibi prosperum reditum gratulemur. Contingat tibi feliciter et navigare et renavigare. Sit iter laetum, reditus laetior. Utinam ista profectio tibi succedat ex animi tui sententia. Utinam tibi tam iucunda sit ista profectio, quam nobis erit interim molestum tui desiderium. Bonis auspiciis solvas ancoram. Precor, ut ex utriusque votis succedat hoc iter. Precor, ut hic contractus commodo bonoque sit utrisque. Precor, ut hoc matrimonium voluptati sit omnibus nobis. Sospitet te Iesus opt. max. Superi propitii te nobis incolumem restituant. Servet te Deus animae dimidium meae. Opto tibi reditum incolumem. Precor, ut hic annus tibi laetis auspiciis ineat, laetioribus procedat, laetissimis exeat, ac saepius recurrat semper felicior.</p>
+<p n="8">RESPONSIO. At ego vicissim tibi multa saecula felicissima precor, ne tu gratis sis nobis bene precatus. Precor, ut hic dies tibi candidus illuxerit. Precor, ut hic sol tibi felix surrexerit.</p>
+<p n="9">RESPONSIO. Tantundem tibi reprecor. Sit felix exortus huius diei, et sit utrique nostrum prosperrimus. Opto tibi noctem prosperam, pater. Precor tibi noctem placidam. Contingat tibi felix somnus. Det Deus placidam quietem. Det somnum absque somniis. Faxit Deus, ut aut placide dormias, aut feliciter somnias. Sit tibi fausta nox.</p>
+<p n="10">RESPONSIO. At ego tibi, quando gaudere soles lucro, pro una fausta mille precor faustissimas.</p>
+</div>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
