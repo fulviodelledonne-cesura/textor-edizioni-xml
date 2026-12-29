@@ -1,0 +1,656 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Basia</title>
+    <author>Ianus Secundus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-29">Generato da Textor 3.0.2 il 2026-12-29</date>
+    <idno type="URI">https://www.cesura.info/textor/tll-janus-secundus-basia</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="tll-janus-secundus-basia">The Latin Library, Basia, https://www.thelatinlibrary.com/janus1.html.    <ref target="https://www.thelatinlibrary.com/janus1.html"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Il ciclo dei diciannove Basia di Giovanni Secondo.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo è ripreso dalla pagina della Latin Library <ref target="https://www.thelatinlibrary.com/janus1.html">https://www.thelatinlibrary.com/janus1.html</ref>, che non indica l’edizione da cui il testo deriva. Non ha apparato critico. Si riproduce soltanto il testo latino con le divisioni della pagina, conservandone grafia e numerazione; sono omessi titoli, indici, note e avvertenze moderni.</p>
+<p>Edizione di riferimento: The Latin Library, <hi rend="italic">Basia</hi>, https://www.thelatinlibrary.com/janus1.html.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<div type="sectio" n="1">
+<head>Basium 1</head>
+<lg>
+<l n="1">Cum Venus Ascanium super alta Cythera tulisset,</l>
+<l n="2">sopitum teneris imposuit violis,</l>
+<l n="3">albarum nimbos circumfuditque rosarum,</l>
+<l n="4">et totum liquido sparsit odore locum:</l>
+<l n="5">mox veteres animo revocavit Adonidis ignes,</l>
+<l n="6">notus et irrepsit ima per ossa calor.</l>
+<l n="7">O, quoties voluit circumdare colla nepotis!</l>
+<l n="8">O, quoties, 'Talis,' dixit, 'Adonis erat'!</l>
+<l n="9">Sed placidam pueri metuens turbare quietem</l>
+<l n="10">fixit vicinis basia mille rosis.</l>
+<l n="11">Ecce calent illae, cupidaeque per ora Diones</l>
+<l n="12">aura susurranti flamine lenta subit.</l>
+<l n="13">Quotque rosas tetigit, tot basia nata repente</l>
+<l n="14">gaudia reddebant multiplicata deae.</l>
+<l n="15">At Cytherea, natans niveis per nubila cycnis,</l>
+<l n="16">ingentis terrae coepit obire globum.</l>
+<l n="17">Triptolemique modo, fecundis oscula glebis</l>
+<l n="18">sparsit, et ignotos ter dedit ore sonos.</l>
+<l n="19">Inde seges felix nata est mortalibus aegris,</l>
+<l n="20">inde medela meis unica nata malis.</l>
+<l n="21">Salvete aeternum, miserae moderamina flammae,</l>
+<l n="22">Humida de gelidis Basia nata rosis.</l>
+<l n="23">En ego sum, vestri quo Vate canentur honores,</l>
+<l n="24">nota Medusaei dum iuga montis erunt,</l>
+<l n="25">et memor Aeneadum, stirpisque disertus amatae,</l>
+<l n="26">mollia Romulidum verba loquetur Amor.</l>
+</lg>
+</div>
+<div type="sectio" n="2">
+<head>Basium 2</head>
+<lg>
+<l n="27">Vicina quantum vitis lascivit in ulmo,</l>
+<l n="28">et tortiles per ilicem</l>
+<l n="29">bracchia proceram stringunt immensa corymbi,</l>
+<l n="30">tantum, Neaera, si queas</l>
+<l n="31">in mea nexilibus proserpere colla lacertis;</l>
+<l n="32">tali, Neaera, si queam</l>
+<l n="33">candida perpetuum nexu tua colla ligare,</l>
+<l n="34">iungens perenne basium;</l>
+<l n="35">tunc me nec Cereris, nec amici cura Lyaei,</l>
+<l n="36">soporis aut amabilis,</l>
+<l n="37">Vita, tuo de purpureo divelleret ore:</l>
+<l n="38">sed mutuis in osculis</l>
+<l n="39">defectos, ratis una duos portaret amantes</l>
+<l n="40">ad pallidam Ditis domum.</l>
+<l n="41">Mox per odoratos campos, et perpetuum ver,</l>
+<l n="42">produceremur in loca,</l>
+<l n="43">semper ubi, antiquis in amoribus, Heroinae</l>
+<l n="44">Heroas inter nobiles,</l>
+<l n="45">aut ducunt choreas, alternave carmina laetae</l>
+<l n="46">in valle cantant myrtea;</l>
+<l n="47">qua violisque, rosisque, et flavicomis narcissis</l>
+<l n="48">umbraculis trementibus,</l>
+<l n="49">illudit lauri nemus, et crepitante susurro</l>
+<l n="50">tepidi suave sibilant</l>
+<l n="51">aeternum Zephyri, nec vomere saucia tellus</l>
+<l n="52">fecunda solvit ubera.</l>
+<l n="53">Turba beatorum nobis assurgeret omnis;</l>
+<l n="54">inque herbidis sedilibus</l>
+<l n="55">inter Maeonidas prima nos sede locarent;</l>
+<l n="56">Nec ulla amatricum Iovis</l>
+<l n="57">praerepto cedens indignaretur honore,</l>
+<l n="58">nec nata Tyndaris Iove.</l>
+</lg>
+</div>
+<div type="sectio" n="3">
+<head>Basium 3</head>
+<lg>
+<l n="59">Da mihi suaviolum, dicebam, blanda puella;</l>
+<l n="60">libasti labris mox mea labra tuis.</l>
+<l n="61">Inde, velut presso qui territus angue resultat,</l>
+<l n="62">ora repente meo vellis ab ore procul.</l>
+<l n="63">Non hoc suaviolum dare, Lux mea, sed dare tantum</l>
+<l n="64">est desiderium flebile suavioli.</l>
+</lg>
+</div>
+<div type="sectio" n="4">
+<head>Basium 4</head>
+<lg>
+<l n="65">Non dat basia, dat Neaera nectar,</l>
+<l n="66">dat rores animae suaveolentes,</l>
+<l n="67">dat nardumque, thymumque, cinnamumque,</l>
+<l n="68">et mel, quale iugis legunt Hymetti,</l>
+<l n="69">aut in Cecropiis apes rosetis,</l>
+<l n="70">atque hinc virgineis et inde ceris</l>
+<l n="71">saeptum vimineo tegunt quasillo.</l>
+<l n="72">Quae si multa mihi voranda dentur,</l>
+<l n="73">immortalis in iis repente fiam,</l>
+<l n="74">magnorumque epulis fruar deorum.</l>
+<l n="75">Sed tu munere parce, parce tali,</l>
+<l n="76">aut mecum dea fac, Neaera, fias:</l>
+<l n="77">non mensas sine te volo deorum:</l>
+<l n="78">non si me rutilis praeesse regnis,</l>
+<l n="79">excluso Iove, di deaeque cogant.</l>
+</lg>
+</div>
+<div type="sectio" n="5">
+<head>Basium 5</head>
+<lg>
+<l n="80">Dum me mollibus hinc et hinc lacertis</l>
+<l n="81">astrictum premis, imminensque toto</l>
+<l n="82">collo, pectore, lubricoque vultu,</l>
+<l n="83">dependes humeris, Neaera, nostris:</l>
+<l n="84">componensque meis labella labris,</l>
+<l n="85">et morsu petis, et gemis remorsa,</l>
+<l n="86">et linguam tremulam hinc et inde vibras,</l>
+<l n="87">et linguam querulam hinc et inde sugis,</l>
+<l n="88">aspirans animae suavis auram,</l>
+<l n="89">mollem, dulcisonam, humidam, meaeque</l>
+<l n="90">altricem miserae, Neaera, vitae:</l>
+<l n="91">hauriens animam meam caducam,</l>
+<l n="92">flagrantem, nimio vapore coctam,</l>
+<l n="93">coctam pectoris impotentis aestu,</l>
+<l n="94">eludisque meas, Neaera, flammas</l>
+<l n="95">flabro pectoris haurientis aestum;</l>
+<l n="96">O, iucunda mei caloris aura:</l>
+<l n="97">tunc dico, deus est Amor deorum,</l>
+<l n="98">et nullus deus est Amore maior</l>
+<l n="99">si quisquam tamen est Amore maior,</l>
+<l n="100">tu, tu sola mihi es, Neaera, maior.</l>
+</lg>
+</div>
+<div type="sectio" n="6">
+<head>Basium 6</head>
+<lg>
+<l n="101">De meliore nota bis basia mille paciscens,</l>
+<l n="102">basia mille dedi, basia mille tuli.</l>
+<l n="103">Explesti numerum, fateor, iucunda Neaera;</l>
+<l n="104">expleri numero sed nequit ullus amor.</l>
+<l n="105">Quis laudet Cererem numeratis surgere aristis?</l>
+<l n="106">Gramen in irrigua quis numeravit humo?</l>
+<l n="107">Quis tibi, Bacche, tulit pro centum vota racemis?</l>
+<l n="108">Agricolamve deum mille poposcit apes?</l>
+<l n="109">Cum pius irrorat sitientes Iuppiter agros,</l>
+<l n="110">deciduae guttas non numeramus aquae.</l>
+<l n="111">Sic quoque, cum ventis concussus inhorruit aër,</l>
+<l n="112">sumpsit et irata Iuppiter arma manu,</l>
+<l n="113">grandine confusa terras et caerula pulsat,</l>
+<l n="114">securus sternat quot sata, quotve locis.</l>
+<l n="115">Seu bona, seu mala sunt, veniunt uberrima caelo:</l>
+<l n="116">maiestas domui convenit illa Iovis.</l>
+<l n="117">Tu quoque cum dea sis, diva formosior illa</l>
+<l n="118">concha per aequoreum quam vaga ducit iter,</l>
+<l n="119">basia cur numero caelestia dona coërces?</l>
+<l n="120">Nec numeras gemitus, dura puella, meos?</l>
+<l n="121">Nec lacrimas numeras, quae per faciemque sinumque</l>
+<l n="122">duxerunt rivos semper euntis aquae?</l>
+<l n="123">Si numeras lacrimas, numeres licet oscula, sed si</l>
+<l n="124">non numeras lacrimas, oscula ne numeres;</l>
+<l n="125">et mihi da, miseri solatia vana doloris,</l>
+<l n="126">innumera innumeris basia pro lacrimis.</l>
+</lg>
+</div>
+<div type="sectio" n="7">
+<head>Basium 7</head>
+<lg>
+<l n="127">Centum basia centies,</l>
+<l n="128">centum basia millies,</l>
+<l n="129">mille basia millies,</l>
+<l n="130">et tot milia millies,</l>
+<l n="131">quot guttae Siculo mari,</l>
+<l n="132">quot sunt sidera caelo,</l>
+<l n="133">istis purpureis genis,</l>
+<l n="134">istis turgidulis labris,</l>
+<l n="135">ocellisque loquaculis,</l>
+<l n="136">ferrem continuo impetu,</l>
+<l n="137">o formosa Neaera!</l>
+<l n="138">Sed dum totus inhaereo</l>
+<l n="139">conchatim roseis genis,</l>
+<l n="140">conchatim rutilis labris,</l>
+<l n="141">ocellisque loquaculis,</l>
+<l n="142">non datur tua cernere</l>
+<l n="143">labra, non roseas genas,</l>
+<l n="144">ocellosque loquaculos,</l>
+<l n="145">molles nec mihi risus;</l>
+<l n="146">qui, velut nigra discutit</l>
+<l n="147">caelo nubila Cynthius,</l>
+<l n="148">pacatumque per aethera</l>
+<l n="149">gemmatis in equis micat,</l>
+<l n="150">flavo lucidus orbe,</l>
+<l n="151">sic nutu eminus aureo</l>
+<l n="152">et meis lacrimas genis,</l>
+<l n="153">et curas animo meo,</l>
+<l n="154">et suspiria pellunt.</l>
+<l n="155">Heu, quae sunt oculis meis</l>
+<l n="156">nata proelia cum labris?</l>
+<l n="157">Ergo ego mihi vel Iovem</l>
+<l n="158">rivalem potero pati?</l>
+<l n="159">Rivales oculi mei</l>
+<l n="160">non ferunt mea labra.</l>
+</lg>
+</div>
+<div type="sectio" n="8">
+<head>Basium 8</head>
+<lg>
+<l n="161">Quis te furor, Neaera,</l>
+<l n="162">inepta, quis iubebat</l>
+<l n="163">sic involare nostram,</l>
+<l n="164">sic vellicare linguam</l>
+<l n="165">ferociente morsu?</l>
+<l n="166">An, quas tot unus abs te</l>
+<l n="167">pectus per omne gesto</l>
+<l n="168">penetrabiles sagittas,</l>
+<l n="169">parum videntur; istis</l>
+<l n="170">ni dentibus protervis,</l>
+<l n="171">exerceas nefandum</l>
+<l n="172">membrum nefas in illud,</l>
+<l n="173">quo saepe sole primo,</l>
+<l n="174">quo saepe sole sero,</l>
+<l n="175">quo per diesque longas,</l>
+<l n="176">noctesque amarulentas,</l>
+<l n="177">laudes tuas canebam?</l>
+<l n="178">Haec est, iniqua, nescis?</l>
+<l n="179">Haec illa lingua nostra est,</l>
+<l n="180">quae tortiles capillos,</l>
+<l n="181">quae pactulos ocellos,</l>
+<l n="182">quae lacteas papillas,</l>
+<l n="183">quae colla mollicella</l>
+<l n="184">venustulae Neaerae,</l>
+<l n="185">molli per astra versu,</l>
+<l n="186">ultra Iovis calores,</l>
+<l n="187">caelo incidente, vexit:</l>
+<l n="188">quae te meam salutem,</l>
+<l n="189">quae te meamque vitam,</l>
+<l n="190">animae meaeque florem,</l>
+<l n="191">et te meos amores,</l>
+<l n="192">et te meos lepores,</l>
+<l n="193">et te meam Dionen,</l>
+<l n="194">et te meam columbam,</l>
+<l n="195">albamque turturillam,</l>
+<l n="196">Venere invidente, dixit.</l>
+<l n="197">An vero, an est id ipsum</l>
+<l n="198">quod te iuvat, superba,</l>
+<l n="199">inferre vulnus illi,</l>
+<l n="200">quam laesione nulla,</l>
+<l n="201">formosa, posse nosti</l>
+<l n="202">ira tumere tanta,</l>
+<l n="203">quin semper hos ocellos,</l>
+<l n="204">quin semper haec labella,</l>
+<l n="205">et, qui sibi salaces</l>
+<l n="206">malum dedere dentes,</l>
+<l n="207">inter suos cruores</l>
+<l n="208">balbutiens recantet?</l>
+<l n="209">O, vis superba formae!</l>
+</lg>
+</div>
+<div type="sectio" n="9">
+<head>Basium 9</head>
+<lg>
+<l n="210">Non semper udum da mihi basium,</l>
+<l n="211">nec iuncta blandis sibila risibus,</l>
+<l n="212">nec semper in meum recumbe</l>
+<l n="213">implicitum moribunda collum.</l>
+</lg>
+<lg>
+<l n="214">Mensura rebus est sua dulcibus.</l>
+<l n="215">Ut quodque mentes suavius afficit,</l>
+<l n="216">fastidium sic triste secum</l>
+<l n="217">limite proximiore ducit.</l>
+</lg>
+<lg>
+<l n="218">Cum te rogabo ter tria basia,</l>
+<l n="219">tu deme septem, nec nisi da duo,</l>
+<l n="220">utrumque nec longum nec udum:</l>
+<l n="221">qualia teligero Diana</l>
+</lg>
+<lg>
+<l n="222">dat casta fratri, qualia dat patri</l>
+<l n="223">experta nullos nata Cupidines;</l>
+<l n="224">mox e meis lasciva ocellis</l>
+<l n="225">curre procul natitante planta.</l>
+</lg>
+<lg>
+<l n="226">Et te remotis in penetralibus,</l>
+<l n="227">et te latebris, abdito in intimis,</l>
+<l n="228">sequar latebras usque in imas,</l>
+<l n="229">in penetrale sequar repostum;</l>
+</lg>
+<lg>
+<l n="230">praedamque victor fervidus in meam</l>
+<l n="231">utrimque heriles iniiciens manus,</l>
+<l n="232">raptabo ut imbellem columbam</l>
+<l n="233">unguibus accipiter recurvis.</l>
+</lg>
+<lg>
+<l n="234">Tu deprecantes victa dabis manus,</l>
+<l n="235">haerensque totis pendula bracchiis,</l>
+<l n="236">placare me septem iocosis</l>
+<l n="237">basiolis cupies inepta.</l>
+</lg>
+<lg>
+<l n="238">Errabis; illud crimen ut eluam,</l>
+<l n="239">septena iungam basia septies,</l>
+<l n="240">atque hoc catenatis lacertis</l>
+<l n="241">impediam fugitiva collum;</l>
+</lg>
+<lg>
+<l n="242">dum, persolutis omnibus osculis,</l>
+<l n="243">iurabis omnes per Veneres tuas,</l>
+<l n="244">te saepius poenas easdem</l>
+<l n="245">crimine velle pari subire.</l>
+</lg>
+</div>
+<div type="sectio" n="10">
+<head>Basium 10</head>
+<lg>
+<l n="246">Non sunt certa meam moveant quae basia mentem,</l>
+<l n="247">uda labris udis conseris, uda iuvant;</l>
+<l n="248">nec sua basiolis non est quoque gratia siccis,</l>
+<l n="249">fluxit ab his tepidus saepe sub ossa vapor.</l>
+<l n="250">Dulce quoque est oculis nutantibus oscula ferre,</l>
+<l n="251">auctoresque sui demeruisse mali:</l>
+<l n="252">sive genis totis, totive incumbere collo,</l>
+<l n="253">seu niveis umeris, seu sinui niveo,</l>
+<l n="254">et totas livore genas, collumque notare,</l>
+<l n="255">candidulosque humeros, candidulumque sinum;</l>
+<l n="256">seu labris querulis titubantem sugere linguam,</l>
+<l n="257">et miscere duas iuncta per ora animas,</l>
+<l n="258">inque peregrinum diffundere corpus utramque,</l>
+<l n="259">languet in extremo cum moribundus amor.</l>
+<l n="260">Me breve, me longum capiet, laxumque, tenaxque,</l>
+<l n="261">seu mihi das, seu do, lux, tibi basiolum.</l>
+<l n="262">Qualia sed sumes, nunquam mihi talia redde:</l>
+<l n="263">diversis varium ludat uterque modis.</l>
+<l n="264">At quem deficiet varianda figura priorem,</l>
+<l n="265">legem submissis audiat hanc oculis,</l>
+<l n="266">ut, quot utrimque prius data sint, tot basia solus</l>
+<l n="267">dulcia victori det, totidemque modis.</l>
+</lg>
+</div>
+<div type="sectio" n="11">
+<head>Basium 11</head>
+<lg>
+<l n="268">Basia lauta nimis quidam me iungere dicunt,</l>
+<l n="269">qualia rugosi non didicere patres.</l>
+<l n="270">Ergo, ego cum cupidis stringo tua colla lacertis,</l>
+<l n="271">Lux mea, basiolis immoriorque tuis,</l>
+<l n="272">anxius exquiram quid de me quisque loquatur?</l>
+<l n="273">Ipse quis, aut ubi sim, vix meminisse vacat.</l>
+<l n="274">Audiit, et risit formosa Neaera, meumque</l>
+<l n="275">hinc collum nivea cinxit et inde manu;</l>
+<l n="276">basiolumque dedit, quo non lascivius umquam</l>
+<l n="277">inseruit Marti Cypria blanda suo;</l>
+<l n="278">et, 'quid,' ait, 'metuis turbae decreta severae?</l>
+<l n="279">Causa meo tantum competit ista foro.'</l>
+</lg>
+</div>
+<div type="sectio" n="12">
+<head>Basium 12</head>
+<lg>
+<l n="280">Quid vultus removetis hinc pudicos,</l>
+<l n="281">matronaeque, puellulaeque castae?</l>
+<l n="282">Non hic furta deum iocosa canto,</l>
+<l n="283">monstrosasve libidinum figuras;</l>
+<l n="284">nulla hic carmina mentulata, nulla</l>
+<l n="285">quae non discipulos ad integellos</l>
+<l n="286">hirsutus legat in schola magister.</l>
+<l n="287">Inermes cano basiationes,</l>
+<l n="288">castus Aonii chori sacerdos.</l>
+<l n="289">Sed vultus adhibent modo huc protervos</l>
+<l n="290">matronaeque, puellulaeque cunctae,</l>
+<l n="291">ignari quia forte mentulatum</l>
+<l n="292">verbum diximus, evolante voce.</l>
+<l n="293">Ite hinc, ite procul, molesta turba,</l>
+<l n="294">matronaeque, puellulaeque turpes;</l>
+<l n="295">quanto castior est Neaera nostra,</l>
+<l n="296">quae certe sine mentula libellum</l>
+<l n="297">mavult, quam sine mentula poetam.</l>
+</lg>
+</div>
+<div type="sectio" n="13">
+<head>Basium 13</head>
+<lg>
+<l n="298">Languidus e dulci certamine, Vita, iacebam</l>
+<l n="299">exanimis, fusa per tua colla manu.</l>
+<l n="300">Omnis in arenti consumptus spiritus ore</l>
+<l n="301">flamine non poterat cor recreare novo.</l>
+<l n="302">Iam Styx ante oculos, et regna carentia sole,</l>
+<l n="303">luridaque annosi cymba Charontis erat:</l>
+<l n="304">cum tu suaviolum educens pulmonis ab imo</l>
+<l n="305">afflasti siccis irriguum labiis:</l>
+<l n="306">suaviolum Stygia quod me de valle reduxit,</l>
+<l n="307">et iussit vacua currere nave senem.</l>
+<l n="308">Erravi, vacua non remigat ille carina,</l>
+<l n="309">flebilis ad manes iam natat umbra mea.</l>
+<l n="310">Pars animae, mea Vita, tuae hoc in corpore vivit,</l>
+<l n="311">et dilapsuros sustinet articulos;</l>
+<l n="312">quae tamen impatiens in pristina iura reverti</l>
+<l n="313">saepe per arcanas nititur aegra vias.</l>
+<l n="314">Ac, nisi dilecta per te foveatur ab aura,</l>
+<l n="315">iam collabentes deserit articulos.</l>
+<l n="316">Ergo age, labra meis innecte tenacia labris,</l>
+<l n="317">assidueque duos spiritus unus alat;</l>
+<l n="318">donec, inexpleti post taedia sera furoris,</l>
+<l n="319">unica de gemino corpore vita fluet.</l>
+</lg>
+</div>
+<div type="sectio" n="14">
+<head>Basium 14</head>
+<lg>
+<l n="320">Quid profers mihi flammeum labellum?</l>
+<l n="321">Non te, non volo basiare, dura,</l>
+<l n="322">duro marmore durior Neaera.</l>
+<l n="323">Tanti istas ego ut osculationes</l>
+<l n="324">imbelles faciam, superbe, vestras,</l>
+<l n="325">ut, nervo toties rigens supino,</l>
+<l n="326">pertundam tunicas meas, tuasque;</l>
+<l n="327">et, desiderio furens inani,</l>
+<l n="328">tabescam, miser, aestuante vena?</l>
+<l n="329">Quo fugis? Remane, nec hos ocellos,</l>
+<l n="330">nec nega mihi flammeum labellum:</l>
+<l n="331">Te iam, te volo basiare, mollis,</l>
+<l n="332">molli mollior anseris medulla.</l>
+</lg>
+</div>
+<div type="sectio" n="15">
+<head>Basium 15</head>
+<lg>
+<l n="333">Adducto puer Idalius post tempora nervo</l>
+<l n="334">stabat in exitium, pulchra Neaera, tuum.</l>
+<l n="335">Cum frontem, sparsosque videns in fronte capillos,</l>
+<l n="336">luminaque argutis irrequieta notis,</l>
+<l n="337">flammeolasque genas, et dignas matre papillas,</l>
+<l n="338">iecit ab ambigua tela remissa manu:</l>
+<l n="339">inque tuas cursu effusus pueriliter ulnas,</l>
+<l n="340">mille tibi fixit basia, mille modis,</l>
+<l n="341">quae succos tibi myrteolos, Cypriosque liquores</l>
+<l n="342">pectoris afflarunt usque sub ima tui;</l>
+<l n="343">iuravitque deos omnes, Veneremque parentem,</l>
+<l n="344">nil tibi post umquam velle movere mali.</l>
+<l n="345">Et miremur adhuc cur tam tua basia fragrent?</l>
+<l n="346">Duraque cur miti semper amore vaces?</l>
+</lg>
+</div>
+<div type="sectio" n="16">
+<head>Basium 16</head>
+<lg>
+<l n="347">Latonae niveo sidere blandior,</l>
+<l n="348">et stella Veneris pulchrior aurea,</l>
+<l n="349">da mi basia centum,</l>
+<l n="350">da tot basia, quot dedit</l>
+</lg>
+<lg>
+<l n="351">vati multivolo Lesbia, quot tulit;</l>
+<l n="352">quot blandae veneres, quotque cupidines</l>
+<l n="353">et labella pererrant,</l>
+<l n="354">et genas roseas tuas;</l>
+</lg>
+<lg>
+<l n="355">quot vitas oculis, quotque neces geris,</l>
+<l n="356">quot spes, quotque metus, quotque perennibus</l>
+<l n="357">mista gaudia curis,</l>
+<l n="358">et suspiria amantium.</l>
+</lg>
+<lg>
+<l n="359">Da, quam multa meo spicula pectori</l>
+<l n="360">insevit volucris dira manus dei:</l>
+<l n="361">et quam multa pharetra</l>
+<l n="362">conservavit in aurea.</l>
+</lg>
+<lg>
+<l n="363">Adde et blanditias, verbaque publica,</l>
+<l n="364">et cum suavicrepis murmura sibilis,</l>
+<l n="365">risu non sine grato,</l>
+<l n="366">gratis non sine morsibus.</l>
+</lg>
+<lg>
+<l n="367">Quales Chaoniae garrula motibus</l>
+<l n="368">alternant tremulis rostra columbulae,</l>
+<l n="369">cum se dura remittit</l>
+<l n="370">primis bruma Favoniis.</l>
+</lg>
+<lg>
+<l n="371">Incumbensque meis mentis inops genis,</l>
+<l n="372">huc illuc oculos volve natatiles,</l>
+<l n="373">exsanguemque lacertis</l>
+<l n="374">dic te sustineam meis.</l>
+</lg>
+<lg>
+<l n="375">Stringam nexilibus te te ego bracchiis,</l>
+<l n="376">frigentem calido pectore comprimam</l>
+<l n="377">et vitam tibi longi</l>
+<l n="378">reddam afflamine basii;</l>
+</lg>
+<lg>
+<l n="379">Donec succiduum me quoque spiritu</l>
+<l n="380">istis roscidulis linquet in osculis,</l>
+<l n="381">labentemque lacertis,</l>
+<l n="382">dicam, collige me tuis.</l>
+</lg>
+<lg>
+<l n="383">Stringes nexilibus me, mea, bracchiis,</l>
+<l n="384">mulcebis tepido pectore frigidum,</l>
+<l n="385">et vitam mihi longi af-</l>
+<l n="386">flabis rore suavii.</l>
+</lg>
+<lg>
+<l n="387">Sic aevi, mea Lux, tempora floridi</l>
+<l n="388">carpamus simul; en iam miserabiles</l>
+<l n="389">curas aegra senectus</l>
+<l n="390">et morbos trahet, et necem.</l>
+</lg>
+</div>
+<div type="sectio" n="17">
+<head>Basium 17</head>
+<lg>
+<l n="391">Qualem purpureo diffundit mane colorem</l>
+<l n="392">quae rosa nocturnis roribus immaduit;</l>
+<l n="393">matutina rubent Dominae sic oscula nostrae,</l>
+<l n="394">basiolis, longa nocte, rigata meis:</l>
+<l n="395">quae circum facies niveo candore coronat,</l>
+<l n="396">virginis ut violam cum tenet alba manus.</l>
+<l n="397">Tale novum seris cerasum sub floribus ardet,</l>
+<l n="398">aestatemque, et ver cum simul arbor habet.</l>
+<l n="399">Me miscrum! quare, cum flagrantissima iungis</l>
+<l n="400">oscula, de thalamo cogor abire tuo?</l>
+<l n="401">O, saltem labris serva hunc, formosa, ruborem,</l>
+<l n="402">dum tibi me referet noctis opaca quies.</l>
+<l n="403">Si tamen interea cuiusquam basia carpent,</l>
+<l n="404">illa meis fiant pallidiora genis.</l>
+</lg>
+</div>
+<div type="sectio" n="18">
+<head>Basium 18</head>
+<lg>
+<l n="405">Cum labra nostrae cerneret puellae,</l>
+<l n="406">inclusa circo candidae figurae,</l>
+<l n="407">ut si quis ornet, arte curiosa,</l>
+<l n="408">corallinis eburna signa baccis,</l>
+<l n="409">flevisse fertur Cypris et gemendo</l>
+<l n="410">lascivientes convocasse Amores,</l>
+<l n="411">et 'quid iuvat,' dixisse, 'purpuratis</l>
+<l n="412">vicisse in Ida Palladem labellis,</l>
+<l n="413">et pronubam magni Iovis sororem,</l>
+<l n="414">sub arbitro pastore; cum Neaera</l>
+<l n="415">haec antecellat arbitro Poeta?</l>
+<l n="416">At vos furentes ite in hunc poetam,</l>
+<l n="417">et dira plenis tela de pharetris</l>
+<l n="418">in illius medullulas tenellas,</l>
+<l n="419">pectusque per, iecurque per iocosum,</l>
+<l n="420">distringite acres perstrepente cornu.</l>
+<l n="421">At illa nullo pertepescat igne,</l>
+<l n="422">sed tacta pectus plumbea sagitta,</l>
+<l n="423">torpescat imas congelata venas.'</l>
+<l n="424">Evenit, imis uror in medullis,</l>
+<l n="425">et torrido iecur liquescit igne:</l>
+<l n="426">tu fulta pectus asperis pruinis</l>
+<l n="427">et caute, quales aut maris Sicani,</l>
+<l n="428">aut Adriae unda tundit aestuosa,</l>
+<l n="429">secura ludis impotentem amantem.</l>
+<l n="430">Ingrata! propter ista labra rubra</l>
+<l n="431">laudata plector? Heu, misella, nescis</l>
+<l n="432">cur oderis: nec ira quid deorum</l>
+<l n="433">effrena possit, et furor Diones.</l>
+<l n="434">Duros remitte, mollicella, fastus;</l>
+<l n="435">istoque dignos ore sume mores;</l>
+<l n="436">et, quae meorum causa sunt dolorum,</l>
+<l n="437">mellita labris necte labra nostris;</l>
+<l n="438">haurire possis ut mei pusillum</l>
+<l n="439">praecordiis ex intimis veneni,</l>
+<l n="440">et mutuis languere victa flammis.</l>
+<l n="441">At nec deos, nec tu time Dionen:</l>
+<l n="442">formosa divis imperat puella.</l>
+</lg>
+</div>
+<div type="sectio" n="19">
+<head>Basium 19</head>
+<lg>
+<l n="443">Mellilegae volucres, quid adhuc thyma cana, rosasque,</l>
+<l n="444">et rorem vernae nectareum violae</l>
+<l n="445">lingitis; aut florem late spirantis anethi?</l>
+<l n="446">Omnes ad dominae labra venite meae.</l>
+<l n="447">Illa rosas spirant omnes, thymaque omnia sola,</l>
+<l n="448">et succum vernae nectareum violae.</l>
+<l n="449">Inde procul dulces aurae funduntur anethi,</l>
+<l n="450">narcissi veris illa madent lacrimis,</l>
+<l n="451">Oebaliique madent iuvenis fragrante cruore,</l>
+<l n="452">qualis uterque liquor cum cecidisset erat,</l>
+<l n="453">Nectareque aetherio medicatus, et aëre puro,</l>
+<l n="454">impleret fetu versicolore solum.</l>
+<l n="455">Sed me, iure meo libantem mellea labra,</l>
+<l n="456">ingratae socium ne prohibete favis.</l>
+<l n="457">Non etiam totas avidae distendite cellas,</l>
+<l n="458">arescant dominae ne semel ora meae,</l>
+<l n="459">basiaque impressans siccis sitientia labris,</l>
+<l n="460">garrulus indicii triste feram pretium.</l>
+<l n="461">Heu, non et stimulis compungite molle labellum:</l>
+<l n="462">ex oculis stimulos vibrat et illa pares.</l>
+<l n="463">Credite, non ullum patietur vulnus inultum:</l>
+<l n="464">leniter innocuae mella legatis apes.</l>
+</lg>
+</div>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
