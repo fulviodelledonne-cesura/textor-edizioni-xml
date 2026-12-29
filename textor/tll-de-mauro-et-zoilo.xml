@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>De Mauro et Zoilo</title>
+    <author>Anonymus (Gualterus Map attr.)</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-29">Generato da Textor 3.0.2 il 2026-12-29</date>
+    <idno type="URI">https://www.cesura.info/textor/tll-de-mauro-et-zoilo</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="tll-de-mauro-et-zoilo">The Latin Library, De Mauro et Zoilo, https://www.thelatinlibrary.com/mapps1.html.    <ref target="https://www.thelatinlibrary.com/mapps1.html"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Contrasto ritmico goliardico, un tempo attribuito a Walter Map.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo è ripreso dalla pagina della Latin Library <ref target="https://www.thelatinlibrary.com/mapps1.html">https://www.thelatinlibrary.com/mapps1.html</ref>, che non indica l’edizione da cui il testo deriva. Non ha apparato critico. Si riproduce soltanto il testo latino con le divisioni della pagina, conservandone grafia e numerazione; sono omessi titoli, indici, note e avvertenze moderni.</p>
+<p>Edizione di riferimento: The Latin Library, <hi rend="italic">De Mauro et Zoilo</hi>, https://www.thelatinlibrary.com/mapps1.html.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<lg>
+<l n="1">Nuper ductu serio plagam ad australem,</l>
+<l n="2">locum gentis incidi, non silebo qualem,</l>
+<l n="3">locus gentem decuit clarus monachalem,</l>
+<l n="4">spaciosus plurimum, dives hospitalem.</l>
+</lg>
+<lg>
+<l n="5">Factus ibi socius hospitum multorum,</l>
+<l n="6">dum contemplor singulos situs singulorum,</l>
+<l n="7">duos sum intuitus, sed ordo duorum</l>
+<l n="8">dispar et disparium vestium et morum.</l>
+</lg>
+<lg>
+<l n="9">Comae circumcisio, rota coronarum,</l>
+<l n="10">cultus hiis monasticus, lex caenobitarum;</l>
+<l n="11">sed alter astutior satis, et non parum</l>
+<l n="12">impugnabat alterum, ut vafer ignarum.</l>
+</lg>
+<lg>
+<l n="13">Sedebant oppositi simplex et astutus;</l>
+<l n="14">is in veste placida, sagis hic indutus;</l>
+<l n="15">illi vultus pronior, huic acer obtutus;</l>
+<l n="16">estque Mauro Zoilus prior sic locutus:</l>
+</lg>
+<lg>
+<l n="17">Z. - "O quam vilis habitus monachi nigrati</l>
+<l n="18">miror posse teneros tam austera pati,</l>
+<l n="19">subdi tam ingenuos tantae vilitati,</l>
+<l n="20">ut sint olim simies corvos imitati.</l>
+</lg>
+<lg>
+<l n="21">Sed cum rem conspicio sub hac veste pulla,</l>
+<l n="22">leviter exploditur quod inflavi bulla,</l>
+<l n="23">nitent delicatius fila serum nulla,</l>
+<l n="24">videtur in pretio cyclas haec cuculla."</l>
+</lg>
+<lg>
+<l n="25">M. - "Siste loqui, mimice, cum sis cucullatus,</l>
+<l n="26">in sagis, in sericis, non est monachatus;</l>
+<l n="27">caelis est vicinior, Deo magis gratus,</l>
+<l n="28">sericatus humilis quam tumens togatus.</l>
+</lg>
+<lg>
+<l n="29">Gratior vel gracilis non me dampnat vestis;</l>
+<l n="30">non te salvat tunica rigens ritu restis;</l>
+<l n="31">animum non habitum judicat caelestis,</l>
+<l n="32">nec id quod videmini pensat, sed quod estis."</l>
+</lg>
+<lg>
+<l n="33">Z. - "Simplicis simplicitas non timet mentiri;</l>
+<l n="34">ipsa vetat veritas mollibus vestiri;</l>
+<l n="35">stillas dum elicimus, dicimur delirii</l>
+<l n="36">latent quidam gurgites quos deceret sciri.</l>
+</lg>
+<lg>
+<l n="37">Quid ad te tuniculi, quid catinae pelles?</l>
+<l n="38">lateris et lectuli pellea supelles,</l>
+<l n="39">sunt si nosti regulam, regulae rebelles,</l>
+<l n="40">restat in tam mollibus te sponsum appelles."</l>
+</lg>
+<lg>
+<l n="41">M. - "Tunica pellicea primus est amictus,</l>
+<l n="42">et villosum tegimen tradit Benedictus,</l>
+<l n="43">qui dum sit dispositor vestium et victus,</l>
+<l n="44">nec nimis nec minus est clemens vel districtus.</l>
+</lg>
+<lg>
+<l n="45">Quid ad vestros loculos legis transgressores</l>
+<l n="46">tegminis septemplicis villi lautiores,</l>
+<l n="47">et bis binis tunicis corpus ut honores,</l>
+<l n="48">non dant cui nos obligas regulae rigores."</l>
+</lg>
+<lg>
+<l n="49">Z. - "Simplex es, sed nequiter paci subest hamus;</l>
+<l n="50">fas est ut id fatear, multa relaxamus;</l>
+<l n="51">isto pede singuli saepe claudicamus,</l>
+<l n="52">de hiis ita breviter, de braccis agamus.</l>
+</lg>
+<lg>
+<l n="53">Vel servetur regula nobis non braccatis,</l>
+<l n="54">ut in hiis illicitis illam irritatis</l>
+<l n="55">foris id permittitur, non intro seratis,</l>
+<l n="56">intus neque validis neque delicatis."</l>
+</lg>
+<lg>
+<l n="57">M. - "Verbis Euvangelii qui nos genuere,</l>
+<l n="58">honestatis gratia sic instituere,</l>
+<l n="59">ut sit in quo differant, non sint pares fere</l>
+<l n="60">monachus cum monacha, vir cum muliere.</l>
+</lg>
+<lg>
+<l n="61">Benedictus finibus in arctis locatus,</l>
+<l n="62">cauma voi inopiam forsan est causatus;</l>
+<l n="63">quid a scurra discrepat homo non braccatus,</l>
+<l n="64">quasi palam clamitet: 'Ecce, sum paratus."</l>
+</lg>
+<lg>
+<l n="65">Z. - "Dolus in te colubri mentitur murenam,</l>
+<l n="66">homeliam transtulit comicus in scenam;</l>
+<l n="67">sed jam qua te vinciam teneo catenam,</l>
+<l n="68">de sompno respondeas quo vincis hyenam.</l>
+</lg>
+<lg>
+<l n="69">Quid est quod ex otio praemium speratis,</l>
+<l n="70">quod laborem debitum requie mutatis?</l>
+<l n="71">est fortasse regula rea vanitatis,</l>
+<l n="72">rasis assit habitus, et est vobis satis."</l>
+</lg>
+<lg>
+<l n="73">M. - "In umbrosis vallibus vos cum sitis siti,</l>
+<l n="74">ad laborem liberum satis est eniti;</l>
+<l n="75">non ho mittit Beemoth glaream Cociti;</l>
+<l n="76">procul hinc sunt hospites, procul parasiti.</l>
+</lg>
+<lg>
+<l n="77">Conclusos in gremio populosae polis,</l>
+<l n="78">nos ad praedam oculi perurgere nolis,</l>
+<l n="79">exponi bestiolis et scurrarum scholis;</l>
+<l n="80">strictum gelu solvitur ad ardorem solis."</l>
+</lg>
+<lg>
+<l n="81">Z. - "Velis nolis, verum est, monachos nos esse,</l>
+<l n="82">quos illud non praeterit regulae necesse,</l>
+<l n="83">tam pressos in hyeme quam fessos in messe,</l>
+<l n="84">dum vos pompa triplici psallitis 'Styrps Jessae.'</l>
+</lg>
+<lg>
+<l n="85">In epithalamicis quam mercedern quaeris,</l>
+<l n="86">labor labiorum est, nihil hinc mereris</l>
+<l n="87">par garritus avium sub tepore veris,</l>
+<l n="88">restat parce metere parcius si seris."</l>
+</lg>
+<lg>
+<l n="89">M. - "Spiritu nos ducimur, litteram impletis;</l>
+<l n="90">Rachel Lyae praeminet, credite prophetis;</l>
+<l n="91">excusata satis est nostrae lex quietis,</l>
+<l n="92">nec mirum laboribus si vos praevaletis.</l>
+</lg>
+<lg>
+<l n="93">Sunt taurinis fortibus lares nostri pleni,</l>
+<l n="94">asinis ad onora dignis pastu foeni,</l>
+<l n="95">in cellis, in grangiis hii sunt quos inveni,</l>
+<l n="96">Jebal, Ammon, Amalech, Moab, Agareni."</l>
+</lg>
+<lg>
+<l n="97">Z. - "Nos ex omni genere nuptias implemus,</l>
+<l n="98">aeque sumus homines primus et extremus,</l>
+<l n="99">Albani, Aethiopes, Argus, Poliphemus;</l>
+<l n="100">solis Deo meritis stamus vel jacemus.</l>
+</lg>
+<lg>
+<l n="101">Sed per diverticula quid tergiversaris?</l>
+<l n="102">De jocosis cantibus obicem furaris?</l>
+<l n="103">Quae laus in ecclesia cantus saecularis?</l>
+<l n="104">Sapienter psallite coram sacris aris."</l>
+</lg>
+<lg>
+<l n="105">M. - "Non est jocus saeculi cantus gregis mei;</l>
+<l n="106">hymnus est qui excitet animos plebei,</l>
+<l n="107">non ut plebi placeat, sed ut Deus ei;</l>
+<l n="108">ad hoc per se jubilat sanctus agnus Dei.</l>
+</lg>
+<lg>
+<l n="109">Plebs ad nos qui confluit allecta canore,</l>
+<l n="110">multo fit devotior Dei in amore;</l>
+<l n="111">vos in vestris latebris, remoto censore,</l>
+<l n="112">sufficit si ruditis asinino more."</l>
+</lg>
+<lg>
+<l n="113">Z. - "Multa sunt superflua vanae vestrae gentis</l>
+<l n="114">tam in parietibus quam in pavimentis;</l>
+<l n="115">duri nitent lapides auri ornamentis,</l>
+<l n="116">vestiti duplicibus, ut mos est algentis.</l>
+</lg>
+<lg>
+<l n="117">Aera, ligna, lapides vos deificatis,</l>
+<l n="118">in Christos, in angelos, truncos transformatis;</l>
+<l n="119">mihi cum ingredior tot muris palatis,</l>
+<l n="120">videtur quod idolis sacra prophanatis."</l>
+</lg>
+<lg>
+<l n="121">M. - "Amisisti, Zoile, pulchrum hic tacere;</l>
+<l n="122">disce domum Domini decorem decere;</l>
+<l n="123">velis et tapetibus fulvo sparsis aere</l>
+<l n="124">tempio quid est dignius? Nil tam dignum vere.</l>
+</lg>
+<lg>
+<l n="125">Ritus tot imaginum sanus est, non vanus;</l>
+<l n="126">visis hiis devotior ut sit Christianus;</l>
+<l n="127">nihil secus sentiunt rustici vel alius,</l>
+<l n="128">in hac fanatica solus es prophanus."</l>
+</lg>
+<lg>
+<l n="129">Z. - "Leniter ad libitum legem tibi ponis,</l>
+<l n="130">sed quod sentis sentio sub verborum sonis,</l>
+<l n="131">memorans quod superest superstitionis,</l>
+<l n="132">timeo ne nimia mora sit agonis.</l>
+</lg>
+<lg>
+<l n="133">Tangam tamen fercula quae multiplicatis,</l>
+<l n="134">et panes cum potibus dulce pigmentatis,</l>
+<l n="135">et cum generalibus dapes pietatis;</l>
+<l n="136">pietas est impia vesci plusquam satis."</l>
+</lg>
+<lg>
+<l n="137">M. - "Tuum, o Zoile, bonis invidere,</l>
+<l n="138">novercari Herculi, Joseph absorbere;</l>
+<l n="139">erumpant quos parturis scorpionis serae,</l>
+<l n="140">Racha sic suscipiam ut jocundum chaere.</l>
+</lg>
+<lg>
+<l n="141">Nos in illis computas quorum Deus venter,</l>
+<l n="142">caepisti subsequere pulchre vel prudenter;</l>
+<l n="143">subsequar veridicus, absit ut commenter,</l>
+<l n="144">ambulans simpliciter agam confidenter."</l>
+</lg>
+<lg>
+<l n="145">Z. - "Regula quae statuit, velim mihi dicas,</l>
+<l n="146">placentas, artocreas, et cornutas micas,</l>
+<l n="147">crispas, fabas mysticas, pastillos et picas,</l>
+<l n="148">nominum tot plasmata, tot escas apricas.</l>
+</lg>
+<lg>
+<l n="149">Coctis pulmentariis dulce dat fermentum,</l>
+<l n="150">pene caro sagimen, o quale pigmentum!</l>
+<l n="151">Longo et dissimile Zoyli pulmentum,</l>
+<l n="152">in tali martyrio leve est tormentum."</l>
+</lg>
+<lg>
+<l n="153">M. - "Vesci semper splendide falso nos putatis,</l>
+<l n="154">diebus solempnibus, id est caritatis;</l>
+<l n="155">Esdrae est traditio, si hunc approbatis,</l>
+<l n="156">pinguia comedite cum solempnizatis.</l>
+</lg>
+<lg>
+<l n="157">Nos id apostolicum cum priscis sequentes</l>
+<l n="158">'omnia percipite gratias agentes,'</l>
+<l n="159">ex hiis nil abjicimus multa relinquentes,</l>
+<l n="160">ut solemur hospites aegros et egentes."</l>
+</lg>
+<lg>
+<l n="161">Z. - "Mauro, quid subterfugis? Restant ad hoc plura;</l>
+<l n="162">de excoctis piscibus magna coci cura,</l>
+<l n="163">crate vel sartagine, vel in aqua pura,</l>
+<l n="164">quos saporant species varia mixtura.</l>
+</lg>
+<lg>
+<l n="165">Crocum, garyophillum, piper, et cyminum,</l>
+<l n="166">cocus terit, conficit, onerat catinum;</l>
+<l n="167">perfundunt diluvio gustum hunc divinum</l>
+<l n="168">medus, mera, sicera, moretum, et vinum."</l>
+</lg>
+<lg>
+<l n="169">M. - "Vera quaedam innovas additis figmentis;</l>
+<l n="170">quaedam ex hiis accidunt multis non obtentis;</l>
+<l n="171">nobis nil superfluit cunctis ex augmentis,</l>
+<l n="172">si praemissa retines, mecum aequa sentis.</l>
+</lg>
+<lg>
+<l n="173">Major est in copia virtus abstinere,</l>
+<l n="174">quam cum larga cupias parcius prandere;</l>
+<l n="175">abundamus sobrie, grave fers egere,</l>
+<l n="176">saepe tibi modica murmur peperere."</l>
+</lg>
+<lg>
+<l n="177">Z. - "Ovi, Mauro, memores tociens mactati,</l>
+<l n="178">tot modos martyrii sumus admirati;</l>
+<l n="179">Decius Laurentium dans paenalitati</l>
+<l n="180">non coegit saepius cruciatus pati.</l>
+</lg>
+<lg>
+<l n="181">Ovis passis nomina tot sunt et figurae,</l>
+<l n="182">ut se movet Protheus in hoc novo jure,</l>
+<l n="183">ut quid tot superflua, tot inanes curae?</l>
+<l n="184">Vere tot fictitia proba sunt naturae."</l>
+</lg>
+<lg>
+<l n="185">M. - "Discurrens per singula fercula coquinae,</l>
+<l n="186">discursus omnimodos uno claudes fine,</l>
+<l n="187">multis morbis congruunt [aegris] medicinae,</l>
+<l n="188">sobriis nil nimium, nil causa ruinae.</l>
+</lg>
+<lg>
+<l n="189">Tu qui nos transgrederis per iter anhelum,</l>
+<l n="190">qui tantis inediis transvolas ad coelum,</l>
+<l n="191">o quantum te proterit quo pressus es praelum?</l>
+<l n="192">Patenter hoc praedicat pellis pingue velum."</l>
+</lg>
+<lg>
+<l n="193">Z. - "Homo, juste judices hominem eventus,</l>
+<l n="194">me inflavit obiter bue tendentem ventus,</l>
+<l n="195">et sum pingui sileris homo corpulentus,</l>
+<l n="196">inde tumet facies, venter est distentus.</l>
+</lg>
+<lg>
+<l n="197">Nescio quae haereat mihi crassitudo,</l>
+<l n="198">de pane furfureo, de pulmento crudo,</l>
+<l n="199">qui labore manuum jugiter desudo,</l>
+<l n="200">qui quietem excreo, qui ludum excludo."</l>
+</lg>
+<lg>
+<l n="201">M. - "Morbo corpulentiae quam excusas, cedo</l>
+<l n="202">te teneri taliter; nec nego, nec credo;</l>
+<l n="203">sed admiror caeteris unde sit pinguedo,</l>
+<l n="204">cum sit labor virium perditor et praedo.</l>
+</lg>
+<lg>
+<l n="205">Quatuor sunt facies plurimis tuorum,</l>
+<l n="206">ventres, genae, latera, renes, tumor horum,</l>
+<l n="207">loquor id ad libitum lege laicorum,</l>
+<l n="208">buxi esse poterit nomen plurimorum."</l>
+</lg>
+<lg>
+<l n="209">Z. - "Irridere miserum vetuit paganus;</l>
+<l n="210">nobis quis miserior? Nemo subsolanus;</l>
+<l n="211">is aeger, is aegrior, nemo fere sanus,</l>
+<l n="212">sic nos agit ordinis rigor inhumanus.</l>
+</lg>
+<lg>
+<l n="213">Pastus raro placidus semper ad horrorem,</l>
+<l n="214">et morbus inedia, nutriens pallorem;</l>
+<l n="215">ex malis humoribus conflant hunc tumorem,</l>
+<l n="216">mirum est nos vivere contra vitae morem."</l>
+</lg>
+<lg>
+<l n="217">M. - "Si novi discernere mundum ab inmundo,</l>
+<l n="218">quod effundis vanum est, verum quod refundo;</l>
+<l n="219">novi quid significet in vaso faecundo,</l>
+<l n="220">sub pulmento latitans veritas in fundo.</l>
+</lg>
+<lg>
+<l n="221">Placida satietas placans convivantes,</l>
+<l n="222">et succi furfurei ciphi scintillantes,</l>
+<l n="223">carnis nos pinguedine faciunt pregnantes,</l>
+<l n="224">morbum et inediam procul hinc explantes."</l>
+</lg>
+<lg>
+<l n="225">Z. - "Nos reos ne judices, ne fias blasphemus,</l>
+<l n="226">in te Jhesum impetit caecus Nichodemus;</l>
+<l n="227">vos grana, nos paleas, bibimus, prandemus,</l>
+<l n="228">onus et non honor est quod nos sustinemus.</l>
+</lg>
+<lg>
+<l n="229">Panibus lapideis, potui sentinae,</l>
+<l n="230">pulmentis insipidis, quod festum affine?</l>
+<l n="231">Quae hinc ex lateribus pendeant arvinae?</l>
+<l n="232">Si probasses saperes, o frater Maurine.'</l>
+</lg>
+<lg>
+<l n="233">M. - "Pulvis pigmentarii caseus effectus,</l>
+<l n="234">lacti, hei! Bis oleo confervet injectus,</l>
+<l n="235">fit electuarium cibus sic confectus,</l>
+<l n="236">inde qui vos onerat tumor est collectus.</l>
+</lg>
+<lg>
+<l n="237">Vi Bacchi et Cereris vos intumuistis,</l>
+<l n="238">cum medulla tritici ciphis euphonistis,</l>
+<l n="239">apum alveariis et butyri cistis,</l>
+<l n="240">lacte, sero, caseo, singulis admixtis;</l>
+<l n="241">nec pisces sed piscium ossa devovistis,</l>
+<l n="242">et pulmento Ysaac non semel assistis,</l>
+<l n="243">vel fessus itinere, vel morbo subtristis;</l>
+<l n="244">tali zelo, Zoile, viges et subsistis,</l>
+<l n="245">granis et non paleis, fructu non aristis,</l>
+<l n="246">latent haec et reliqua tecta sagis istis."</l>
+</lg>
+<lg>
+<l n="247">Z. - "Sol petit Oceanum, nos invitat meta</l>
+<l n="248">indulgendum genio, monuit poeta</l>
+<l n="249">nulla est durabile res irrequieta,</l>
+<l n="250">est absque levamine nulla lex decreta.</l>
+</lg>
+<lg>
+<l n="251">Litem in concordiam mutuo mutemus,</l>
+<l n="252">nos et vos levamine pariter egemus;</l>
+<l n="253">utrumque navigium rectus agit remus,</l>
+<l n="254">aeque dignos monachos habent urbs et nemus."</l>
+</lg>
+<lg>
+<l n="255">A. - Simplicis et callidi sic sedata lite,</l>
+<l n="256">dignam, inquam, vivitis vitam, coenobitae,</l>
+<l n="257">digna est diversitas utriusque vitae,</l>
+<l n="258">estis ambo palmites in aeterna vitae.</l>
+</lg>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
