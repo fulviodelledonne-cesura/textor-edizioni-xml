@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Epithalamium</title>
+    <author>Laurentius Corvinus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-29">Generato da Textor 3.0.2 il 2026-12-29</date>
+    <idno type="URI">https://www.cesura.info/textor/tll-corvinus-epithalamium</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="tll-corvinus-epithalamium">The Latin Library, Epithalamium, https://www.thelatinlibrary.com/corvinus2.html.    <ref target="https://www.thelatinlibrary.com/corvinus2.html"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Epitalamio in distici elegiaci di Laurentius Corvinus.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo è ripreso dalla pagina della Latin Library <ref target="https://www.thelatinlibrary.com/corvinus2.html">https://www.thelatinlibrary.com/corvinus2.html</ref>, che non indica l’edizione da cui il testo deriva. Non ha apparato critico. Si riproduce soltanto il testo latino con le divisioni della pagina, conservandone grafia e numerazione; sono omessi titoli, indici, note e avvertenze moderni.</p>
+<p>Edizione di riferimento: The Latin Library, <hi rend="italic">Epithalamium</hi>, https://www.thelatinlibrary.com/corvinus2.html.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<lg>
+<l n="1">Edite Cesarea, Rex magne, propagine et ingens</l>
+<l n="2">Stemmate de veteri nobilitatis honos,</l>
+<l n="3">Cuius ad excelsi solii sapientia dextram</l>
+<l n="4">Robur et ad levam cum bonitate sedent,</l>
+<l n="5">Erigone ante oculos niveo stat fortis amictu</l>
+<l n="6">Olim te superis impositura plagis.</l>
+<l n="7">Ingenio quamvis hebeti sum, frigore durus</l>
+<l n="8">Slesiaco et sensus obriguere mei,</l>
+<l n="9">Nostra Ariadneae nam Slesia adacta coronae</l>
+<l n="10">Sub Septem gemino mersa Trione iacet.</l>
+<l n="11">Nec mihi in Ausoniis unquam studuissc palaestris</l>
+<l n="12">Non Helicona sacrum scandere sorte datum est;</l>
+<l n="13">Te licet augusta deceat gravitate verendum</l>
+<l n="14">Aurea Maeonia barbitos acta manu;</l>
+<l n="15">Me tamen alma tuo radians in pectore virtus</l>
+<l n="16">Impulit exiguae tendere plectra lyrae,</l>
+<l n="17">Quam mihi Palladia pius ista Phoebus in urbe</l>
+<l n="18">Compactam fidibus praebuit imparibus</l>
+<l n="19">Cum tibi clivosi stabilis moderator Olympi</l>
+<l n="20">Sarmaticae gentis contulit imperium,</l>
+<l n="21">Gentis Martigenae, quae quondam fida Quirino</l>
+<l n="22">Strenuaque Evandri tempore regis erat,</l>
+<l n="23">Gentis, quae fato profugi de sanguine claro</l>
+<l n="24">Principium traxit praesidis Ausonii,</l>
+<l n="25">Cum modo nulla tibi sit successura virilis</l>
+<l n="26">Proles, virtutem et sceptrum habitura tuum,</l>
+<l n="27">Venit Iapygiae laeta telluris: ab ora</l>
+<l n="28">Praestanti in thalamos virgo pudore tuos.</l>
+<l n="29">Venit et ipsa tuae longaeva ab origine gentis</l>
+<l n="30">Augeat ut prisce nobilitatis opus.</l>
+<l n="31">Et velut Evandri nomen venerabile regis</l>
+<l n="32">Denotat insignem cum bonitate virum:</l>
+<l n="33">Sic regina Bona est praeclarum nomen adepta</l>
+<l n="34">Congrua cumque suis nomina rebus habet.</l>
+<l n="35">Omnibus Arctois longe praelata puellis</l>
+<l n="36">Ingenio, eloquio, moribus atque fide.</l>
+<l n="37">Splendidior tanto faciem, quanto aurea Phoebe</l>
+<l n="38">Ignibus effulget clarior aethereis.</l>
+<l n="39">Lucifer Eois et quanto lotus in undis</l>
+<l n="40">Cetera candidior quam nitet astra poli.</l>
+<l n="41">Cui Venus egregios oculorum inflavit honores</l>
+<l n="42">Fulgidus atque animum Iuppiter ingenuum:</l>
+<l n="43">Et licet ante tuam Tritonia Pallas in urbem</l>
+<l n="44">Venit ab Arctois Marte fugata plagis,</l>
+<l n="45">Et pulchram sapiens in ea sibi condidit arcem</l>
+<l n="46">Cirrheum temnens Phoebus Apollo iugum,</l>
+<l n="47">Quasque prius Rhodope sinuosus et audiit Hebrus</l>
+<l n="48">Nunc audit Musas Vistula dulcisonas;</l>
+<l n="49">Pegasides tamen haec, quas possidet Itala tellus</l>
+<l n="50">Infert gymnasio sponsa venusta tuo.</l>
+<l n="51">Sic quas quondam habuit tellus Memphitica et omnis</l>
+<l n="52">Graecia, nunc retinet Sarmatia dives opes,</l>
+<l n="53">Quae longe exsuperant aurum omne quod Arcades Ursae</l>
+<l n="54">Axis et oppositus vesper et ortus habent.</l>
+<l n="55">Prima etiam docte signant fundamina Crocae</l>
+<l n="56">Haec loca Pierio grata fuisse choro.</l>
+<l n="57">Arce sub hac celsa rupes cava pandit hiatum</l>
+<l n="58">Immensum, laterum brachia bina rigent.</l>
+<l n="59">Intus acuta silex roroque simillima tofo</l>
+<l n="60">In testudineum cedit abesa specum</l>
+<l n="61">Caecus et in latebris sedet error, tecta putares</l>
+<l n="62">Unde per insuetum Daedalus ibat iter;</l>
+<l n="63">Hic se condiderat draco saevus, acerba colono</l>
+<l n="64">Pestis et admoto maximus hostis agro.</l>
+<l n="65">Haec ubi militibus Gracci est ad inhospita ventum</l>
+<l n="66">Occupat hirsutus culmina summa frutex.</l>
+<l n="67">Quae pulchrae Dryades Satyri et coluere petulci</l>
+<l n="68">Istula quasque suo Naiades amne fovet,</l>
+<l n="69">Hic ubi Cracovia est stabat densissima dumis</l>
+<l n="70">Silva bisontinis dulce cubile feris.</l>
+<l n="71">Sorte aderat medica grandaevus in arte colonus,</l>
+<l n="72">Cui dederat doctum curva senecta caput;</l>
+<l n="73">Is pecudum spolia ignifero cum sulphure miscens</l>
+<l n="74">Illa venenosae praebet edenda ferae;</l>
+<l n="75">Ignoscunt fibrae, nimius calor intima siccat</l>
+<l n="76">Viscera, flumineae saepe bibuntur aquae,</l>
+<l n="77">Quoque magis potant sitiunt magis ora liquores</l>
+<l n="78">Dum tumor in bibulam pergis aquose cutem.</l>
+<l n="79">Impatiens gelidi laticis moribunda dehiscit</l>
+<l n="80">Hydra et cum tumido vita fluore fugit.</l>
+<l n="81">Hinc sibi montano princeps in culmine sedem</l>
+<l n="82">Adque pedem rupis moenia prima locat.</l>
+<l n="83">A duce munifico capit urbs haec regia nomen,</l>
+<l n="84">Viveret ut multos Graccus in orbe dies,</l>
+<l n="85">Convolat ingenti Phoebeius ales acervo</l>
+<l n="86">Ad putridas magna garrulitate dapes,</l>
+<l n="87">Cuius ab assiduo fertur clamore, futurum</l>
+<l n="88">Cracovia auspicium sedis Apollineae.</l>
+<l n="89">Cui tua Romuleam non abs ratione Minervam</l>
+<l n="90">Nunc tulit a Latio sponsa profecta solo.</l>
+<l n="91">Sic non fortuito nec casu contigit ullo,</l>
+<l n="92">Sed tibi connubium hoc fata dedere deum;</l>
+<l n="93">Quod stabile efficiat pater optimus aetheris alti</l>
+<l n="94">Qui geminos uno firmat in axe polos.</l>
+<l n="95">Et te mellifluo caeli cum rore vigoret</l>
+<l n="96">Fecundetque tori claustra pudica tui,</l>
+<l n="97">Ut sis magnifici et generosi sanguinis auctor</l>
+<l n="98">Inque tua vivat posteritate genus.</l>
+<l n="99">Splendida te faciat coniunx cum prole parentem</l>
+<l n="100">Auctura populi regna superba tui,</l>
+<l n="101">Strenua fulmineo quae sit cum Marte, profanas</l>
+<l n="102">Eversura tuas, perfide Mosce, domos.</l>
+<l n="103">Illustresque tua veniant de prole nepotes,</l>
+<l n="104">Qui Scythiae gentes Massagetasque regant.</l>
+<l n="105">Et dicione sua Maeotica Cymmeriorum</l>
+<l n="106">Regna premant tenebris obsita perpetuis.</l>
+<l n="107">Sic tua progenies regnum fortissime et altum</l>
+<l n="108">Nomen, perdurent tempus in omne tuum.</l>
+<l n="109">Nec ruat in praeceps tua magni gloria regni</l>
+<l n="110">Istula Danubias donec inundat aquas.</l>
+</lg>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
