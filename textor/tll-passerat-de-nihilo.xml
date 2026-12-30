@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Nihil (poema ad Erricum Memmium)</title>
+    <author>Ioannes Passeratius</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-30">Generato da Textor 3.0.2 il 2026-12-30</date>
+    <idno type="URI">https://www.cesura.info/textor/tll-passerat-de-nihilo</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="tll-passerat-de-nihilo">The Latin Library, Nihil (poema ad Erricum Memmium), https://www.thelatinlibrary.com/passerat.html.    <ref target="https://www.thelatinlibrary.com/passerat.html"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Poemetto paradossale di Jean Passerat sul Nulla, indirizzato a Henri de Mesmes.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo è ripreso dalla pagina della Latin Library <ref target="https://www.thelatinlibrary.com/passerat.html">https://www.thelatinlibrary.com/passerat.html</ref>, che non indica l’edizione da cui il testo deriva. Non ha apparato critico. Si riproduce soltanto il testo latino con le divisioni della pagina, conservandone grafia e numerazione; sono omessi titoli, indici, note e avvertenze moderni.</p>
+<p>Edizione di riferimento: The Latin Library, <hi rend="italic">Nihil (poema ad Erricum Memmium)</hi>, https://www.thelatinlibrary.com/passerat.html.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<lg>
+<l n="1">Janus adest, festae poscunt sua dona kalendae.</l>
+<l n="2">munus abest festis quod possim offerre kalendis.</l>
+<l n="3">siccine Castalius nobis exaruit humor?</l>
+<l n="4">usque adeo ingenii nostri est exhausta facultas,</l>
+<l n="5">immunem ut uideat redeuntis ianitor anni?</l>
+<l n="6">quod nusquam est, potius noua per uestigia quaeram.</l>
+<l n="7">Ecce autem partes dum sese uersat in omnes</l>
+<l n="8">inuenit mea Musa NIHIL, ne despice munus.</l>
+<l n="9">nam NIHIL est gemmis, NIHILest pretiosius auro.</l>
+<l n="10">huc animum, huc igitur uultus aduerte benignos:</l>
+<l n="11">res noua narratur quae nulli audita priorum,</l>
+<l n="12">Ausonii et Graii dixerunt caetera uates,</l>
+<l n="13">Ausoniae indictum NIHIL est Graecaeque Camoenae.</l>
+<l n="14">E caelo quacunque Ceres sua prospicit arua,</l>
+<l n="15">aut genitor liquidis orbem complectitur ulnis</l>
+<l n="16">Oceanus, NIHIL interitus et originis expers.</l>
+<l n="17">Immortale NIHIL, NIHIL omni parte beatum.</l>
+<l n="18">quod si hinc maiestas et uis diuina probatur,</l>
+<l n="19">num quid honore deûm, num quid dignabimur aris?</l>
+<l n="20">conspectu lucis NIHILest iucundius almae,</l>
+<l n="21">uere NIHIL, NIHIL irriguo formosius horto,</l>
+<l n="22">floridius pratis, Zephyri clementius aura;</l>
+<l n="23">in bello sanctum NIHIL est, Martisque tumultu:</l>
+<l n="24">justum in pace NIHIL, NIHIL est in foedere tutum.</l>
+<l n="25">felix cui NIHIL est, (fuerat haec uota Tibullo)</l>
+<l n="26">non timet insidias: fures, incendia temnit:</l>
+<l n="27">sollicitas sequitur nullo sub iudice lites.</l>
+<l n="28">ille ipse inuictis qui subiicit omnia fatis</l>
+<l n="29">Zenonis sapiens, NIHIL admiratur et optat.</l>
+<l n="30">Socratici gregis fuit ista scientia quondam,</l>
+<l n="31">scire NIHIL, studio cui nunc imcumbitur uni.</l>
+<l n="32">nec quicquam in ludo mauult didicisse juuentus,</l>
+<l n="33">ad magnas quia ducit opes, et culmen honorum.</l>
+<l n="34">nosce NIHIL, nosces fertur quod Pythagoreae</l>
+<l n="35">grano haerere fabae, cui uox adiuncta negantis.</l>
+<l n="36">multi Mercurius freti duce uiscera terrae</l>
+<l n="37">pura liquefaciunt simul, et patrimonia miscent,</l>
+<l n="38">arcano instantes operi, et carbonibus atris,</l>
+<l n="39">qui tantum exhausti damnis, fractique labore,</l>
+<l n="40">inueniunt atque inuentum NIHIL usque requirunt,</l>
+<l n="41">hoc dimetiri non ulla decempeda possit:</l>
+<l n="42">nec numeret Libycae numerum qui callet arenae:</l>
+<l n="43">et Phoebo ignotum NIHIL NIHIL altius astris.</l>
+<l n="44">tuque, tibi licet eximium sit mentis acumen,</l>
+<l n="45">omnem in naturam penetrans, et in abdita rerum,</l>
+<l n="46">pace tua, Memmi, NIHIL ignorare uideris.</l>
+<l n="47">sole tamen NIHIL est, et puro clarius igne.</l>
+<l n="48">tange NIHIL, dicesque NIHIL sine corpore tangi.</l>
+<l n="49">cerne NIHIL, cerni dices NIHIL absque colore.</l>
+<l n="50">surdum audit loquiturque NIHIL sine uoce, uolatque</l>
+<l n="51">absque ope pennarum, et graditur sine cruribus ullis.</l>
+<l n="52">absque loce motuque NIHIL per inane uagatur.</l>
+<l n="53">humano generi utilius NIHIL arte medendi.</l>
+<l n="54">ne rhombos igitur, neu Thessala murmura tentet</l>
+<l n="55">Idalia uacuum traiectus arundina pectus,</l>
+<l n="56">neu legat Idaeo Dictaeum in uertice gramen.</l>
+<l n="57">uulneribus saeui NIHIL auxiliatur amoris.</l>
+<l n="58">uexerit et quempis trans moestas portitor undas,</l>
+<l n="59">ad superas imo NIHIL hunc reuocabit ab oreo.</l>
+<l n="60">inferni NIHIL inflectit praecordia regis,</l>
+<l n="61">parcarumque colos, et inexorabile pensum.</l>
+<l n="62">obruta Phlegraeis campis Titania pubes</l>
+<l n="63">fulmineo sensit NIHIL esse potentius ictu:</l>
+<l n="64">porrigitur magni NIHIL extra moenia mundi:</l>
+<l n="65">diique NIHIL metuunt.  quid longo carmine plura</l>
+<l n="66">commemorem?  uirtute NIHIL praestantius ipsa,</l>
+<l n="67">splendidius NIHIL est; NIHIL est Ioue denique maius.</l>
+<l n="68">sed tempus finem argutis imponere nugis:</l>
+<l n="69">ne tibi si multa laudem mea carmina charta,</l>
+<l n="70">de NIHILO NIHILI pariant fastidia uersus.</l>
+</lg>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
