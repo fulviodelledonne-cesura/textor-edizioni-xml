@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>De Wilhelmo Thellio elegia</title>
+    <author>Johannes Fabricius Montanus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-30">Generato da Textor 3.0.2 il 2026-12-30</date>
+    <idno type="URI">https://www.cesura.info/textor/tll-montanus-de-wilhelmo-thellio</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="tll-montanus-de-wilhelmo-thellio">The Latin Library, De Wilhelmo Thellio elegia, https://www.thelatinlibrary.com/montanus.html.    <ref target="https://www.thelatinlibrary.com/montanus.html"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Elegia di Johannes Fabricius Montanus su Guglielmo Tell.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo è ripreso dalla pagina della Latin Library <ref target="https://www.thelatinlibrary.com/montanus.html">https://www.thelatinlibrary.com/montanus.html</ref>, che non indica l’edizione da cui il testo deriva. Non ha apparato critico. Si riproduce soltanto il testo latino con le divisioni della pagina, conservandone grafia e numerazione; sono omessi titoli, indici, note e avvertenze moderni.</p>
+<p>Edizione di riferimento: The Latin Library, <hi rend="italic">De Wilhelmo Thellio elegia</hi>, https://www.thelatinlibrary.com/montanus.html.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<lg>
+<l n="1">Helvetiae celebris pietate Rodolphus alumnus</l>
+<l n="2">principis Hapsburga nomen ab arce tulit.</l>
+<l n="3">cuius in acclivi sita vertice saxa vetusta,</l>
+<l n="4">despiciunt ripas Ara propinque tuas.</l>
+<l n="5">imperii postquam sed Caesar adeptus habenas</l>
+<l n="6">ex humili meruit sceptra tenere loco,</l>
+<l n="7">haud illum puduit manifesto teste fateri,</l>
+<l n="8">deberi meritis, urbs Tigurina, tuis.</l>
+<l n="9">vindice qua toties pepulisset finibus hostes,</l>
+<l n="10">ipse quibus impar Marte futurus erat.</l>
+<l n="11">cuius et auspiciis duxisset et aere cohortes,</l>
+<l n="12">cum caperet regni tradita sceptra novi.</l>
+<l n="13">hinc te divitiis, amplis et honoribus auxit,</l>
+<l n="14">militiaeque tibi splendida signa dedit.</l>
+<l n="15">insuper Helvetios alios sibi foedere iunxit,</l>
+<l n="16">Martia quos acres norat ad arma viros.</l>
+<l n="17">quorum saepe fidem laudavit, et ardua facta,</l>
+<l n="18">aspera cum ferro res peragenda fuit.</l>
+<l n="19">Caesar at hinc postquam superas concessit ad oras,</l>
+<l n="20">perdidit iniustos fraude subacta viros.</l>
+<l n="21">iussa tributa quibus, et vectigalia solvit,</l>
+<l n="22">et largas dempto fine pependit opes.</l>
+<l n="23">corpora quin dominis obnoxia facta tyrannis</l>
+<l n="24">pondere servitii succubuere gravi.</l>
+<l n="25">iamque aliquis solito subigens bove rura colonus</l>
+<l n="26">occidit, et proprio sanguine tinxit humum.</l>
+<l n="27">saepe latrociniis, et iniqui praesidis astu,</l>
+<l n="28">cives in mediis occubuere viis.</l>
+<l n="29">ex stabulis armenta rapi, sua tecta cremari</l>
+<l n="30">flevit, et ereptos rustica turba lares,</l>
+<l n="31">utque maritorum pollutos caede penates,</l>
+<l n="32">ut taceam foedi crimen adulterii.</l>
+<l n="33">invitis quoties vis est illata puellis</l>
+<l n="34">et matris frustra virgo occupavit opem?</l>
+<l n="35">hic fuit Helvetiae status: haec quibus aspera visa</l>
+<l n="36">forma, quibus cordi iusque piumque fuit,</l>
+<l n="37">supplicium vel morte luunt, vel carcere pendunt,</l>
+<l n="38">sunt quibus exilii poena parata fuit.</l>
+<l n="39">sed cum pressa malis virtus humana fatiscit,</l>
+<l n="40">auxilio praesens tunc solet esse Deus.</l>
+<l n="41">impia Grisleri fugiunt quem facta tyranni,</l>
+<l n="42">(nam fuit Helvetia praeses et ipse soli?)</l>
+<l n="43">arboris a viridi suspensum fronde galerum</l>
+<l n="44">a populo voluit praetereuntque coli.</l>
+<l n="45">iamque frequens illum vulgus, formidine poenae,</l>
+<l n="46">fama refert flexo praeteriisse genu.</l>
+<l n="47">Thellius 'una Deo debetur gloria' dixit:</l>
+<l n="48">'pileus arcendis imbribus aptus erit.'</l>
+<l n="49">intumuit praeses, totusque in imagine poenae,</l>
+<l n="50">'perfidiae pretium filius' (inquit) 'erit.'</l>
+<l n="51">dixerat: expediunt famuli mox iussa tyranni.</l>
+<l n="52">proh scelus: insanum non timuere nefas.</l>
+<l n="53">ducitur hinc teneris vinctus post terga lacertis</l>
+<l n="54">filius, et patrios sistitur ante pedes.</l>
+<l n="55">praeses ait: 'toto memorabile nomen in orbe</l>
+<l n="56">arte sagittandi nuper adeptus habes,</l>
+<l n="57">utque puto gestas ferientes cuncta sagittas,</l>
+<l n="58">figis et in iusso qualibet arte loco.</l>
+<l n="59">si quid habent igitur vulgi praeconia veri,</l>
+<l n="60">et potes: eia age, nunc experiare licet.</l>
+<l n="61">natus ab adversi sistetur robore trunci,</l>
+<l n="62">(non procul in molli gramine truncus erat)</l>
+<l n="63">eius et in capitis ponetur vertice pomum.</l>
+<l n="64">quod feries telis ingeniose tuis.' -</l>
+<l n="65">Thellius imperio stupuit non secius isto,</l>
+<l n="66">quam si membra sibi diripienda forent.</l>
+<l n="67">nec mirum: sceleris mentem perstrinxit imago,</l>
+<l n="68">omnis et in nato cura paterna stetit.</l>
+<l n="69">quid faceret? rigidum tentat mollire tyrannum</l>
+<l n="70">paucaque pro nato verba rogantis ait.</l>
+<l n="71">praeses ait contra: 'sic sic dabis improbe poenas,</l>
+<l n="72">discet ab exemplo cetera turba tuo.'</l>
+<l n="73">nec mora, frondenti signatur limite meta,</l>
+<l n="74">est et uterque suum iussus adire locum.</l>
+<l n="75">digressurus erat, parvo prius oscula nato</l>
+<l n="76">dat pater, et lacrimis immaduere genae.</l>
+<l n="77">scena theatrali densatur plurima circo:</l>
+<l n="78">quisquis adest (tacito sed tamen ore) favet.</l>
+<l n="79">stat puer et largis humectas flectibus ora,</l>
+<l n="80">impediunt teneras vincula dura manus,</l>
+<l n="81">sed pater imperio quod erat parere necesse,</l>
+<l n="82">promit de pharetra spicula bina sua.</l>
+<l n="83">altera post tergum medio thorace recondit,</l>
+<l n="84">allatura tibi, saeve tyranne, necem.</l>
+<l n="85">temperat adducto missurus at altera nervo:</l>
+<l n="86">iam spes in puero nulla salutis erat.</l>
+<l n="87">haud mora, per medium malum pennata sagitta</l>
+<l n="88">quaerit iter: patitur vulnera nulla puer.</l>
+<l n="89">scena favet, novitate rei commota, sed irae</l>
+<l n="90">non posuit praeses fulmina saeva suae.</l>
+<l n="91">'experiar' dixit 'quid et haec sibi tela secunda</l>
+<l n="92">(viderat a tergo tela reposta) velint.' -</l>
+<l n="93">'ipse peremissem si natum' Thellius inquit</l>
+<l n="94">'exitio fuerant illa parata tuo.' -</l>
+<l n="95">dixerat: et constat non haec impune locutum,</l>
+<l n="96">vincla per astrictas sentit adacta manus.</l>
+<l n="97">impositusque rati, periturus carcere fertur,</l>
+<l n="98">perque Lucernatum stagna vehendus erat.</l>
+<l n="99">colligitur subito ventis surgentibus imber,</l>
+<l n="100">et rapit instabilem per vada caeca ratem.</l>
+<l n="101">iamque fatigatis humero sub utroque lacertis</l>
+<l n="102">navita, sollicitum deficit inter opus.</l>
+<l n="103">praeses in ambiguo quid nam iubeatve petatve,</l>
+<l n="104">namque laborantis pars quoque puppis erat.</l>
+<l n="105">'si quis adest' clamat 'navis sibi sumat habenas.'</l>
+<l n="106">qui tamen id posset Thellius unus erat.</l>
+<l n="107">'vincla tibi dementur' ait, 'nos eripe leto,</l>
+<l n="108">si modo nobiscum non tibi vile mori.'</l>
+<l n="109">redditus ipse sibi clavo subit: altera caelo</l>
+<l n="110">exhibita facies coeperat ire die.</l>
+<l n="111">est scopulus, premit unda latus: pars plurima summis</l>
+<l n="112">extat aquis: illuc Thellius ire parat.</l>
+<l n="113">quo simul ac venit saltum dedit: ipsa carina</l>
+<l n="114">icta per immensa concita fertur aquas.</l>
+<l n="115">nec mora longa fuit, terrae fortissimus heros</l>
+<l n="116">sistitur, et quid agat resque locusque docent.</l>
+<l n="117">convocat ausuros patriae succurrere, quorum</l>
+<l n="118">pectora non dubia noverat ante fide.</l>
+<l n="119">qui coeunt, feriuntque datae rata foedera dextrae,</l>
+<l n="120">inque vicem sibi dant accipiuntque fidem.</l>
+<l n="121">post etiam praeses portuque domoque receptus.</l>
+<l n="122">tandem qua meruit morte perire, perit.</l>
+<l n="123">sic Deus iniusti vindex, sic arbiter aequi,</l>
+<l n="124">Helvetiam merita caede piavit humum,</l>
+<l n="125">sic bona pacato rediit concordia vultu,</l>
+<l n="126">indigenis sic sunt reddita sceptra viris,</l>
+<l n="127">qui nunc unanimes rerum moderantur habenas</l>
+<l n="128">et domito passim nomen ab hoste ferunt.</l>
+</lg>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
