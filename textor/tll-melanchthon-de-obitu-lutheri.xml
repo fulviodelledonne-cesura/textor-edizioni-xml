@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>De obitu Martini Lutheri</title>
+    <author ref="https://www.wikidata.org/wiki/Q76325 https://viaf.org/viaf/76319978 https://portail.biblissima.fr/ark:/43093/pdata232969c4b76c4e045dfa12579ec301def68bd2c3">Philippus Melanchthon</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-30">Generato da Textor 3.0.2 il 2026-12-30</date>
+    <idno type="URI">https://www.cesura.info/textor/tll-melanchthon-de-obitu-lutheri</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="tll-melanchthon-de-obitu-lutheri">The Latin Library, De obitu Martini Lutheri, https://www.thelatinlibrary.com/melanchthon/obitu.html.    <ref target="https://www.thelatinlibrary.com/melanchthon/obitu.html"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Annuncio della morte di Lutero dato da Melantone agli studenti di Wittenberg nel 1546; contiene in tedesco l’ultima preghiera di Lutero.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo è ripreso dalla pagina della Latin Library <ref target="https://www.thelatinlibrary.com/melanchthon/obitu.html">https://www.thelatinlibrary.com/melanchthon/obitu.html</ref>, che non indica l’edizione da cui il testo deriva. Non ha apparato critico. Si riproduce soltanto il testo latino con le divisioni della pagina, conservandone grafia e numerazione; sono omessi titoli, indici, note e avvertenze moderni.</p>
+<p>Edizione di riferimento: The Latin Library, <hi rend="italic">De obitu Martini Lutheri</hi>, https://www.thelatinlibrary.com/melanchthon/obitu.html.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<p n="1">Haec sequentia D. Philippus Melanthon hora nona ante prandium, cum convenissemus ad auscultationem epistolae Pauli ad Romanos, publice recitavit, commemorans, se hoc ex consilio aliorum dominorum facere, eam ob causam, ut nos admoniti de rei veritate, -- quia scirent multas fabellas hinc inde de morte Lutheri vagaturas esse - figmenta illa sparsa non amplecteremur.</p>
+<p n="2">Optimi adolescentes!</p>
+<p n="3">Scitis nos suscepisse enarrare grammaticam explicationem epistolae ad Romanos, in qua continetur vera doctrina de filio Dei, quam Deus singulari beneficio hoc tempore nobis per reverendum patrem et praeceptorem nostrum amantissimum, doctorem Martinum Lutherum patefecit.</p>
+<p n="4">Verum hodierno die tam tristia huc sunt scripta, quae ita auxerunt dolorem meum, ut nesciam, an possim posthac in hisce scholasticalibus pergere. Haec autem consilio aliorum dominorum ideo volo vobis commemorare, ut sciatis, quo modo res vere se habeat, ne vel ipsi falsa de hoc casu spargatis, neve aliis fabellis hinc inde -- ut solet fieri -- sparsis fidem habeatis.</p>
+<p n="5">Die Mercurii, qui fuit XVII. Februarii, dominus doctor paulo ante coenam coepit laborare morbo usitato, nempe oppressione humorum in orificio ventriculi, -- quo memini hic quoque eum aliquoties laborare. Hic morbus post cenam recurrit, quo cum conflictaretur, petivit secessum in cubiculum proximum, atque ibi duas prope horas decubuit, donec dolores crescerent. Et cum doctor Ionas in eodem cubiculo una dormiret, dominus D. Martinus eum vocavit et excitavit, iussitque, ut surgeret et curaret, ut paedagogus liberorum Ambrosius calefaceret conclave; in quod cum ingressus esset, mox eo venit illustris comes Albertus de Mansfeld una cum coniuge et multi alii, quorum nomina hisce litteris propter festinationem non sunt expressa. tandem, ubi finem vitae adesse sensit, ante horam quartam sequentis .XVIII. Februarii, commendavit sese Deo hac precatione:</p>
+<p n="6">´Mein himlischer vater! Ewiger barmherziger Gott! Du hast mir deinen lieben sohn, unsern herrn Jhesum Christum offenbart; den hab ich gelert, den hab ich bekannt, den liebe ich und den ere ich f¸r meinen lieben heiland und erl–ser, welchen die gottlosen verfolgen, schenden und schelten. Nimm meine seele zu dir!ª</p>
+<p n="7">In dem reth er die drey mal: ´in manus tuas commendo spiritum meum. Redemisti me, Deus veritatis. Also hat Gott die Welt geliebtª etc.</p>
+<p n="8">His precibus aliquoties ingeminatis a Deo in aeternam scholam et in aeterna gaudia evocatus est, in qua fruitur consuetudine patris, filii, spiritus sancti, omnium prophetarum et apostolorum.</p>
+<p n="9">Ah, obiit auriga et currus Israel, qui rexit ecclesiam in hac ultima senecta mundi! Neque enim humana sagacitate deprehensa est doctrina de remissione peccatorum et de fiducia filii Dei, sed a Deo per hunc virum patefacta, quem etiam a Deo excitatum vidimus fuisse.</p>
+<p n="10">Amemus igitur huius viri memoriam et genus doctrinae ab ipso traditum et simus modestiores, et consideremus ingentes calamitates et mutationes magnas, quae hunc casum sunt secuturae.</p>
+<p n="11">Te, fili Dei, crucifixe pro nobis et resuscitate Emmanuel, oro, ut ecclesiam tuam regas, serves et defendas!</p>
+<p n="12">Amen!</p>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
