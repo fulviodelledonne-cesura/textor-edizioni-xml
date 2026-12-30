@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Alcyon, sive de transformatione</title>
+    <author ref="https://www.mirabileweb.it/author/augustinus-datus-senensis-n-1420-m-8-4-1478-author/22818 https://www.wikidata.org/wiki/Q5659931 https://viaf.org/viaf/51842162 https://portail.biblissima.fr/ark:/43093/pdata5fba388e03cf56cf8d17e11e47e67b3a579ec0c0">Augustinus Datus Senensis</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-30">Generato da Textor 3.0.2 il 2026-12-30</date>
+    <idno type="URI">https://www.cesura.info/textor/wsla-dati-alcyon</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="wsla-luciani-opera">Luciani Samosatensis opera, quae quidem extant, omnia, a Graeco sermone in Latinum conuersa (secondo l’indicazione di Wikisource).    <ref target="https://la.wikisource.org/wiki/Alcyon%2C_sive_de_transformatione"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Traduzione latina del senese Agostino Dati del breve dialogo pseudo-lucianeo Alcione, nel quale Socrate e Cherefonte, udito il canto dell’alcione, discutono della metamorfosi di Alcione in uccello e della potenza divina, che rende possibile ciò che all’uomo sembra impossibile.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Si riproduce il testo latino pubblicato su Wikisource, trascritto da una raccolta cinquecentesca di traduzioni latine di Luciano; i numeri di pagina dell’edizione sono indicati con &lt;pb&gt;. Fonte: Wikisource latina, «Alcyon, sive de transformatione» (<a href="https://la.wikisource.org/wiki/Alcyon%2C_sive_de_transformatione">https://la.wikisource.org/wiki/Alcyon%2C_sive_de_transformatione</a>), testo distribuito con licenza Creative Commons Attribuzione – Condividi allo stesso modo 4.0 (CC BY-SA 4.0). Sono state omesse le note e i materiali aggiunti dai curatori di Wikisource.</p>
+<p>Edizione di riferimento: <hi rend="italic">Luciani Samosatensis opera, quae quidem extant, omnia, a Graeco sermone in Latinum conuersa</hi> (secondo l’indicazione di Wikisource).</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="pars" n="1">
+<p n="1.1"><pb n="87"/>ALCYON, SIVE DE TRANSFORMATIONE,</p>
+<p n="1.2">Augustino Datho Senensi interprete.</p>
+<p n="1.3">ARGVMENTVM.</p>
+<p n="1.4">In hoc dialogo de potestate diuina disputat Socrates, quod scilicet Deo possibilia sunt omnia, et quod nos illius operum atque effectuum causas intellectu ac ratione consequi non possumus. Esse enim nos, quod ad collationem Dei et rerum aeternarum attinet, pueros, ac veluti cacos. Quod ante Deus multa facile efficiat quae nobis impossibilia uidetur, probat primum a signo sive exemplo tempestatum,quae illius providentia seu administratione ex maximis et turbulentissimis subito in summam tranquillitatem et serenitatem conuertuntur. Item ab incremento et collatione aetatum hominis, cum aeque mirum sit ex puero imbecilli ac paruo uirum tantum et tam fortem fieri. Postremo ab effectu et ui naturae, qua cum Deo longe inferior sit, tamen ea quae nobis ratione scilicet ac sensu omnia metientibus, impossibilia uideri poterant, operantur. Occasio dialogi sumitur a cantu et obiectu Alcedinis : disputationis autem, a fabula quae de transformatione illius narratur.</p>
+<p n="1.5">CHAEREPHON.</p>
+<p n="1.6">QVAE uox insonuit nobis ô Socrates procul a littoribus et promontorio illo? quam iucunda auditu ! quodnam est inquam uocale hoc animal? Nam muta quidem sunt quae in aquis degunt.<lb/>SO. <lb/>Maritima quaedam ales ô Chaerophon, cui Alcyon nomen est, luctuosa admodum, et perquam flebilis: de qua uetus iampride hominibus fabula proditur. Etenim ferunt hanc aliquado mulierem Aeoli Graeci filiam, quem a puella uirum acceperat, studii atque amoris gratia lugere mortuum, Trachinium Ceyca Luciferi Astri pulchri atque honesti patris pulchrum quoque atque honestum filium. Mox uero diuino quodam numine pennis circumfusam, uolucris instar maria circumdare, atque illum perquirere. Caeterum terram omnem peragrans, inuenire haudquaquam potuit. <lb/>CHAER. <lb/>Nunquidnam Alcyon est quod ais? Neque ego unquam ante hanc uocem audieram, at mihi quidem externa quapiam contigit. Lugubrem scilicet perquam uere uocem profundit animal. Cuiusmodi quaeso et hoc est ô Socrates?<lb/>SOC. Non magnum, Chaerephon: at magnum ob coniugalem pietatem a diis accepit honorem. Siquidem in nidulatione istarum auium et Alcyonum quas appellant, dies mundus agit per mediam quoque hiemem tranquillitatis differentis, e quibus est et hodierna praesens nunc in primis. Nonne cernis summa ac superiora maris, quam serenissima? Pacatum autem ac tranquillum omne pelagus,simile denique(ut ita dixerim) speculi?<lb/>CHAE. Recte dicis. uidetur namque hodierna Alcyonis dies. sed et hesterna quoque, talis quaepiam fuit. Sed per deos quaeso,numquid opus est iis fidem adhibere, quae initio habita sunt, ô Socrates, ut uel ex auibus mulieres aliquando effectae sint, uel ex mulieribus aues? Nullo enim pacto tale quippiam uidetur fieri posse. <lb/>SOC. O amice Charephon, uidemur nosquidem et eorumque quae fieri possunt, et eorum quoque quae effici nequeant, tardi atque obtusiores quidam esse iudices. Nam iudicamus nos plane <pb n="88"/>plane pro humanae facultatis uiribus, quae et rerum ignara ac rudis est, et difficile adducitur ut credat, sed et nequaquam perspicaciter intuetur. Itaque compluria nobis et de iis qui facilia sunt, difficilia:et quae consequi possunt, impossiibilia saepe uidentur. Atque id quidem nonnumquam per imperitiam, saepenumero quidem ob quamdam mentium ipsarum infantiam. Omnis namque homo infans utique uidetur esse, vel ultima senectute prouectus: quandoquidem pusillum admodum, ac novellum est vitae tempus ad uniuersum aevum. Quid est igitur ô bone uir, quod ex eiusmodi rebus, possibilesne, an impossibiles sint, dicere <lb/>quippiam possint ii quos deorum ac daemoniorum latent potestates, quibusue <lb/>totius naturae uis incognita est? Meministi ô Chaerephon quanta nudiusdertius <lb/>tempestas extiterit? Nam uel cogitantem quidem tum fulgura illa ac tonitrua, <lb/>tum uentorum incredibiles atque immensas magnitudines, cogitantem inquam <lb/>pauor incessit. uereretur forsitan quispiam uniuersum iamiam ruituram mundi fabricam . <lb/>Porro uero admirabilis quidam tranquillitatis constitutio exorta est, qui ipsa et hactenus perdurauit. Vtrum igitur maius ac difficilius arbitraris esse, eamne serenitatem ex illo vehementissimo turbine ac perturbatione traducere transferreque in tranquillitatem per mundum omnem, an potius <lb/>mulieris formam transfiguratam in auis cuiuspiam speciem conuertere? Etenim <lb/>et pueri nostri quoque huiusmodi aliquid fingere ac formare scientes, limum <lb/>ceramue cum ceperint, facillime ex eadem massa uarias multiplicesque transfigurant formarum naturas. Diuino autem numini, quicum ne minima quidem ex parte nostri facultates conferri debent, perfacilia ac prona haec sunt omnia. Tum mundum omnem quanto teipso maiore putas esse? Dicasne tu?<lb/>CHAE. <lb/>Quis hominum ô Socrates huiusmodi quicquam uel cogitatione complecti,uel <lb/>oratione consequi ualeat? Neque enim id dicendo quisquam assequatur.<lb/>SOC. <lb/>Itaque iam cernimus homines, si forte inuicem conferantur, permultum differre inter sese, praestareque alterum alteri tum uiribus, tum etiam imbecillitatibus. <lb/>D Etenim matura hominum aetas collata ad pueros penitus infantes, quinque puta <lb/>decemue dies natos, quam magnum quaeso, quamque admirabile discrimen habet et infirmitatis, et roboris, cum in omnibus fere uitae actiohibus, atque artium studiis, tum in iis quoque omnibus quaecunque aut corpore administrantur, aut animo gerutuntur. Haec namque (id quod paulo ante dixi) tenerioribus pueris ne in mentem quidem uidentur venire posse . Ac roboris quidem magnitudo eius qui perfecta aetate sit, quantam, quamue immensam atque inastimabilem prae illis praestantiam habet? Myriadas enim talium uir unus permultas manu complectatur, et quidem facile. Actas namque ab ipso initio imperita prorsus rerum omnium, et qui moliri nihil possit, hominibus natura contingit. Cum igitur homo homini (ut uidetur) tantum intersit : quid censebimus uniuersum uideri coelum prae nostris facultatibus, iis qui talia hic cognitione assequantur? Cre- <lb/>dibile itaque fortassis plerisque uidcbitur,cuiusmodi habet mundi magnitudo praestantiam ad Socratis et Chaerephontis formam : eiusmodi et ipsum potestate, et prudentia, ac denique cognitione similiter eam quae in nobis inest antecellere facultatem. Proinde multa et tibi, et mihi, sed et aliis qui perinde ac nos sunt, impossibilia uidentur ex iis qui aliis forsitan perfacilia sunt: quandoquidem et tibia uti iis qui tibicines non fuerint, et legere ac scribere Grammaticae artis ignaris impossibilius est,ut qui illa ignorant, quam aut <lb/> <pb n="89"/>-lieres constituere ex auibus, aut ex mulieribus aues. Ac natura quidem cum informe ferme animal compararet, et pedum et manuum et pennatum expers: pedes subiiciens, atque adhibens pennas, sed et uarietate quadam multiplicium uariorumque, colorum exornans, apem effinxit, sapientem diuini mellis effectricem. <lb/>Quin etiam ex mutis ouis atque inanimis compluria genera constituit animalium <lb/>tum uolucrium atque terrestrium, tum etiam aquatilium, aetheris magni (ut nonnulli tradunt) sacris utens artibus. Quamobrem immortalium potestates (quae profecto quammaximae sunt) mortales nos, ac pusilli, et qui nec magna, nec etiam parua percipere ualeamus, pleraeque etiam addubitemus eorum quae circa nos ipsos uersantur: haud firmum quicquam uel de Alcyonibus, uel de philomelis tradere possimus. Caeterum gloriam fabularum, qualis a patribus prodita est, talem et pueris meis ô ales questuum ac luctuum (debeo enim) praebuero de tuis laudibus. Tuum uero pium ac studiosissimum uiri amorem concinam crebro uxoribus meis Xanthippae, ac Myrto, referens cum alia multa, tum in primis quem a diis honorem consecuta es.Tu quoque ô Chaerephon huiusmodi aliquid feceris. <lb/>CHAER. <lb/>Decet igitur plane ô Socrates, et quae abs te dicta sunt, duplicem ut habeant persuasionem, ad mulierum inquam consuetudinem, ac uirorum. Iam igitur Alcyoni salutatione facta, regredi ad urbem ex Phalerico tempus.<lb/>SO. Sane quidem igitur sic faciamus.</p>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
