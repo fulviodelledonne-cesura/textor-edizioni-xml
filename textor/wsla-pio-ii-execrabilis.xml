@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Execrabilis</title>
+    <author>Pio II (Enea Silvio Piccolomini)</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-30">Generato da Textor 3.0.2 il 2026-12-30</date>
+    <idno type="URI">https://www.cesura.info/textor/wsla-pio-ii-execrabilis</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="wsla-execrabilis">Bullarium Romanum, a cura di Angelo Cherubini, t. III, pp. 97-98 (secondo l’indicazione di Wikisource).    <ref target="https://la.wikisource.org/wiki/Execrabilis"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Bolla emanata da Pio II a Mantova il 18 gennaio 1460, durante la dieta convocata per la crociata contro i Turchi, con la quale si condannano come nulli gli appelli dal pontefice a un futuro concilio e si colpiscono di scomunica quanti li propongano.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Si riproduce il testo latino pubblicato su Wikisource, che lo dichiara tratto dal Bullarium Romanum curato da Angelo Cherubini, t. III, pp. 97-98, attraverso il sito the-pope.com. Fonte: Wikisource latina, «Execrabilis» (<a href="https://la.wikisource.org/wiki/Execrabilis">https://la.wikisource.org/wiki/Execrabilis</a>), testo distribuito con licenza Creative Commons Attribuzione – Condividi allo stesso modo 4.0 (CC BY-SA 4.0). Sono state omesse le note e i materiali aggiunti dai curatori di Wikisource.</p>
+<p>Edizione di riferimento: <hi rend="italic">Bullarium Romanum</hi>, a cura di Angelo Cherubini, t. III, pp. 97-98 (secondo l’indicazione di Wikisource).</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="pars" n="1">
+<p n="1.1">PIUS EPISCOPUS</p>
+<p n="1.2">Servus Servorum Dei</p>
+<p n="1.3">Ad futuram rei memoriam.</p>
+<p n="1.4">Execrabilis, et pristinis temporibus inauditus tempestate nostra inolevit abusus, ut a Romano Pontifice, Jesu Christi Vicario, cui dictum est in persona Beati Petri: "Pasce oves meas," et "quodque ligaveris super terram, erit ligatum et in Caelis," nonnulli spiritu rebellionis imbuti, non sanioris cupiditate judicii, sed commissi evasione peccati, ad futurum Concilium provocare praesumant, quod quantum sacris Canonibus adversetur, quantumque Reipublicae Christianae noxium sit, quisquis non ignarus jurium intelligere potest. Namque (ut alia praetereamus, quae huic corruptelae manifestissime refragantur) quis non illud ridiculum judicaverit, quod ad id appellatur quod nusquam est, neque scitur quando futurum sit? Pauperes a potentioribus multipliciter opprimuntur, remanent impunita scelera, nutritur adversus primam Sedem rebellio, libertas delinquendi conceditur, et omnis Ecclesiastica disciplina, et hierarchicus ordo confunditur.</p>
+<p n="1.5">2. Volentes igitur hoc pestiferum virus a Christi Ecclesia procul pellere, et ovium nobis commissarum saluti consulere, omnemque materiam scandali, ab ovili nostri Salvatoris arcere, de venerabilium Fratrum nostrorum Sanctae Romanae Ecclesiae Cardinalium, cunctorumque praelatorum, ac Divini humanique juris interpretum, curiam sequentium, consilio, et assensu, ac certa nostra scientia, hujusmodi provocationes damnamus, et tamquam erroneas ac detestabiles reprobamus, cassantes, et penitus annullantes, si quae hactenus taliter interpositae reperiantur, easque tamquam inanes, ac pestiferas, nullius momenti esse decernimus, et declaramus. Precipientes deinceps, ut nemo audeat quovis quaesito colore, ab ordinationibus, sententiis, sive mandatis quibuscumque nostris, ac successorum nostrorum, talem appellationem interponere, aut interpositae per alium adhaerere, seu eis quomodolibet uti.</p>
+<p n="1.6">3. Si quis autem contrafecerit, a die publicationis praesentium, in Cancellaria Apostolica, post duos menses, cujuscumque status, gradus, ordinis, vel conditionis fuerit, etiam si Imperiali, Regali, vel Pontificali praefulgeat dignitate, ipso facto sententiam execrationis incurrat, a qua nisi per Romanum Pontificem, et in mortis articulo, absolvi non possit. Universitas vero sive Collegium, Ecclesiastico subjaceat interdicto, et nihilominus tam Collegia, et Universitates, quam praedictae, et aliae quaecumque personae, eas poenas ac censuras incurrant, quas rei Majestatis, et haereticae pravitatis fautores, incurrere dignoscuntur. Tabelliones insuper, ac testes, qui hujusmodi actibus interfuerint, et generaliter qui scienter consilium, auxilium dederint, vel favorem talibus appellantibus, pari poena plectantur.</p>
+<p n="1.7">Nulli ergo hominum liceat hanc paginam nostrorum voluntatis, damnationis, reprobationis, cassationis, annullationis, decreti, declarationis, et mandati infringere, vel ei ausu temerario contraire. Si quis autem hoc attentare praesumpserit, indignationem omnipotentis Dei, ac Beatorum Petri, et Pauli Apostolorum ejus, se noverit incursurum.</p>
+<p n="1.8">Datum Mantuae Anno Incarnationis Dominicae, millesimo quadringentesimo quinquagesimo nono decimo quinto Kalendas Februarii, Pontificatus nostri Anno Secundo.</p>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
