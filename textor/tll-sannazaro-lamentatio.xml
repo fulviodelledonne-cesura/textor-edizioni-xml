@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Lamentatio de morte Christi</title>
+    <author ref="https://www.mirabileweb.it/author/iacobus-sannazarus-n-1457-m-1530-author/22449 https://www.wikidata.org/wiki/Q510621 https://viaf.org/viaf/87990970 https://portail.biblissima.fr/ark:/43093/pdatadbc4d44276fc30780f033ea30ffc276a826bdbeb">Iacobus Sannazarus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-30">Generato da Textor 3.0.2 il 2026-12-30</date>
+    <idno type="URI">https://www.cesura.info/textor/tll-sannazaro-lamentatio</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="tll-sannazaro-lamentatio">The Latin Library, Lamentatio de morte Christi, https://www.thelatinlibrary.com/sannazaro2.html.    <ref target="https://www.thelatinlibrary.com/sannazaro2.html"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Poemetto in esametri di Iacopo Sannazaro sulla morte di Cristo.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo è ripreso dalla pagina della Latin Library <ref target="https://www.thelatinlibrary.com/sannazaro2.html">https://www.thelatinlibrary.com/sannazaro2.html</ref>, che non indica l’edizione da cui il testo deriva. Non ha apparato critico. Si riproduce soltanto il testo latino con le divisioni della pagina, conservandone grafia e numerazione; sono omessi titoli, indici, note e avvertenze moderni.</p>
+<p>Edizione di riferimento: The Latin Library, <hi rend="italic">Lamentatio de morte Christi</hi>, https://www.thelatinlibrary.com/sannazaro2.html.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<div type="sectio" n="1">
+<head>Lamentatio de morte Christi</head>
+<lg>
+<l n="1">Si quando magnum mirati surgere Solem</l>
+<l n="2">Oceano, et toto flammas diffundere caelo:</l>
+<l n="3">Certatimque suo terras ambire meatu</l>
+<l n="4">Noctivagam Phoeben praecinctam cornibus aureis;</l>
+<l n="5">Aeternosque astrorum ignes, caelique micantes</l>
+<l n="6">Scintillare oculos: aliquem dare jura putastis,</l>
+<l n="7">Atque polo regnare, hominum rerumque Parentem,</l>
+<l n="8">Cui mare, cui tellus, cui pareat arduus aether,</l>
+<l n="9">Cuncta supercilio qui temperet: hunc simul aegri</l>
+<l n="10">Mortales (si vestra dolor praecordia tangit)</l>
+<l n="11">Adspicite immiti trajectum pectora ferro,</l>
+<l n="12">Pectora, foedatasque manus, perfusaque tabo</l>
+<l n="13">Ora, cruentatumque caput, crinesque revulsos,</l>
+<l n="14">Adspicite, et plenos lacrymarum fundite rivos.</l>
+<l n="15">Heu scelus, heu crudele nefas: jacet altus Olympi</l>
+<l n="16">Rector: et amisso torpent elementa magistro.</l>
+<l n="17">Quin etiam vacuum, adsueto sine pondere, caelum</l>
+<l n="18">Nutat, et ipsa suum quaerunt solia aurea Regem.</l>
+<l n="19">Quem diversa procul saevo cum crimine tellus</l>
+<l n="20">Ignotum populis caput, et miserabile corpus</l>
+<l n="21">Sustinet, exsanguesque sinu complectitur artus,</l>
+<l n="22">Et tremefacta graves testatur murmure questus.</l>
+<l n="23">Testatur sol ipse suum sub nube dolorem</l>
+<l n="24">Jam latitans, atraque notans ferrugine frontem.</l>
+<l n="25">Tu quoque deformesque genas, pallentiaque ora</l>
+<l n="26">Contegis, inferiasque tuo das, Luna, Tonanti,</l>
+<l n="27">Auratum flavo tondens de vertice crinem,</l>
+<l n="28">Et lacrymas uda fundens in nocte tepenteis.</l>
+<l n="29">Nec minus abruptis fama est exisse sepulcris,</l>
+<l n="30">Perque vias errasse novis simulacra figuris,</l>
+<l n="31">Excitasque umbras medias ululasse per urbes</l>
+<l n="32">Sub noctem, et notos questu implevisse penates.</l>
+<l n="33">Quid? non et pelagi rabies adtollere fluctus</l>
+<l n="34">Immanes visa est? monteisque evolvere aquarum,</l>
+<l n="35">Dejectura urbes, terrasque haustura profundo?</l>
+<l n="36">Cum simul et caput undisonis emersus ab antris</l>
+<l n="37">Caeruleus Triton rauco super aequora cornu</l>
+<l n="38">Constreperet, nautasque horrenda voce moneret,</l>
+<l n="39">Naturae cecidisse Patrem, Regemque, Deumque.</l>
+<l n="40">Haene manus vasti junxerunt foedera mundi?</l>
+<l n="41">Harum opus est, quodcumque jacet, quodcumque movetur?</l>
+<l n="42">Quidquid ubique parens rerum Natura gubernat,</l>
+<l n="43">Frugiferens tellus, foetumque animantibus aequor,</l>
+<l n="44">Vitalisque aer, atque ignibus aethra coruscis?</l>
+<l n="45">Et nunc (proh facinus, quantum potuere nocentum</l>
+<l n="46">Flagitia !) immissis dant pervia vulnera clavis</l>
+<l n="47">Liventeisque atro foedant squalore lacertos.</l>
+<l n="48">Heu caput indignum spinis, venerandaque caelo,</l>
+<l n="49">Et toties clara stellarum implexa corona</l>
+<l n="50">Caesaries ! heu pectus hians, convulsaque dira</l>
+<l n="51">Barba manu, tunsique artus et frigida membra.</l>
+<l n="52">Vosne, pedes, caelum premere, et vaga sidera sueti,</l>
+<l n="53">Fulgentesque domos superum, sublimia tecta,</l>
+<l n="54">Tam saevae immanes perpessi cuspidis ictus,</l>
+<l n="55">Et terram, et duras sparsistis sanguine cauteis?</l>
+<l n="56">Nec trepidat mens caeca hominum? quae tanta tenaci</l>
+<l n="57">Durities in corde riget? num nigra videtis</l>
+<l n="58">Tartara tot claris hominum viduata trophaeis,</l>
+<l n="59">Desertasque in nocte domos, et tristia regna?</l>
+<l n="60">Felicesque animas laetum Paeana canentes</l>
+<l n="61">Pone sequi Regem, et caelo insedisse sereno?</l>
+<l n="62">Quid si non tantos subiisset sponte labores,</l>
+<l n="63">Humanamque sua pensasset morte salutem</l>
+<l n="64">Ille sator rerum, et summi mens certa Parentis,</l>
+<l n="65">Qui nutu ingentes mundi moderatur habenas?</l>
+<l n="66">Ut tandem intactos picea Phlegethontis ab unda</l>
+<l n="67">Post obitum aeternae donaret munere lucis,</l>
+<l n="68">In partemque suorum operum, regnique vocaret.</l>
+<l n="69">Tantus amor generis servandi, et gloria nostri.</l>
+<l n="70">Quare agite, ex animis, mortales, pellite vestris</l>
+<l n="71">Si quid adhuc manet antiqua de sorde relictum:</l>
+<l n="72">Mendacesque deos, et detestanda priorum</l>
+<l n="73">Sacra profanatis tandem detrudite ab aris.</l>
+<l n="74">Imbuat effuso terram nec sanguine taurus:</l>
+<l n="75">Nec miser ille suae divulsus ab ubere matris</l>
+<l n="76">Ignotos agnus balet super hostia cultros.</l>
+<l n="77">Vivat ovis, vivat quidquid sub Sole creatum est.</l>
+<l n="78">Mentem, animumque Deo, non tura, aut exta parate</l>
+<l n="79">Has illi pecudum fibras, haec reddite dona.</l>
+<l n="80">Cernitis, ut pronum flectat caput? ut pia pandat</l>
+<l n="81">Brachia? et ingratas vocet ad sua vulnera gentes?</l>
+<l n="82">Oblitasque viae moneat meminisse relictae,</l>
+<l n="83">Scilicet amplexus non rejecturus amicos?</l>
+<l n="84">At vos obtusas ignari avertitis aures,</l>
+<l n="85">Infelix genus, et saevae ludibria mortis:</l>
+<l n="86">Nec quanta a tergo jam instent tormenta, videtis.</l>
+<l n="87">Tempus erit, cum vestra illum commissa notantem,</l>
+<l n="88">Multantemque reos, altaque in nube sedentem</l>
+<l n="89">Adspicietis: et horrentes tremor opprimet artus.</l>
+<l n="90">Nec jam ferre oculos flammarum ardore coruscos,</l>
+<l n="91">Aut tumidos acie vultus contendere contra</l>
+<l n="92">Audebit quisquam sibi conscius. Ibit in ignes</l>
+<l n="93">Turba nocens, sontesque exsolvet corpore poenas.</l>
+<l n="94">Pallentesque aeternum amnes, vastasque lacunas</l>
+<l n="95">Cocyti colet: et Furias horrescet hiantes:</l>
+<l n="96">Atque animum monitis non intendisse pigebit</l>
+<l n="97">Tunc vos exactae capient mala taedia vitae,</l>
+<l n="98">Expertes caeli, atque aurae sub nocte profunda:</l>
+<l n="99">Inque caput trifidos nequicquam optabitis ignes:</l>
+<l n="100">Et frustra erectas tolletis ad aethera palmas.</l>
+<l n="101">Quos superum coetus, et fortunata piorum</l>
+<l n="102">Agmina vix lacrymis poterunt spectare retentis,</l>
+<l n="103">Invidiae stimulis, Dirisque ultricibus actos.</l>
+<l n="104">Ergo vitales, miseri, dum carpitis auras,</l>
+<l n="105">Dum compos mens ipsa sui est, dum certa facultas,</l>
+<l n="106">Dum ratio, tempusque sinunt: simul ite frequentes,</l>
+<l n="107">Ite pii, veniam factis exposcite vestris:</l>
+<l n="108">Ite, animos purgate, Orcique inhibete rapinas</l>
+<l n="109">Et tandem patrio mentem convertite caelo.</l>
+<l n="110">Sic Rex ille hominum, vacui spoliator Averni,</l>
+<l n="111">Oblitus scelerum, cognatae stirpis amore,</l>
+<l n="112">Promissique memor, menteis intrabit amicas,</l>
+<l n="113">Vestraque posthabitis recolet praecordia templis.</l>
+<l n="114">Postque tot exhaustos vitaeque, obitusque labores,</l>
+<l n="115">Illo quo pluvias, quo pellit nubila vultu</l>
+<l n="116">Ablutos labe excipiet laetusque reponet</l>
+<l n="117">Sidereos inter proceres, sanctumque senatum,</l>
+<l n="118">Sub pedibusque dabit stellantia cernere claustra.</l>
+</lg>
+</div>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
