@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Epitaphium Dantis</title>
+    <author ref="https://www.mirabileweb.it/author/iohannes-de-virgilio-n-ante-1300-m-post-1327-author/19720 https://www.wikidata.org/wiki/Q3107533 https://viaf.org/viaf/219377215 https://portail.biblissima.fr/ark:/43093/pdata10b310bcb526984ec75f5604f5ea4d265973aae3">Iohannes de Virgilio</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-30">Generato da Textor 3.0.2 il 2026-12-30</date>
+    <idno type="URI">https://www.cesura.info/textor/wsla-giovanni-del-virgilio-epitaphium-dantis</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="wsla-epitaphium-dantis">Testo di Wikisource latina, senza indicazione dell’edizione.    <ref target="https://la.wikisource.org/wiki/Epitaphium_Dantis"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Epitafio in sette distici elegiaci composto da Giovanni del Virgilio per Dante, morto a Ravenna nel settembre 1321: ricorda la Commedia, le egloghe latine, l’esilio e l’ospitalità di Guido Novello da Polenta.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Si riproduce il testo latino pubblicato su Wikisource, che non dichiara l’edizione da cui è tratto. Fonte: Wikisource latina, «Epitaphium Dantis» (<a href="https://la.wikisource.org/wiki/Epitaphium_Dantis">https://la.wikisource.org/wiki/Epitaphium_Dantis</a>), testo distribuito con licenza Creative Commons Attribuzione – Condividi allo stesso modo 4.0 (CC BY-SA 4.0). Sono state omesse le note e i materiali aggiunti dai curatori di Wikisource.</p>
+<p>Edizione di riferimento: Testo di Wikisource latina, senza indicazione dell’edizione.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="pars" n="1">
+<lg><l n="1">Theologus Dantes, nullius dogmatis expers</l><l n="2">quod foveat claro philosophia sinu,</l><l n="3">gloria musarum, vulgo gratissimus auctor,</l><l n="4">hic jacet et fama pulsat utrumque polum:</l><l n="5">qui loca defunctis gladiis regnumque gemellis</l><l n="6">distribuit laicis rhetoricisque modis.</l><l n="7">Pasua Pieriis demum resonabat avenis;</l><l n="8">Atropos heu laetum livida rupit opus.</l><l n="9">Huic ingrata tulit tristem Florentia fructum</l><l n="10">exilium vati patria cruda suo;</l><l n="11">quem pia Guidonis gremio Ravenna Novelli</l><l n="12">gaudet honorati continuisse ducis.</l><l n="13">Mille trecentenis ter septem Numinis annis</l><l n="14">ad sua Septembris idibus astra tulit.</l></lg>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
