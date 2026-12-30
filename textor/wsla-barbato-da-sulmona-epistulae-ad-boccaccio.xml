@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Epistulae ad Iohannem Boccaccium</title>
+    <author>Barbato da Sulmona</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-30">Generato da Textor 3.0.2 il 2026-12-30</date>
+    <idno type="URI">https://www.cesura.info/textor/wsla-barbato-da-sulmona-epistulae-ad-boccaccio</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="massera1928">Giovanni Boccaccio, Opere latine minori, a cura di A. F. Massèra, Bari, Laterza, 1928.    <ref target="https://la.wikisource.org/wiki/Domino_Iohanni_de_Certaldo_Barbatus_de_Sulmone"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Due lettere di Barbato da Sulmona, amico di Petrarca e cancelliere alla corte angioina di Napoli, a Giovanni Boccaccio, databili intorno al 1362 e pubblicate da Aldo Francesco Massèra insieme alle opere latine minori di Boccaccio.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Si riproducono le due lettere pubblicate su Wikisource, trascritte dall’edizione di Aldo Francesco Massèra delle opere latine minori di Boccaccio. Fonte: Wikisource latina, «Domino Iohanni de Certaldo Barbatus de Sulmone» (<a href="https://la.wikisource.org/wiki/Domino_Iohanni_de_Certaldo_Barbatus_de_Sulmone">https://la.wikisource.org/wiki/Domino_Iohanni_de_Certaldo_Barbatus_de_Sulmone</a>), testo distribuito con licenza Creative Commons Attribuzione – Condividi allo stesso modo 4.0 (CC BY-SA 4.0). Sono state omesse le note e i materiali aggiunti dai curatori di Wikisource.</p>
+<p>Edizione di riferimento: Giovanni Boccaccio, <hi rend="italic">Opere latine minori</hi>, a cura di A. F. Massèra, Bari, Laterza, 1928.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="epistula" n="1">
+<p n="1.1">Domino Iohanni de Certaldo Barbatus de Sulmone.</p>
+<p n="1.2">Magna, vir doctiloque, tecum fidutia loquor, maxime super his in quorum votis sumus, ut arbitror, ex toto concordes. Iamdudum clari viri dominus magnus senescalius, comes Manuppelli logotheta et comes nolanus convenerunt apud Sulmonem in ortulo meo, ubi quandam ex epistolis domini nostri Laureati legimus; post cuius lectionem, ut omictam cetera, decreverunt dicti domini pro communi omnium parte dicto domino Laureato de puplicanda Africa scribere, dictusque magnus senescalius promisit faciendas inde licteras de Neapoli, quo tunc accessurus erat, transmictere. Que lictere facte fuerunt, sed non iuxta promissionem extemplo transmisse. Prius flebilis evenit obitus predicabilis viri domini Zenobii laureati: quapropter dictus dominus Magnus non ad puplicationem Africe, sed ad dicti domini Laureati adventum in Regnum animum suum vertit, super quo efficacissimas regias magnis promissionibus plenas fecit fieri scriptiones, quibus, prout reor et alias animum suum novi, non movebitur dictus dominus Laureatus. Interim autem solicitationem puplicationis Africe fieri cuperem, ad quam fortassis apud talem virum non minus efficatia verborum proficiet quam dignitas personarum. Micto igitur ecce tibi alligatam presentibus predictarum formam et copiam licterarum, ut curi tuis idem expetentibus, siquidem et prout saniori tue provisioni videbitur, dicto domino Laureato placeat destinare, qui lectis eis, spero, si Deus faverit, quod vel nos voti compotes faciet vel notabilem prorsus epistolam de negatione transmictet. Illud autem quod de spongia leges tractum est de Saturnalibus Macrobii, eo loco quo legitur quod Augustus Cesar, cum Aiacem traiediam quam ipse texuerat, quia minus exiverat placida, delevisset, interrogatus a Lutio Graio quid ageret Aiax suus, —In spongiam — inquit — incubuit. — Quapropter verendum est ne simile patiatur nostri Scipio Laureati, vel quod fere passus est Eneas dum nescio quid sibi Maro conscius Eneydem comburi iussisset, nisi fuisset vetitum Augusti sententia saniori. Sed nos, pro dolor! Augustum alterum non habemus, estque preterea dubitandum ac verisimiliter presumendum ne Laureatus ipse noster sua in dies excrescente scientia sit nimium sui poematis asper iudex. Illi quoque duo versiculi ex industria claudunt epistolam, ut sue principium Africe intelligeret iam vulgatum, quod venerabilis dominus Franciscus prior Sanctorum Apostolorum de Florentia michi retulit esse tale: «Et michi conspicuum meritis belloque tremendum, | Musa, virum referas», unde moveri poterit ad sequentia puplicanda. In quo quidem principio duo notavi: primum, quod invocationem suam tanquam poeta novissimus per dictionem copulativam et ab invocatione poete veteris Homeri dependentem facere et exaudibiliorem sperare videtur, qui Homerus secundum referentem Horatium sic incipit: «Dic michi, Musa, virum, capte post tempora Troye | qui mores hominum multorum vidit et urbes, etc.» secundum, quod humilitatis sue magne virtute, non imperativo verbo «refer» utitur, sed «referas» optativo. Nescio tamen in hoc exili iuditio meo fallor. Vale feliciter, et coneris ac studeas ut hoc in spongiam non incumbat.</p>
+<p n="1.3">Domino Iohanni de Certaldo Barbatus sulmontinus.</p>
+<p n="1.4">Cum tuas viderem licteras antequam solverem, credidit animus, qui multa sibi spoponderat, tela votorum suorum nova percipere. Sed, o fallaces hominum spes! lectis licteris illud doloris infandi vulnus pertulit quod premetuere nescivissem. Hoc nempe miserande deerat Italie, ut que imperium virtutesque mavortias in germanos sua culpa transmiserat, eam unico clarissimi sideris eloquentie lumine, quo toto sola gloriabatur orbe, barbari spoliarent, a quibus invadi fines, vastari agros, incendi colonias, obsideri urbes, ipsum olim Capitolium capi et Petrarcam auferri in equo malorum pondere iuste posuerim: et hoc non solum malum, sed portentum est profecto magis quam lapides pluere, insuetos animalia fetus edere et fulmina celo iaci. Inter has sane sauciati spiritus angustias hec queritanti animo succurrere levamina: primum, disposinone divina fieri, que laudando semper in omnibus incognitis nobis malis maioribus obviat; secundum, preceptoris nostri tamdiu desiderata et forte sibi ipsi procurata libertas; et tertium, quod longe citius ex remotissimis oris liber quam de vicinis servus in patriam poterit remeare. Ceterum oblatum tua michi caritate Buccolicum carmen integrum libens et cupidus cum gratiarum actione suscipio, illudque dari sincero illi viro Francisco Iohannis amico communi per eum michi mictendum devotissime postulo. Amplius aut cum magna sed vereconda fidutia importunus ex oro ut libellos illos Invectivarum in medicos concedere michi, si libet, pro munere magno digneris.<lb/>Vale.</p>
+<p n="1.5">Sulmone.</p>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
