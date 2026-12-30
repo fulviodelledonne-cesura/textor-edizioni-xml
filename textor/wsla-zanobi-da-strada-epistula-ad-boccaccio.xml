@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Epistula metrica ad Iohannem Boccaccium</title>
+    <author ref="https://www.mirabileweb.it/author/zanobi-da-strada-n-1312-m-1361-author/249666 https://www.wikidata.org/wiki/Q146994 https://viaf.org/viaf/34445245 https://portail.biblissima.fr/ark:/43093/pdata856d82eb3bbf2397221b2e6d51495f10481e54aa">Zanobi da Strada</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-30">Generato da Textor 3.0.2 il 2026-12-30</date>
+    <idno type="URI">https://www.cesura.info/textor/wsla-zanobi-da-strada-epistula-ad-boccaccio</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="massera1928">Giovanni Boccaccio, Opere latine minori, a cura di A. F. Massèra, Bari, Laterza, 1928.    <ref target="https://la.wikisource.org/wiki/Zenobius_de_Strata_Iohanni_Boccacio"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Epistola in esametri del fiorentino Zanobi da Strada, laureato poeta a Pisa nel 1355, a Giovanni Boccaccio, che gli aveva chiesto notizie di sé dopo l’incoronazione; la lettera è datata da San Germano, assediata dai Tedeschi.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Si riproduce il testo pubblicato su Wikisource, trascritto dall’edizione di Aldo Francesco Massèra delle opere latine minori di Boccaccio; la numerazione dei versi è ricalcolata. Fonte: Wikisource latina, «Zenobius de Strata Iohanni Boccacio» (<a href="https://la.wikisource.org/wiki/Zenobius_de_Strata_Iohanni_Boccacio">https://la.wikisource.org/wiki/Zenobius_de_Strata_Iohanni_Boccacio</a>), testo distribuito con licenza Creative Commons Attribuzione – Condividi allo stesso modo 4.0 (CC BY-SA 4.0). Sono state omesse le note e i materiali aggiunti dai curatori di Wikisource.</p>
+<p>Edizione di riferimento: Giovanni Boccaccio, <hi rend="italic">Opere latine minori</hi>, a cura di A. F. Massèra, Bari, Laterza, 1928.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="epistula" n="1">
+<lg><l n="1">Quid faciam, que vita michi postquam omine claro</l></lg>
+<lg><l n="2">cinsit apollinea Cesar de fronde capillos,</l></lg>
+<lg><l n="3">scire cupis? Calet ingenium, me a cura libelli:</l></lg>
+<lg><l n="4">totaque cum priscis, sterilis quos despicit etas,</l></lg>
+<lg><l n="5">vivendi mens fixa viris; nec vulgus et omne</l></lg>
+<lg><l n="6">quod placeat populis sanctum hoc a mente revellent</l></lg>
+<lg><l n="7">propositum. Quotiens mundi laberintus et error</l></lg>
+<lg><l n="8">perculerint animum, sacrorum premia vatum</l></lg>
+<lg><l n="9">aspiciam concessa michi: mea laurea semper,</l></lg>
+<lg><l n="10">ante oculos michi Cesar erit procerumque corona</l></lg>
+<lg><l n="11">et que cesareo venerunt oscula ab ore,</l></lg>
+<lg><l n="12">anulus ac digito iam desponsata poesis.</l></lg>
+<lg><l n="13">In varias tamen huc illuc mens nescia curas</l></lg>
+<lg><l n="14">vertitur, unde chelim tendat calamumque liramque</l></lg>
+<lg><l n="15">temperet, ut longo vigilentur carmine noctes.</l></lg>
+<lg><l n="16">Nunc paces, nunc bella placent, nunc inclita regum</l></lg>
+<lg><l n="17">gesta quibus magne servando est gloria fame;</l></lg>
+<lg><l n="18">nunc nova, nunc veterum menti proponitur ordo.</l></lg>
+<lg><l n="19">Nescio quid faciam. Nova sordent; prisca, tenebris</l></lg>
+<lg><l n="20">obsita, difficile est in lucem vertere: tandem</l></lg>
+<lg><l n="21">huc magis inclinor, namque antiquissima facta</l></lg>
+<lg><l n="22">nec modo gesta canam: medium dabis, optima Clio,</l></lg>
+<lg><l n="23">dum meminisse velis humeris digna onera nostris</l></lg>
+<lg><l n="24">que fuerint. Ceptoque operi ne viribus impar</l></lg>
+<lg><l n="25">deficiam, tu, diva, novo succurrere vati</l></lg>
+<lg><l n="26">incipias et fonte sacro, dea, perlue pectus.</l></lg>
+<lg><l n="27">Caliope similesque una de stirpe sorores,</l></lg>
+<lg><l n="28">annuite: in paucos vobis hic forte futurus</l></lg>
+<lg><l n="29">est labor, et rari vos in sua regna vocabunt.</l></lg>
+<lg><l n="30">Tu modo, si cepti placeat sententia vel si</l></lg>
+<lg><l n="31">est aliud, nam multa vides. Melioribus utar</l></lg>
+<lg><l n="32">consiliis. Tu lora potes sive addere calcar:</l></lg>
+<lg><l n="33">miliciam ingenti quocunque in pulvere letus</l></lg>
+<lg><l n="34">experiar, seu hi dederis seu cepta probaris,</l></lg>
+<lg><l n="35">unde per ora virûm quicunque hic transeat autor.</l></lg>
+<lg><l n="36">Vale. In Sancto Germano germanis obsesso, quinto ydus octubris.</l></lg>
+<lg><l n="37">Tuus ut suus Zenobius de Florentia laureatus immeritus.</l></lg>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
