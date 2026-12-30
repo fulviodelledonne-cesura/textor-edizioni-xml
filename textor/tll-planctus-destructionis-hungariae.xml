@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Planctus destructionis regni Hungariae per Tartaros</title>
+    <author>Anonymus</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-30">Generato da Textor 3.0.2 il 2026-12-30</date>
+    <idno type="URI">https://www.cesura.info/textor/tll-planctus-destructionis-hungariae</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="tll-planctus-destructionis-hungariae">The Latin Library, Planctus destructionis regni Hungariae per Tartaros, https://www.thelatinlibrary.com/planctus.html.    <ref target="https://www.thelatinlibrary.com/planctus.html"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Lamento ritmico per la devastazione dell’Ungheria a opera dei Tartari (1241-1242).</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Il testo è ripreso dalla pagina della Latin Library <ref target="https://www.thelatinlibrary.com/planctus.html">https://www.thelatinlibrary.com/planctus.html</ref>, che non indica l’edizione da cui il testo deriva. Non ha apparato critico. Si riproduce soltanto il testo latino con le divisioni della pagina, conservandone grafia e numerazione; sono omessi titoli, indici, note e avvertenze moderni.</p>
+<p>Edizione di riferimento: The Latin Library, <hi rend="italic">Planctus destructionis regni Hungariae per Tartaros</hi>, https://www.thelatinlibrary.com/planctus.html.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="textus">
+<lg>
+<l n="1">Tu, qui deus es cuntorum,</l>
+<l n="2">iustus iudex meritorum</l>
+<l n="3">bonis reddens bona multa</l>
+<l n="4">mala nulla fers inulta</l>
+<l n="5">equa lance iustitie.</l>
+</lg>
+<lg>
+<l n="6">Peccaverunt nostri patres</l>
+<l n="7">tibi, nos, et nostri fratres,</l>
+<l n="8">mala nostra succreverunt,</l>
+<l n="9">que nos nimis invenerunt</l>
+<l n="10">in diebus angustiae.</l>
+</lg>
+<lg>
+<l n="11">Cuncti sumus neci dati,</l>
+<l n="12">sunt populi captivati,</l>
+<l n="13">sunt milites gladiati;</l>
+<l n="14">ad quid ergo sumus nati</l>
+<l n="15">tanta mala cernere?</l>
+</lg>
+<lg>
+<l n="16">Fluit sanguis feminarum,</l>
+<l n="17">pallet decor puellarum,</l>
+<l n="18">puerorum turba iacet,</l>
+<l n="19">senex, anus ense iacet</l>
+<l n="20">nephario funere,</l>
+</lg>
+<lg>
+<l n="21">Domum Saul Philistei,</l>
+<l n="22">Genus Iacob Canopei,</l>
+<l n="23">gregem iusti Iob Sabei,</l>
+<l n="24">cum insontes oves dei</l>
+<l n="25">tanta cede sternitis.</l>
+</lg>
+<lg>
+<l n="26">Trucidatis matronarum</l>
+<l n="27">turbam, simul puellarum</l>
+<l n="28">neque clerum reverentes</l>
+<l n="29">neque secum miserentes</l>
+<l n="30">nec parvulis parcitis.</l>
+</lg>
+<lg>
+<l n="31">Que vos terra, qui parentes</l>
+<l n="32">genuerunt tales gentes</l>
+<l n="33">tam crudeles, tam feroces,</l>
+<l n="34">ad nocendum tam veloces</l>
+<l n="35">et sub armis vivere.</l>
+</lg>
+<lg>
+<l n="36">O natura mater dura,</l>
+<l n="37">quare tibi fuit cura</l>
+<l n="38">sevam gentem Tartharorum</l>
+<l n="39">ad flagellum populorum</l>
+<l n="40">in hanc Iucem ducere?</l>
+</lg>
+<lg>
+<l n="41">Cur non matres conclusisti,</l>
+<l n="42">cur concessum concessisti,</l>
+<l n="43">nequam proles cur creatur,</l>
+<l n="44">per quam mundus conturbatur,</l>
+<l n="45">cultor Christi moritur?</l>
+</lg>
+<lg>
+<l n="46">Heu, quis aquas capitibus</l>
+<l n="47">nec non nostris luminibus</l>
+<l n="48">lacrimarum dabit munus</l>
+<l n="49">ad plangendum tantum funus,</l>
+<l n="50">quod nobis ingeritur?</l>
+</lg>
+<lg>
+<l n="51">Ierusalem mater, plange,</l>
+<l n="52">celi forum planctu tange,</l>
+<l n="53">mitte sursum suspirium,</l>
+<l n="54">vestem sume cilicium,</l>
+<l n="55">caput sparge cinere.</l>
+</lg>
+<lg>
+<l n="56">Grandis tibi venit dolor,</l>
+<l n="57">omnis a te fugit color,</l>
+<l n="58">funde fontem lacrimarum,</l>
+<l n="59">planctum tibi fac amarum</l>
+<l n="60">diro lesa vulnere.</l>
+</lg>
+<lg>
+<l n="61">Universi tui nati</l>
+<l n="62">probi, pulchri, delicati</l>
+<l n="63">sunt ab hoste iugulati,</l>
+<l n="64">vulnerati, vinculati</l>
+<l n="65">per ingens opprobrium.</l>
+</lg>
+<lg>
+<l n="66">Interfecti sepultura,</l>
+<l n="67">vulnerati carent cura,</l>
+<l n="68">vinculati solutore,</l>
+<l n="69">fugitivi protectore</l>
+<l n="70">pro timore gentium.</l>
+</lg>
+<lg>
+<l n="71">Arma duces acceperunt,</l>
+<l n="72">viri fortes convenerunt</l>
+<l n="73">hosti terga percussuri</l>
+<l n="74">vel ab hoste ruituri</l>
+<l n="75">cuncti pari prelio.</l>
+</lg>
+<lg>
+<l n="76">Sed cum belli lux illuxit,</l>
+<l n="77">hostem Martem mox instruxit,</l>
+<l n="78">hungarorum cor expavit,</l>
+<l n="79">castra timor perturbavit,</l>
+<l n="80">fugit mens et ratio.</l>
+</lg>
+<lg>
+<l n="81">Regnum nutat et corona,</l>
+<l n="82">Mars desevit et Bellona,</l>
+<l n="83">vibrat hastas, tela iacit</l>
+<l n="84">et inmensam cedem facit,</l>
+<l n="85">fusa iacent corpora.</l>
+</lg>
+<lg>
+<l n="86">Pontifices et primates</l>
+<l n="87">una cadunt, almi vates</l>
+<l n="88">prosternuntur, viri fortes</l>
+<l n="89">disperguntur et cohortes,</l>
+<l n="90">instant dura tempora.</l>
+</lg>
+<lg>
+<l n="91">Summa nescit occisorum</l>
+<l n="92">mera claudi numerorum,</l>
+<l n="93">dee bine, que venerunt,</l>
+<l n="94">cum sorore vix ruperunt</l>
+<l n="95">morientum licia.</l>
+</lg>
+<lg>
+<l n="96">Hungarorum pro ruina</l>
+<l n="97">celum stupet pro ruina,</l>
+<l n="98">chaos ferri mundi rebus</l>
+<l n="99">crederetur hiis diebus</l>
+<l n="100">hac visa miseria.</l>
+</lg>
+<lg>
+<l n="101">Est completum, Davitico</l>
+<l n="102">quod cantatur in cantico,</l>
+<l n="103">nullus fuit, magnatorum</l>
+<l n="104">carnes sive clericorum</l>
+<l n="105">qui telluri traderet.</l>
+</lg>
+<lg>
+<l n="106">Tabescentes putruerunt,</l>
+<l n="107">aves celi commederunt,</l>
+<l n="108">dentes canum consumpserunt,</l>
+<l n="109">ossa lupi disperserunt;</l>
+<l n="110">nemo, qui repelleret.</l>
+</lg>
+<lg>
+<l n="111">Non est mirum quod sunt victi,</l>
+<l n="112">quod sic morti sunt addicti,</l>
+<l n="113">nam maiores et minores</l>
+<l n="114">corrumpentes bonos mores</l>
+<l n="115">sectabantur vitia.</l>
+</lg>
+<lg>
+<l n="116">Erant enim viri duri</l>
+<l n="117">repugnantes omni iuri,</l>
+<l n="118">falsi testes et periuri,</l>
+<l n="119">mechi, fures, Epicuri,</l>
+<l n="120">quorum deus dolia.</l>
+</lg>
+<lg>
+<l n="121">Oppressores advenarum,</l>
+<l n="122">vastatores egenorum</l>
+<l n="123">et predones pupillorum</l>
+<l n="124">repulsa iustitia.</l>
+</lg>
+<lg>
+<l n="125">In vestitu sumptuosi,</l>
+<l n="126">in ornatu studiosi,</l>
+<l n="127">compti, docti superbire,</l>
+<l n="128">curiosi lascivire</l>
+<l n="129">prolventes mendacia.</l>
+</lg>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
