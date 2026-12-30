@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Praelectio in quartum Rhetoricorum ad Herennium</title>
+    <author>Juan Luis Vives</author>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-30">Generato da Textor 3.0.2 il 2026-12-30</date>
+    <idno type="URI">https://www.cesura.info/textor/wsla-vives-praelectio-in-quartum-rhetoricorum-ad-herennium</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <p>Edizione digitale nata in formato elettronico.</p>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="wsla-vives-praelectio-herennium">Testo di Wikisource latina, senza indicazione dell’edizione.    <ref target="https://la.wikisource.org/wiki/Praelectio_in_quartum_Rhetoricorum_ad_Herennium"/>
+   </bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-introduzione" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Introduzione</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="introduzione-opera"><head>L’opera</head>
+<p>Prolusione con cui Juan Luis Vives introduce la lettura del quarto libro della Rhetorica ad Herennium, dedicato all’elocuzione. Muovendo dal linguaggio come prerogativa dell’uomo, Vives celebra il potere dell’eloquenza sugli animi, con esempi antichi e biblici, e annuncia che alla spiegazione del libro farà seguire l’insegnamento dell’arte degli affetti.</p>
+</div>
+<div xml:id="introduzione-testo"><head>Il testo</head>
+<p>Si riproduce il testo latino pubblicato su Wikisource, che non dichiara l’edizione da cui è tratto; la divisione in paragrafi è quella della fonte. Fonte: Wikisource latina, «Praelectio in quartum Rhetoricorum ad Herennium» (<a href="https://la.wikisource.org/wiki/Praelectio_in_quartum_Rhetoricorum_ad_Herennium">https://la.wikisource.org/wiki/Praelectio_in_quartum_Rhetoricorum_ad_Herennium</a>), testo distribuito con licenza Creative Commons Attribuzione – Condividi allo stesso modo 4.0 (CC BY-SA 4.0). Sono state omesse le note e i materiali aggiunti dai curatori di Wikisource.</p>
+<p>Edizione di riferimento: Testo di Wikisource latina, senza indicazione dell’edizione.</p>
+</div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testo">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="pars" n="1">
+<p n="1.1">JOANNIS LUDOVICI VIVIS<lb/>VALENTINI<lb/>RHETORICA.<lb/>IN QUARTUM RHETORICORUM AD HERENNIUM<lb/>PRAELECTIO.</p>
+<p n="1.2">Beluas, quas philosophi vocarunt irrationabiles, concipere mente pleraque ut homines, nemo umquam sani sensus dubitavit; ea vero aliis nota facere, nullis verbis queunt, significare nonnullis signis in quibusdam, iisque perpaucis, difficulter quidem satis videmus. Hinc apud Graecos sunt ἄφωνα, id est non vocalia, dicta, quod solis hominibus, utpote utentibus ratione, datum sit loqui; cetera animantia sunt expertia voce: magna profecto hominis praestantia et perfectio; quod quicquid velit, hominibus aliis expeditissime potest vocibus patefacere: hoc certe vocamus loqui. Hinc et Theologi spiritus illos, Angelos appellatos, sibi invicem loqui concedunt, cum unus alteri quid sibi sit in animo manifestat. Affectus igitur nostros, et nos, aliis cognitos reddere sermone nitimur, et movere illorum similes desideramus: incompta ac horrida sane verborum congeries, non modo quod proposuit numquam efficiet, sed in contrarium, audientes torquebit.</p>
+<p n="1.3">Vir tamen hic noster, quem volumus, qui apte ornateque de singulis rebus disseret, tamquam in hortos, per manus ducens, hominum mentes in omnes affectus inducet, animorum quorumlibet ac voluntatum imperium habebit, et sine repugnantia quadam verbis illius ac orationi parentes. Quod Marcus Cicero Romae senatum quovis vertebat dicendo, Rex est a compluribus vocitatus; quasi illius oratio omnia regeret imperiose: penes Demosthenem, ob eloquentiam, Atheniensium ac Philippi saepius bellum atque pax fuit. Non optat magnus ille Graecorum ductator Agamemnon decem Achilles, aut decem Ajaces, sed Nestores annosissimos decem, qui tertiam hominum aetatem vivebant; ex cujus ore apud Homerum dulcior melle fluebat oratio: tamquam veri homines maximo pretio eloquentes, viri semper sunt habiti; apud Romanos in summos viros quam plurimos evectos eloquentia sola fuisse traditum est memoriae. Ad Titum Livium lacteo eloquentiae fonte manantem (inquit Hieronymus) ab ultimis Hispaniae Galliarumque finibus quosdam venisse nobiles legimus. Apud Hebraeos magnus est Isaiae codex; quippe qui miram in se continet eloquentiam: grande tuum, eloquentia, sacramentum, quae plurimum semper valuisti, et vales!</p>
+<p n="1.4">Quis enim tam rudis ac incultus qui compositi sermonis dulcedine non capiatur? Qui viros eloquentes non vereatur? Qui non ultro pateat orationi? Cujus vis eadem praecipua est in hominum affectibus sedatis concitandis, concitatis sedandis, aut comprimendis. Complures, immo fere omnes nostrae tempestatis litteratores, qui volunt oratores videri, verborum flosculos et tintinnum orationis dumtaxat affectant, quos ego rhetoristas, et oratorum similes, solitus sum appellare, quando est sermo in oratore, quem capiunt omnes, purus atque vulgaris, civis Romanus, non civitate donatus. Apud Quintilianum de hac ipsa re disputantem, anus illa Theophrastum hospitem appellavit, quod nimis Attice loqueretur; ea vero re noster orator quam maxime excellit, qua dinoscit quo artificio in gravi negotio, quo in medio, quo itidem in demisso ac infimo sit dicendum, quibus etiam verbis, et qua ratione animus erit in specie excitandus aut dejiciendus, ob errorem ad iram vel invidiam concitandus, et id genus cetera.</p>
+<p n="1.5">Quamobrem hujusce rei faciendae, ut per tot librorum maria discurrentes, numquamque invenientes ubi sit quiescendum, jam tandem in portum nos accipiamus, quoad ejus fieri poterit, artem nos tradere aggrediemur: opus arduum certe, et intentatum prorsus, cujus maximam viam immixtae declamationes nobis aperient. Non deerit voluntati nostrae assiduus labor, ut spero; et multa (quod in primis requiritur) bonorum auctorum lectio: perficiet inventum nostrum optimi cujuscumque incepti perfector. Quem nunc jam in exordio nostro, cujuscumque sanctissimam Virginem atque parentem oro et obsecro, ne nostrum hoc opus, quod nunc incipimus, negotium, in cujusque hominis perniciem postea converti sinant; siquidem eloquentia profecerimus, ad exornandam veritatem, ad persuadenda bona, dissuadenda scelesta, ipsi faciant dedicetur. Vos quoque, optimi viri, plurimum deprecor, si eloquentiae quicpiam fueritis consecuti, ne isto Optimi Maximi Dei dono abutamini; honesta monete, a caedibus victuque ferino homines deterrete, quo nunc supra quam dici potest indigemus: semper moderatrix omnium praesto sit sapientia rex, qua ab eloquentia separata (ut ait Cicero) numquam eloquentia profuit. Ne vero orationis pigmentis exornationibusve (quas nescio qui decrepiti nominis significatione Rhetorum colores vocavere) careamus, quae multum augere dicta videntur, quartum Rhetoricorum ad Herennium celeri lectione interpretabimur, quem ubi primum finierimus, eam quam in principio professi sumus, praestantissimam omnium judicio affectuum artem trademus.</p>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
