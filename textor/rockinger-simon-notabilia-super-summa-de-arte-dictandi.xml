@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Notabilia magistri Symonis super summa de arte dictandi</title>
+    <author>Simon magister</author>
+    <editor>Ludwig Rockinger</editor>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-31">Generato da Textor 3.0.2 il 2026-12-31</date>
+    <idno type="URI">https://www.cesura.info/textor/rockinger-simon-notabilia-super-summa-de-arte-dictandi</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <listWit>
+     <witness xml:id="M" n="M" type="ms">München, Bayerische Staatsbibliothek, Clm 16122 (da Sankt Nikola presso Passau), ff. 87-92v, sec. XIV (unico testimone)</witness>
+    </listWit>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese, a cura di Ludwig Rockinger. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="rockinger1864">Ludwig Rockinger, Briefsteller und Formelbücher des eilften bis vierzehnten Jahrhunderts, II, München, Georg Franz, 1864 (Quellen und Erörterungen zur bayerischen und deutschen Geschichte, 9/2), XVII. «Meister Simon», pp. 967-984.</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-nota-al-testo" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Nota al testo</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="nota-al-testo-testo"><head>Il testo</head>
+<p>Le <hi rend="italic">Notabilia magistri Symonis super summa de arte dictandi</hi> sono un commento trecentesco alla <hi rend="italic">Summa dictaminum</hi> di Ludolf di Hildesheim, conservato nel codice München, Bayerische Staatsbibliothek, Clm 16122 (da Sankt Nikola presso Passau), ff. 87-92v. Ludwig Rockinger (<ref target="#rockinger1864">Rockinger 1864</ref>, pp. 967-984) non ne dà un’edizione integrale: descrive l’opera in tedesco e ne riporta in latino ampi passi, alcuni per intero (la sezione sui privilegi, ff. 91-91v), altri in nota o inseriti nel proprio discorso.</p>
+<p>Si riproducono soltanto i passi latini, nell’ordine della stampa; le parti di raccordo in tedesco e le note di commento di Rockinger non sono riportate, e i tagli sono segnalati con […]. I passi latini che Rockinger stampa in nota sono inseriti come paragrafi al punto del richiamo (pp. 973-974, 976, 982-983). Le sezioni seguono la numerazione di Rockinger (I proemio; II 1 a-f privilegi; II 2 commissioni, con il trattatello grammaticale sugli aggettivi; II 3 citazioni; II 4 procure). Si mantiene la grafia della stampa (<hi rend="italic">u</hi>/<hi rend="italic">v</hi>, <hi rend="italic">w</hi> per <hi rend="italic">vu</hi>, iniziali minuscole dopo il punto).</p></div>
+<div xml:id="nota-al-testo-apparato"><head>Apparato</head>
+<p>Le note testuali di Rockinger (lezioni del codice corrette nel testo, spostamenti) sono date come note d’apparato, in tedesco come nella stampa.</p></div>
+<div xml:id="nota-al-testo-pagine"><head>Pagine e fonte</head>
+<p>Sono segnati i numeri di pagina del volume (973-984). Lo strato OCR del PDF era inservibile: il testo è stato ottenuto con due nuovi OCR (Tesseract, 300 dpi), confrontati tra loro; le discordanze e i passi dubbi sono stati controllati sulle immagini.</p></div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="notabilia">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="sezione" n="I"><pb n="973"/><head>Notabilia magistri Symonis super summa de arte dictandi</head>
+<p n="1">ethicorum quinto scribit philosophus, quod pessimus est ille qui ad se ipsum et ad amicos vtitur malicia.</p>
+<p n="2">[…] si inspiciamus ea que sequuntur, ille qui obmittit scienciam de arte dictandi, non solum vtitur malicia ad se ipsum set etiam ad amicos. sequitur igitur, quod qui obmittit scienciam de arte dictandi quod ille sit pessimus. quod autem illa sequantur, vt assumptum est, hoc patet per Boethium. qui dicit: quantos fructus afferat dictandi pericia, cottidiana docent experimenta: hec ars suo possessori regalis aule prebuit introitum, et ad liberos — quorum familiaritas multiplicem prebuit honorem — liberum dedit accessum. et subiungit: hec enim cunctas dignitates irradiat, de puluere egenum et de stercore erigens pauperem, et ad regum consilia prouehit rusticanos.</p>
+<p n="3">[…] qui obmittit scienciam artis dictatorie, non solum vtitur malicia ad se ipsum set etiam ad amicos. ergo sequitur, quod talis est pessimus. per oppositum autem, qui vtitur arte dictatoria, ille est optimus et optime dispositus.</p>
+<p n="4">[…] dicitur <pb n="974"/>ab epi, quod est supra, et stolon missio, quia est super nuncium in dignitate celandi et perficiendi secreta. et ergo epistola est secretorum fidelis nuncia.</p>
+<p n="5">[…] quod littera epistola dictamen sunt vnum et idem secundum rem, set differunt secundum racionem: quia (littera) dicitur in quantum legitur, secundum quod legi debet: set dictamen dicitur a dicto dictas, quod est frequentatiuum, quia dictator debet frequenter dicere, quia a frequenti vsu nomen accepit. vnde auctor poetrie noue:</p>
+<p n="6"><quote><l>rem tria perficiunt: ars cuius lege regaris,</l><l>vsus quem serues, meliores quos imiteris.</l></quote></p>
+<p n="7">Vnde Tulius: ars facilem, vsus promtum, natura potentem reddit artificem. et subiungit: ars porro nature comoda confirmat et auget. vnde etiam Ouidius:</p>
+<p n="8"><quote><l>arte cadunt turres, arte leuatur onus,</l></quote></p>
+<p n="9">et Chato:</p>
+<p n="10"><quote><l>exerce studium, quamuis perceperis artem,</l></quote></p>
+<p n="11">et quidam versificator:</p>
+<p n="12"><quote><l>ingenium, nisi sit studium, flos est sine fructu:</l><l>hec duo iuncta simul fructificare solent.</l></quote></p>
+<p n="13">Tercio etiam requiritur imitacio vestigiorum periti, quia non decet quousque imitari, set peritos, vt patet in arte sutoria: si quis perfectus calceator esse voluerit, non debet poni ad sutorem antiquorum calceorum set ad peritum. et hinc Seneca dicit: optimum est sequi vestigia maiorum, si recte et vere precesserint. vnde etiam Catho:</p>
+<p n="14"><quote><l>disce, set a doctis, indoctos ipse doceto:</l><l>illum imitare deum qui partem spectat vtramque.</l></quote></p>
+<p n="15">[…] eedem condiciones que requiruntur ad nuncium perfecte ydoneum, eedem requiruntur ad litteram perfecte ydoneam.</p>
+<p n="16">Condiciones autem que requiruntur ad nuncium perfecte ydoneum sunt quatuor.</p>
+<p n="17">Primo requiritur quod nuncius sit acceptabilis et placidus. secundo requiritur quod ipse sit acceptabilis intelligibilis et auscultabilis. tercio quod sit intelligibilis ponderosus et graciosus in verbis, quod sciat mouere auditores ad negocium peragendum. quarto quod sit exaudibilis. si aliquod istorum defuerit, non est perfectus nuncius, quia — licet sit bene perfectus nec graciosus — non peragit negocium, et — licet sit bene graciosus set non sit intelligibilis — non peragit negocium. quare — siue sit boemus siue gallicus — non intelligitur a teutonico.</p>
+<p n="18">Similiter — cum epistola sit secretorum fidelis nuncia — requiritur primo quod sit acceptabilis et placida, secundo quod sit intelligibilis, tercio quod sit ponderosa et graciosa, quarto quod sit exaudibilis.</p>
+<p n="19">Requiritur, inquam, quod sit intelligibilis. vnde illi multum reprehendendi sunt qui ita obscura verba ponunt in litteris quod personaliter non intelligant. vnde Tulius: obseruandus leuis sermo. et philosophus in topicis: loquendum est vt plures, sapiendum est vt pauci. si autem amphibolice oraciones et obscure dictiones contigerint in litteris, debet exponi per teutonicum, vt sandix. vnde quidam <pb n="975"/>ad amicum suum, et scripsit ei: rogo te vt mittas mihi sandicem, nullus intelligere potuit. vnde sic scribere debebat, vt mittat sibi sandicem quod wlgariter dicitur wet.</p>
+<p n="20">Sequitur, sicut corpus humanum est conpositum ex quatuor elementis et quatuor humoribus, quorum si vnum defuerit non est perfectus homo, sic bonum dictamen constare debet ex quatuor proprietatibus, quarum si vna defuerit non est perfectum dictamen.</p>
+<p n="21">Vlterius notandum, quod acceptabile dictamen et placidum causatur ex modestia cause efficientis et modi scribendi debita obseruancia. secundo intelligibilitas dictaminis consistit ex materialis cause facundia. tercio graciositas consistit ex formalis cause pondere. quarto exaudibilitas ex cause finalis gracia.</p>
+<p n="22">Et sic possumus habere diffinicionem ipsius dictaminis. dictamen est modus scribendi ex cause efficientis modestia, ex cause materialis facundia, ex cause formalis pondere, ex cause finalis gracia integratus.</p>
+<p n="23">Set epistola est litteralis allocucio, in accessu modesta, in auditu placida, in intellectu ponderosa, in effectu graciosa.</p>
+<p n="24">Quomodo autem modestia sit efficientis, et materialis facundia, et cetera, plane habebuntur.</p>
+<p n="25">Vnde si aliquis esse voluerit perfectus dictator, istas condiciones necessario habebit. qui autem eas non habet, non est perfectus dictator. vnde ad maiorem euidenciam huius artis sunt quidam versus:</p>
+<p n="26"><quote><l>vncquam raro perit aliquis qui dicere querit.</l><l>et licet exquiri nequeat totum, neque sciri,</l><l>paucula discatis verumtamen, vt valeatis.</l><l>vnde recollegi quod sub breuitate redegi:</l><l>artem que clare cor triste scit alleuiare,</l><l>mentes extollit, animi ferocia mollit,</l><l>corporis ad plenum dat comoda, ditat egenum.</l></quote></p>
+<p n="27">et subdit, quodammodo reddendo causam istorum:</p>
+<p n="28"><quote><l>nunc, que sit talis ars dulcis et inperialis,</l><l>pando si wltis: hec est prelucida multis,</l><l>tractans dulcisone carte de cognicione.</l></quote></p>
+<p n="29">Et ex isto apparet que sit causa materialis huius libri. causa efficiens fuit quidam canonicus hildensemensis. obiectum huius libri est modus littera(li)s a curiis principum emanans.</p></div>
+<div type="sezione" n="II"><pb n="976"/><head>II</head>
+<p n="1">[…] nota differenciam inter monasterium et ecclesiam et cenobium. ecclesia est canonicorum, monasterium monachorum, cenobium sanctimonialium. ad differenciam bechinarum domus fratrum sunt cenobite quibus est conmunio vite.</p>
+<p n="2">[…] item nota, Alemania Teutonia Germania vnum sunt. Alemania dicitur ab alo alis, eo quod plus alant se aliis nacionibus. Teutonia a Teutone rege primo. Germania a Germanico, filio adoptiuo Augusti, qui Renum vicit.</p>
+<p n="3">Superius auctor expediuit se de prima parte sui operis, scilicet de litteris missilibus et simplicibus. quarum multitudinem non ponit per exempla singula, set ponit tria exempla in quibus modum ipsorum et ordinem demonstrauit. vnde sciendum quod missiles dicuntur non quod solum mittantur, set a mittendi frequencia. simplices dicuntur non quod mittantur a personis simplicibus tantum, set propter earum simplicitatem id est generalitatem, et etiam quia vniuersaliter ab omnibus personis mittuntur.</p></div>
+<div type="sezione" n="II.1.a"><pb n="977"/><head>II 1 a</head>
+<p n="1">In ista diffinicione auctoris tanguntur tria, scilicet libertas princeps<note type="apparato">Cod.: principis.</note> et ius. que secundum ordinem sunt declaranda.</p>
+<p n="2">Et primo quid sit libertas. vnde sciendum quod libertas est principis libera voluntas. et ideo in alia facultate dictum est: quod principi placuit, legis habuit vigorem.</p>
+<p n="3">Princeps est ille qui sibi conmissam exercet potestatem cum moderamine et racionis racione. et quia tales non possunt haberi nisi per sapientes, ideo tales debent esse sapientes. Boethius in de consolacione: felix est respublica cui sapiencia principatur. philosophus tercio ethicorum: nemo eligit iuuenes in duces, quia non constat eos esse sapientes. et primo politicorum: homines racione vigentes naturaliter sunt aliorum rectores. et tercio ethicorum: sapientis est in singulis videre verum, tamquam regula et mensura eorum existens. ex hiis patet quod principes debent esse sapientes.</p>
+<p n="4">Tercio notandum est de iure. et nota quod dyplex est ius. quoddam naturale, aliud positiuum. naturale est quod est inditum<note type="apparato">Cod.: indirtum. indictum?</note> alicui a natura, vt quod filii ament et honorent parentes. vnde Seneca: quemadmodum nemo in sui amorem est coartandus, sic nec precipit lex parentes indulgere liberis: stultum enim est nos ad hoc inpelli in quod imus. ius positiuum est quod procedit a voluntate hominum. exemplum de vtroque. naturale est hominibus vt interficiant latrones. set quod interficiantur suspendio vel decollacione, hoc est positiuum et a voluntate: et ideo diuersificatur apud diuersos. aliud exemplum. Aristoteles quinto ethicorum: sacrificare diis est naturale, set sacrificare ouem vel uaccam vel bouem est a voluntate hominum.</p>
+<p n="5"><pb n="978"/>Sic patet, quod duplex est ius. ius positiuum vocatur etiam lex. et diffinitur sic a Tulio: lex est ius scriptum, asciscens bonum, permittens honestum, et prohibens inhonestum.</p>
+<p n="6">Ex hiis omnibus potest trahi diffinicio iuris vtriusque in conmuni, scilicet quod ius est obseruancia eorum que a natura vel a voluntate omnium hominum propter bonum conmune sunt constituta.</p>
+<p n="7">Istis visis, facilius est videre diffinicionem priuilegii.</p>
+<p n="8">Libertas, id est libera voluntas. circa distinctionem eius nota hos versus:</p>
+<p n="9"><quote><l>lex priuata datur per tempora per loca semper.</l></quote></p>
+<p n="10">dicit ‚semper‘ quantum ad priuilegia perpetua. et per personas quadruplici modo. persona secundum Boethium in libro de duabus naturis est racionalis creature indiuidua essencia. et sic sumitur hic ad excludendas res vniuersales et bruta.</p>
+<p n="11">Nota priuilegium perpetuum differet ab hiis in duobus. scilicet in principio, quia premittitur in nomine sancte et indiuidue trinitatis, in aliis autem non. et in fine ponitur omnibus in perpetuum, quod in aliis non ponitur.</p></div>
+<div type="sezione" n="II.1.b"><head>II 1 b</head>
+<p n="1">Et quedam generalia. quia omnis dictio secundum Boethium debet esse bimembris, vel reducilis ad bimembrem, ideo hic reducit quadrimembrem ad bimembrem. de eius partibus nota hos versus:</p>
+<p n="2"><quote><l>carta tenet quid, cur, quando, testesque, sigillum,</l><l>quantum, quale, locum, legitimeque datum.</l><l>nomen premitti debet sancte trinitatis,</l><l>si papalis sit, temporalis, aut specialis.</l></quote></p>
+<p n="3">karta, id est priuilegium. quid, id est beneficium collatum. cur, id est causam collacionis beneficii. quando, id est kalendas vel annum incarnacionis. et testes et per quem modum, videbitur in exemplis. sigillum etc. alii duo versus ostendunt quando ‚in nomine sancte‘ etc. ponatur, et quando non.</p>
+<p n="4">Quedam addit auctor. et hec possunt in littera ad intellectum haberi. bulla, id est sigillum. tiparium, id est figura, et est sigillum regale, quia ymago regis sigillo <pb n="979"/>est inpressa, ideo tale sigillum potest dici tiparium. vasallus, idem quod ministerialis. anathema, id est exconmunicacio. anathematizabilis, id est exconmunicatus. fiscus, id est bursa regalis, fiscales homines ad eam pertinentes.</p></div>
+<div type="sezione" n="II.1.c"><head>II 1 c</head>
+<p n="1">Gregorius. hic ponit exempla. arenga idem quod generale dictum in quo tangitur donacio in generali vel quod tenebit causam beneficii collati.</p>
+<p n="2">Karitas ordinata est illa que a se ipso incipit et ad alium terminatur. vnde versus:</p>
+<p n="3"><quote><l>qui sibi non parcit, mihi vel tibi quomodo parcet?</l></quote></p>
+<p n="4">ad hanc intencionem loquitur Aristoteles ethicorum nono: omne amicabile quod est ad alterum causatur ex amicicia que est ad se ipsum. Seneca: si sapiens es, incipiat a te consideracio tua, vt alios non promoueas te neglecto.</p>
+<p n="5">Aureum reclinatorium, id est celum, quod est spirituum et deorum. de hoc loquitur philosophus in primo celi et mundi: extra celum nil est, nec tempus nec locus nec corpus nec vacuum, set etiam inalterabilia intransmutabilia inpassibilia nobilissimam vitam et sufficientissimam ducencia, quam toto eterno perficiunt.</p>
+<p n="6">Paucissimos, quia dicit Seneca in libro de fortunis remediorum: cottidie morimur, et semper demitur pars uite nostre: morte nil certius, hora vero nil incertius.</p>
+<p n="7">Cum habuerint<note type="apparato">Cod.: habuerunt.</note> temporalia. philosophus primo ethicorum: felix indiget bonis vtilibus in vita, quia felicem indigentem inpossibile est bene agere. ideo nota, per se non sufficit adspeculari, set oportet corpus sanum et reliquum famulatum existere.</p>
+<p n="8">Sistercienses, id est a loco in quo fuit inuentus ordo, vel a sisterna quod idem est quod spelunca, quia debet morari apud sisternas.</p>
+<p n="9">Continua.<note type="apparato">Cod.: continuum.</note> philosophus primo ethicorum: vna pulchra dies non facit estatem, et vna yrundo veniens vltra mare non facit ver, set continui pulchri dies. ideo nec vna contemplacio facit sanctum, set continua.</p>
+<p n="10">Nos itaque. ponit collacionem beneficii.</p>
+<p n="11"><pb n="980"/>Vt ergo. ponit penam transgressorum.</p>
+<p n="12">Et cuius. ponit subscripcionem etc.</p></div>
+<div type="sezione" n="II.1.d"><head>II 1 d</head>
+<p n="1">Fridericus dei gracia. exemplum priuilegii inperialis. intitulacio<note type="apparato">Cod.: intitu oder inticu mit über das u gesetztem e.</note> debet taceri.</p>
+<p n="2">Irrefragabiliter, id est incessanter.</p>
+<p n="3">Premium, prius emptum, vnde Seneca: spes mercedis solacium est laboris.</p>
+<p n="4">Fidei. Seneca: fidem qui perdet quo sese vertet relictus<note type="apparato">Cod.: quo se seruet relictum.</note> est.</p>
+<p n="5">Pedoium, id est theolonium.</p>
+<p n="6">Vt ergo. protestacionem ponit.</p>
+<p n="7">Qui autem. penam excedencium.</p></div>
+<div type="sezione" n="II.1.e"><head>II 1 e</head>
+<p n="1">Nota dictum est, quod priuilegia sunt stricti iuris. hoc est ideo, quia nil plus potest intelligi nisi quod exprimitur.</p>
+<p n="2">Postmodum dicitur, quod omne priuilegium vel fit secundum ius, vel preter ius, set nequaquam contra ius. secundum ius est quod fit secundum iuris constitucionem. preter ius est quod non est expressum in iure nec prohibitum. set contrarium iuri non erit. philosophus dicit quinto ethicorum: preclarissima est virtutum iusticia. nec hesperus nec lucifer ita ammirabiles, vt prouerbium agimus.</p>
+<p n="3">Contra ius non erit. huius exemplum potest esse. conmentator dicit super primo de celo et mundo: ignis circulariter mouetur, circulariter scilicet contra motum firmamenti. motus autem circularis igni non est naturalis. set non est contra naturam ignis. set est preter naturam ignis, quia natura eius est moueri sursum etc.</p></div>
+<div type="sezione" n="II.1.f"><head>II 1 f</head>
+<p n="1">A dei gracia. Ponit alia exempla de priuilegiis.</p>
+<p n="2">Circa ea que fiunt in tempore. nota secundum philosophum primo methaphysicorum, quia triplex est causa etc. triplex est causa obliuionis. scilicet hominum strages <pb n="981"/>conmunis. et terre sterilitas. et dicitur a steron quod est quoddam membrum in wlua rigide, quod — cum semen transire non potest — mulier fit sterilis. tercia temporis longitudo, quia secundum philosophum (quarto methaphysicorum) omnia que sunt in tempore labefiunt cum tempore. has tres causas ponit Aristoteles primo methaphysicorum.<note type="apparato">Die sätze von tercia temporis an sind in der handschrift erst nach der erklärung von allodium eingestellt.</note></p>
+<p n="3">Euanescere, id est perire.</p>
+<p n="4">Allodium dicitur ab alleos grece, quod est alienum latine, et odos quod est laus, ergo laus aliena.</p>
+<p n="5">Calumpnia, id est inpugnacio.</p>
+<p n="6">Predium alio nomine dicitur allodium, id quod aliena laus, quia talia laudent alieni.</p>
+<p n="7">Predium et allodium nostrum secundum Priscianum est falsa grammatica, quia — quandocunque pronomen vel adiectiuum nomen distribuitur diuersis substantiuis que sunt singularis numeri — debet distribui in numero plurali, et non in singulari, vt viginti et vnum solidos. vnde predium et molendinum nostra, quia singulare geminatum equipollet plurali. tamen vsus non tenet.</p>
+<p n="8">Sorte. sors est principalis debitorum summa.</p>
+<p n="9">Perhennare, id est perpetuare.</p>
+<p n="10">Titulo. titulus pro nomine ponitur, et pro superscripcione alicuius libri, et pro laude. primo autem modo ponitur in priuilegiis et apud iuristas, vt titulo, id est nomine, vt ille possidet illud titulo. empcionis, id est nomine empcionis. vnde versus:</p>
+<p n="11"><quote><l>ecclesiam titulus, laudem, nomenque figurat.</l></quote></p>
+<p n="12">Pocius diuinitatis, quia deus non intelligit per aliquam speciem set per suam substanciam que est eterna, et ideo omnia sunt sibi presencia. duodecimo methaphysicorum.</p>
+<p n="13">Anniuersarius dicitur esse ille dies quando aliquis est mortuus anno reuoluto.</p>
+<p n="14">In scripta publica. hec est scriptura que fit per manum tabellionis, id est conmunis notarii alicuius ciuitatis ei asscripte. vel est littera aperta et non clusa.</p>
+<p n="15">Comeciam minorem. nota, quod duplex est comecia. comecia maior, que est extensa per districtum alicuius terre, velut integra regio alicuius principis, vt Misina. illa maior autem tripartita, cuius quelibet pars dicitur comecia minor. et tales comites non sunt principes.</p>
+<p n="16"><pb n="982"/>Inoportunitas ingenii. ingenium est tunc inoportunum, quando quis dicit se nescire quod bene scit.</p>
+<p n="17">Sub interminacione.<note type="apparato">Cod.: subinter anatne.</note> interminacio, intra terminos inclusio.</p>
+<p n="18">Necessitas legem non habet. huius racio est, quia lex condicio vel narracio libere voluntatis, set necessitas liberam voluntatem determinat ad nutum. ideo non habet legem.</p>
+<p n="19">Scriptum autenticum est, quod est per famosi domini sigillum autentice roboratum.</p>
+<p n="20">Respublica apud quosdam vocatur regimen Romanorum.</p>
+<p n="21">Examen idem quod iudicium.</p></div>
+<div type="sezione" n="II.2"><head>II 2</head>
+<p n="1">[…] ad perfectum dictatorem requiritur latinitatis copia […]</p>
+<p n="2">Nominum autem aliud adiectiuum, aliud substantiuum. set quia adiectiuum nomen magis valet ad ornatum, ideo videndum est de ipso specialiter, quia speciales regule dantur de ipso, secundum quod possunt sumi a multis.</p>
+<p n="3">Primo possunt sumi ab effectu, sicut hasta mortifera, anguilla infirma, aura pestifera, et sic de aliis. secundo accipiuntur ab euentu, vt homo loripes, et est homo habens pedem vinculatum: lorum lori idem est quod corrigia; homo mancus, et est qui caret manu; homo mutilatus. tercio accipitur ab habitu, vt miles laureatus, pedes hastatus, et sic de ceteris. quarto sumuntur a loco, vt equus hyspanicus, pannus flandrensis, furor ytalicus. quinto (a persona) sumuntur, vt virgo dauitica, priameia, peleia etc. vt vltra dicatur, ab omnibus predicamentis sumuntur adiectiua, vt a substancia substanciatus, ab Aristotele aristotelicus, a Tulius tulianus, ab homo humanus, a quantitate, vt paries superficiatus, homo giganteus. a qualitate, et hoc dicitur secundum quod est qualitas a qualitate interiori, vt a pietate pius, a clemencia clemens, a qualitate exteriori, vt a pallor pallidus. a relacione, vt pater paternus paternalis, filius filialis. a predicatiuo quando, vt hesternus crastinus serotinus. et sic de omnibus aliis.</p>
+<p n="4">Secundo nota aliam regulam de nominibus adiectiuis sumptis inproprie. et est sumpta a Tulio in rethorica sua. et est regula ista. si velimus loqui de re racionali, debemus recurrere ad rem irracionalem in qua maxime habundat talis proprietas. et muta talem rem in adiectiuum nomen. vt si vellemus dicere: homo habet faciem nigram, tunc vide cui rei talis proprietas maxime conueniat, et de tali forma adiectiuum, et dic faciem piceam vel carboneam. vel si dicas pallidam faciem, recurre ad ceram in qua habundat talis proprietas, et dic ceru<pb n="983"/>leam, et faciem niueam pro albam, dentes lacteos pro albos, et cetera. si autem velis dicere quod habeat cor durum, recurre ad adamantem qui est durus lapis, qui nec scinditur ferro vel igne set tantum sanguine hircino bulienti, si prius autem in actione comederit petrocilium et biberit vinum, et dicas cor adamantinum: et est adiectiuum adamantinus adamantina adamantinum. infinita exempla de hoc trahi possunt.</p>
+<p n="5">Nota quod ista regula data est de transsumpcione et de nominibus transpositis. ideo nota, quod transsumpcio est translacio dictionis a propria significacione ad inpropriam et alienam propter aliquam similitudinem. in tali autem transsumpcione v sunt vitanda. primo ne sit nimis dura quantum ad intellectum, vt si dicas iste declinat ad senectutem, et dicas iste declinat ad Nestorem. vel sic: vidi lupum, muta dicendo sic: vidi Licaonem, qui fuit mutatus in lupum. secundo, ne sit nimis turpis, vt iste sedet in angulo domus, iste sedet in culo domus. tercio, ne sit male similis, vt iste cibus habuit multam crituram pumicis, quia assimilatur sali, pro eo quod multum salis. vel habemus multam farinam diceres pro cemento. quarto, ne sit inscia vel ignara, vt multo sapiencie flumine lucet, vel multum sapiencie luce fluit. set e conuerso bene fit, vt lucet sapiencie luce, fluit sapiencie flumine. quinto, ne sit nimis remota, vt pro anno ponatur arista, licet poete vsi sint. et etiam sicut modus illorum est qui dicunt: studui per tres annos. et vt vltra omnia euitentur, regula debet eo modo accipi vt prenotatum est etc.</p>
+<p n="6">In ista parte determinat de conmissionibus, quomodo debeant formari, et quomodo differant a priuilegiis.</p>
+<p n="7">Gregorius episcopus. hic ponit exemplum.</p></div>
+<div type="sezione" n="II.3"><head>II 3</head>
+<p n="1">Hic intendit auctor determinare de citacionibus, scilicet de tercia specie. nota versus de hiis que ponuntur in littera:</p>
+<p n="2"><quote><l>tempus prefingit, causamque citacio dicit.</l><l>iudice sub certo terminat illa locum.</l><l>non nox, non festa, loca publica sint et honesta.</l><l>terretur primo qui contumat: hinc anathema est.</l><l>subsequitur pena lege iubente sua.</l></quote></p>
+<p n="3">In hiis versibus possunt faciliter conprehendi modi citacionum etc.</p></div>
+<div type="sezione" n="II.4"><pb n="984"/><head>II 4</head>
+<p n="1">In hac parte secundum iuris ordinem determinat de procuratoriis.</p>
+<p n="2">[…] quod littera potest ordinari tribus modis, scilicet per elegantiam, per compositionem, et per dignitatem […]</p>
+<p n="3">Alie autem species epistolarum patent per se in textu.</p>
+<p n="4">Expliciunt notabilia magistri Symonis super summa de arte dictandi.</p></div>
+</body></text>
+</TEI>
+</teiCorpus>
