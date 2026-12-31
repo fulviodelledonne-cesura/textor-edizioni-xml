@@ -1,0 +1,4028 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Lo Balzino</title>
+    <author>Rogeri de Pacienza</author>
+    <editor>Mario Marti</editor>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-31">Generato da Textor 3.0.2 il 2026-12-31</date>
+    <idno type="URI">https://www.cesura.info/textor/rogeri-de-pacienza-balzino</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <listWit>
+     <witness xml:id="F" n="F" type="ms">Perugia, Biblioteca comunale Augusta, cod. F 27 (fine sec. XV), unico testimone de Lo Balzino</witness>
+    </listWit>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese, a cura di Mario Marti. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Testo de Lo Balzino nell’edizione di Mario Marti (1977), dalla ristampa anastatica del CISVA (2010), tomo I: sonetti VIII-XIII, libri III-IV, libro V vv. 1-1578. Senza apparato (non compreso nella ristampa), introduzione e note di commento. Testo ottenuto per OCR con doppia lettura e verifica delle discordanze sulle immagini, controllo della numerazione dei versi e dei cambi di carta; dieresi e corsivo della stampa ripristinati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="carriero2010">Rogeri de Pacienza di Nardò, Lo Balzino (libri III-VI). Il viaggio attraverso la Puglia di Isabella del Balzo (1498), tomo I, a cura di Mario Marti, edizione anastatica e introduzione a cura di Eleonora Carriero, Lecce, Edizioni digitali del CISVA, 2010 (Viaggiatori delle Puglie).</bibl>
+   <bibl xml:id="marti1977">Rogeri de Pacienza di Nardò, Opere (cod. per. F 27), a cura di Mario Marti, Lecce, Milella, 1977.</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-nota-al-testo" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Nota al testo</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="nota-al-testo-testo"><head>Il testo</head>
+<p>Si riproduce il testo de <hi rend="italic">Lo Balzino</hi> di Rogeri de Pacienza di Nardò nell’edizione di Mario Marti (<ref target="#marti1977">Marti 1977</ref>), secondo la ristampa anastatica pubblicata nel 2010 dalle Edizioni digitali del CISVA (<ref target="#carriero2010">Carriero 2010</ref>). Il tomo I di questa ristampa, l’unico disponibile, contiene i sonetti VIII-XIII, i libri III e IV e il libro V fino al v. 1578: i libri V (parte finale) e VI non sono compresi.</p>
+<p>Marti pubblica il testo dell’unico manoscritto, il cod. F 27 della Biblioteca comunale Augusta di Perugia (sigla <hi rend="italic">F</hi> in questa edizione digitale), con criteri cautamente conservativi: le parentesi tonde segnalano l’elisione di vocali ipermetriche, le quadre l’integrazione di vocali in versi ipometri. La ristampa non comprende l’apparato critico, che nel volume di Marti sta in fondo (pp. 309-313): l’edizione digitale riproduce dunque il solo testo.</p></div>
+<div xml:id="nota-al-testo-struttura"><head>Struttura e numerazione</head>
+<p>Ogni sonetto e ogni libro è una sezione; i versi sono numerati come nella stampa (per i libri, numerazione continua dall’inizio di ciascun libro) e raggruppati in ottave. I titoli dei componimenti latini inseriti nel libro V (<hi rend="italic">Aliud</hi>, <hi rend="italic">Alter angelus</hi>) e le sottoscrizioni (<hi rend="italic">Saturnus composuit</hi>) sono blocchi a parte, fuori dalla numerazione dei versi. I cambi di carta del manoscritto, segnati in margine da Marti, sono riportati nel testo; i numeri di pagina rinviano al PDF dell’edizione digitale, perché le pagine della ristampa anastatica non portano numero. A p. 20 del PDF la stampa ripete per errore il numero 520 in margine: qui il v. 519 è numerato regolarmente.</p></div>
+<div xml:id="nota-al-testo-ocr"><head>Come è stato ottenuto il testo</head>
+<p>Il testo è stato letto per OCR dalle immagini e controllato in modo sistematico: numerazione dei versi confrontata con i numeri in margine della stampa (601 riscontri), cambi di carta (cc. 33r-85v, tutte presenti), richiami delle note di commento tolti in base alla loro posizione in esponente. Una seconda lettura OCR, condotta su immagini trattate diversamente, è stata allineata con la prima: tutte le discordanze significative sono state verificate sulle immagini e corrette. Sono state inoltre ripristinate sulle immagini le dieresi della stampa (<hi rend="italic">süa</hi>, <hi rend="italic">avëa</hi>, <hi rend="italic">Marïa</hi>), che l’OCR non legge, e marcato il corsivo (sonetti, discorsi diretti e componimenti latini e francesi stampati in corsivo, singole parole), rilevato dall’inclinazione dei caratteri. Possono restare errori isolati là dove le due letture concordano nell’errore.</p></div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="balzino">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="it" type="testo"><body>
+<div type="sonetto" n="VIII"><pb n="6"/><pb edRef="#F" n="33r"/><head>[VIII] Sonetto</head><head type="sub">Per qual parla lo auttore al libro</head>
+<lg>
+<l n="1"><hi rend="italic">O sparse mie parol in tante carte,</hi></l>
+<l n="2"><hi rend="italic">che da l’intimo del petto insute sète</hi></l>
+<l n="3"><hi rend="italic">nel celebro squadrate, or fé facete,</hi></l>
+<l n="4"><hi rend="italic">se dal mio cor mia donna mai se sparte?.</hi></l>
+<l n="5"><hi rend="italic">Se sillaba, parol mai feci o parte,</hi></l>
+<l n="6"><hi rend="italic">che fussero al suo nom’ iammai secrete,</hi></l>
+<l n="7"><hi rend="italic">de la fé mia testimonio rendete,</hi></l>
+<l n="8"><hi rend="italic">che, a vïolarla, non fia ingegno o arte.</hi></l>
+<l n="9"><hi rend="italic">Ditele ancor se mäi fo un momento,</hi></l>
+<l n="10"><hi rend="italic">de giorno o notte, ch’al suo claro viso</hi></l>
+<l n="11"><hi rend="italic">no avesse tutto el senso sempre intento.</hi></l>
+<l n="12"><hi rend="italic">Dilli che ’l fermo a lei pensare fiso</hi></l>
+<l n="13"><hi rend="italic">me ha tolto el sonno e da mio esser spento;</hi></l>
+<l n="14"><hi rend="italic">et ella in me et io sto in lei compriso.</hi></l>
+</lg>
+</div>
+<div type="sonetto" n="IX"><pb edRef="#F" n="33v"/><head>[IX] Sonetto</head><head type="sub">De la continencia del terzo libro</head>
+<lg>
+<l n="1"><hi rend="italic">Narra lo terzo el dì de lo partire</hi></l>
+<l n="2"><hi rend="italic">col maritare de Maria Ursina;</hi></l>
+<l n="3"><hi rend="italic">el fïer lamento e pianger non refina</hi></l>
+<l n="4"><hi rend="italic">la princepessa; et in Besceglie el gire;</hi></l>
+<l n="5"><hi rend="italic">de lo marchese uno dolce dire;</hi></l>
+<l n="6"><hi rend="italic">la gran tempesta a morte le avvicina,</hi></l>
+<l n="7"><hi rend="italic">andando in Bari; e de una mala spina</hi></l>
+<l n="8"><hi rend="italic">d’un traditor, che li die’ più martire;</hi></l>
+<l n="9"><hi rend="italic">como assentarse bisognao da Bari</hi></l>
+<l n="10"><hi rend="italic">e gir in Brindisi, ove l’armata</hi></l>
+<l n="11"><hi rend="italic">de’ venecian[i] venne a la aiutare;</hi></l>
+<l n="12"><hi rend="italic">como in Otranto de poi fo chiamata;</hi></l>
+<l n="13"><hi rend="italic">de Re Ferrando in Napoli lo intrare;</hi></l>
+<l n="14"><hi rend="italic">de Don Fedrico in Otranto la tornata,</hi></l>
+<l n="15"><hi rend="italic">ove trovata</hi></l>
+<l n="16"><hi rend="italic">ebbe moglier, figlioli, e de la festa;</hi></l>
+<l n="17"><hi rend="italic">po’ in Napul sen va, e Don Cesaro resta.</hi></l>
+</lg>
+</div>
+<div type="libro" n="III"><pb n="7"/><head>Libro III</head>
+<lg>
+<pb edRef="#F" n="34r"/><l n="1">Onnipotente Dio, che ’l terzo giorno</l>
+<l n="2">festi apparir la terra in mez’al mare,</l>
+<l n="3">che germinasse l’erbe intorno intorno</l>
+<l n="4">cum le sue seme, te piaze comandare;</l>
+<l n="5">po’ d’arbori col frutto el festi adorno,</l>
+<l n="6">(a)vente in sé lo seme per generare;</l>
+<l n="7">così te piaza darme tal dottrina</l>
+<l n="8">che possa ancor cantar de sta regina.</l>
+</lg>
+<lg>
+<l n="9">Matre sacrata, verginella e pregna,</l>
+<l n="10">da Elisabeth tu fusti visitata,</l>
+<l n="11">e de far(e) la <hi rend="italic">Magnificat</hi> sì degna,</l>
+<l n="12">in quello stante gracia te fo data;</l>
+<l n="13">ora te prego che tua dolce insegna</l>
+<l n="14">rega el mio intelletto in questa fiata,</l>
+<l n="15">che possa de tua ancilla recontare</l>
+<l n="16">l’affanni ch’ebbe in terra, ancor per mare.</l>
+</lg>
+<lg>
+<l n="17">O guidatori del mio frale ingegno,</l>
+<l n="18">che andaste in Hierosolima ad Erode</l>
+<l n="19">narrando lo miracul e ’l gran segno</l>
+<l n="20">de Cristo nato, unde se turba e rode,</l>
+<l n="21">sïa / a me propicïo e benegno</l>
+<l n="22">el vostro aiuto, senza inganno o frode</l>
+<l n="23">possa sequire li desastri grandi</l>
+<l n="24">travenne ad Isabella e tanti affanni.</l>
+</lg>
+<lg>
+<l n="25">Cum lacrime, cum pianti e cum suspiri</l>
+<l n="26">lassai in l’altro canto nostra Isabella</l>
+<l n="27">la licencia prendea, e cum martire,</l>
+<l n="28">da omne sua vassalla, e sua favella.</l>
+<l n="29">Ora / intenderete el suo partire</l>
+<l n="30">e quello tutto che travenne a quella,</l>
+<l n="31">ché mai se trovao donna tormentata</l>
+<l n="32">de mente e corpo, più de questa nata.</l>
+<pb n="8"/><pb edRef="#F" n="34v"/><l n="33">Un martedì a li vintiquattro de febraro,</l>
+<l n="34">da Andri se partio la princepessa</l>
+<l n="35">e anco lo marchese, suo figlio caro,</l>
+<l n="36">e le due belle figlie insiem con essa.</l>
+<l n="37">Lontan sei miglia a San Ioan smontaro,</l>
+<l n="38">per far un matrimonio assai a l’impressa</l>
+<l n="39">d’una sua damicella, Maria Ursina,</l>
+<l n="40">che creata se l’avea da piccolina.</l>
+</lg>
+<lg>
+<l n="41">A Ian Matteo De Marra, de Barletta,</l>
+<l n="42">per sposa dede questa sua crëata;</l>
+<l n="43">a la campagna de affidar s’affretta,</l>
+<l n="44">non se curando averla più sposata.</l>
+<l n="45">Molti gentilomini lloco aspetta,</l>
+<l n="46">per questa accompagnare de brigata;</l>
+<l n="47">e cum gran pianto, lacrime e suspire,</l>
+<l n="48">l’una da l’altra fecero el spartire.</l>
+</lg>
+<lg>
+<l n="49">Remase la princepessa spallidita,</l>
+<l n="50">considerando la sua sorte oscura,</l>
+<l n="51">e stava per la doglia assai smarrita,</l>
+<l n="52">piangendo reputava sua ventura.</l>
+<l n="53">Pensando de’ figlioli e de sua vita</l>
+<l n="54">non se rendeva l’anima secura,</l>
+<l n="55">videndo che ciascuna procurava</l>
+<l n="56">pigliar partito, e lei suspesa stava.</l>
+</lg>
+<lg>
+<l n="57">In quello punto tutte quante doglie,</l>
+<l n="58">quante ebbe al mundo, li venea a mente,</l>
+<l n="59">e par che dentro al core se glie accoglie,</l>
+<l n="60">per farela restare più dolente.</l>
+<l n="61">Tremole e dubie più ch’al vento foglie</l>
+<l n="62">stavano perplesse / i sentemente;</l>
+<l n="63">così, piangendo ognor, piangea più forte,</l>
+<l n="64">chiamando nel suo aiuto cruda morte.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="35r"/><l n="65">Dicëa: — Signor Dio, se arò a patire</l>
+<l n="66">per longo tempo cotanta aspra pena,</l>
+<l n="67">te prego no(n) indugiar el mio morire,</l>
+<l n="68">però che a più resister non ho lena!</l>
+<l n="69">Dura cosa fia el più sofferire,</l>
+<l n="70">tanta è la doglia che a morte me mena,</l>
+<l n="71">ch’io vedo al mundo per cosa infallibile</l>
+<l n="72">aver felicità non è possibile!</l>
+<pb n="9"/><l n="73">Io vedo el Regno tutto imbarazato</l>
+<l n="74">e, dentro, sì potente e gran nemico;</l>
+<l n="75">omne castello io vedo rebellato</l>
+<l n="76">senza esserce remasto nullo amico;</l>
+<l n="77">a Re Ferrante, ad Isca, se n’è andato</l>
+<l n="78">el mio sol signore Don Federico;</l>
+<l n="79">né so como, né quando io abia spene</l>
+<l n="80">uscir per mal mia sorte de ste pene!</l>
+</lg>
+<lg>
+<l n="81">Più doglia assai me danno li figlioli</l>
+<l n="82">piccoli, belli /e tanto innocenti,</l>
+<l n="83">ch’io non li veda andar per altri poli</l>
+<l n="84">cum simil doglia, con affanni e stenti.</l>
+<l n="85">Signor, fa’ che li guai tutti in me soli</l>
+<l n="86">vengano, e questi ne sïan esenti;</l>
+<l n="87">e fa’ patir a me la penitencia,</l>
+<l n="88">e serva de’ figlioli la innocencia!</l>
+</lg>
+<lg>
+<l n="89">Tu vidi, Signor mio, la cruda sorte,</l>
+<l n="90">in qual fundata in tutta me retrovo!</l>
+<l n="91">Tu vidi che assai meglio saria morte,</l>
+<l n="92">e quante doglie al core ognora provo!</l>
+<l n="93">Tu sai, Signor, ancor quanto me è forte</l>
+<l n="94">el tanto sofferir, e in quel renovo;</l>
+<l n="95">né so de che, né dove o in cui me fida,</l>
+<l n="96">e vado a guisa d’orba, senza guida.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="35v"/><l n="97">Un sol restoro tengo a tanti affanni,</l>
+<l n="98">che ’l mio signor è vivo, Don Fed(e)rico,</l>
+<l n="99">che ancora abia patuti tanti danni</l>
+<l n="100">e tenga onne suo avere el suo nemico.</l>
+<l n="101">Pur ho speranza che col tempo e gli anni</l>
+<l n="102">el tempo tenebroso sarà aprico;</l>
+<l n="103">e quando a questo penso, ho gran conforto,</l>
+<l n="104">sperando con lui sempre aver bon porto! —.</l>
+</lg>
+<lg>
+<l n="105">Cum questi e cum maior dolor e pianti</l>
+<l n="106">cavalcò poi, e cum lo core lasso.</l>
+<l n="107">Verso Besceglie andaro tutti quanti,</l>
+<l n="108">piangendo e suspirando, passo passo;</l>
+<l n="109">ma pur con cor sincer(o), forte e constante,</l>
+<l n="110">bisognava che ’l contrario monstrasse,</l>
+<l n="111">ma mal se ride e monstra chiar colore,</l>
+<l n="112">se dentro pate e in doglia sta lo core.</l>
+<pb n="10"/><l n="113">Et in Besceglie gionse in poche d’ore,</l>
+<l n="114">cum summo desiderio receputa.</l>
+<l n="115">Da quelli glie fo fatto gran onore</l>
+<l n="116">e ognun dicëa fusse ben venuta.</l>
+<l n="117">Ciascun se condolea del suo dolore</l>
+<l n="118">(e) desiava in Bari che non fusse giuta;</l>
+<l n="119">ma, sependo a andar è deliberata,</l>
+<l n="120">la cità tutta restao sconsolata.</l>
+</lg>
+<lg>
+<l n="121">Dui giorni / in Besceglie demorarno,</l>
+<l n="122">finché li legni in porto se acconzato,</l>
+<l n="123">dove le robbe tutte in quei carcarno</l>
+<l n="124">et una fusta per lei apparecchiaro.</l>
+<l n="125">(E) così verso de Bari se invïarno</l>
+<l n="126">non con men doglia / e pianto / amaro,</l>
+<l n="127">credendo iammai più Andri vidire,</l>
+<l n="128">né del paese nova più sentire.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="36r"/><l n="129">(I)mballandose le robbe per partire,</l>
+<l n="130">(u)n tavardo del marchese fo arrobato,</l>
+<l n="131">qual el duca, quando / el fo a videre,</l>
+<l n="132">cum certe altre gioie l’ebbe donato</l>
+<l n="133">e ca valëa ià non poco avere.</l>
+<l n="134">Da tutti quei de casa era cercato;</l>
+<l n="135">e alfin, non se possendo retrovare,</l>
+<l n="136">a la princepessa andarno a nunciare;</l>
+</lg>
+<lg>
+<l n="137">la qual monstrò d’averene dolore</l>
+<l n="138">e più de l’atto che de la perdenza.</l>
+<l n="139">(E) marchese che era llà, cum gran amor[e]</l>
+<l n="140">disse a la matre: — Non sia chi ce penza</l>
+<l n="141">Voi avete el stato perso senza rancore,</l>
+<l n="142">e del tavardo mio avete doglienza.</l>
+<l n="143">Se Dio ce presta gracia torne quello</l>
+<l n="144">che mel pò fare, l’averò più bello —.</l>
+</lg>
+<lg>
+<l n="145">La sera, al tardo, se posero in mare</l>
+<l n="146">sopragiongendo la / oscura notte.</l>
+<l n="147">L’acque fremendo s’incomenzò a turbar[e]</l>
+<l n="148">e dava a quella fusta crudel botte;</l>
+<l n="149">non ce era cosa per remedïare,</l>
+<l n="150">misere vele e sarti tutte rotte.</l>
+<l n="151">Male fornita de tutte quante cose,</l>
+<l n="152">pensa, lettor, se stavano dogliose.</l>
+<pb n="11"/><l n="153">Tal smarizata fo, che ben pensarno</l>
+<l n="154">per tristo legno tutti se annegare;</l>
+<l n="155">omne virtute e ingegno li era indarno,</l>
+<l n="156">ché non ce era cosa per remediare.</l>
+<l n="157">In questo tempo oh quanto ben mancarno</l>
+<l n="158">tutti presidii, per più pena dare!</l>
+<l n="159">Unde, scorrendo in doglia tal fortuna,</l>
+<l n="160">per la vita Dio pregava ciascauna.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="36v"/><l n="161">Volgendose la testa, ad un per uno</l>
+<l n="162">senza retegno in mar se bomicava;</l>
+<l n="163">non se possëa retener nesuno</l>
+<l n="164">e pel disturbio nullo in pedi stava.</l>
+<l n="165">Fra tanti, ne le barche ce era alcuno,</l>
+<l n="166">che cum lacrime la moglie reputava,</l>
+<l n="167">chi matre, chi figlioli, chi sorella;</l>
+<l n="168">ciascun piangendo accompagna Isabella.</l>
+</lg>
+<lg>
+<l n="169">Per vomito e dolor ciascun piangea,</l>
+<l n="170">videndose in pericul de annegare.</l>
+<l n="171">La princepessa colcata iacea,</l>
+<l n="172">ch’avëa male celebro per mare.</l>
+<l n="173">La testa imbogliecata ià tenea,</l>
+<l n="174">ché ’! vider l’almo li facea mancar[e];</l>
+<l n="175">e per più doglia et esser più molesta,</l>
+<l n="176">una donna se glie assettao sopra la testa.</l>
+</lg>
+<lg>
+<l n="177">Ahi crudel fato, como tal consenti</l>
+<l n="178">che una tal donna sia sì abandonata,</l>
+<l n="179">che senza aver de lei cura nîente</l>
+<l n="180">in mezo a quella barca stia colcata</l>
+<l n="181">Pensa chi è, e tien’ un poco a mente</l>
+<l n="182">de quanto regal sangue è procreata!</l>
+<l n="183">Or non ten piglia gran compassïone,</l>
+<l n="184">viderla sola in tanta afflizïone?</l>
+</lg>
+<lg>
+<l n="185">Guarda quel volto angelico e divino,</l>
+<l n="186">spallido e smorto star sopra lo legno;</l>
+<l n="187">guarda el suo capo che sta in terra chino!</l>
+<l n="188">Non te pò far alcun prego benegno;</l>
+<l n="189">non ce è tappeto, non ce è almen cuscino!</l>
+<l n="190">Tant’ el perseque lo tuo fiero sdegno,</l>
+<l n="191">che omne cosa tien sì imbarazata,</l>
+<l n="192">ch’in sé non sta nisun de sta brigata.</l>
+<pb n="12"/><pb edRef="#F" n="37r"/><l n="193">Guarda la matre, guarda li figlioli</l>
+<l n="194">cum quanta doglia sbarïati stanno!</l>
+<l n="195">Or como l’hai lassati così soli</l>
+<l n="196">(i)n periculo de morte, in tanto affanno?</l>
+<l n="197">Videndoli, de pietà non te ne doli,</l>
+<l n="198">ché l’uno l’altro confortar non sanno?</l>
+<l n="199">Chi chiama aiuto, chi se lamenta e plora,</l>
+<l n="200">chi voita, chi suspira e cui s’accora.</l>
+</lg>
+<lg>
+<l n="201">Non vidi in questa poca e frale barca</l>
+<l n="202">che l’un lo corpo a l’altro ià scalpegia?</l>
+<l n="203">Non vidi mia signora com(o) sta carca,</l>
+<l n="204">e non è nullo che la stime o pregia?</l>
+<l n="205">A sua virtute tua potencia parca,</l>
+<l n="206">qual merita più alto trono e segia;</l>
+<l n="207">che tanto él è più accetto el beneficio,</l>
+<l n="208">quanto in più bisogno se fa ’l servicio.</l>
+</lg>
+<lg>
+<l n="209">Ahi Fortuna instabile e crudele,</l>
+<l n="210">dubia, infida, al mundo volgetrice,</l>
+<l n="211">che mai persona avesti sì fidele,</l>
+<l n="212">che firma stesse sotto tue pendice;</l>
+<l n="213">el dolce transmutar tu fai in fele</l>
+<l n="214">a quelli che te monstri averli amice!</l>
+<l n="215">Che colpa ha questa donna diva e santa,</l>
+<l n="216">che doglia a doglia agiongi, tale e tanta?</l>
+</lg>
+<lg>
+<l n="217">Or non è questa la diva Isabella</l>
+<l n="218">verso li dëi tanto obsequïosa?</l>
+<l n="219">Or non è questa de Casa de stella</l>
+<l n="220">de li tre Magi, tanto gracïosa?</l>
+<l n="221">O ria Fortuna, or non è questa, quella</l>
+<l n="222">d’ogni vertù repiena e copïosa?</l>
+<l n="223">Or non è questa, quella donna tale,</l>
+<l n="224">che virtù ama, in odio ha lo male?</l>
+</lg>
+<lg>
+<pb edRef="#F" n="37v"/><l n="225">A che, crudel Fortuna, tanta guerra</l>
+<l n="226">contra questei, senz’altra cagione?</l>
+<l n="227">non vidi che lo cielo cum la terra</l>
+<l n="228">par li sia contra senza compassione?</l>
+<l n="229">Perché tanti avversarii in lei s’afferra,</l>
+<l n="230">e che da’ più fidati se abandone?</l>
+<l n="231">Non basta l’hai dispersa da sua casa,</l>
+<l n="232">ancor in mare te glie fai malvasa!</l>
+<pb n="13"/><l n="233">Non troppo valeranno le tue opre,</l>
+<l n="234">invida e cruda, ché la virtù te vince,</l>
+<l n="235">la quale la farà girar de sopre;</l>
+<l n="236">e volgi quanto pòi, ché mai la estinge.</l>
+<l n="237">EI manto de virtù, che ’l ciel li copre,</l>
+<l n="238">a maior gloria senza te la spinge;</l>
+<l n="239">perché dove virtù tiene la branca,</l>
+<l n="240">omne fortuna arresta e vene manca.</l>
+</lg>
+<lg>
+<l n="241">Ora tornamo a quella fusta sconza,</l>
+<l n="242">dove la matre e li figlioli andava,</l>
+<l n="243">che pecola né stoppa, sivo o sonza,</l>
+<l n="244">(tal diserta era) nulla li iovava.</l>
+<l n="245">Cum guai e gran periculo pur gionze</l>
+<l n="246">et al castel de Bari se accostava;</l>
+<l n="247">(e) quando se vidon de pericul fora,</l>
+<l n="248">ciascun Dïo regracia e quello adora.</l>
+</lg>
+<lg>
+<l n="249">Chi smarizato cum dolor de testa,</l>
+<l n="250">milli anni li parea essere in terra;</l>
+<l n="251">chi per pagura de la ria tempesta</l>
+<l n="252">dismonta presto e de la rena afferra.</l>
+<l n="253">Omne alma stava in doglia manifesta,</l>
+<l n="254">videndo ’l mundo e cielo fare guerra;</l>
+<l n="255">e sol a se medesmo ognun pensava,</l>
+<l n="256">né d’altri poco o niente se curava.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="38r"/><l n="257">Tanta era la pagura trapassata</l>
+<l n="258">e ’l gran desïo de vider terreno,</l>
+<l n="259">che non s’ebbe la princepessa recordata</l>
+<l n="260">de la figlia piccolina, che nel seno</l>
+<l n="261">stava / a la nutriza, e abandonata</l>
+<l n="262">lassar sopra lo scoglio, a lo sereno,</l>
+<l n="263">soli soletti senza compagnia.</l>
+<l n="264">Pensate doglia che quella sentia!</l>
+</lg>
+<lg>
+<l n="265">Arrivar nanti giorno da due ore</l>
+<l n="266">e intrar ne lo castello sì soprano.</l>
+<l n="267">EI duca mio illustrissimo signore</l>
+<l n="268">queste parole disse al castellano:</l>
+<l n="269">— Sète voi el castellan? —; de sì disse alora.</l>
+<l n="270">Disse: — El Signor me manda in vostre mano</l>
+<l n="271">quasi dicendo: — Siamove recomandati,</l>
+<l n="272">poiché sì afflitti semo cqua arrivati —.</l>
+<pb n="14"/><l n="273">Stettero in Bari dui mesi de punto,</l>
+<l n="274">senza gustar piacer de cosa nulla;</l>
+<l n="275">ciascun facea in aere lo suo cunto,</l>
+<l n="276">ché disponer non possean d’una frulla.</l>
+<l n="277">Tal era che desiava esser defunto,</l>
+<l n="278">over piccol fantino ne la culla;</l>
+<l n="279">ché è meglio ad esser cieco e non vider[e],</l>
+<l n="280">che aver la luce senza alcun piacere,</l>
+</lg>
+<lg>
+<l n="281">Tornamo a Re Ferrante. E’ cum lo cio</l>
+<l n="282">stavano ad Isca, cum grande pensieri</l>
+<l n="283">per recuprar lo Regno, in gran desio,</l>
+<l n="284">ma ’l modo li mancava che fa mesteri.</l>
+<l n="285">(E)l princepe d’un canato suo sentio</l>
+<l n="286">era presone lloco; cum sensi interi</l>
+<l n="287">liberar el fe’, in carcere da quando</l>
+<l n="288">la guerra de baroni; e fo Beltrando.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="38v"/><l n="289">El princepe, sïando così ad Isca,</l>
+<l n="290">mandò uno fidato suo scrivano,</l>
+<l n="291">che per suo amore andar in Bari arrisca,</l>
+<l n="292">portare certe lettere a le mano</l>
+<l n="293">de la princepessa; e per niente ardisca</l>
+<l n="294">farelo / a saper ad omo umano.</l>
+<l n="295">Gionto fo in Puglia, quel scrivan valente</l>
+<l n="296">le dede ad un francioso incontinente.</l>
+</lg>
+<lg>
+<l n="297">Erance lettre de lo Re de Franza,</l>
+<l n="298">che scrivea a li officiali del principato,</l>
+<l n="299">como securitat’ e ancor fidanza</l>
+<l n="300">a le robbe de la princepessa avea dato;</l>
+<l n="301">e che potesse senza dubitanza</l>
+<l n="302">extraerle, over farne altro mercato,</l>
+<l n="303">(e) rescoterse le intrate e far dinari,</l>
+<l n="304">(e) mandarseli securi fino in Bari.</l>
+</lg>
+<lg>
+<l n="305">Del princepe ce / eran lettre ancora,</l>
+<l n="306">che a molte cità gli erano drizzate;</l>
+<l n="307">che benché loro fussero da fora,</l>
+<l n="308">presto in vittoria sarian ritornati;</l>
+<l n="309">e che de niente alcuno se appagora,</l>
+<l n="310">ma permanesse in lor fidelitate;</l>
+<l n="311">che cum gran sforzo presto tornaria</l>
+<l n="312">(e) lo perduto tutto recupraria.</l>
+<pb n="15"/><l n="313">Quello francioso disse a quel rebaldo,</l>
+<l n="314">poi che le lettre lette l’ebbe tutte:</l>
+<l n="315">— De questa cosa sta’ securo e saldo,</l>
+<l n="316">ché farò che ne guadagni uno bel frutto —;</l>
+<l n="317">(e) con isso se n’ andò, como un araldo,</l>
+<l n="318">a la princepessa cum dir li ha adutto</l>
+<l n="319">lettre del süo roy, che possa fare</l>
+<l n="320">del stato süo quel li piace e pare.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="39r"/><l n="321">Per questo domandava el beveragio,</l>
+<l n="322">fandoli restituire alcune cose.</l>
+<l n="323">La princepessa non sapea l’oltragio;</l>
+<l n="324">cento ducati ne le man li pose.</l>
+<l n="325">Fra’ Lëonardo, como astuto e sagio</l>
+<l n="326">cognobbe el tradimento e’ vie dolose;</l>
+<l n="327">esaminato lo scrivan del fatto,</l>
+<l n="328">cum escusarse confessò lo tratto.</l>
+</lg>
+<lg>
+<l n="329">Pensa se stavan tutti adolorati,</l>
+<l n="330">esser scoperto questo tal desegno.</l>
+<l n="331">Dio ch’imponiti non lassa i peccati,</l>
+<l n="332">volse monstrare de ciò claro segno:</l>
+<l n="333">sïandose ambedui licencïati,</l>
+<l n="334">del ponte a lo scrivan sfondò un legno</l>
+<l n="335">e cascò al fosso, cum un tal stramazo,</l>
+<l n="336">che per miracul se spezzò lo brazo.</l>
+</lg>
+<lg>
+<l n="337">Cum tutto questo, quello tal francioso</l>
+<l n="338">con lüi lo portao fino a la Cerra,</l>
+<l n="339">e lloco lo robbao, ca lo avea esoso,</l>
+<l n="340">e ciò che portava de robbe afferra.</l>
+<l n="341">Dicese ancor(a), per farlo più doglioso,</l>
+<l n="342">che in Vicarìa lo fe’ poner in ferra</l>
+<l n="343">e che provar li fe’ la margarita,</l>
+<l n="344">volendo saper la cosa como era gita.</l>
+</lg>
+<lg>
+<l n="345">Avendo questo tale confessato</l>
+<l n="346">queste / et altre cose che sapea,</l>
+<l n="347">el Re de Franza, de ciò assai sdignato</l>
+<l n="348">per quello che lo princepe scrivea,</l>
+<l n="349">(a) la princepessa levò tutt’ el stato,</l>
+<l n="350">(o)rdinando intrata nulla se li dea;</l>
+<l n="351">che se vede ogie, per esperïencia,</l>
+<l n="352">ch’un tristo a cento boni è penitencia.</l>
+<pb n="16"/><pb edRef="#F" n="39v"/><l n="353">Or eccote perduto lo sussidio,</l>
+<l n="354">ch’aver sperava in tal calamitate;</l>
+<l n="355">or eccote disperso omne presidio,</l>
+<l n="356">che l’arìa in questi affanni assai aiutate.</l>
+<l n="357">Mira Fortuna, mira crudo insidio,</l>
+<l n="358">per farele restar più deseccate;</l>
+<l n="359">che ben se dice che no(n) è mai tempesta,</l>
+<l n="360">che per sola una in pace po’ se arresta.</l>
+</lg>
+<lg>
+<l n="361">Dinar non possea aver da nulla banda</l>
+<l n="362">e pur[e] bisognava de campare;</l>
+<l n="363">el princepe non ne ha che ne li manda;</l>
+<l n="364">soffrende bisognava confortare</l>
+<l n="365">la doglia, che sua mente in questo affanna.</l>
+<l n="366">Chi l’ha provato lo pò ben pensare:</l>
+<l n="367">non è più doglia che in necessitate</l>
+<l n="368">el recordo essere stato in felicitate.</l>
+</lg>
+<lg>
+<l n="369">In questo, Re de Franza fe’ pigliare</l>
+<l n="370">in Napul Ioanantonio Puderico,</l>
+<l n="371">trate / al castellano che era in Bare,</l>
+<l n="372">ue casa de Aragona fido antico.</l>
+<l n="373">Ordinò la testa se l’ abia a tagliare</l>
+<l n="374">senza tardare o farece replìco,</l>
+<l n="375">però ch’él avea inteso che al fratello</l>
+<l n="376">mandato avea assai fanti in quel castello;</l>
+</lg>
+<lg>
+<l n="377">et anco assai dinari per posserse</l>
+<l n="378">a quel provider lì è necessario,</l>
+<l n="379">(e) resister a le botte e mantenerse</l>
+<l n="380">da ciascaun volesse lo contrario;</l>
+<l n="381">e ca fo el vero e ià se descoperse,</l>
+<l n="382">omne angioino li era in ciò avversario,</l>
+<l n="383">et impulzava el re che la iusticia</l>
+<l n="384">ne facesse per terror d’altrui malicia.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="40r"/><l n="385">Videndo questo el fido Ianantonio,</l>
+<l n="386">ch’a la sua vita non era remedio</l>
+<l n="387">(contra lui testava omne testimonio),</l>
+<l n="388">pensäo cum dinar mutar l’incedio</l>
+<l n="389">e suburnäo lo più gran demonio,</l>
+<l n="390">ch’avuta avëa sua vita in accedio,</l>
+<l n="391">e sperlongò sua morte alcuno giorno,</l>
+<l n="392">finché da Isca un misso fe’ retorno.</l>
+<pb n="17"/><l n="393">Essendo ita la nova a Re Ferrante</l>
+<l n="394">che Ianantonio in tal pericul stava,</l>
+<l n="395">disse ste parole: — Io voglio nante</l>
+<l n="396">Toanantonio salvo como stava,</l>
+<l n="397">che cento rocche / e terre altre tante —.</l>
+<l n="398">E presto al secretario / ordinava</l>
+<l n="399">scriva / a Ianantonio che rendesse</l>
+<l n="400">l(o) castel de Bari e salvo se facesse,</l>
+</lg>
+<lg>
+<l n="401">però che lui sapea lo contrasigno,</l>
+<l n="402">ch’avea col castellano suo fratello.</l>
+<l n="403">Così questui, con securtate e pigno,</l>
+<l n="404">se / obligò far rendere el castello.</l>
+<l n="405">E’ se n’ andò in Bari con gran sdigno</l>
+<l n="406">(e) la princepessa e frate trova in quello,</l>
+<l n="407">a’ quali recontao tutto lo fatto,</l>
+<l n="408">de la promessa a Re de Franza e patto.</l>
+</lg>
+<lg>
+<l n="409">Berardino Pulderico, castellano,</l>
+<l n="410">repose tutto in man a la princepessa,</l>
+<l n="411">de far alto /e bascio, rotto o sano,</l>
+<l n="412">la morte e vita remittendo ad essa.</l>
+<l n="413">Questo intendendo, quello core umano</l>
+<l n="414">non volse per amor de lei patesse</l>
+<l n="415">e consentì che lo castel se renda</l>
+<l n="416">(a’) franciosi, a ciò suo frate non offenda.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="40v"/><l n="417">Fortuna, adopra pur toi fier artigli,</l>
+<l n="418">ché la tua rota contrariar non resta,</l>
+<l n="419">e vai ponendo ai cor(i) tanti bisbigli,</l>
+<l n="420">per far la tua potencia manifesta;</l>
+<l n="421">ma tu non sai perché so’ macri i nigli,</l>
+<l n="422">perché non prende omne volta l’esca;</l>
+<l n="423">così travenerà a te, Fortuna,</l>
+<l n="424">ch’in questa non arai potencia alcuna.</l>
+</lg>
+<lg>
+<l n="425">Non te è bastato che l’hai carcerata</l>
+<l n="426">intro ’l castello ià per tanti giorni,</l>
+<l n="427">la terra tutta quanta rebellata</l>
+<l n="428">e gridar « Franza! » in tutti li contorni!</l>
+<l n="429">La vittüaglia ià era mancata,</l>
+<l n="430">né più ne avëa che per otto giorni;</l>
+<l n="431">questo ordinasti per la far stentare,</l>
+<l n="432">ma como al foco un or(o), la fai affinar[e].</l>
+<pb n="18"/><l n="433">Fortuna, varïando vai tuo stile,</l>
+<l n="434">e pur in guai girando vai tua rota,</l>
+<l n="435">né prego, né pietà te fa umìle,</l>
+<l n="436">perché aliena e de piacer si vòta;</l>
+<l n="437">contra virtù et animo gentile</l>
+<l n="438">el tuo poter non valerà na iota;</l>
+<l n="439">e volgi quanto pòi questo suo stato,</l>
+<l n="440">ch’alfin a duppio ce averà avanzato.</l>
+</lg>
+<lg>
+<l n="441">Cum questo, varïar in tante stracie</l>
+<l n="442">la fäi da metallo de oro fino;</l>
+<l n="443">quando tue voglie saran tutte sacie</l>
+<l n="444">se trovarà questei a meglior distino.</l>
+<l n="445">Alor non ste darà grate né gracie,</l>
+<l n="446">ch’arrà cum lei l’ausilïo divino;</l>
+<l n="447">e benché mo’ se trove in tua slïanza,</l>
+<l n="448">chi ciampa e non cade, del camin avanza.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="41r"/><l n="449">Per questo, andar in Brindisi fe’ pensiere,</l>
+<l n="450">qual se tenea per casa de Aragona;</l>
+<l n="451">et acconzato quello fa mestiere,</l>
+<l n="452">in Brindisi ne andao a l’ora bona.</l>
+<l n="453">Don Cesaro de Aragona, bel cavalere,</l>
+<l n="454">llà era che ’l paese de arme intona,</l>
+<l n="455">ché cognoscer(e) facea le sue prodeze</l>
+<l n="456">e quante e quale sonno e sue forteze;</l>
+</lg>
+<lg>
+<l n="457">che, trovandose dal Signor Re assente</l>
+<l n="458">nel partir fe’ da Napoli per Isca,</l>
+<l n="459">in Tarento ne andao animosamente,</l>
+<l n="460">ma li fo ditto che de intrar no(n) ardisca.</l>
+<l n="461">Così sen venne in Brindisi incontinente;</l>
+<l n="462">dando al contorno et a’ franciosi imbisca;</l>
+<l n="463">de cose militar sapea sì l’arte,</l>
+<l n="464">ch’un altro Ettor pareo over dio Marte.</l>
+</lg>
+<lg>
+<l n="465">Un venerdì, lo primo dì de magio,</l>
+<l n="466">(a)rrivao la princepessa la matina</l>
+<l n="467">in Brindisi, con tanto gran desagio,</l>
+<l n="468">quanto gustar se pò per alma topina;</l>
+<l n="469">ma con animo sopran, ardito e sagio,</l>
+<l n="470">sofferea tutto che lo ciel distina,</l>
+<l n="471">e col soffrir lo suo affanno estince,</l>
+<l n="472">ché dolor cum paciencïa se vince.</l>
+<pb n="19"/><l n="473">Per mar in scontro quel leon sbarrato</l>
+<l n="474">Don Cesaro, novo Marte, li uscìo;</l>
+<l n="475">lo qual cum alegreza avea aspettato</l>
+<l n="476">quel giorno, cum speranza e cum desio.</l>
+<l n="477">Ancor lo viceré l’ebbe scontrato,</l>
+<l n="478">Francisco Pandone, de Camillo fio,</l>
+<l n="479">et altra gente assai cum barche e festa,</l>
+<l n="480">cum scoppi de bombarde che non resta.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="41v"/><l n="481">In Brindisi era certa questïone</l>
+<l n="482">fra’ citadini revoltati in parte:</l>
+<l n="483">chi volea che a Don Cesaro el bastone</l>
+<l n="484">fusse dato del guberno ancor de Marte;</l>
+<l n="485">alcun volëa Francisco Pandone,</l>
+<l n="486">tenendo el regal loco in quelle parte.</l>
+<l n="487">Como llà gionse questa dea verace,</l>
+<l n="488">restar li fece tutti quanti in pace.</l>
+</lg>
+<lg>
+<l n="489">Tal ordin, tal governo lloco fece,</l>
+<l n="490">che tutti ne restarno satisfatti;</l>
+<l n="491">ciascun tenea quïeta la sua vece</l>
+<l n="492">senza esserce parola, cenni o fatti;</l>
+<l n="493">per modo che se predica e chiar dice</l>
+<l n="494">che causa fo che Otranto fe’ patti,</l>
+<l n="495">et al guberno de la princepessa</l>
+<l n="496">de renderse fe’ pensieri, sol ad essa.</l>
+</lg>
+<lg>
+<l n="497">In questo, arrivò in porto un capitano</l>
+<l n="498">cum deceotto galëe ben armate,</l>
+<l n="499">chiamato misser Antonio Grimano</l>
+<l n="500">(i)n ordin da combatter apparecchiate,</l>
+<l n="501">da l’illustre dominio veneciano</l>
+<l n="502">per aiutar casa de Aragon mandate;</l>
+<l n="503">e in pochi dì dudece altre llà arrivarno,</l>
+<l n="504">che non mancava a tutte un solo scarmo.</l>
+</lg>
+<lg>
+<l n="505">El capitan andao ad offerire</l>
+<l n="506">(a) la princepessa tutta questa armata,</l>
+<l n="507">ch’avea la Signoria fatta venire</l>
+<l n="508">in suo favor, e sì bella brigata;</l>
+<l n="509">qual stavan pronte de voler sequire</l>
+<l n="510">ciò che da lëi li fia comandata,</l>
+<l n="511">e stare, o scorrer, o far altra cosa,</l>
+<l n="512">o pigliar terra che fusse franciosa.</l>
+<pb n="20"/><pb edRef="#F" n="42r"/><l n="513">Videndo la princepessa tal soccorso</l>
+<l n="514">cum la dolce offerta de lo capitano,</l>
+<l n="515">el fiato repigliò cum maior sforso</l>
+<l n="516">et omne avverso reputava vano.</l>
+<l n="517">Alora in la memoria venne occorso</l>
+<l n="518">lo parlar de quello Petro tanto umano,</l>
+<l n="519">che disse che San Marco la aiutaria;</l>
+<l n="520">or ecco che è adimpita la profezia.</l>
+</lg>
+<lg>
+<l n="521">La princepessa cum bello sermone</l>
+<l n="522">rendette po’ gran gracie al capitano,</l>
+<l n="523">e molto più con summa affezïone</l>
+<l n="524">a l’illustrissimo dominio veneciano,</l>
+<l n="525">che l’avea libera de suspicione</l>
+<l n="526">con tanto e tal favore sì soprano,</l>
+<l n="527">facendo a quello non poche / offerte,</l>
+<l n="528">che de restoro ne poran star certe.</l>
+</lg>
+<lg>
+<l n="529">— Ecco San Marco, — ciascaun dicia;</l>
+<l n="530">— che è mosso a pietà, ne vò aiutare —.</l>
+<l n="531">Ciascuno a la princepessa se ne gia</l>
+<l n="532">de darse bona voglia a confortare,</l>
+<l n="533">cum dir: — Madamma, è gionta quella dia</l>
+<l n="534">de aver reposo senza più stentare;</l>
+<l n="535">ecco, el Pestizzo è fatto verdatero,</l>
+<l n="536">non bisogna più, madamma, aver pensiero.</l>
+</lg>
+<lg>
+<l n="537">Madamma, él ià se vede, po’ gran piovere</l>
+<l n="538">cum fulgor, venti, el cielo serenarse;</l>
+<l n="539">videse el mare dal fundo commovere</l>
+<l n="540">con gran fortuna e de po’ tranquillarse;</l>
+<l n="541">videse alcuno deventar <hi rend="italic">tam</hi> povere</l>
+<l n="542">e in poco tempo ricchi relevarse;</l>
+<l n="543">et omne curso bisogna abia fine,</l>
+<l n="544">ché pur se coglie rose e nasce ai spine. —</l>
+</lg>
+<lg>
+<pb edRef="#F" n="42v"/><l n="545">Alora disse: — O Signor mio Iesù,</l>
+<l n="546">remedïa a li affanni in quali sto;</l>
+<l n="547">Tu vidi, Signor mio, non posso più,</l>
+<l n="548">né quel che fia de me, vider non so;</l>
+<l n="549">Tu che cognosci e vedi da llà sù,</l>
+<l n="550">pietà te prenda de tua serva mo’;</l>
+<l n="551">che ’l viver mio egli è sì dubio e vario,</l>
+<l n="552">pien de suspiri e stenti, e omne contrario —.</l>
+<pb n="21"/><l n="553">Stette l’armata molti giorni in porto,</l>
+<l n="554">per esequir che avëano da fare;</l>
+<l n="555">de po’ poter pigliarono e conforto</l>
+<l n="556">(e) ver Monopol presero a navigare.</l>
+<l n="557">Poco lontano da la terra sorto,</l>
+<l n="558">se renderse volea a quella mandaro;</l>
+<l n="559">dicendo de no, li diedero tal scacco,</l>
+<l n="560">che posero la terra tutta a sacco.</l>
+</lg>
+<lg>
+<l n="561">E sì fo Monopol sacchegiata,</l>
+<l n="562">cità molto ricca / et opulenta.</l>
+<l n="563">Ora lassar[e] voglio cqui l’armata</l>
+<l n="564">e ad Otranto retorno, che sta attenta</l>
+<l n="565">fare / in brevi giorni revoltata</l>
+<l n="566">e ’l nome de Aragona far se senta;</l>
+<l n="567">e susurrando andavano in bisbiglio</l>
+<l n="568">e questo delibrarno / in consiglio:</l>
+</lg>
+<lg>
+<l n="569">che se mandasse a la princepessa a dire</l>
+<l n="570">che, se lëi volea loco stanciare,</l>
+<l n="571">che lor volean alzare le bandere</l>
+<l n="572">de casa de Aragona e lei invocare.</l>
+<l n="573">Questa signora gliel promese vere</l>
+<l n="574">e così fece le bander alzare,</l>
+<l n="575">per süa sapïencia virtilosa,</l>
+<l n="576">ché la virtù ben doma /omne cosa.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="43r"/><l n="577">Depo’ che quella le bander alzao</l>
+<l n="578">(e) redussese a la fé de Re Ferrante,</l>
+<l n="579">la princepessa la sua fé osservao</l>
+<l n="580">e in Otranto ne andaro tutti quanti;</l>
+<l n="581">e gionta in quella terra, / ordinao</l>
+<l n="582">per guardïa de quella molti fanti,</l>
+<l n="583">ché tutto el resto intorno del paese</l>
+<l n="584">continuo gli era adosso con offese.</l>
+</lg>
+<lg>
+<l n="585">A dudece de iugno, de venerdì ancora,</l>
+<l n="586">in Otranto arrivao la princepessa,</l>
+<l n="587">(i)n el castel se mette senza demora</l>
+<l n="588">(e)l marchese, due figliole insiem con essa.</l>
+<l n="589">Don Cesaro in Brindisi lassò alora,</l>
+<l n="590">per dare a lo contorno sempre vessa,</l>
+<l n="591">fando in Megiagne e Lecce correria,</l>
+<l n="592">tenendo con sé nobil compagnia.</l>
+<pb n="22"/><l n="593">Era in Lecce una Donna Caterinella,</l>
+<l n="594">moglier a misser Loisi de’ Paladini,</l>
+<l n="595">qual vigilante sempre stava quella,</l>
+<l n="596">per intender nove da li convicini;</l>
+<l n="597">avvisava la princepessa Isabella</l>
+<l n="598">de quello se facea per li confini,</l>
+<l n="599">(e) de molti doni ancor la visitava,</l>
+<l n="600">per esserli commare, e ca la amava.</l>
+</lg>
+<lg>
+<l n="601">Che dirrò io de questa gentil donna,</l>
+<l n="602">de tanta affezïone e summo amore,</l>
+<l n="603">si non che de Paula Canosina asconde</l>
+<l n="604">la fama, el nome e’ laude con l’onor[e]?</l>
+<l n="605">Io la cognosco, e so che in lei abonda</l>
+<l n="606">tutte excellencie che pò avere un core</l>
+<l n="607">magnanimo, liberal; onesta e degna</l>
+<l n="608">d’ogni virtute a reportarne insegna.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="43v"/><l n="609">Da Lecce se fugia molte persone,</l>
+<l n="610">chi in Otranto, chi in Brindisi ne andava;</l>
+<l n="611">in verso de la casa de Aragona</l>
+<l n="612">ciascuno isviscerato se monstrava,</l>
+<l n="613">sperando sempre far qualche opra bona</l>
+<l n="614">secundo lo pensier desiderava;</l>
+<l n="615">non mancando a l(o) contorno correr sempre,</l>
+<l n="616">a li nemici dando vessa e stempre.</l>
+</lg>
+<lg>
+<l n="617">Ora lassamo alquanto reposare</l>
+<l n="618">in Otranto la princepessa e li figlioli.</l>
+<l n="619">A Re Ferrante voglio retornare,</l>
+<l n="620">qual in Messina sta con greve doli,</l>
+<l n="621">tempo aspettando de possere fare</l>
+<l n="622">alcun bel tratto de quelli che vòle;</l>
+<l n="623">Re Alfonso / era llà cum la Regina,</l>
+<l n="624">el princepe Don Carlo e la fantina.</l>
+</lg>
+<lg>
+<l n="625">Avendo Re de Franza / occupato</l>
+<l n="626">el Regno de Sicilia iniustamente,</l>
+<l n="627">e quello tutto quanto dannegiato</l>
+<l n="628">per li sui crudi et impii portamenti,</l>
+<l n="629">videndose li popull(i) d’ogni lato</l>
+<l n="630">oppressi, desïava occultamente</l>
+<l n="631">che retornasse el piccol Re Ferrante,</l>
+<l n="632">per redur(e)se a sua fede tutti quanti.</l>
+<pb n="23"/><l n="633">El fido aragonese Iöan Carlo</l>
+<l n="634">in Napul ordinò de coniurare</l>
+<l n="635">trecento compagni, e così ebbe a farlo,</l>
+<l n="636">che ad una voce abiano a gridare:</l>
+<l n="637">« Ferro e Ferrante! », e quello sustentarlo,</l>
+<l n="638">per fin ch’el popul se potesse armare;</l>
+<l n="639">e bisognando, insiem tutti morire</l>
+<l n="640">per la fé del suo signore mantenire.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="44r"/><l n="641">E sì fo fatta la coniuracione</l>
+<l n="642">sopra l’altare et ostia consecrata,</l>
+<l n="643">de morir(e) per la casa de Aragona,</l>
+<l n="644">uno per uno, o tutti de brigata;</l>
+<l n="645">Iancarlo com(o) capo presto mandone</l>
+<l n="646">un misso a Re Ferrante in quella fiata,</l>
+<l n="647">narrando el fatto tutto apertamente,</l>
+<l n="648">cum dir: — Signor, venite liberamente —.</l>
+</lg>
+<lg>
+<l n="649">Audendo questo el popul napoltano,</l>
+<l n="650">a Re Ferrante prestamente scrisse,</l>
+<l n="651">e se renderia tutti a salva mano,</l>
+<l n="652">se sua persona a Napul apparisse.</l>
+<l n="653">Letta che l’ebbe, con un volto umano</l>
+<l n="654">(a)l Princepe d’Altamura, suo cio, disse:</l>
+<l n="655">— Caro mio cïo, dimme che ten pare;</l>
+<l n="656">vogliamo andar[e] mo’, over spettare? —.</l>
+</lg>
+<lg>
+<l n="657">El princepe animoso Don Fedl(e)rico</l>
+<l n="658">disse: — Signor, no(n) è cosa de aspettare,</l>
+<l n="659">nemen me pare de venir con tico;</l>
+<l n="660">ma verso Puglia io voglio navigare,</l>
+<l n="661">a Brindisi e Galipol nostro amico,</l>
+<l n="662">c’han voluto nostra fede conservare.</l>
+<l n="663">E da llà spero fare tale prova,</l>
+<l n="664">che presto ne senterete bona nova.</l>
+</lg>
+<lg>
+<l n="665">Però non se dia tempo a lo partire,</l>
+<l n="666">mo’ che nel fatto semo e ne le tempre,</l>
+<l n="667">perché se dice che lo differire</l>
+<l n="668">a li parati sòl nocere sempre.</l>
+<l n="669">Noi semo ià in ordine de ire</l>
+<l n="670">e dare a li nemici vessa e stempre;</l>
+<l n="671">voi farete / in Napuli vïagio</l>
+<l n="672">et io in terra de Otranto anderagio —.</l>
+<pb n="24"/><pb edRef="#F" n="44v"/><l n="673">El signor re, audendo el bon consiglio,</l>
+<l n="674">verso de Napul dà le vele al vento,</l>
+<l n="675">(e) visto da napultani, in gran bisbiglio</l>
+<l n="676">se leva per far presto el pensamento;</l>
+<l n="677">e col nome de Dio, a li sei de iuglio,</l>
+<l n="678">intrao in Napul senza impedimento.</l>
+<l n="679">Ognun gridava « Ferro cum Ferrante!</l>
+<l n="680">Mora Fransesi! A pezi tutti quanti! ».</l>
+</lg>
+<lg>
+<l n="681">Don Federico, armate tre galere,</l>
+<l n="682">cum forte galion a Galipol venne,</l>
+<l n="683">qual se regeva sotto sue bandere</l>
+<l n="684">e sempre de Aragona la fé tenne.</l>
+<l n="685">A recrearse stette llà due sere,</l>
+<l n="686">de po’ a la cità de Otranto pervenne,</l>
+<l n="687">dove che stava quella benigna stella</l>
+<l n="688">de sua consorte, damma / Isabella.</l>
+</lg>
+<lg>
+<l n="689">(E)l marchese un bergantino fece armare</l>
+<l n="690">e in quel trasïo cum certa altra gente;</l>
+<l n="691">el patre cum gran festa andò a scontrare,</l>
+<l n="692">alegro, gaudïoso e ben contente.</l>
+<l n="693">Non se poria per lingua recontare</l>
+<l n="694">li basi, le carezze e abrazzamente:</l>
+<l n="695">piangea per tenerezza el patre caro,</l>
+<l n="696">videndo el suo figliol che non ha paro;</l>
+</lg>
+<lg>
+<l n="697">poi l’ebbe de la matre domandato</l>
+<l n="698">e de le due sorelle como stesse,</l>
+<l n="699">(I)nfinità de bombarde fo sparato;</l>
+<l n="700">parea che ’l ciel e terra se coniungesse.</l>
+<l n="701">Cum piacer grande al porto dismontato,</l>
+<l n="702">da la finestra él vedde la princepessa;</l>
+<l n="703">quando lo princepe al castel intrao,</l>
+<l n="704">la princepessa incontro alor li andao.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="45r"/><l n="705">Insieme s’affrontarno sopra ’l ponte</l>
+<l n="706">li doi sposi gentil, amati e cari;</l>
+<l n="707">basavase le gote, bocca e fronte</l>
+<l n="708">(e) de abrazarse non se possea saciare.</l>
+<l n="709">Per una meza ora stettero conionte</l>
+<l n="710">e strettamente se videa basare,</l>
+<l n="711">ché visti non se avean li visi adorni</l>
+<l n="712">dui anni, dece mesi e dece giorni.</l>
+<pb n="25"/><l n="713">Pigliarose per mano li dui sposi</l>
+<l n="714">e se n’andaro sotto una frascata;</l>
+<l n="715">llà se assettaro quei volti graciosi,</l>
+<l n="716">el car marito cum la moglie amata.</l>
+<l n="717">Cum dolci risi e basi assai amorosi</l>
+<l n="718">parlavan de la felice retornata,</l>
+<l n="719">ché non è al mundo lo maior sollazo</l>
+<l n="720">che dir de la tempesta a mar bonazo.</l>
+</lg>
+<lg>
+<l n="721">Del mese fo de iuglio et a li nove,</l>
+<l n="722">arrivò cqui el signor Don Federico;</l>
+<l n="723">l’alma Iunon, videndo lo suo Iove,</l>
+<l n="724">pensa, lettor, se gaudio avëa sico.</l>
+<l n="725">Non credo che mai in terra né altrove</l>
+<l n="726">fusse più lieta donna in nullo vico,</l>
+<l n="727">quanto era la princepessa in quello punto,</l>
+<l n="728">ch’el suo signor a lei se vidde giunto.</l>
+</lg>
+<lg>
+<l n="729">Tre giorni stette in Otranto a piacer[e],</l>
+<l n="730">per refrescarse cum una grande festa,</l>
+<l n="731">e visto lo marchese in tal sapere,</l>
+<l n="732">alegreza ne prendea manifesta.</l>
+<l n="733">Balli, soni, canti, matine e sere</l>
+<l n="734">se facea per la terra, che non resta;</l>
+<l n="735">chi « Princepe! » chi « Ferro! » e chi « Marchese!</l>
+<l n="736">gridavan tutti quanti a voce stese.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="45v"/><l n="737">Quel Princepe benegno de Altamura</l>
+<l n="738">cum tre galere, ben constante e saldo,</l>
+<l n="739">da Otranto partio a la bon’ora,</l>
+<l n="740">cum prosper(o) vento venne a San Cataldo.</l>
+<l n="741">La fidel cità de Lecce, senza demora,</l>
+<l n="742">sentendo el suo venir, senz’altro araldo,</l>
+<l n="743">alzaro le bandere de Aragona,</l>
+<l n="744">e de Fedrico el nom’ al ciel intona.</l>
+</lg>
+<lg>
+<l n="745">Appresso, la cità de Neritò</l>
+<l n="746">alzao le bandere felicemente;</l>
+<l n="747">como ultima a deponere, mo’ fo</l>
+<l n="748">secunda a relevarse alegramente.</l>
+<l n="749">Deponere chi ’l sa certo ne pò</l>
+<l n="750">com(o) sempre fida è stata en omne evento;</l>
+<l n="751">e s’alcun dir volesse de’ stradioti,</l>
+<l n="752">se ce ebber culpa a li signor(i) so’ noti.</l>
+<pb n="26"/><l n="753">Lo princepe lassao el signor Beltramo,</l>
+<l n="754">fratel natural de la princepessa,</l>
+<l n="755">gentil[e] cavalier assai soprano,</l>
+<l n="756">ch’in compagnïa de la sore stesse;</l>
+<l n="757">(e) così questo signor, in cor umano,</l>
+<l n="758">ha sequitato e seque ancor pur essa,</l>
+<l n="759">cum gran amor e gran sollecitudine,</l>
+<l n="760">per monstrar del beneficio gratitudine.</l>
+</lg>
+<lg>
+<l n="761">Ora lassamo el princepe gagliardo</l>
+<l n="762">ch’ in Lecce se n’è giuto e llà se affronta</l>
+<l n="763">cum lo illustre Don Cesaro leopardo,</l>
+<l n="764">e cum lui ver Brindisi a caval monta;</l>
+<l n="765">De po’ a Tarento metteno el standardo</l>
+<l n="766">col campo a Mare Piccolo da ffronta;</l>
+<l n="767">e po’ Don Cesar ce lassò a l’impresa,</l>
+<l n="768">(e) lui ver Napul cavalca a la distesa.</l>
+</lg>
+</div>
+<div type="sonetto" n="X"><pb n="27"/><head>[X] Sonetto</head><head type="sub">Per qual parla lo auttore al libro</head>
+<lg>
+<pb edRef="#F" n="46r"/><l n="1"><hi rend="italic">Caro libretto mio, s’io fusse certo</hi></l>
+<l n="2"><hi rend="italic">per mia felicità tu pervenisse</hi></l>
+<l n="3"><hi rend="italic">in man de quella che ’l mio cor trafisse</hi></l>
+<l n="4"><hi rend="italic">e fatto mha de vita e morte incerto,</hi></l>
+<l n="5"><hi rend="italic">alcune sue parol te faria aperto</hi></l>
+<l n="6"><hi rend="italic">che a lei secreto e queto redicisse?,</hi></l>
+<l n="7"><hi rend="italic">ch’al tempo più me amava, lei me disse</hi></l>
+<l n="8"><hi rend="italic">ch’avesse la memoria a quel m’ha offerto.</hi></l>
+<l n="9"><hi rend="italic">Ma stando dubio se da dolce sorte</hi></l>
+<l n="10"><hi rend="italic">te fia conceso mai vider quel lumo,</hi></l>
+<l n="11"><hi rend="italic">ch’io misero sequendo corro a morte,</hi></l>
+<l n="12"><hi rend="italic">non te lo dico; ma se celeste numo</hi></l>
+<l n="13"><hi rend="italic">te concedesse attinger l’alte porte,</hi></l>
+<l n="14"><hi rend="italic">diraili che per lei più ognor consumo,</hi></l>
+<l n="15"><hi rend="italic">(e) pensando a lei me allumo,</hi></l>
+<l n="16"><hi rend="italic">ch’io l’amo tanto tanto tanto tanto,</hi></l>
+<l n="17"><hi rend="italic">che, volendol(o) pur dir, non poria quanto.</hi></l>
+</lg>
+</div>
+<div type="sonetto" n="XI"><head>[XI] Sonetto</head><head type="sub">De la continenzia del quarto libro</head>
+<lg>
+<pb edRef="#F" n="46v"/><l n="1"><hi rend="italic">El quarto dice el populo leccese</hi></l>
+<l n="2"><hi rend="italic">lo princepe de gracia supplicarno</hi></l>
+<l n="3"><hi rend="italic">de aver la princepessa, e lo impetrarno,</hi></l>
+<l n="4"><hi rend="italic">con le figliole insieme e ’l bel marchese;</hi></l>
+<l n="5"><hi rend="italic">la alegreza che ne fe’ tutt’el paese;</hi></l>
+<l n="6"><hi rend="italic">lo figlio al baron de Campie battizarno</hi></l>
+<l n="7"><hi rend="italic">con tanta festa, e como cavalcarno</hi></l>
+<l n="8"><hi rend="italic">a Carpignano, e le nove che intese;</hi></l>
+<l n="9"><hi rend="italic">la morte del secundo Re Ferrando,</hi></l>
+<l n="10"><hi rend="italic">de Re Fedrico la sua assuncione,</hi></l>
+<l n="11"><hi rend="italic">e de esser lei regina trïunfando;</hi></l>
+<l n="12"><hi rend="italic">la publica alegria de omne barone,</hi></l>
+<l n="13"><hi rend="italic">le strine assai donate; e de po’, quando</hi></l>
+<l n="14"><hi rend="italic">se partio, lo pianto grande de’ persone,</hi></l>
+<l n="15"><hi rend="italic">con la visitacione</hi></l>
+<l n="16"><hi rend="italic">de tutte gentil donne, e nomo de esse,</hi></l>
+<l n="17"><hi rend="italic">che prendeano licencia, in pianto oppresse.</hi></l>
+</lg>
+</div>
+<div type="libro" n="IV"><pb n="28"/><head>Libro IV</head>
+<lg>
+<pb edRef="#F" n="47r"/><l n="1">Signor, che dui luminarii ordinasti</l>
+<l n="2">al quarto dì!, e fo sole / e luna;</l>
+<l n="3">(e) de tante stelle intorno decorasti</l>
+<l n="4">el ciel superno, e lucida ciascuna;</l>
+<l n="5">in signi anni e tempi e dì comandasti</l>
+<l n="6">resplenda nel suo loco in terra bruna;</l>
+<l n="7">illumina in tal modo mio intelletto,</l>
+<l n="8">che sequir possa el desïato affetto.</l>
+</lg>
+<lg>
+<l n="9">Vergine santa, che de Dio el figlio</l>
+<l n="10">intatta, immaculata, parturisti</l>
+<l n="11">el giorno de Natale, e quello giglio</l>
+<l n="12">(a)dorasti ingenochion com’el vidisti,</l>
+<l n="13">porgimi aiuto, favor e consiglio,</l>
+<l n="14">per quella voce santa che ce audisti</l>
+<l n="15">cantar « Osanna », che possa cantare</l>
+<l n="16">(e) l’istoria de Isabella ben narrare.</l>
+</lg>
+<lg>
+<l n="17">Ancor a voi recorro, sacti Magi,</l>
+<l n="18">ché soccorrete a me, como soccorse</l>
+<l n="19">a voi la stella per tanti vïagi,</l>
+<l n="20">et al partir de Erode che resorse</l>
+<l n="21">e ve monstrao cum luminosi ragi</l>
+<l n="22">el Nato Piccolin che in croce morse;</l>
+<l n="23">che possa dir ancor de vostra figlia,</l>
+<l n="24">nata e succesa de vostra famiglia.</l>
+</lg>
+<lg>
+<l n="25">Madamma, io ve lassai in l’altro canto</l>
+<l n="26">como arrivò lo princepe cum festa</l>
+<l n="27">in Otranto a la moglie; et ancor quanto</l>
+<l n="28">durò quella leticia manifesta;</l>
+<l n="29">e como se partio e lassò in pianto</l>
+<l n="30">la princepessa; e cum sua gente presta</l>
+<l n="31">venne a Lecce e cum Don Cesar s’affronta;</l>
+<l n="32">da Tarento ver Napul a caval monta.</l>
+<pb n="29"/><pb edRef="#F" n="47v"/><l n="33">Torno a la princepessa che da na banda</l>
+<l n="34">sta alegra, avendo visto lo marito,</l>
+<l n="35">da l’altro canto la sua mente affanna,</l>
+<l n="36">ché troppo presto da lei se è partito;</l>
+<l n="37">pur[e] cum lettre che l’un l’altro manda,</l>
+<l n="38">el desiderio lor facea adimpito,</l>
+<l n="39">e tuttavia intendendo, se alegrava</l>
+<l n="40">ch’ el Regno ognor(a) più se recuperava.</l>
+</lg>
+<lg>
+<l n="41">Stando cum questo, la cità leccese</l>
+<l n="42">lo princepe de gracia supplicarno</l>
+<l n="43">che quella princepessa e lo marchese</l>
+<l n="44">mandar volesse in Lecce ad abitarno.</l>
+<l n="45">Quello signor gentil ce lo concese,</l>
+<l n="46">unde a gran gracia tutti el reputarno;</l>
+<l n="47">e così el prince ad Isabella scrisse</l>
+<l n="48">che a Lecce a starse cum figlioli gisse.</l>
+</lg>
+<lg>
+<l n="49">La princepessa, de tal nova alegra</l>
+<l n="50">(e) desiderosa in Lecce pervenire,</l>
+<l n="51">(o)rdinò che la sua gente non sia pegra</l>
+<l n="52">de accomodarse a ciò che fa mestiere;</l>
+<l n="53">masculi, donne, fi’ a na scava negra,</l>
+<l n="54">tanto godea che non se poria dire,</l>
+<l n="55">pensando andava in la cità sì degna,</l>
+<l n="56">dove omne fede de Aragona regna.</l>
+</lg>
+<lg>
+<l n="57">Baroni, gentilomini e populari</l>
+<l n="58">de la cità de Lecce cavalcarno,</l>
+<l n="59">como qual in questo Regno non ha pari</l>
+<l n="60">(i)n amare Don Fedrico; e tutti andarno,</l>
+<l n="61">chi in Otranto, chi in camino, a discontrari</l>
+<l n="62">la princepessa, e quelli accompagnarno</l>
+<l n="63">cum tanto gaudio e publica alegreza,</l>
+<l n="64">che alcuni ne piangea de contenteza.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="48r"/><l n="65">El viceré, Loisi Paladino,</l>
+<l n="66">venneli incontro con gran compagnia</l>
+<l n="67">presso a San Petro ditto in Galatino,</l>
+<l n="68">e gente a piè, a cavallo seco avia.</l>
+<l n="69">La fila che facea per lo camino</l>
+<l n="70">né verso o prosa scriverlo poria,</l>
+<l n="71">ché credo persona nulla remanesse,</l>
+<l n="72">che avante con gran gaudio non ensesse.</l>
+<pb n="30"/><l n="73">Questo Loisi gli è un om sincero,</l>
+<l n="74">de gran ingegno, prattico et usato,</l>
+<l n="75">(e) per esser fido molto, esperto, intero,</l>
+<l n="76">dal signor re è summamente amato;</l>
+<l n="77">umil al bene et a lo mal severo,</l>
+<l n="78">in grandi officii sempre esercitato,</l>
+<l n="79">(e)gli è de Lecce, de casa Paladina,</l>
+<l n="80">de tal virtute quanta el ciel distina.</l>
+</lg>
+<lg>
+<l n="81">Condussese con festa e gran piacere</l>
+<l n="82">la princepessa in Lecce e sua brigata,</l>
+<l n="83">gente assai a caval, al mio parere,</l>
+<l n="84">et anche a pede, tutta quanta armata.</l>
+<l n="85">Li piccolin, le palme in mano avere</l>
+<l n="86">(i)n signo de leticia, l’ebber scontrata,</l>
+<l n="87">« Princepe » « Ferro » « Fedrico » e « Ferrando</l>
+<l n="88">« Marchese » et « Isabella » ognun gridando.</l>
+</lg>
+<lg>
+<l n="89">Non voglio in questo loco nominare</l>
+<l n="90">li baron(i) che li fero compagnia,</l>
+<l n="91">ch’in altro loco li voglio collocare,</l>
+<l n="92">dove al proposto venga a l’istoria mia;</l>
+<l n="93">solo ve dico che mai trïunfare</l>
+<l n="94">fe’ in Capitolïo o roman per via,</l>
+<l n="95">qual fo lo / apparato, festa e gloria,</l>
+<l n="96">che de Isabella se facea in memoria.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="48v"/><l n="97">Da tutto Lecce, grandi e piccolini,</l>
+<l n="98">era ad omne ora in castel visitata,</l>
+<l n="99">e da’ casali e terre convicini</l>
+<l n="100">con grande onore sempre presentata.</l>
+<l n="101">Tutti tenean felici lor destini,</l>
+<l n="102">ch’erano de tal donna accompagnata,</l>
+<l n="103">videndola de tanta alma prudencia,</l>
+<l n="104">umile, pia e piena de clemenzia.</l>
+</lg>
+<lg>
+<l n="105">Fortuna ià incomenza a mitigare,</l>
+<l n="106">ca più non pote, le sue crude voglie;</l>
+<l n="107">le turbide procelle a tranquillare</l>
+<l n="108">comenzano, in piacer mutar le doglie;</l>
+<l n="109">l’incomodi, desagi e gran stentare</l>
+<l n="110">par che da lei in tutto se dissoglie;</l>
+<l n="111">e verso de Isabella ormai s’ammorza,</l>
+<l n="112">e par che ’l non poter li sia gran forza.</l>
+<pb n="31"/><l n="113">Parme videre in un canto crucciata,</l>
+<l n="114">spallida, smorta e lassa, la Fortuna;</l>
+<l n="115">recresseli iù avere tormentata</l>
+<l n="116">questa alma stella senza colpa alcuna;</l>
+<l n="117">e questo non perché sia sacïata</l>
+<l n="118">de aver ià fatto male a questa luna,</l>
+<l n="119">ma ca non pote più girar sua rota</l>
+<l n="120">in questa, che li avea ià dato vota.</l>
+</lg>
+<lg>
+<l n="121">Chiamarla voglio si no(n) è umbra o fume.</l>
+<l n="122">— Fortuna! — Che vòi? — Che fai? — Stome</l>
+<l n="123">— A che? — Ca so impedita — Da chi? — Da</l>
+<l n="124">— De che? — De la virtù! — De cui? — D’una</l>
+<l n="125">— E como? — Che m’ha abagliata! — E tu non</l>
+<l n="126">— Non posso. — Como non pòi? — Non, ca ’l</l>
+<l n="127">— E chi? — Issa virtù — E in cui è quella?</l>
+<l n="128">— In la regina tua, diva Isabella! —</l>
+</lg>
+<lg>
+<pb edRef="#F" n="49r"/><l n="129">— Non hai poter de vincere una donna? —</l>
+<l n="130">— Non, ché süa virtù él m’ha ià vinta. —</l>
+<l n="131">— Vinta? — Sì! — E como? — Con sua ioconda</l>
+<l n="132">virtù have mia forza in tutto estinta! —</l>
+<l n="133">— Virtù pote ovvïar a la tua sponda? —</l>
+<l n="134">— Sì, se fia pur d’un bel costume spinta. —</l>
+<l n="135">— Così starai? — Così, perché me è forza,</l>
+<l n="136">ché virtù sola omne mia gloria ammorza. —</l>
+</lg>
+<lg>
+<l n="137">Ecco, Fortuna fa i gesti placabili,</l>
+<l n="138">umili, pii, e par sia gracïosa;</l>
+<l n="139">l’occhi turbati or ecco son amabili,</l>
+<l n="140">piacevol è sua voglia rabïosa;</l>
+<l n="141">or ecco li soi modi son laudabili,</l>
+<l n="142">ca non contraria più in nulla cosa;</l>
+<l n="143">e in scunto de Isabella lei mo’ accora,</l>
+<l n="144">e de lo non poter se langue e plora.</l>
+</lg>
+<lg>
+<l n="145">Tornamo ad Isabella. Con sua gracia</l>
+<l n="146">se avëa fatto scavo omne persona;</l>
+<l n="147">giammäi se videa contenta e sacia</l>
+<l n="148">de far verso leccesi omne opra bona,</l>
+<l n="149">unde ciascuno l’alto Dio regracia</l>
+<l n="150">(e) prega li conceda regal corona;</l>
+<l n="151">e per sui santi e pii modi cortesi</l>
+<l n="152">verso sua gracia ognor eran più accesi.</l>
+<pb n="32"/><l n="153">In quel che in tal trïunfo demorava,</l>
+<l n="154">(u)na baronessa venne a partorire,</l>
+<l n="155">qual Iulia de’ Paladini se chiamava,</l>
+<l n="156">de lo baron de Campie era mogliere;</l>
+<l n="157">(e) perché la princepessa assai l’amava</l>
+<l n="158">per sui gentil costumi e bel manere,</l>
+<l n="159">convitò quella e lo marchese illustrissimo</l>
+<l n="160">che compari esserli piacesse a lo battismo.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="49v"/><l n="161">De bona voglia presto lo accettaro,</l>
+<l n="162">resposer ch’el farrïan volenteri;</l>
+<l n="163">unde in ponerse in ordin comenzaro,</l>
+<l n="164">per opra el baron far de cavaleri;</l>
+<l n="165">e prio per le strade presto adubaro</l>
+<l n="166">de razi, de verdur(e) che fa mesteri,</l>
+<l n="167">per demonstrar ch’avean sano consiglio</l>
+<l n="168">et esser quello lo suo primo figlio.</l>
+</lg>
+<lg>
+<l n="169">Venuto el giorno de lo battizzare,</l>
+<l n="170">depo’ mangiar mandâr per Isabella,</l>
+<l n="171">qual vidi in casa del baron intrare</l>
+<l n="172">col conte de Alessano, qual s’appella</l>
+<l n="173">Francisco De Baucio; e accompagnare</l>
+<l n="174">vidi sua moglie Margarita bella,</l>
+<l n="175">con molte damicelle e baronesse,</l>
+<l n="176">che a la festa venevano con esse.</l>
+</lg>
+<lg>
+<l n="177">Gionti / avante casa del barone,</l>
+<l n="178">llà ce trovarno un arco trïunfale,</l>
+<l n="179">e sopra ce era posto un torrïone</l>
+<l n="180">pintato con le insigne fôr regale.</l>
+<l n="181">Aperse la torre, e dentro era un garzone,</l>
+<l n="182">piccol fanciullo al battizando equale,</l>
+<l n="183">da qual un angel destramente uscia</l>
+<l n="184">che de Isabella questo proferia:</l>
+</lg>
+<lg>
+<l n="185"><hi rend="italic">— Io son quel che/ apparsi a li pastori</hi></l>
+<l n="186"><hi rend="italic">el dì che ’l Verbo nacque da Maria;</hi></l>
+<l n="187"><hi rend="italic">accompagnato da’ celesti cori,</hi></l>
+<l n="188"><hi rend="italic">annunciäi con dolce melodia</hi></l>
+<l n="189"><hi rend="italic">el verso che ogi ancor se fa memoria,</hi></l>
+<l n="190"><hi rend="italic">monstrando Quel che è Veritate e Via.</hi></l>
+<pb n="33"/><l n="191"><hi rend="italic">L’Angelo son che dissi prima</hi> « Gloria</l>
+<l n="192">in excelsis Deo <hi rend="italic">et in terra pace</hi></l>
+<pb edRef="#F" n="50r"/><l n="193"><hi rend="italic">e bona voluntà al mundo e vittoria ».</hi></l>
+<l n="194"><hi rend="italic">Ora remesso son da Dio verace</hi></l>
+<l n="195"><hi rend="italic">al nascere de questo piccolino</hi></l>
+<l n="196"><hi rend="italic">per dire cosa che a tutto omo piace,</hi></l>
+<l n="197"><hi rend="italic">e far palese lo voler divino,</hi></l>
+<l n="198"><hi rend="italic">che questa princepessa / Isabella</hi></l>
+<l n="199"><hi rend="italic">arrà per sue virtù maior domino.</hi></l>
+<l n="200"><hi rend="italic">Disposti son li ciel esaltar quella</hi></l>
+<l n="201"><hi rend="italic">in gran alteza e dareli quiete</hi></l>
+<l n="202"><hi rend="italic">con tranquillar omne orrida procella.</hi></l>
+<l n="203"><hi rend="italic">Idio vole così, che ciò che pete</hi></l>
+<l n="204"><hi rend="italic">con suo devoto cor sia adimpito,</hi></l>
+<l n="205"><hi rend="italic">per far sue voglie ben iocunde e lete.</hi></l>
+<l n="206"><hi rend="italic">Però voi che venite a quisto invito,</hi></l>
+<l n="207"><hi rend="italic">predicate in omne loco tanta gracia,</hi></l>
+<l n="208"><hi rend="italic">ch’in pace Idio se è col mundo unito</hi></l>
+<l n="209"><hi rend="italic">solo per fare ben contenta e sacia</hi></l>
+<l n="210"><hi rend="italic">questa alma princepessa, che non resta</hi></l>
+<l n="211"><hi rend="italic">pregar el ciel de pace li dia gracia.</hi></l>
+<l n="212"><hi rend="italic">Ecco che è stata esaudita e presta;</hi></l>
+<l n="213"><hi rend="italic">(e) da parte de Iesù questo ve annuncio:</hi></l>
+<l n="214"><hi rend="italic">che felice fia sto Regno per sol questa.</hi></l>
+<l n="215"><hi rend="italic">Pace, abundancia a ciascaun pronuncio,</hi></l>
+<l n="216"><hi rend="italic">reposo d’ogni affanno e contenteza,</hi></l>
+<l n="217"><hi rend="italic">ch’io son, per questo dirve, fatto nuncio;</hi></l>
+<l n="218"><hi rend="italic">che ’l ciel de questa tal piglia alegreza,</hi></l>
+<l n="219"><hi rend="italic">che mai se sacia de la far più grata</hi></l>
+<l n="220"><hi rend="italic">a tutta gente, e dareli più alteza.</hi></l>
+<l n="221"><hi rend="italic">Però goda ciascun; omne brigata</hi></l>
+<l n="222"><hi rend="italic">ferme la mira in questa nova stella,</hi></l>
+<l n="223"><hi rend="italic">che li fia guida in omne smarizata,</hi></l>
+<l n="224"><hi rend="italic">e viva insieme Fedrico e Isabella —.</hi></l>
+</lg>
+<lg>
+<pb edRef="#F" n="50v"/><l n="225">Intrati in casa, trovar apparecchiato</l>
+<l n="226">tutta la sala de vari ornamenti;</l>
+<l n="227">lo episcopo de Lecce fo pregato</l>
+<l n="228">che a lo figliolo desse i sacramenti;</l>
+<l n="229">e così presto fo llà apparecchiato</l>
+<l n="230">tutte le cose molto gentilmente;</l>
+<l n="231">poseli nome Fedrico Maria</l>
+<l n="232">per servitù ch’al princepe tenia.</l>
+<pb n="34"/><l n="233">Li compari e le commare molte forno:</l>
+<l n="234">e prio fo la signora princepessa;</l>
+<l n="235">lo marchese e le sorelle ancor toccorno;</l>
+<l n="236">el conte de Alessano e la contessa,</l>
+<l n="237">e altri baroni che erano d’intorno</l>
+<l n="238">simil[e] libertà li fo concessa;</l>
+<l n="239">e basandose como è solito li compari,</l>
+<l n="240">(u)na nobile intramesa in mezo appare.</l>
+</lg>
+<lg>
+<l n="241">Fo la intramesa de dui ’namorati,</l>
+<l n="242">che contrastavan una damicella;</l>
+<l n="243">la qual ad un de lor avea levata</l>
+<l n="244">la girlanda da la testa molto bella,</l>
+<l n="245">et in sua testa se l’avea recata,</l>
+<l n="246">e la sua data a l’altro, non men snella;</l>
+<l n="247">e a qual portasse più sincero amore,</l>
+<l n="248">avante se n’andava ad un dottore.</l>
+</lg>
+<lg>
+<l n="249">Fornita quella farsa, incomenzaro</l>
+<l n="250">un bello par de danze a dolci soni.</l>
+<l n="251">In quello mezo ben apparecchiaro</l>
+<l n="252">una digna e abundante colacione;</l>
+<l n="253">e cento piatti tutti li adubaro</l>
+<l n="254">de paste regale e bon confezione;</l>
+<l n="255">per modo che / un palmo era per terra</l>
+<l n="256">li coriandri; e ’l mio parlar non erra.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="51r"/><l n="257">Depo’ questo, il era apparechiata</l>
+<l n="258">pomposamente correr la quintana</l>
+<l n="259">de sotto le finestre ne la strata,</l>
+<l n="260">ch’ognun vider potesse, in terra piana;</l>
+<l n="261">dove se vidde molta gran brigata</l>
+<l n="262">correr[e] stravestita a mano a mano;</l>
+<l n="263">e ognun che lanza remittea a l’anello,</l>
+<l n="264">pregio portava per virtù de quello.</l>
+</lg>
+<lg>
+<l n="265">Bellisario fo questo de Maremonte,</l>
+<l n="266">baron de Campie; usao tal splendideza</l>
+<l n="267">ch’in liberalità è vivo fonte,</l>
+<l n="268">exemplo in magnanimità e gentileza;</l>
+<l n="269">disposto et atto de star ben a ffronte</l>
+<l n="270">e farse onore in omne dura aspreza;</l>
+<l n="271">iovene / attillato e ben polito;</l>
+<l n="272">de Iulïa preditta egli è marito.</l>
+<pb n="35"/><l n="273">(I)n questo tempo de Noya lo barone</l>
+<l n="274">convitò la princepessa e tutta corte;</l>
+<l n="275">in el qual fece gran demonstracione</l>
+<l n="276">de splendido signor, constante e forte.</l>
+<l n="277">D’ogni vivanda / e confezïone</l>
+<l n="278">repieno era ciascun ne la sua sorte;</l>
+<l n="279">po’ la quintana corsero a piacere</l>
+<l n="280">in loco che ciascun potea videre.</l>
+</lg>
+<lg>
+<l n="281">La signora princepessa in gran diletto</l>
+<l n="282">in la cità de Lecce demorava;</l>
+<l n="283">(o)r fora de la terra per un pezetto,</l>
+<l n="284">or dentro spisse volte cavalcava;</l>
+<l n="285">per qualche amén giardin e bel pogetto</l>
+<l n="286">continuamente se ce spassegiava;</l>
+<l n="287">al giardin del viceré e de San Ioanni</l>
+<l n="288">andava a recrearse tutti affanni.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="51v"/><l n="289">(U)n dì fra l’altri, li venne in fantasia</l>
+<l n="290">de voler(e) visitare lo suo stato</l>
+<l n="291">e con ornata e bella compagnia,</l>
+<l n="292">da Carpignano il ebbe accomenzato;</l>
+<l n="293">dove ne andäo / una lunedia,</l>
+<l n="294">(a) li dudece de ottobro ben notato,</l>
+<l n="295">ne’ milli quattrocento novantasei,</l>
+<l n="296">che ’l ciel monstrò sue posse e tutti dei.</l>
+</lg>
+<lg>
+<l n="297">Circa due ore depo’ fo arrivata,</l>
+<l n="298">venne una nova: «Re Ferrando è morto! ».</l>
+<l n="299">La princepessa stava assai turbata,</l>
+<l n="300">pigliandone dolore e disconforto,</l>
+<l n="301">per dubio ancor(a) de qualche novitate,</l>
+<l n="302">che ’l cose ancor non erano al suo porto.</l>
+<l n="303">A meza notte venne / un correro</l>
+<l n="304">cum lettre a lei mandate de lo vero.</l>
+</lg>
+<lg>
+<l n="305">Fran lettre del signor Berardino</l>
+<l n="306">De Baucio, qual da Napuli scrivia</l>
+<l n="307">como, piacendo a lo voler divino,</l>
+<l n="308">morto era Re Ferrando quella dia,</l>
+<l n="309">de flusso e rescaldato, lo mischino,</l>
+<l n="310">per le fatighe sustinuto avia</l>
+<l n="311">de dì, de notte, ognor con tanto ingegno,</l>
+<l n="312">per recup(e)rar na volta questo Regno;</l>
+<pb n="36"/><l n="313">certificando che, morto Re Ferrante,</l>
+<l n="314">tutt’i baroni con signor del Regno</l>
+<l n="315">(i)nvocarno Don Fedrico in quello stante</l>
+<l n="316">per loro re pacifico e benegno;</l>
+<l n="317">e che spacciarno subito uno fante</l>
+<l n="318">(a)l princepe in Gaieta, senza retegno,</l>
+<l n="319">a farli intender questa bona nova,</l>
+<l n="320">che a farlo re, ognun ben se ce trova.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="52r"/><l n="321">(E)l Principe de Salerno e Bisignano,</l>
+<l n="322">(e)l Duca de Melfi e quello de Gravina,</l>
+<l n="323">li Conti de Potenza e Marigliano,</l>
+<l n="324">et altri assäi che non pongo in rima,</l>
+<l n="325">tutte lor voce a Federico dano,</l>
+<l n="326">che sïa loro re con gran estima,</l>
+<l n="327">scrivendol(i) se levasse da l’impresa</l>
+<l n="328">et al suo Regno venga a la distesa.</l>
+</lg>
+<lg>
+<l n="329">Molte più cose in quella lettre scrisse,</l>
+<l n="330">quale non scrivo in questo mio latino.</l>
+<l n="331">EI cavallar a bocca ancora disse</l>
+<l n="332">che lo Signor[e] Re era in camino,</l>
+<l n="333">e ver Napul[i] vien battendo spisso,</l>
+<l n="334">per accettare questo suo destino;</l>
+<l n="335">per ben che avesse doglia del nepote,</l>
+<l n="336">paciencia, dove remediar non pote.</l>
+</lg>
+<lg>
+<l n="337">La princepessa, tal novelle intese,</l>
+<l n="338">pensao in Lecce presto retornare.</l>
+<l n="339">Loïsi Paladin a reten stese</l>
+<l n="340">la notte ne mandò per reparare</l>
+<l n="341">cum lo episcopo a alcune vane offese,</l>
+<l n="342">che li rebaldi pretendesse fare;</l>
+<l n="343">ché, siando vicerè in quella provincia,</l>
+<l n="344">remedïar potea con sua prudencia.</l>
+</lg>
+<lg>
+<l n="345">Gran dispiacere n’ebbe e cordïale</l>
+<l n="346">de questa morte Isabella regina,</l>
+<l n="347">considerando che a sto mundo frale</l>
+<l n="348">la natura tal produce e ’l ciel distina;</l>
+<l n="349">videndo po’ che contristar non vale,</l>
+<l n="350">pensò de retornar l’altra matina;</l>
+<l n="351">e così pöi lo sequente giorno</l>
+<l n="352">in Lecce con baroni fe’ ritorno.</l>
+<pb n="37"/><pb edRef="#F" n="52v"/><l n="353">Fo receputa in Lecce per regina</l>
+<l n="354">con gran trïunfo e con onor assai;</l>
+<l n="355">ciascun regracia la pietà divina</l>
+<l n="356">ché più che meritamo, lei ce fae.</l>
+<l n="357">Chi «Ferro », chi «Fedrico », chi «Regina »,</l>
+<l n="358">fino a lo cielo li clamor se dae,</l>
+<l n="359">et « Isabella », « Duca » con « Ferrante »</l>
+<l n="360">gridare se sentea per tutte cante.</l>
+</lg>
+<lg>
+<l n="361">La Regina, gionta in Lecce, se vestia</l>
+<l n="362">de abito de dolo e veste oscura;</l>
+<l n="363">per molti mesi dal castel no(n) ensia,</l>
+<l n="364">(e) malinconosa stava ultra mesura.</l>
+<l n="365">Cosa piacevol nulla se facia,</l>
+<l n="366">ma stavan como donne c’han gran cura;</l>
+<l n="367">continuo le baronesse la visitava,</l>
+<l n="368">e quanto pò, ciascuna l’onorava.</l>
+</lg>
+<lg>
+<l n="369">In pochi dì Fedrichetto arrivao,</l>
+<l n="370">mandato da lo novo re Fedrico,</l>
+<l n="371">e lettre a la regina assai portao,</l>
+<l n="372">narrando el fatto sì como era gito,</l>
+<l n="373">(e) como tutt’i baroni lo invocao</l>
+<l n="374">per loro fermo re e signor antico,</l>
+<l n="375">(e) como per Napul cavalcao per segno</l>
+<l n="376">che de Sicilia ottenuto ha lo Regno.</l>
+</lg>
+<lg>
+<l n="377">A ciò che se intendesse, lo scrivea</l>
+<l n="378">che regina era Isabella sua consorte,</l>
+<l n="379">e locotenente general la facea</l>
+<l n="380">de tutto el Regno, in sì benigna sorte;</l>
+<l n="381">e Don Ferrando publicato avea</l>
+<l n="382">per Duca de Calabria con gran corte,</l>
+<l n="383">e vicario general pronunciato;</l>
+<l n="384">(u)nde reputa ciascun esser beato.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="53r"/><l n="385">La regina fe’ per Napuli spacciare</l>
+<l n="386">missere Macedonio, suo crëato,</l>
+<l n="387">ch’andasse al Signor Re a congratulare</l>
+<l n="388">de l’assuncion comune e digno stato;</l>
+<l n="389">po’ le regine andasse a visitare,</l>
+<l n="390">condolendose con lor del crudel fato,</l>
+<l n="391">che levato avea ’l nepote e lo marito,</l>
+<l n="392">Re Ferdinando, tal signor gradito,</l>
+<pb n="38"/><l n="393">facendoli una lettre de credencia</l>
+<l n="394">che li sia data fede indubitata;</l>
+<l n="395">(o)rdinandoli con grande reverencia</l>
+<l n="396">ciascuna regina avesse confortata;</l>
+<l n="397">con comendarla / a la lor clemencia</l>
+<l n="398">ch’era in omne lor servicio apparechiata.</l>
+<l n="399">E così misser Macedonio se n’ andao</l>
+<l n="400">(e) fe’ quanto la regina li ordinao</l>
+</lg>
+<lg>
+<l n="401">Ora tornamo a li baron liccesi,</l>
+<l n="402">ch’ognuno tal novelle desïava,</l>
+<l n="403">e avendole per ferme e chiare intese,</l>
+<l n="404">ciascuno a la regina el pie’ basava.</l>
+<l n="405">Cità, castelle tutte del paese,</l>
+<l n="406">el simil far per sindici mandava,</l>
+<l n="407">per modo tal che durao vinti giorni</l>
+<l n="408">ch’in Lecce venea in frotta como stotni.</l>
+</lg>
+<lg>
+<l n="409">Venne gaudendo a tal felice nova</l>
+<l n="410">quel excellente conte de Alessano,</l>
+<l n="411">ch’ogni virtute in lui par che renova,</l>
+<l n="412">de animo viril, fido e soprano.</l>
+<l n="413">Cum lui venne collei in cui se trova</l>
+<l n="414">pudicizia e beltade in cor umano,</l>
+<l n="415">e questa è sua consorte Margarita,</l>
+<l n="416">ch’ogni animo viril a amarla invita.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="53v"/><l n="417">De Castro la Contessa venne ancora</l>
+<l n="418">col figlio primogenito e secundo,</l>
+<l n="419">e la regina / umilmente adora</l>
+<l n="420">qual prima sua signora in quisto mundo.</l>
+<l n="421">La Contessa de Solito a farli onore</l>
+<l n="422">venne con volto alegro, assai iocundo,</l>
+<l n="423">facendo a la regina reverencia,</l>
+<l n="424">basando piedi e man per obediencia.</l>
+</lg>
+<lg>
+<l n="425">In questo venne quella tarentina</l>
+<l n="426">chiamata Ieronima De Ventura,</l>
+<l n="427">che prio fo damicella a la regina;</l>
+<l n="428">(a)ngelica più che umana è sua figura;</l>
+<l n="429">or ben pò dire che pietà divina</l>
+<l n="430">li pose in cor tornar con mente pura,</l>
+<l n="431">(e) da la regina in gracia fo accettata</l>
+<l n="432">per damicella, sì como era stata.</l>
+<pb n="39"/><l n="433">Divulgata ià la fama in omne parte,</l>
+<l n="434">a l’aurecchie pervenuta de ciascuno,</l>
+<l n="435">com(o) Don Fedrico, questo novo Marte,</l>
+<l n="436">un iusto Iove, un altro ver Nettuno,</l>
+<l n="437">per vera succession e non per arte</l>
+<l n="438">al patrio regno, po’ l’orribil funo</l>
+<l n="439">del frate e del nepote, trïunfale</l>
+<l n="440">è pervenuto al solïo regale.</l>
+</lg>
+<lg>
+<l n="441">Sapendose ancor regina esser Isabella</l>
+<l n="442">de casa De Balzo sua consorte amata,</l>
+<l n="443">pervenne la nova a la sua sorella</l>
+<l n="444">ch’in Lombardïa stava maritata.</l>
+<l n="445">Madamma Antonia è chiamata quella,</l>
+<l n="446">la qual nel mio principio ho nominata,</l>
+<l n="447">consorte a illustre Ioanfrancisco Gonsaga,</l>
+<l n="448">de tal virtù quanta lo ciel ne appaga.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="54r"/><l n="449">Questa è sore carnale a la regina,</l>
+<l n="450">donna prudente e molto virtilosa,</l>
+<l n="451">che iudicar se pò più per divina,</l>
+<l n="452">che nata fra’ mortali, sì è graciosa.</l>
+<l n="453">In lei tante virtù lo ciel distina,</l>
+<l n="454">quante caper pò in alma glorïosa:</l>
+<l n="455">umile, pia, intera e molto onesta,</l>
+<l n="456">iusta, fidele, savïa e modesta.</l>
+</lg>
+<lg>
+<l n="457">Mossa questëi da un sincero amore</l>
+<l n="458">de carità carnale e da alegreze,</l>
+<l n="459">de subito mandò un ambasciatore</l>
+<l n="460">a la regina demorava in Lezze,</l>
+<l n="461">ad alegrarse de suo excelso onore</l>
+<l n="462">che sia al solio assunta in tal grandeze.</l>
+<l n="463">(E) fo un misser Dominico Roverè,</l>
+<l n="464">gentil creatura, e a lei vassallo è.</l>
+</lg>
+<lg>
+<l n="465">In questo tempo venne questo tale</l>
+<l n="466">(i)n Lecce a la regina per esequire,</l>
+<l n="467">e fece la ambasciata como e quale</l>
+<l n="468">uno prudente ambasciator sa dire:</l>
+<l n="469">con alegrarse a la Maiestà Reginale</l>
+<l n="470">da parte de sua sore, con off(e)rire</l>
+<l n="471">alcuni belli doni e così degni,</l>
+<l n="472">qual convenea a lor animi benegni.</l>
+<pb n="40"/><l n="473">A la regina summamente grata</l>
+<l n="474">fo intender nova de sta sua sorella;</l>
+<l n="475">et ebbe lo suo dir ben ascoltata</l>
+<l n="476">e quanto lo oratore li favella.</l>
+<l n="477">Parse ch’al corpo l’alma fusse tornata,</l>
+<l n="478">recordarse de l’amore li avea quella,</l>
+<l n="479">e quanto in fanciulleza lei la amava</l>
+<l n="480">(e) con issa più che a l’altre se accostava.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="54v"/><l n="481">Però li parse intender proprio nova</l>
+<l n="482">non de sorella ma de matre cara,</l>
+<l n="483">e ordinò che l’ambasciatore non mova</l>
+<l n="484">per alcun dì, per averli a parlare.</l>
+<l n="485">Tre mesi stette in Lecce; ognor se trova</l>
+<l n="486">(a)vante a la regina per l’onorare;</l>
+<l n="487">e po’ se licenciao da la regina</l>
+<l n="488">e verso Lombardia fermo camina.</l>
+</lg>
+<lg>
+<l n="489">Or venne e feste grande de Natale,</l>
+<l n="490">e depo’ quelle il novo Capo de anno;</l>
+<l n="491">omne baron demonstra quanto vale,</l>
+<l n="492">robbe assäi per strine a lei mandando;</l>
+<l n="493">cui per superar e cui per farese equale,</l>
+<l n="494">sempre se andava più inavanzando:</l>
+<l n="495">vitelle, crastati, pulli, con crapetti,</l>
+<l n="496">cere, varii aucelli, assai confetti.</l>
+</lg>
+<lg>
+<l n="497">El Carnovale fero similmente,</l>
+<l n="498">per demonstrar ciascun sua fé sincera,</l>
+<l n="499">(o)rdinando de po’ tutti gentilmente</l>
+<l n="500">representar bel farse per piacere.</l>
+<l n="501">Secundo che ciascun de / amor sente,</l>
+<l n="502">facea la sua in publico videre,</l>
+<l n="503">de cose belle, oneste, de assai spesa,</l>
+<l n="504">chi gliomaro, chi farsa, e chi tramesa.</l>
+</lg>
+<lg>
+<l n="505">Li giorni santi de la quarantana</l>
+<l n="506">cose de santi se representava;</l>
+<l n="507">molti martiri in rima se dispiana,</l>
+<l n="508">in publico per l’ordinarii se cantava;</l>
+<l n="509">rendendo ciascauna mente umana</l>
+<l n="510">contrita, a devocione la incitava.</l>
+<l n="511">Ancora depo’ Pasqua, alcune feste</l>
+<l n="512">sen fecero devote, assai oneste,</l>
+<pb n="41"/><pb edRef="#F" n="55r"/><l n="513">Lettere venne in questo a la regina,</l>
+<l n="514">ch’in tutto ben in ordine se metta,</l>
+<l n="515">ché a la secunda lettre faza stima</l>
+<l n="516">andar a far la stancïa in Barletta;</l>
+<l n="517">perché Sua Maiestà llà se avicina,</l>
+<l n="518">in pochi giorni per vider se aspetta</l>
+<l n="519">Questa tal nova fo a la corte grata</l>
+<l n="520">(e) più a la regina che l’ha desïata.</l>
+</lg>
+<lg>
+<l n="521">A li undece de magio fo arrivato</l>
+<l n="522">lo signor Galëotto e la mogliere,</l>
+<l n="523">a la regina da lo re mandato,</l>
+<l n="524">per posser a la partenza providere,</l>
+<l n="525">como quel che ne era prattico e dotato</l>
+<l n="526">d’ogni virtù repieno e de sapere,</l>
+<l n="527">facendo tutto quanto /ordinare</l>
+<l n="528">che a li vintidui potesser cavalcare.</l>
+</lg>
+<lg>
+<l n="529">Col Carrafa Galeotto venne sola</l>
+<l n="530">süa consorte, madamma Vittoria,</l>
+<l n="531">del Duca che è de Soro egli è figliola,</l>
+<l n="532">digna de laude e de maior memoria;</l>
+<l n="533">li figli avea lassati a la Citignola,</l>
+<l n="534">ch’in tanto caldo per camin non mòria.</l>
+<l n="535">Questa è sì discreta et agraciata,</l>
+<l n="536">che da la regina è summamente amata.</l>
+</lg>
+<lg>
+<l n="537">E ché sappiate ancora, la regina</l>
+<l n="538">e madamma Vittoria son sorelle</l>
+<l n="539">da due sore nate, che vien consobrina;</l>
+<l n="540">bella creatura sopra tutte belle!</l>
+<l n="541">La modestia, l’onestà, la sua divina</l>
+<l n="542">(a)ccoglienza par venuta da le stelle;</l>
+<l n="543">e infin dotata gli è de tante parte</l>
+<l n="544">digne de laude, che non bastan carte.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="55v"/><l n="545">La regina fe’ i baroni recercare</l>
+<l n="546">onestamente a farli compagnia,</l>
+<l n="547">che li sarïa grandemente a care</l>
+<l n="548">averne alcun appresso per la via.</l>
+<l n="549">Resposer tutti voler osservare</l>
+<l n="550">quel è in piacer de Süa Signoria,</l>
+<l n="551">e de bon core stan parati e pronti</l>
+<l n="552">servirla a pie’, a cavallo, in piani e monti.</l>
+<pb n="42"/><l n="553">Fra questo tempo, nel voler partire,</l>
+<l n="554">ognun del necessario se travaglia;</l>
+<l n="555">qual de velluti e sete per vestire;</l>
+<l n="556">robbe, iopponi e calze ciascun taglia;</l>
+<l n="557">de mule, de ronzini e de corsieri,</l>
+<l n="558">de ponerse ben in ordin non se abaglia;</l>
+<l n="559">ciascun de star provisto non se aspetta</l>
+<l n="560">per posserla accompagnar fino in Barletta</l>
+</lg>
+<lg>
+<l n="561">Per otto giorni avante se partesse,</l>
+<l n="562">non ce remase donna in la citate,</l>
+<l n="563">che a Sila Maiestate non venesse</l>
+<l n="564">con tanto amor de lacrime bagnate;</l>
+<l n="565">persona non ce era che non glie ne dolesse</l>
+<l n="566">per la clemencia de Sua Maiestate,</l>
+<l n="567">quale / usava verso de ciascuna,</l>
+<l n="568">lamentandose del fato e de fortuna.</l>
+</lg>
+<lg>
+<l n="569">Ognun dicea: — Or ecco remarremo</l>
+<l n="570">afflitti, desolati e discontenti;</l>
+<l n="571">che piacer in questa terra più averemo,</l>
+<l n="572">ca perdemo ora questo sol splendente?</l>
+<l n="573">Vidita sempre la cità vidremo,</l>
+<l n="574">ché quella che più amavo se fa assente;</l>
+<l n="575">o cità nostra oscura e topinella,</l>
+<l n="576">ca se ne va la tua regina Isabella!</l>
+</lg>
+<lg>
+<pb edRef="#F" n="56r"/><l n="577">Non tanto piacer avesti ne l’intrare</l>
+<l n="578">de Sua Maiestà siando princepessa,</l>
+<l n="579">né tanto gaudio te fece gustare</l>
+<l n="580">la nova che regina era fatta essa,</l>
+<l n="581">né quando da Carpignano retornaro</l>
+<l n="582">accompagnata da omne baronessa,</l>
+<l n="583">quanto è la doglia che te fa sentire</l>
+<l n="584">de Süa Maiestà mo’ lo partire —.</l>
+</lg>
+<lg>
+<l n="585">In omne loco se facea lamento</l>
+<l n="586">de perdere da Lecce tal regina;</l>
+<l n="587">ognun pregava fesse mutamento,</l>
+<l n="588">o che lo re da lloco se avvicina;</l>
+<l n="589">purché da llà non fesse partimento,</l>
+<l n="590">ciascuna cum preghera a lei s’inclina;</l>
+<l n="591">ma la sua mente, in tal deliberata,</l>
+<l n="592">mancare non potea de tal andata.</l>
+<pb n="43"/><l n="593">Lacrimavan tutte insieme cum singlutti,</l>
+<l n="594">parendo che a ciascuna fusse figlia;</l>
+<l n="595">l’una cum l’altra facea pianti e lutti,</l>
+<l n="596">basciando in terra loro facce e ciglia;</l>
+<l n="597">reputandose insiem esser destrutti</l>
+<l n="598">a perder quella che ciascun consiglia,</l>
+<l n="599">ché tanto la perdenza gli è più amara;</l>
+<l n="600">quanto è lo perdere de più cosa cara.</l>
+</lg>
+<lg>
+<l n="601">La Sua clemente e sacra Maiestate</l>
+<l n="602">cum gran amore tutte accarezzava,</l>
+<l n="603">cum tanto amor e tanta umanitate</l>
+<l n="604">che de perderla ognun se adolorava.</l>
+<l n="605">Tutte, zitelle, vidue e maritate,</l>
+<l n="606">teneramente in bocca le basava,</l>
+<l n="607">como se fusse stata matre o sorella,</l>
+<l n="608">confortandole cum sua dolce favella.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="56v"/><l n="609">Or chi porïa tutte nominare</l>
+<l n="610">le donne se videa in quel castello,</l>
+<l n="611">che andavan solamente a visitar[e]</l>
+<l n="612">Sua Maiestà, ch[e] era un bel drappello!</l>
+<l n="613">Le principale sole voglio contare,</l>
+<l n="614">per fare lo mio libro assai più bello,</l>
+<l n="615">ché tanto la mia rima è più ligiadra,</l>
+<l n="616">de quanto più gentil opera se squadra,</l>
+</lg>
+<lg>
+<l n="617">Com’al principio ve ho dichiarata</l>
+<l n="618">la fantasïa mia qual ve favella,</l>
+<l n="619">la mente mia gli è deliberata</l>
+<l n="620">non dir si non de la diva Isabella.</l>
+<l n="621">(I)n questa opra non sarà ià nominata</l>
+<l n="622">donna nesuna che non sia pur bella,</l>
+<l n="623">(e) non ce trovarete donna villana,</l>
+<l n="624">si non gentil e simile a Dïana.</l>
+</lg>
+<lg>
+<l n="625">Signor, sappiate da cqua incomenzando,</l>
+<l n="626">da terra in terra dove se camina,</l>
+<l n="627">le donne tutte ve verrò contando -</l>
+<l n="628">che a visitar so’ state la regina,</l>
+<l n="629">nome e cognome de quelle narrando,</l>
+<l n="630">e da la grande fi’ a la piccolina,</l>
+<l n="631">e’l nome ancora de’ mariti loro,</l>
+<l n="632">per meglio palesar sì bel tesoro,</l>
+<pb n="44"/><l n="633">Le gentil donne sole trovarete,</l>
+<l n="634">como ve ho ditto ne la soprastanza;</l>
+<l n="635">al mio parlar comprendere porete,</l>
+<l n="636">qual in la terra de beltade avanza.</l>
+<l n="637">Per alcun mutti chiaro intenderete</l>
+<l n="638">le belle e le men belle in quella tanza,</l>
+<l n="639">chiedendo venia che, per non le saper[e],</l>
+<l n="640">non l’ho laudate com(o) saria devere.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="57r"/><l n="641">Parme nomar prïo le tre contesse,</l>
+<l n="642">che stavan sempre accosto a la regina,</l>
+<l n="643">e de po’ dire de le baronesse</l>
+<l n="644">che son de Lecce fi’ a na piccolina;</l>
+<l n="645">pregandove, se error qualche facesse,</l>
+<l n="646">non lo imputate / a la mia dottrina,</l>
+<l n="647">ma correger(e) lo fallo col pensare</l>
+<l n="648">che, a dirne tante, se è possuto errare.</l>
+</lg>
+<lg>
+<l n="649">La bella Contessa primo de Alessano,</l>
+<l n="650">de casa De Balzo, e ’l nome è Margarita,</l>
+<l n="651">che l’accoglienze sue col volto umano</l>
+<l n="652">per maraveglia de ciascun s’addita;</l>
+<l n="653">de Castro la Contessa, animo soprano,</l>
+<l n="654">d’ogni virtù e sciencïa fornita,</l>
+<l n="655">nome Antonina de casa Colonna,</l>
+<l n="656">dotata de tutto se appertene a donna.</l>
+</lg>
+<lg>
+<l n="657">De Solito la Contessa nome Erina,</l>
+<l n="658">presencia veramente de una dea:</l>
+<l n="659">questa è de casa Paleologina</l>
+<l n="660">che simile saria a Pantasilea;</l>
+<l n="661">Altabella, che è sì bella e peregrina,</l>
+<l n="662">de Berardin De Baucio, altra Diopea;</l>
+<l n="663">del Conte de Castro due belle figliole,</l>
+<l n="664">de quindeci anni l’una, como un sole.</l>
+</lg>
+<lg>
+<l n="665">Queste in castello tutte stancïava</l>
+<l n="666">como parente strette a la regina,</l>
+<l n="667">et ad omne ora insieme se trovava,</l>
+<l n="668">de dì, de notte, in sero et in matina,</l>
+<l n="669">senza tante altre che ben cortegiava</l>
+<l n="670">el giorno tutto stando a lei vicina;</l>
+<l n="671">or eccote e gentil donne leccese</l>
+<l n="672">vestire ornatamente in varie imprese.</l>
+<pb n="45"/><pb edRef="#F" n="57v"/><l n="673">De Salice la Baronessa Caterinella,</l>
+<l n="674">d’ogni virtù e bontà viva fontana,</l>
+<l n="675">cum Iulïa sua figlia tanto bella</l>
+<l n="676">che è più celeste e diva, che / umana:</l>
+<l n="677">de Campie è Baronessa questa stella,</l>
+<l n="678">che splende in omne loco, sì è soprana,</l>
+<l n="679">cum tal onestà accompagna sua belleza</l>
+<l n="680">che vera dëa da ciascun s’apprezza.</l>
+</lg>
+<lg>
+<l n="681">Marïa de Sescine Baronessa,</l>
+<l n="682">discreta, sagia e graciosa;</l>
+<l n="683">Isabella de Ceglie una cum essa,</l>
+<l n="684">agracïata, vaga e sì formosa;</l>
+<l n="685">Perna de / Arnesano Baronessa,</l>
+<l n="686">alta de corpo e fresca como rosa;</l>
+<l n="687">de Noya la Baronessa Antonella,</l>
+<l n="688">che è stata et al presente ancor è bella.</l>
+</lg>
+<lg>
+<l n="689">Isabella bella, e laudo chi la fice</l>
+<l n="690">cum volto dilicato e peregrino,</l>
+<l n="691">dico la Baronessa de Palmarice,</l>
+<l n="692">che la beltà gli è data per distino;</l>
+<l n="693">de Prezzano c’era ancora Beatrice,</l>
+<l n="694">e Peregrina ià de Cavallino,</l>
+<l n="695">de la Torre la Baronessa Violante</l>
+<l n="696">gentil persona, bella, atta e galante.</l>
+</lg>
+<lg>
+<l n="697">De / Ussano la Baronessa Flora,</l>
+<l n="698">che la beltade ancor in lei resona;</l>
+<l n="699">ma molto più in la figlia Dïonora,</l>
+<l n="700">ch’è proprio una pittura et una cona;</l>
+<l n="701">la Baronessa de / Iso che onora</l>
+<l n="702">el loco dove sta la bella Antona;</l>
+<l n="703">e de Cellino ce era Ramundina,</l>
+<l n="704">de Castrignan ancor la bella Spina.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="58r"/><l n="705">De San Cesario vidi Idannella</l>
+<l n="706">cum volto assai modesto e molto umano;</l>
+<l n="707">de Murcian la Baronessa Caterinella</l>
+<l n="708">e Maria bella ancor[a] de Rufiano;</l>
+<l n="709">de Burgagno la gentil Margaritella,</l>
+<l n="710">Feliciana / ancor de Cerfignano,</l>
+<l n="711">e cum la bella Antonïa sua figlia,</l>
+<l n="712">che / in amarla amor ciascun resbiglia;</l>
+<pb n="46"/><l n="713">Rebecca ch’al suo lum’ molte farfaglie</l>
+<l n="714">(i)nvaghisse, e sua beltà è molto onesta,</l>
+<l n="715">questa è la Baronessa bella de Maglie;</l>
+<l n="716">Antona cum lei de Aquareca, modesta;</l>
+<l n="717">Arminia de Brongo ch’ognor più saglie,</l>
+<l n="718">crescendo in virtù e beltà cotanto presta;</l>
+<l n="719">Zenobria, Baronessa de San Donato,</l>
+<l n="720">(e) de Aquareca Guarin Antonia a llato.</l>
+</lg>
+<lg>
+<l n="721">Un altro bello viso e multo umano</l>
+<l n="722">Sabba gli è, de Muro Baronessa;</l>
+<l n="723">Lucia Baronessa de Lucugnano;</l>
+<l n="724">Läura de Matino una cum essa,</l>
+<l n="725">la Baronessa dico de Taviano,</l>
+<l n="726">che è sì bella, pura, bianca e rossa;</l>
+<l n="727">de Castrignan la Baronessa Spina,</l>
+<l n="728">e de Senareca la bella Carmosina;</l>
+</lg>
+<lg>
+<l n="729">Ieronima, de Fragagnan Signora,</l>
+<l n="730">alta de corpo, savïa e discreta;</l>
+<l n="731">Sibilla de Nociglie, che inamora</l>
+<l n="732">ciascun che mira la sua faza leta;</l>
+<l n="733">de Uscian la Baronessa, che l’aurora</l>
+<l n="734">non è più bella de essa in la sua meta;</l>
+<l n="735">la Baronessa de Latian sì bella,</l>
+<l n="736">e Antona de Cicivizo chiara stella.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="58v"/><l n="737">Tutte ste donne ch’io ve ho nominate,</l>
+<l n="738">sonno de Lecce de baron mogliere.</l>
+<l n="739">Quante sian le figlie considerate</l>
+<l n="740">(e) le nore con nepote, che a videre</l>
+<l n="741">venëan sempre cum tante brigate</l>
+<l n="742">la Serenissima Regina e ’l suo sapere</l>
+<l n="743">Or ve dirrò de l’altre gentil donne,</l>
+<l n="744">che moglier de gentilomini tutte sonne:</l>
+</lg>
+<lg>
+<l n="745">de Nicolò de Noya la bella Iulia;</l>
+<l n="746">Maria del Maremonte, così fina;</l>
+<l n="747">de Francisco de Andello Cornelia,</l>
+<l n="748">che. par un’alma stella matutina;</l>
+<l n="749">de misser Ioffredo a pparo la Sicilia</l>
+<l n="750">che gli è dal ciel discesa per divina;</l>
+<l n="751">de Francisco Tafuro / Isabella;</l>
+<l n="752">Marïa del Perrono non men bella;</l>
+<pb n="47"/><l n="753">un gesto, un volto d’un alma Dïana</l>
+<l n="754">de Ioanpaulo Guarin Caterinella;</l>
+<l n="755">un’altra faza bella e molto umana,</l>
+<l n="756">de Petruzo Montefusco Ioannella;</l>
+<l n="757">Lucrecia del Merciante sì soprana,</l>
+<l n="758">occhio regale, trïunfoso e bella;</l>
+<l n="759">Miüccia de Ioanfrancisco de Noya,</l>
+<l n="760">de Stefan Baron Delfina, un’altra gioia;</l>
+</lg>
+<lg>
+<l n="761">de Antunel de Guarino Peregrina,</l>
+<l n="762">atta, formosa e gentil crëatura;</l>
+<l n="763">de Päulo Matteo Räimundina,</l>
+<l n="764">che lustra lo suo volto qual pittura;</l>
+<l n="765">Maria, in cui beltade el ciel distina,</l>
+<l n="766">de Raguccio Meniscalco, atta figura;</l>
+<l n="767">insiem viddi düe carnal sorelle</l>
+<l n="768">de Berardin Tafuro e Malpier, sì belle;</l>
+</lg>
+<lg>
+<pb edRef="#F" n="59r"/><l n="769">la moglier(e) del compare, la signora</l>
+<l n="770">de Francisco Pinachia, Margarita;</l>
+<l n="771">del Galateo Maria, che ben se onora</l>
+<l n="772">cum sila sapïencia gradita;</l>
+<l n="773">de Pirro de San Biasi / Anna ancora;</l>
+<l n="774">de misser Ricciardo la moglier Polita;</l>
+<l n="775">de Colella Logiar Iulia divina;</l>
+<l n="776">de Angelo de Brindisi Ramundina;</l>
+</lg>
+<lg>
+<l n="777">(A)ntona de misser Cola de Rainone,</l>
+<l n="778">chiara mogliere de misser Paduano;</l>
+<l n="779">Francesca de Roberto Monterone,</l>
+<l n="780">e Marïa del Castromedïano;</l>
+<l n="781">Iulïa, moglie a Tomasi barone;</l>
+<l n="782">e Isannella del Guarin Stefano;</l>
+<l n="783">Rebecca de misser Colella, bello</l>
+<l n="784">de averse caro egli è questo gioiello;</l>
+</lg>
+<lg>
+<l n="785">Sollenna moglie a Paduan Guarino,</l>
+<l n="786">e de Lubel Rafäel[e] Cubella;</l>
+<l n="787">Francesca del Guarino Berardino,</l>
+<l n="788">(e) de Iacobo Francone Ioannella,</l>
+<l n="789">cum Bëatrice de Antonello Drino,</l>
+<l n="790">e Francesca de Eugenïo Colella;</l>
+<l n="791">Anna mogliere de lo Cafaretto,</l>
+<l n="792">per ben ornare questo drappelletto.</l>
+<pb n="48"/><l n="793">De sete, velluti e oro ben ornate,</l>
+<l n="794">continüo eran queste intro ’l castello</l>
+<l n="795">cum figlie, cum nepote e lor brigate,</l>
+<l n="796">che a reguardar egli era un bel drappello.</l>
+<l n="797">Avante a la regina tutte assettate</l>
+<l n="798">era ciascuna in viso assai più bello,</l>
+<l n="799">et a la fin prendëano licencia</l>
+<l n="800">cum pianto e doglia de sì presta assencia.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="59v"/><l n="801">Quando a lo punto per partire forno,</l>
+<l n="802">tutto om montò a cavallo in compagnia;</l>
+<l n="803">per ditto de quellor che li contorno,</l>
+<l n="804">più de milli cavalli cum lei gia,</l>
+<l n="805">e per tre miglia fòr l’accompagnorno</l>
+<l n="806">cum soni de trombette e melodia</l>
+<l n="807">de pifari e flaùti; e in onne canto</l>
+<l n="808">del suo partir se facëa gran pianto.</l>
+</lg>
+<lg>
+<l n="809">Tre giorni avante, quel degno Barone</l>
+<l n="810">de Campie avëa molto supplicata</l>
+<l n="811">la regina, che a sua contemplacione</l>
+<l n="812">in Campie una sera fusse allogiata,</l>
+<l n="813">per demostrar la grande affezïone,</l>
+<l n="814">che ver de lei avea sempre portata;</l>
+<l n="815">unde benignamente gliel concese,</l>
+<l n="816">(e) ’l baron se glie monstrò molto cortese,</l>
+</lg>
+<lg>
+<l n="817">Fece apparati grandi e suntüosi,</l>
+<l n="818">como più a bascio chiaro intenderete;</l>
+<l n="819">e ben se sforzaro ambodui li sposi</l>
+<l n="820">far cose a lor equal, como auderete;</l>
+<l n="821">lo tempo curto e penuria de cose</l>
+<l n="822">mancar fe’ l’opere a le voglie lete;</l>
+<l n="823">ma se cosa ce mancò, lo bono core</l>
+<l n="824">non mancò mäi de farli omne onore.</l>
+</lg>
+<lg>
+<l n="825">Quando tre miglie ebber caminato,</l>
+<l n="826">voltòse la regina assai benegna,</l>
+<l n="827">dando a ciascuno lo suo comiuato,</l>
+<l n="828">regraciandoli cum offerta degna.</l>
+<l n="829">Ognun piangëa como desperato,</l>
+<l n="830">partendose da lor(o) sì clara insegna,</l>
+<l n="831">e tra singlutti e pianti ciascun dice:</l>
+<l n="832">— Videre te possamo imperatrice! —.</l>
+</lg>
+</div>
+<div type="sonetto" n="XII"><pb n="49"/><head>[XII] Sonetto</head><head type="sub">Per qual parla lo auttore al libro</head>
+<lg>
+<l n="1"><hi rend="italic">Libretto mio, se pur la mia dolce alma</hi></l>
+<l n="2"><hi rend="italic">in gremb’ o in man te retenesse in sorte,</hi></l>
+<l n="3"><hi rend="italic">apri del core mio tutte le porte</hi></l>
+<l n="4"><hi rend="italic">e de’ mei afanni monstra la gran salma.</hi></l>
+<l n="5"><hi rend="italic">La sete gran che tien e la gran calma</hi></l>
+<l n="6"><hi rend="italic">d’aver un dolce sguardo prio sua morte,</hi></l>
+<l n="7"><hi rend="italic">revela e como Amor crudel e forte</hi></l>
+<l n="8"><hi rend="italic">me fa, stentando, in fé portar la palma.</hi></l>
+<l n="9"><hi rend="italic">Dilli ch’ancor so’ el servo fidele,</hi></l>
+<l n="10"><hi rend="italic">che mai per accidente lassai impresa,</hi></l>
+<l n="11"><hi rend="italic">ancor che Amor e lei me sia crudele.</hi></l>
+<l n="12"><hi rend="italic">E tengo ancor la mente ferma accesa</hi></l>
+<l n="13"><hi rend="italic">de’ sue prime parol, ancor che cele</hi></l>
+<l n="14"><hi rend="italic">el dur mio foco con mia eterna offesa.</hi></l>
+</lg>
+</div>
+<div type="sonetto" n="XIII"><head>[XIII] Sonetto</head><head type="sub">De la continenzia del quinto libro</head>
+<lg>
+<l n="1"><hi rend="italic">El quinto narra in Campie el gran onore</hi></l>
+<l n="2"><hi rend="italic">per quello baron fatto e per la moglie;</hi></l>
+<l n="3"><hi rend="italic">lo andar a San Chiancazo et a Grittaglie;</hi></l>
+<l n="4"><hi rend="italic">el tarentin trïunfo dentro e fore;</hi></l>
+<l n="5"><hi rend="italic">de Massafra e Castellaneta lo favore</hi></l>
+<l n="6"><hi rend="italic">de l’allogiare, et a Gioia sen saglie;</hi></l>
+<l n="7"><hi rend="italic">l’onore che ’l marchese loco faglie;</hi></l>
+<l n="8"><hi rend="italic">po’ de Aquaviva el demonstrato amore;</hi></l>
+<l n="9"><hi rend="italic">la invita che li fe’ el Prior de Bare;</hi></l>
+<l n="10"><hi rend="italic">la festa de Botonto in tante guise;</hi></l>
+<l n="11"><hi rend="italic">de Iovenazo el cermonioso intrare;</hi></l>
+<l n="12"><hi rend="italic">de Malfetta tante varie intramise,</hi></l>
+<l n="13"><hi rend="italic">e più de quelle donne non ha pare;</hi></l>
+<l n="14"><hi rend="italic">e de Besceglie che poetando rise;</hi></l>
+<l n="15"><hi rend="italic">del governator de Tran lo scontrare.</hi></l>
+</lg>
+</div>
+<div type="libro" n="V"><pb edRef="#F" n="60r"/><pb edRef="#F" n="60v"/><pb n="50"/><head>Libro V</head>
+<lg>
+<pb edRef="#F" n="61r"/><l n="1">Eterno Dïo, che l’alme vivente</l>
+<l n="2">el quinto dì facesti sotto ’l cielo,</l>
+<l n="3">fere, aucelli e pesci immantenente</l>
+<l n="4">de varie piume e de diverso pelo;</l>
+<l n="5">po’ li facesti el gran comandamente</l>
+<l n="6">de crescer e multiplicar al mundo quelo;</l>
+<l n="7">Signor, te prego, accresci lo mio dire,</l>
+<l n="8">ché rimar possa senza alcun mentire.</l>
+</lg>
+<lg>
+<l n="9">E prego ancora te, diletta Matre</l>
+<l n="10">del bon Iesù sufferse passïone,</l>
+<l n="11">per recomprarne da le tenebre atre,</l>
+<l n="12">dal foco cum eterna dannacione;</l>
+<l n="13">prego te, el tuo Figlio, ancor lo Patre,</l>
+<l n="14">per quella santa tua purificacione,</l>
+<l n="15">che festi al tempio po’ quaranta giorni,</l>
+<l n="16">che ’l mio intelletto in ben cantar adorni.</l>
+</lg>
+<lg>
+<l n="17">E prego ancor li Magi de Oriënte,</l>
+<l n="18">per quella gracia ch’ebber, de videre</l>
+<l n="19">(e)l Figliol de Dïo così umilmente</l>
+<l n="20">ne’ brazze de Maria star a sedere,</l>
+<l n="21">che spire tal dottrina in la mia mente</l>
+<l n="22">che possa l’alta istoria prosequire</l>
+<l n="23">de questa che resorge, e ’l nom regale</l>
+<l n="24">de casa lor De Bauzo orïentale.</l>
+</lg>
+<lg>
+<l n="25">Al partir de la regina io ve lassai,</l>
+<l n="26">che fe’ da Lecce in grande compagnia</l>
+<l n="27">con tanto amor, che non se vidde mai</l>
+<l n="28">el pianto che per quella se facia;</l>
+<l n="29">del Baron de Campie che convitao</l>
+<l n="30">la regina al suo castel, ove ne gia;</l>
+<l n="31">e poi che l’ebber fòr accompagnata,</l>
+<l n="32">licenciosine una gran brigata.</l>
+<pb n="51"/><pb edRef="#F" n="61v"/><l n="33">Sequea el bel camino desïato</l>
+<l n="34">la regina e stava alegra in sua figura,</l>
+<l n="35">considerando che averia trovato</l>
+<l n="36">(i)n Barletta quello che ama ultra mesura,</l>
+<l n="37">ove averia in tranquillo reposato</l>
+<l n="38">omne passato affanno et omne cura;</l>
+<l n="39">e verso Campie lo camin affretta,</l>
+<l n="40">per esser presto col Signor Re in Barletta.</l>
+</lg>
+<lg>
+<l n="41">Tutta sua corte cum piacer e festa</l>
+<l n="42">sequia Sua Maiestà in omne loco;</l>
+<l n="43">persona non ce fo che stesse mesta,</l>
+<l n="44">tutti cum trïunfo lieti / in ioco.</l>
+<l n="45">Ma Lecce ben restäo cum tempesta,</l>
+<l n="46">viderse allontanar a poco a poco</l>
+<l n="47">quella stata era pace con conforto</l>
+<l n="48">e da fortuna l’avea dutta in porto.</l>
+</lg>
+<lg>
+<l n="49">Non se porïa creder quanta doglia</l>
+<l n="50">ebbe ciascuno de tal suo partire,</l>
+<l n="51">ch’era refugio d’ogni loro noglia</l>
+<l n="52">e dolce pace d’ogni lor martire.</l>
+<l n="53">Tempo me pare sacie la mia voglia</l>
+<l n="54">de quelli accompagnaro li redire,</l>
+<l n="55">però che amor e fé sincera e netta</l>
+<l n="56">li spinse accompagnarla fi’ in Barletta.</l>
+</lg>
+<lg>
+<l n="57">Li modi usati ve pò far palese</l>
+<l n="58">quanta fede grande sia in questoro,</l>
+<l n="59">(i)n maschi e donne de la cità leccese,</l>
+<l n="60">e che sian, fra’ metalli, argento et oro;</l>
+<l n="61">e maior certo saria sta’ le imprese</l>
+<l n="62">fatte e da farse per ciascun de loro;</l>
+<l n="63">ma povertà, che rompe omne desegno,</l>
+<l n="64">impedio sol, e fe’ ciascun indegno.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="62r"/><l n="65">Per non turbare l’ordin de rasone,</l>
+<l n="66">ch’a li sacerdoti el primo onor sia dato,</l>
+<l n="67">dirò de la norma de religione:</l>
+<l n="68">de Lecce Marco Antonïo prelato,</l>
+<l n="69">qual cum integra e grande affezïone</l>
+<l n="70">la regina accompagnar è deliberato</l>
+<l n="71">a Tarento, a Botonto et a Malfetta,</l>
+<l n="72">a Besceglie, ad Andri, fino in Barletta.</l>
+<pb n="52"/><l n="73">Or ecco el punto qual io ve dispiano</l>
+<l n="74">li baron l’accompagnaro per camino:</l>
+<l n="75">e prio Francisco Conte de Alessano</l>
+<l n="76">e ’l süo fratel Signor Berardino;</l>
+<l n="77">el Baron[e] de Salice e Guagnano,</l>
+<l n="78">el Viceré Loïsi Paladino;</l>
+<l n="79">el Signor Bindo ancor de’ Tolomei,</l>
+<l n="80">questi / intorno andava sempre a lei;</l>
+</lg>
+<lg>
+<l n="81">Bellisario, che de Campie egli è Barone,</l>
+<l n="82">cum Alfonso de la Caia suo parente;</l>
+<l n="83">Francisco ancor Signor de Monterone;</l>
+<l n="84">(A)ntonel Baron de Noya gentilmente</l>
+<l n="85">cum lo Baron de Maglie Agaminone;</l>
+<l n="86">(e) quel de Senareca Andrïol valente</l>
+<l n="87">e Mariötto Baron de Arnesano;</l>
+<l n="88">(A)ntonel de Montefusco de / Usciano;</l>
+</lg>
+<lg>
+<l n="89">Iöanantonio Signor de Cellino;</l>
+<l n="90">Iacobo de Lantoglia de Rufiano;</l>
+<l n="91">misser Antonïo po’ de Guarino</l>
+<l n="92">cum lo Barone de Nociglie a mano,</l>
+<l n="93">misser Iacobo ancor de’ Paladino</l>
+<l n="94">e cum lui insieme misser Padüano;</l>
+<l n="95">Guglielmo / e lo compar[e] de Prato;</l>
+<l n="96">Stefan Barone cum lui era a llato;</l>
+</lg>
+<lg>
+<pb edRef="#F" n="62v"/><l n="97">e l’uno e l’altro Iöanpaulo ancora</l>
+<l n="98">de casa de Guarin vidili in schera;</l>
+<l n="99">Petruzo Montefusco ià onora</l>
+<l n="100">cum Antonel de Roca in omne manera;</l>
+<l n="101">vidi ancor sequir quella / ad omne ora</l>
+<l n="102">una gran turba che infinita gli era,</l>
+<l n="103">chi compagni, chi aderenti e chi garzoni,</l>
+<l n="104">ch’insiem cum lor portavano i baroni.</l>
+</lg>
+<lg>
+<l n="105">Cum tal legiadra e nobil compagnia</l>
+<l n="106">facea el suo vïagio la regina;</l>
+<l n="107">tutta la corte sua con seco avia;</l>
+<l n="108">chi avante, chi de po’, fermo camina.</l>
+<l n="109">Le damicel cum ordine sequia</l>
+<l n="110">laudando tale fato el ciel distina,</l>
+<l n="111">considerando como e qual produce</l>
+<l n="112">depo’ le longhe tenebre la luce.</l>
+<pb n="53"/><l n="113">Ciascun de’ soi dicea: — Viente a memoria</l>
+<l n="114">che disse lo Pestizzo avea a venire,</l>
+<l n="115">depo’ tanti aspri affanni, alma vittoria</l>
+<l n="116">de cosa che non se possea alor(a) dire?</l>
+<l n="117">Questa è l’alteza, questa è quella gloria,</l>
+<l n="118">che avea depo’ i guai a consequire,</l>
+<l n="119">che, regina in tanta alteza manifesta,</l>
+<l n="120">donde cum pianto oscìo, torne cum festa —.</l>
+</lg>
+<lg>
+<l n="121">Non te lo dissi, o impïa Fortuna,</l>
+<l n="122">che la virtù de costëi te abaglia?</l>
+<l n="123">Quanto tue rote cum fatiga aduna,</l>
+<l n="124">(i)n un punto sua facundïa sparpaglia;</l>
+<l n="125">non basta de tue potencie pur una</l>
+<l n="126">che / Isabella, al tuo spiacer, non saglia,</l>
+<l n="127">e depo’ tanti avversari e rüina,</l>
+<l n="128">non sia al tuo dispetto pur regina.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="63r"/><l n="129">Già tu credevi in mar pur far vendetta</l>
+<l n="130">de tue opre antiquate in far ià male;</l>
+<l n="131">videndola abandonata e sì soletta,</l>
+<l n="132">credevi che in tue rote mai più sale.</l>
+<l n="133">Non sai che per ben far merto s’aspetta,</l>
+<l n="134">né contra voler divin nulla ce vale?</l>
+<l n="135">ché la virtù è sì unita in cielo,</l>
+<l n="136">che noiar non se glie pò, né far(e) velo.</l>
+</lg>
+<lg>
+<l n="137">Ciò che l’hai fatto li è sorto in restoro,</l>
+<l n="138">e l’hai purgata d’ogni ria pigricia;</l>
+<l n="139">no pò più fulgur nocer a questo loro</l>
+<l n="140">per tante alme virtù, che in le’ se ospicia;</l>
+<l n="141">affinata tu l’hai più che un fin oro,</l>
+<l n="142">a ciò cognosca meglio la leticia;</l>
+<l n="143">ché non se cognosce quanto el bene è caro,</l>
+<l n="144">se prima non se gusta el male amaro.</l>
+</lg>
+<lg>
+<l n="145">Or guarda ove virtù condutto ha quella,</l>
+<l n="146">che con orribil teli persequitavi;</l>
+<l n="147">mira se è questa la diva Isabella,</l>
+<l n="148">ch’in tanti avversi cum dolor giravi;</l>
+<l n="149">guarda splendor che rende questa stella,</l>
+<l n="150">che tu oscurar volevi li soi rai;</l>
+<l n="151">ché la virtù l’ha fatta sì fulgente,</l>
+<l n="152">qual a’ soi antichi apparse in Orïente.</l>
+<pb n="54"/><l n="153">Ecco per lei retorna novamente</l>
+<l n="154">l’antiqua casa De Balzo in clara luce;</l>
+<l n="155">ecco fia fama de’ Re de Orïente,</l>
+<l n="156">donde l’origin questa tal conduce,</l>
+<l n="157">perché questa cum sue virtù splendente</l>
+<l n="158">maior gloria che lor, in sé produce;</l>
+<l n="159">e fïa eterna et immortal sua fama,</l>
+<l n="160">ché i ciel a maior scettro ognor la chiama.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="63v"/><l n="161">Considera un poco qual è più gran salto</l>
+<l n="162">cascar in fascio a bascio et in ruina,</l>
+<l n="163">overo retornar(e) de po’ tanto alto,</l>
+<l n="164">da princepessa ad essere regina.</l>
+<l n="165">Se ’l cor tu tien de carne e non de smalto,</l>
+<l n="166">dirai proceder da voluntà divina,</l>
+<l n="167">e non iovar in ciò Fato o Fortuna,</l>
+<l n="168">ma virtù sola che omne cosa duma.</l>
+</lg>
+<lg>
+<l n="169">Cum pochi vista fo scorrere in mare</l>
+<l n="170">cum dubia vita, cum suspiri e pianti;</l>
+<l n="171">or la vidi da tanti accompagnare</l>
+<l n="172">cum gaudio, festa, cum leticia e canti.</l>
+<l n="173">Audi « Isabella » fi’ nel ciel sclamare,</l>
+<l n="174">« Fedrico » « Aragona » « Duca » e « Ferrante</l>
+<l n="175">(e) « Balzo » e Regina » ciascaun gridare,</l>
+<l n="176">e verso Campie cum piacer andare.</l>
+</lg>
+<lg>
+<l n="177">Poco da Campie gli era da lontano,</l>
+<l n="178">quando li genti incontro li / uscìo,</l>
+<l n="179">basando a la regina tutti le mano,</l>
+<l n="180">(a)dorandola com(o) fusse un vero Dio.</l>
+<l n="181">Palme portava ciascaun villano,</l>
+<l n="182">per monstrar loro fede e gran desio,</l>
+<l n="183">gridando sempre « Fedrico » « Isabella »</l>
+<l n="184">« Balzo » « Regina » « Ferro » « Duca » e « Stella</l>
+</lg>
+<lg>
+<l n="185">Quando da presso Campie él arrivaro</l>
+<l n="186">vicino alquanto pezo dal castello,</l>
+<l n="187">bombarde per alegrezza assai sparato,</l>
+<l n="188">che ben parea che rilinasse quello.</l>
+<l n="189">(I)ntrati dentro, trovàr un bel apparo</l>
+<l n="190">de razzi, de verdure multo bello</l>
+<l n="191">cum l’arme reginale per le mura,</l>
+<l n="192">ch’era a vider gentil dilicatura.</l>
+<pb n="55"/><pb edRef="#F" n="64r"/><l n="193">Poi che alquanto se ebbero reposate,</l>
+<l n="194">se posero le mense per mangiare;</l>
+<l n="195">le cose erano tutte apparichiate</l>
+<l n="196">cum abundancia a poter trïunfar[e].</l>
+<l n="197">Usò el baron la solita liberalitate</l>
+<l n="198">per sua devocïon ferma monstrare,</l>
+<l n="199">ch’invero l’animo suo non fo poco</l>
+<l n="200">recepere una regina in quello loco.</l>
+</lg>
+<lg>
+<l n="201">Mangiato ch’ebber tutti in abundancia,</l>
+<l n="202">le camer(e) del castel volser videre,</l>
+<l n="203">dove trovò ornata / omne stancia</l>
+<l n="204">de razi e de bei letti da dormire;</l>
+<l n="205">ché ben ce pose omne vigilancia</l>
+<l n="206">madamma Iulia in quelli ben fornire,</l>
+<l n="207">(e), secundo lei, così fece le cose</l>
+<l n="208">magnanime, gentil e glorïose.</l>
+</lg>
+<lg>
+<l n="209">Quel castelletto gli era un paradiso,</l>
+<l n="210">tanto era d’ogni cosa accomodato;</l>
+<l n="211">omne pensiero Iulia ce avea miso</l>
+<l n="212">secundo el loco e ’l tempo farlo ornato;</l>
+<l n="213">cum dolce sue accoglienze e claro viso</l>
+<l n="214">(e)l loco facea tanto più dilicato;</l>
+<l n="215">ché ’l lavorero tanto par più bello,</l>
+<l n="216">quanto è composto da più gentil pendello.</l>
+</lg>
+<lg>
+<l n="217">Queste fòr tale, che fo summa gracia</l>
+<l n="218">a la regina averece allogiato;</l>
+<l n="219">non se vidëa / iammai tanto sacia</l>
+<l n="220">de vider e contemplare d’ogni lato;</l>
+<l n="221">per camere, per turri ora se spacia,</l>
+<l n="222">cui ce abita dicendo esser beato.</l>
+<l n="223">Per quella sera niente non sballato,</l>
+<l n="224">ché ciò che bisognava llà trovaro.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="64v"/><l n="225">Mangiato ch’ebber tutti, la matina</l>
+<l n="226">le casaline ficero danzare,</l>
+<l n="227">avante tutte quante a la regina</l>
+<l n="228">cum gran dolceza le fecero cantare,</l>
+<l n="229">e po’ ciascuna avante se glie inclina,</l>
+<l n="230">e tutte lo suo pie’ volser basare.</l>
+<l n="231">Dicean: — Comandamo a la Maiestà Vostra</l>
+<l n="232">(i)nsiem el baron e baronessa nostra —.</l>
+<pb n="56"/><l n="233">Due stelle viddi cqua, in mezo un sole,</l>
+<l n="234">che compagnia tenea a la regina:</l>
+<l n="235">Maria de la Caia che stava in dolo,</l>
+<l n="236">matre al baron de Campie; a lei vicina,</l>
+<l n="237">Donna Deliza, che simil veste cole;</l>
+<l n="238">in mezo, el sol de Iulia Paladina,</l>
+<l n="239">de Campie Baronessa in beltà prima,</l>
+<l n="240">digna de istoria e de più alta rima.</l>
+</lg>
+<lg>
+<l n="241">Vicino al vespro, tutte cavalcava</l>
+<l n="242">per ire a San Chiancazo ad allogiare.</l>
+<l n="243">Iulia, che cum la regina demorava,</l>
+<l n="244">comenzò fortemente a lacrimar[e],</l>
+<l n="245">(e) cum pianto a la regina e man basava,</l>
+<l n="246">cum comendarse a lei in bel parlare,</l>
+<l n="247">— Signora mia, — dicendo — tu ten vai,</l>
+<l n="248">et io per doglia resto in pianto e guai! —.</l>
+</lg>
+<lg>
+<l n="249">La regina la basava in bocca, in fronte,</l>
+<l n="250">confortandola cum sue dolce parole;</l>
+<l n="251">in questo, depo’ tutte, a caval monta,</l>
+<l n="252">lassando in pianto quello claro sole.</l>
+<l n="253">Quando al casale de Guagnan fo gionta,</l>
+<l n="254">le mense parate eran como vole,</l>
+<l n="255">de pane, vino, frutti cum formagio,</l>
+<l n="256">ch’ognun potea mangiar senza disagio.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="65r"/><l n="257">Per quella sera andarno a San Chiancazo</l>
+<l n="258">la regina, li figlioli cum la corte,</l>
+<l n="259">e per non dare llà maior impaccio,</l>
+<l n="260">(a) la Torre se n’ andao na gran coorte;</l>
+<l n="261">non ce trovò verdura, nemen razo,</l>
+<l n="262">né vita, né fortuna, nemen morte;</l>
+<l n="263">e la matina / a la Torre andaro,</l>
+<l n="264">e llà cum gran reposo ben mangiaro.</l>
+</lg>
+<lg>
+<l n="265">Fece la Torre gran demonstracione</l>
+<l n="266">de insirli avante cum le palme in mano;</l>
+<l n="267">« Regina » « Ferro » « Duca » tutte persone</l>
+<l n="268">gridavano e « Fedrico » omne villano;</l>
+<l n="269">travi piantati stava in omne cantone,</l>
+<l n="270">tessuti de morttelle in modo strano,</l>
+<l n="271">cum arbor posti in mezo de le strate;</l>
+<l n="272">de fiori e frondi e mure tutte ornate.</l>
+<pb n="57"/><l n="273">In questo arrivò lo episcopo de Neritò</l>
+<l n="274">quale se chiama Gabrïel Setaro;</l>
+<l n="275">questo e de Lecce solamente fo,</l>
+<l n="276">che la Regina sempre accompagnaro.</l>
+<l n="277">Chi nol sapëa ià, sappialo mo</l>
+<l n="278">che fo a la regina molto a caro,</l>
+<l n="279">esser felicemente accompagnate</l>
+<l n="280">da sì benegni, santi e bon prelati.</l>
+</lg>
+<lg>
+<l n="281">Passato mezo giorno cavalcaro</l>
+<l n="282">verso Orïa prendendo lo camino;</l>
+<l n="283">presso la cità el capitan scontraro</l>
+<l n="284">e multa gente, in canto lui vicino;</l>
+<l n="285">e tutti da cavallo dismontaro</l>
+<l n="286">facendo a la regina umil inchino,</l>
+<l n="287">basandoglie le mano tutti quanti,</l>
+<l n="288">la processïon e palio poco avanti.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="65v"/><l n="289">Avante a la regina un sacerdote</l>
+<l n="290">(e)l brazzo de San Matzenofrio portao.</l>
+<l n="291">Quella, videndol, con lo cor devoto,</l>
+<l n="292">smontando da la mula, lo adorao.</l>
+<l n="293">D’intorno gli era / uno grande roto</l>
+<l n="294">de gente, che le mano li basao,</l>
+<l n="295">gridando tutti « Ferro » et « Isabella »,</l>
+<l n="296">« Viva de’ Balzo questa chiara stella! ».</l>
+</lg>
+<lg>
+<l n="297">Da la porta a lo castello eran piantati</l>
+<l n="298">arbori verdi e fronde per le mura,</l>
+<l n="299">et a l’intrar na fonte congegnata</l>
+<l n="300">che buttava acqua in debita mesura.</l>
+<l n="301">La strada in cultre e razi alquanto ornata,</l>
+<l n="302">ch’inver parea gentil delicatura;</l>
+<l n="303">e dismontò a l’ecclesia maiore</l>
+<l n="304">(de scoppi de bombarde un gran rumore).</l>
+</lg>
+<lg>
+<l n="305">In el castello andò po’ ad allogiare</l>
+<l n="306">e in pace quella notte demorarno.</l>
+<l n="307">Lo dì sequente, dico po’ mangiare,</l>
+<l n="308">le donne de la cità la visitarno.</l>
+<l n="309">Alquante digne sonno da laudare,</l>
+<l n="310">che quella sala de beltade ornarno:</l>
+<l n="311">la moglie prïo de notar Barbate</l>
+<l n="312">cum tre figliole belle e dilicate:</l>
+<pb n="58"/><l n="313">la prima, Milia, moglie a Anton Martino,</l>
+<l n="314">e Iulïa e Vittorïa zitelle;</l>
+<l n="315">Loïsa de Guindo cum quel divino</l>
+<l n="316">volto de la figlia Sebastiana bella,</l>
+<l n="317">(e) l’altra sore Vittoria in tal distino,</l>
+<l n="318">e de misser Gabriele la sorella,</l>
+<l n="319">et anco la mogliere e la nepote</l>
+<l n="320">cum altre belle facce tutte accote.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="66r"/><l n="321">La moglie ce era de lo castellano,</l>
+<l n="322">de notar Iacobo et Anton de Franza,</l>
+<l n="323">de Berardin de Santangelo per mano</l>
+<l n="324">et altre assäi non ho recordanza.</l>
+<l n="325">Ben dico questo per vero e certano:</l>
+<l n="326">de sete vestite tutte a lor usanza,</l>
+<l n="327">inver digne de laude e de memoria,</l>
+<l n="328">e in prelio amoroso d’aver vittoria.</l>
+</lg>
+<lg>
+<l n="329">In quel dì in Orïa venne arrivato</l>
+<l n="330">el figlio! primo del Conte de Ogento,</l>
+<l n="331">Francisco De Bäucio nominato,</l>
+<l n="332">facundo, assai gentil, ancor valente,</l>
+<l n="333">affabile, piacevol, (a)ccustomato,</l>
+<l n="334">da far(e)se amare d’ogni prava gente,</l>
+<l n="335">disposto a sequitar ogni altra impresa,</l>
+<l n="336">e far ogni alma del suo amor accesa.</l>
+</lg>
+<lg>
+<l n="337">La sera cavalcarno a le Grittaglie.</l>
+<l n="338">Cum palio e processione receputa,</l>
+<l n="339">in el castello ad allogiare saglie,</l>
+<l n="340">in capo de la Terra in Petra Acuta.</l>
+<l n="341">Fra tanti astori vidi poche quaglie,</l>
+<l n="342">ma una sola de beltà rempiuta:</l>
+<l n="343">de Antonio de Sanpaulo la mogliere.</l>
+<l n="344">Altre non dico, e meglio è lo tacere.</l>
+</lg>
+<lg>
+<l n="345">(I)n quel a Tarento volser cavalcare,</l>
+<l n="346">in le Grittaglie vennero arrivati.</l>
+<l n="347">Lo episcopo de Gallipoli a visitar[e]</l>
+<l n="348">cum altri gentilomin(i) foro andati</l>
+<l n="349">(a)vante a la regina, per li basare</l>
+<l n="350">le mano, secundo eran costumati;</l>
+<l n="351">e da llà un pezo tutti cavalcorno,</l>
+<l n="352">e verso Tarento isolata andorno.</l>
+<pb n="59"/><pb edRef="#F" n="66v"/><l n="353">Circ’ a sei miglie uscio lo Gubernatore,</l>
+<l n="354">da molti gentilomini accompagnato;</l>
+<l n="355">e primo al duca, mio illustrissimo signore,</l>
+<l n="356">la bianca mano gli ebbero basato;</l>
+<l n="357">dopo a la regina cum gran amore</l>
+<l n="358">basava ognun la mano ingenochiato;</l>
+<l n="359">alcun basava ancora Don Francisco,</l>
+<l n="360">per esser tarentin quel vulto frisco.</l>
+</lg>
+<lg>
+<l n="361">Questo Don Francisco fo figliolo</l>
+<l n="362">de Don Francisco figlio a Re Ferrando,</l>
+<l n="363">che de una tarentina el fice solo,</l>
+<l n="364">de natural lui proprïo sembrando;</l>
+<l n="365">sì placido e gentil, che un altro Apolo</l>
+<l n="366">saria, avendo de quel Dio el brando;</l>
+<l n="367">de dudece in tridici anni egli è de etate,</l>
+<l n="368">cum lo duca mio signor sempre allevate.</l>
+</lg>
+<lg>
+<l n="369">Signor, sappiate sempre per camino</l>
+<l n="370">el duca avante un miglio caminava.</l>
+<l n="371">Per recrëarse quel vulto divino,</l>
+<l n="372">la polvere fugendo, se affrettava;</l>
+<l n="373">facevase / a lui debito inchino</l>
+<l n="374">como a quel che / avante se trovava.</l>
+<l n="375">Sequendose quest’ordin sempre mai,</l>
+<l n="376">non bisogna dirlo più, ché tu lo sai.</l>
+</lg>
+<lg>
+<l n="377">La castellana in scontro ià li venne,</l>
+<l n="378">da fanti e da cavalli accompagnata;</l>
+<l n="379">e dismontata, a piedi andäosenne</l>
+<l n="380">e ebbe a la regina la man basata.</l>
+<l n="381">Quando a Tara vicin al fium’ pervenne,</l>
+<l n="382">venneli incontro molta gente armata,</l>
+<l n="383">che for(o)no assai più de trecento fanti,</l>
+<l n="384">gridando « Ferro » « Fedrico » e « Ferrante ».</l>
+</lg>
+<lg>
+<pb edRef="#F" n="67r"/><l n="385">Vicin che forno appresso de lo ponte,</l>
+<l n="386">lo episcopo trovàr de Castellaneta;</l>
+<l n="387">de San Cataldo tenea molte gionte,</l>
+<l n="388">lo brazzo, ancor la lingua assai polita.</l>
+<l n="389">La regina, essendo appresso, llà dismonta,</l>
+<l n="390">da gran devocïon quella rempita,</l>
+<l n="391">(e) tre volte a le reliquie ingenochiata,</l>
+<l n="392">(a) cavallo sotto ’l palio fo portata.</l>
+<pb n="60"/><l n="393">In mezo de lo ponte, llà trovaro</l>
+<l n="394">alcuni pescatur buttar le rete,</l>
+<l n="395">e alzando, pisci assäi ce pigliaro;</l>
+<l n="396">se fo piacer, pensare lo devete.</l>
+<l n="397">A la regina ià fo molto a caro,</l>
+<l n="398">videndoli sì sbatter intro le rete;</l>
+<l n="399">gridava omneuno « Duca et Isabella »,</l>
+<l n="400">sferrando assai bombarde la citadella.</l>
+</lg>
+<lg>
+<l n="401">Arbori folti, che l’un l’altro giogne,</l>
+<l n="402">per mezo de le strade eran piantate;</l>
+<l n="403">tra l’altri, ce erano arbor(i) de cotogne,</l>
+<l n="404">e in quelle molte bozze era appiccate,</l>
+<l n="405">che i ragonesi l’avea fatto in gogne</l>
+<l n="406">de quilli che angioini erano stati,</l>
+<l n="407">cum dir cotogne e bozze gli era al core,</l>
+<l n="408">videre in quella terra tal signore.</l>
+</lg>
+<lg>
+<l n="409">Le strade eran coperte de bei panni,</l>
+<l n="410">de razzi / e cultre, molto / ornate;</l>
+<l n="411">e così ancora, d’ambedue le banne,</l>
+<l n="412">le mure tutte quante divisate</l>
+<l n="413">de rami, de mortelle, foglie e canne;</l>
+<l n="414">molti archi per le strade / ordinate,</l>
+<l n="415">la strada de Mar Piccolo fo acconzata,</l>
+<l n="416">(e) per quella a San Cataldo ne fo andata.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="67v"/><l n="417">Molto più degni fôro l’ornamenti,</l>
+<l n="418">che demostrò in quel punto la natura,</l>
+<l n="419">ch’in omne finestra stavano viventi</l>
+<l n="420">tre /e quattro / angeliche figure,</l>
+<l n="421">facce celeste cum li occhi splendenti,</l>
+<l n="422">simillime a superne crëature:</l>
+<l n="423">ché mai se vidde in tante tal belleza,</l>
+<l n="424">quanto in le donne tarentin s’appreza.</l>
+</lg>
+<lg>
+<l n="425">Gionta la regina / a San Cataldo,</l>
+<l n="426">da circa vinte donne llà trovao,</l>
+<l n="427">qual vergognose, ma cum core baldo,</l>
+<l n="428">la mano ciascauna li basao;</l>
+<l n="429">omne baron in quel devenne un smalto</l>
+<l n="430">per la beltade in quelle amor monstrao,</l>
+<l n="431">ch’inver(o) tutte sembravano celeste,</l>
+<l n="432">benigne, gracïose e molto oneste.</l>
+<pb n="61"/><l n="433">In la ecclesia smontao e omne barone</l>
+<l n="434">fin a l’altar li fece compagnia;</l>
+<l n="435">e fatta che ebbe la sua oracione,</l>
+<l n="436">per cavalcare se tornava via,</l>
+<l n="437">se mosse / una gran contencïone</l>
+<l n="438">fra li muzi e tarentini che volia</l>
+<l n="439">portar el freno a la Signora Infante;</l>
+<l n="440">ma fo acquietato in uno poco stante.</l>
+</lg>
+<lg>
+<l n="441">La Infante era la figlia a la regina,</l>
+<l n="442">primogenita, e se chiama Isabella;</l>
+<l n="443">per una alteza el nome se destina</l>
+<l n="444">Infante, / / e de otto anni è peccerella.</l>
+<l n="445">In una achinea bianca ella camina,</l>
+<l n="446">de broccato ornata bene tutta quella,</l>
+<l n="447">e per esser la prima volta cavalcata,</l>
+<l n="448">facëa tal contesa la brigata.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="68r"/><l n="449">(A) l’intrar che volse fare nel castello,</l>
+<l n="450">molta / arteglierïa fo sparata,</l>
+<l n="451">ch’inver parea che rilinasse quello,</l>
+<l n="452">tanto era lo romore e la gridata;</l>
+<l n="453">per modo che la mula cum misser Masello</l>
+<l n="454">fo dentro al fosso quasi derupata,</l>
+<l n="455">gridando ognun « Regina et Isabella!</l>
+<l n="456">Viva lo Duca e questa chiara stella! ».</l>
+</lg>
+<lg>
+<l n="457">Omne baron el summo Dio pregava</l>
+<l n="458">che restasse la regina là otto giorni;</l>
+<l n="459">videndo, ognora più li infiammeggiava</l>
+<l n="460">quei volti peregrini, arditi, adorni;</l>
+<l n="461">chi a una strada, chi a l’altra passegiava,</l>
+<l n="462">chi va, chi vien, chi sta e chi retorna;</l>
+<l n="463">e così ognuno in suo piacer sollaza,</l>
+<l n="464">mo’ videndo una e mo’ un’altra fazza.</l>
+</lg>
+<lg>
+<l n="465">EI sabato sequente, po’ mangiare,</l>
+<l n="466">siando presente e donne tarantine,</l>
+<l n="467">el duca e Don Francisco fe’ ballare</l>
+<l n="468">cascarde belle assai e senza fine;</l>
+<l n="469">de po’ volsero ire ancor per mare,</l>
+<l n="470">per l’una e l’altra de le due marine,</l>
+<l n="471">cum certe barche ornate de verdura,</l>
+<l n="472">che a starce dentro gli era una pintura.</l>
+<pb n="62"/><l n="473">La domenica matina volser audire</l>
+<l n="474">la messa a San Cataldo assai sollenne;</l>
+<l n="475">lo episcopo de Castellaneta la volse dire,</l>
+<l n="476">la qual cum cerimonïe assai la tenne.</l>
+<l n="477">De po’ de San Cataldo volser vidire</l>
+<l n="478">le reliquie, et a suo piacer ottenne:</l>
+<l n="479">e quanto volea quella ben mirava,</l>
+<l n="480">e cum divocion po’ tutte basava.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="68v"/><l n="481">Tornarono in castel cum gran romore</l>
+<l n="482">de pifari, de trombette e de bombarde;</l>
+<l n="483">omne baron senteva ià de amore,</l>
+<l n="484">e de foco tarentino ciascun arde;</l>
+<l n="485">ornat tutti de sete i fe’ l’ardore,</l>
+<l n="486">ch’era un piacer mirar, che Dio li guarde;</l>
+<l n="487">e poi che mangiato ebbe la regina,</l>
+<l n="488">(a) visitar la venne omne tarentina.</l>
+</lg>
+<lg>
+<l n="489">Vennece primo quel volto pregiato,</l>
+<l n="490">Lucrecia, Baronessa de Palegiano,</l>
+<l n="491">(e) quello viso angelico e dilicato,</l>
+<l n="492">Beatrice, Baronessa de Pulsano;</l>
+<l n="493">omneuno reputava esser beato</l>
+<l n="494">in sua sorte Rafael de Carignano,</l>
+<l n="495">ch’avea per moglie Tomasa Buccarella,</l>
+<l n="496">bella creatura sopra ogni altra bella.</l>
+</lg>
+<lg>
+<l n="497">Elisabeth, sua sore bella ancora,</l>
+<l n="498">moglier del Buccarel misser Golino;</l>
+<l n="499">Pippa fo l’altra, che tutti ià namora,</l>
+<l n="500">moglier de Marcoantonio Rahonino;</l>
+<l n="501">Lucrecia Greca, che tutte quante onora,</l>
+<l n="502">mogliere de Fiuccio, volto divino;</l>
+<l n="503">(A)ntonia de Ponti; de Angelo Brunetta;</l>
+<l n="504">Pòlita, bella moglie al Cavarletta;</l>
+</lg>
+<lg>
+<l n="505">Virgilia, moglie de Francisco Agello,</l>
+<l n="506">(e) de Ioan Montino la bella Iustina; Iulia,</l>
+<l n="507">Tulia, moglie de Iacobo Missenello,</l>
+<l n="508">(e) Maria de Perotto li era vicina;</l>
+<l n="509">Toannella de Ianantonio Pizzarello,</l>
+<l n="510">et Alessandra ditta Saladina;</l>
+<l n="511">Bëatrice de Ioanandrea de Noya,</l>
+<l n="512">(e) Lucrecia Maremonte fresca gioia.</l>
+<pb n="63"/><pb edRef="#F" n="69r"/><l n="513">Vidice ancora Antona de Ventura,</l>
+<l n="514">mogliere de / Antonio de Lantoglia,</l>
+<l n="515">in cui monstrò sue forze la natura,</l>
+<l n="516">et omne beltà in lei par che s’accoglia;</l>
+<l n="517">Filippa Maremonte, alma figura,</l>
+<l n="518">de Iambattista de Simone moglie,</l>
+<l n="519">Crëusa, moglie de Colella Abbate,</l>
+<l n="520">e altre che cqui non agio nominate.</l>
+</lg>
+<lg>
+<l n="521">Vicino al vespro forno apparechiate</l>
+<l n="522">de molte barche per andar per mare,</l>
+<l n="523">de razzi, de verdure ben ornate,</l>
+<l n="524">per la regina alquanto recreare,</l>
+<l n="525">la qual cum molte donne ce fo intrate;</l>
+<l n="526">e llà vari instrumenti audi sonare;</l>
+<l n="527">l’una cum l’altra barca facea a ragatta:</l>
+<l n="528">qual fuge, quale segue, qual se aguatta.</l>
+</lg>
+<lg>
+<l n="529">Lo lunedì, passate e sidece ore,</l>
+<l n="530">per andar a Massafra a caval monta;</l>
+<l n="531">cavalcar(o) tarentini a farli onore</l>
+<l n="532">fi’ al giardin de Iacobo de Gionta.</l>
+<l n="533">Li piscator, per fareli un favore,</l>
+<l n="534">quando fo in mezo a l’uno e l’altro ponte,</l>
+<l n="535">buttar le rete e in quelle ebber pigliate</l>
+<l n="536">de sarde e sarchi grande quantitate.</l>
+</lg>
+<lg>
+<l n="537">A ciascun muzo dava de lo pesce;</l>
+<l n="538">quanto volëa sel potea portare.</l>
+<l n="539">Quando fo a l’arco che fòr al ponte esce,</l>
+<l n="540">d’un galion bombarde vidi sparare,</l>
+<l n="541">qual dritto, qual in alto, qual per tresce,</l>
+<l n="542">che ’l fumo facea l’äire turbare;</l>
+<l n="543">« Ferro » « Ferrante » « Duca » et « Aragona »,</l>
+<l n="544">« Fedrico et Isabella » al ciel intona.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="69v"/><l n="545">Gionti in Massafra, fôr mal allogiati,</l>
+<l n="546">ché niente ce era per esserno destrutti.</l>
+<l n="547">Tutti baroni fôr recapitati</l>
+<l n="548">ad aver(e) mala notte intro li grutti</l>
+<l n="549">ché edificii in pedi nulli fôr lassati,</l>
+<l n="550">che da’ francesi non fussero rutti;</l>
+<l n="551">ché Iöan Greco, bon presentatore,</l>
+<l n="552">de dar le stancie n’ebbe poco onore.</l>
+<pb n="64"/><l n="553">Per sopragionta po’, lo dì sequente,</l>
+<l n="554">nel cavalcare fe’ a Castellaneta,</l>
+<l n="555">venne deluvio d’acqua cum gran vento,</l>
+<l n="556">che se turbò quel dì omne pianeta.</l>
+<l n="557">Ognun(o) fi’ a la camisa! gentilmente</l>
+<l n="558">andar se la sentì ben queta queta;</l>
+<l n="559">che mai non se trovò sì dolce festa,</l>
+<l n="560">ch’al fin non fusse alquanto pur molesta.</l>
+</lg>
+<lg>
+<l n="561">E cavalcando gionse a Palegiano,</l>
+<l n="562">quale francesi posero in rüina;</l>
+<l n="563">masculi, donne inserono a quel piano,</l>
+<l n="564">(e)lemosina cercando a la regina.</l>
+<l n="565">Oh pietà grande, / oh animo soprano,</l>
+<l n="566">che fo de / Isabella alma e divina!</l>
+<l n="567">A ciascuno, che fôr(o) più de sessanta,</l>
+<l n="568">fe’ dare la elemosin(a) quella santa.</l>
+</lg>
+<lg>
+<l n="569">Cum palïo et ancor processïone</l>
+<l n="570">da quei de Castellaneta fo receputa;</l>
+<l n="571">per le mura, per li mergoli e torrione,</l>
+<l n="572">omne bella donna / era venuta</l>
+<l n="573">per mirar(e) la regina e omne barone,</l>
+<l n="574">(e) cui per esser ancora lei viduta.</l>
+<l n="575">Arbori per la terra eran piantati</l>
+<l n="576">per summa gloria e gran sollennitate.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="70r"/><l n="577">Nisun se maraveglie se no ho scritto</l>
+<l n="578">le donne che l’andaro a visitare;</l>
+<l n="579">lo palazo dove stava era sì stritto,</l>
+<l n="580">che per cosa nulla ce possetti intrar[e];</l>
+<l n="581">ch’invero, dal solaro fino al titto</l>
+<l n="582">più de sei palme gli era a mesurare,</l>
+<l n="583">largo quasi dudece, ma / in vero</l>
+<l n="584">ad agio ce foria stato un somero.</l>
+</lg>
+<lg>
+<l n="585">Lo mercordì, po’ ch’ebbero mangiato,</l>
+<l n="586">a l’ultimo di magio cavalcarno,</l>
+<l n="587">(e) poco lontan da Gioia, accompagnato,</l>
+<l n="588">lo Marchese de Botonto discontrarno,</l>
+<l n="589">Andrea Matteo Aquaviva appellato;</l>
+<l n="590">e videndo la regina, tutti smontarno,</l>
+<l n="591">e benché la regina non volea,</l>
+<l n="592">pur lui a piedi a quella se ne gea.</l>
+<pb n="65"/><l n="593">Quando fo presso, cum gran reverencia,</l>
+<l n="594">basò a la regina la bianca mano.</l>
+<l n="595">Quella cum süa solita clemencia</l>
+<l n="596">al suo parlar respose umile e piano.</l>
+<l n="597">Da sapïente andava a sapiencia,</l>
+<l n="598">e da vera umiltà a cor umano.</l>
+<l n="599">Voltése po’, basando cum onore</l>
+<l n="600">el duca, mio illustrissimo signore,</l>
+</lg>
+<lg>
+<l n="601">et a man manca se li pose poi.</l>
+<l n="602">Parlando insiem, pervennero a la terra;</l>
+<l n="603">e perché del marchese gli era gioi,</l>
+<l n="604">molte bombarde nel parlar disserra.</l>
+<l n="605">Per la regina e per tutti quanti soi</l>
+<l n="606">robba da mangiar apparechiato era;</l>
+<l n="607">e da llà un poco quel signor soprano</l>
+<l n="608">partios e per dar loco andò a Cassano.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="70v"/><l n="609">Ma primo fece e stancie apparechiare</l>
+<l n="610">in ordine e polite per ciascuno,</l>
+<l n="611">e robbe in abundancia da mangiar[e],</l>
+<l n="612">donando quel domanda / un per uno.</l>
+<l n="613">EI simil(e) la matina fice fare</l>
+<l n="614">senza / aver impaccio ià nesuno,</l>
+<l n="615">con tanto amor et animo sincero,</l>
+<l n="616">qual se spettava a lo suo cor intero.</l>
+</lg>
+<lg>
+<l n="617">Per tempo la matina llà arrivao</l>
+<l n="618">de Renzo de lo Marra la mogliere,</l>
+<l n="619">qual a la regina la sua man basao</l>
+<l n="620">cum dui figlioli che con seco gli era:</l>
+<l n="621">Loisi è l’uno de quelli che ce andao,</l>
+<l n="622">e Rafael che de la matre ha cera!</l>
+<l n="623">Venne / ancor due donne de Aquaviva,</l>
+<l n="624">(a) visitar la regina in quella dia.</l>
+</lg>
+<lg>
+<l n="625">Depo’ mangiar, se fece / una tanza</l>
+<l n="626">ne l’inchiostro del castello de Scavoni;</l>
+<l n="627">e nel ballare ciascaun romanza,</l>
+<l n="628">gridando ad alta voce in lor sermoni;</l>
+<l n="629">e po’ ciascun bevea a lor usanza,</l>
+<l n="630">mascoli, donne, grandi, ancor garzoni;</l>
+<l n="631">saltando como caprii girava,</l>
+<l n="632">et insiem tutti tal parol cantava:</l>
+<pb n="66"/><l n="633"><hi rend="italic">— O rauias natgradum smereuo nit core</hi></l>
+<l n="634"><hi rend="italic">nichiasce sninie gouorithi nego jamco</hi></l>
+<l n="635"><hi rend="italic">goiuoda gouorasce istmize molimtise</hi></l>
+<l n="636"><hi rend="italic">orle sidi madonisce dastobogme</hi></l>
+<l n="637"><hi rend="italic">progouoru bigomie bratta zimaiu</hi></l>
+<l n="638"><hi rend="italic">pogi dosmederesche dasmole slauono</hi></l>
+<l n="639"><hi rend="italic">mo despostu damosposti istamice</hi></l>
+<pb edRef="#F" n="71r"/><l n="640"><hi rend="italic">smederesche jacomi bopomoste</hi></l>
+<l n="641"><hi rend="italic">jslaui dispotpusti jsmederesche</hi></l>
+<l n="642"><hi rend="italic">tamice jatechui napitati seruene</hi></l>
+<l n="643"><hi rend="italic">creueze turesche bellocatela vitesco</hi></l>
+<l n="644"><hi rend="italic">cha:</hi> —.</l>
+</lg>
+<lg>
+<l n="645">(E) per non lassar l’ordine accomenzato,</l>
+<l n="646">(e)l nome de tutti ve averò narrato.</l>
+</lg>
+<lg>
+<l n="647">Masculi, donne, in quella insiem ballavano.</l>
+<l n="648">La prima Iuba fo, moglier de Vuico,</l>
+<l n="649">(e) de Rasco la mogliere Radoslava;</l>
+<l n="650">Buciza, che è sorella del bon Milco,</l>
+<l n="651">e quella bella faccia de Bugzava,</l>
+<l n="652">e Ruscïa, moglier ancor de Sutco;</l>
+<l n="653">de Radognio la canata, nome Stia,</l>
+<l n="654">che più de l’altre sceppando bevia.</l>
+</lg>
+<lg>
+<l n="655">Ziveta vidi ancor ballar cum Ratco;</l>
+<l n="656">Radeglia cum Iurco, e Chiuro cum Miliza;</l>
+<l n="657">Radicchio cum Bucetta, e Slava e Petco;</l>
+<l n="658">Radoslauce e Stana, Iunco cum Staniza;</l>
+<l n="659">Buca e Busicchio, Mila e Gratco,</l>
+<l n="660">Bucascino e Brita, Dusco e Buciza;</l>
+<l n="661">et altre che non potti llà comprendere,</l>
+<l n="662">né ’l nome né ’l parlar iamma’ intendere.</l>
+</lg>
+<lg>
+<l n="663">Depo’ che fo fornito questo ballo,</l>
+<l n="664">comenzar(o) le trombette ad esclamare:</l>
+<l n="665">— Tantaratara! A cavallo, a cavallo! —;</l>
+<l n="666">ognun se pone in ordine ad andare.</l>
+<l n="667">In un boschetto appresso ad uno vallo</l>
+<l n="668">quei de Aquaviva la venne a scontrare,</l>
+<l n="669">sei miglie da la terra, e più lontano,</l>
+<l n="670">basando a la regina tutti le mano.</l>
+<pb n="67"/><pb edRef="#F" n="71v"/><l n="671">El capitano cum assai persone</l>
+<l n="672">smontò a basar la mano a la regina</l>
+<l n="673">cum Abbate Marino dei Falconi,</l>
+<l n="674">eletto de la cità minerevina.</l>
+<l n="675">Cum gran voci e mirabil soni</l>
+<l n="676">verso Aquaviva ciascaun camina,</l>
+<l n="677">gridando « Ferro » « Balzo » e « Federico »,</l>
+<l n="678">« Viva el Re nostro, bon Signor antico! ».</l>
+</lg>
+<lg>
+<l n="679">Poco più avante / una turba grande</l>
+<l n="680">de piccoli fanciulli, e rami in mano,</l>
+<l n="681">che loro voci in omne loco spande</l>
+<l n="682">de « Duca » e de « Aragona », e da lontano</l>
+<l n="683">se sente resonar(e) tutte le bande,</l>
+<l n="684">e de Isabella el bel nome soprano.</l>
+<l n="685">Omne fantin portava un’arme in testa,</l>
+<l n="686">per fare la fé lor(o) più manifesta.</l>
+</lg>
+<lg>
+<l n="687">Presso la terra la procession trovarno,</l>
+<l n="688">ornata e bella quanto in altro loco;</l>
+<l n="689">sotto bel palio la regina portarno</l>
+<l n="690">cum gran sollazo, soni, feste e ioco,</l>
+<l n="691">Gionti a la porta tutti se fermarno,</l>
+<l n="692">videndo preparato un certo loco,</l>
+<l n="693">qual sopra la porta com(o) tabernaculo,</l>
+<l n="694">de razi e panni, senz’alcun ostaculo.</l>
+</lg>
+<lg>
+<l n="695">Como llà gionse el duca e la regina,</l>
+<l n="696">scoprendo un panno el tabernacul apersi;</l>
+<l n="697">un angelo cum voce assai divina</l>
+<l n="698">de / Isabella disse questi versi.</l>
+</lg>
+<lg>
+<l n="699"><hi rend="italic">— Ex Olimpo missus a patre luminum,</hi></l>
+<l n="700"><hi rend="italic">ut Maiestati tue annunciem</hi></l>
+<l n="701"><hi rend="italic">quod propter humilitatem ad Regnum assumpta</hi></l>
+<pb edRef="#F" n="72r"/><l n="702"><hi rend="italic">jdeo gaude et letare;</hi></l>
+<l n="703"><hi rend="italic">et vos quoque, devoti fidelesque aquavivenses,</hi></l>
+<l n="704"><hi rend="italic">jubilate et gaudete quoniam et in celo eciam,</hi></l>
+<l n="705"><hi rend="italic">ut audietis, permagna fit leticia —.</hi></l>
+</lg>
+<lg>
+<l n="706">Una musica che a quello era vicino</l>
+<l n="707">li respondea cum voci assai più tersi,</l>
+<l n="708">(e) questo mutto cum l’angelo cantava,</l>
+<l n="709">(e) cum cartolin po’ a bascio le buttava:</l>
+<pb n="68"/><l n="710"><hi rend="italic">Quia respexit humilitatem ancille sue</hi></l>
+</lg>
+<lg>
+<l n="711">Poco più avante, un arco trïunfale,</l>
+<l n="712">da l’uno e l’altro canto de la strata:</l>
+<l n="713">(u)na donna suso, in mezo, assai regale</l>
+<l n="714">in man vibrando una fulgente spata;</l>
+<l n="715">cum umil inchino, a femina coequale,</l>
+<l n="716">dui versi a la regina ebbe cantata;</l>
+<l n="717">quelli medesmi po’ scritti buttava</l>
+<l n="718">(a) ciascun che sotto l’arco sì passava:</l>
+</lg>
+<lg>
+<l n="719"><hi rend="italic">Te sequitur quocumque ieris terraque marique,</hi></l>
+<l n="720"><hi rend="italic">assidet in castris, justa puella, tuis</hi></l>
+</lg>
+<lg>
+<l n="721">(U)n altro più grande e più triunfoso arco</l>
+<l n="722">più avante stava molto più ornato;</l>
+<l n="723">in mezo stava un vecchio patrïarco</l>
+<l n="724">cum barba longa e bianca ben adubato</l>
+<l n="725">d’una scritta lo suo petto tenea carco:</l>
+<l n="726"><hi rend="italic">VATICINIUM</hi> dicëa quel dittato,</l>
+<l n="727"><hi rend="italic">DEA CERES</hi> sì li stava / a destro,</l>
+<l n="728"><hi rend="italic">DEA PACIS</hi> li stava / al senestro.</l>
+</lg>
+<lg>
+<l n="729">Sopra la testa lor un’altra dea,</l>
+<l n="730">qual <hi rend="italic">DEA COPIE</hi> li dicea lo scritto.</l>
+<l n="731">Quel patre antico a la regina dicea</l>
+<l n="732">un verso stando saldo e ben deritto.</l>
+<l n="733"><hi rend="italic">Ceres</hi> frumento sopra quei spargea,</l>
+<pb edRef="#F" n="72v"/><l n="734">fronde de oliva <hi rend="italic">Pace,</hi> ch’era a dritto,</l>
+<l n="735"><hi rend="italic">Dea Copie</hi> pome e fronde assai,</l>
+<l n="736">(e) cartolin col verso ch’or audirai</l>
+</lg>
+<lg>
+<l n="737"><hi rend="italic">Te sequitur Pax, Ceres, et pleno Copia</hi></l>
+</lg>
+<lg>
+<l n="738">Più avante / un altro / arco ce stava,</l>
+<l n="739">ornato tutto bello de verdura,</l>
+<l n="740">dove sedea un musico e cantava</l>
+<l n="741">questi dui versi in debita mesura;</l>
+<l n="742">e da llà scritti, in terra li buttava,</l>
+<l n="743">ché de viderli ognun n’avesse cura;</l>
+<l n="744">li versi erano fatti per lo duca;</l>
+<l n="745">che Dio in prosperità ce lo conduca:</l>
+</lg>
+<lg>
+<l n="746"><hi rend="italic">Vive, decus nostri, longos post Nestoris annos,</hi></l>
+<l n="747"><hi rend="italic">Principe sub tanto sit nobis posse mori.</hi></l>
+<pb n="69"/><l n="748">Da la porta parato era fi’ a la piaza</l>
+<l n="749">de rami e fronde tutte de verdura;</l>
+<l n="750">de fòr le case cultre e panni de raza,</l>
+<l n="751">e a le finestre assai belle figure</l>
+<l n="752">de donne cum ornata e bella faza,</l>
+<l n="753">ch’inver monstravan dive crëature,</l>
+<l n="754">che, benché fusse in mezo de Aquaviva,</l>
+<l n="755">in foco arebbe acceso omne alma viva.</l>
+</lg>
+<lg>
+<l n="756">Quando a la piaza forono arrivati,</l>
+<l n="757">molte bombarde llà sferrò ’l castello.</l>
+<l n="758">Arbori assäi nce erano piantati</l>
+<l n="759">e più cerase cum lo frutto in quello.</l>
+<l n="760">A l’ecclesia maior fôrno smontati,</l>
+<l n="761">trovandoce de donne un gran drappello,</l>
+<l n="762">le quale tutte le sue man basava,</l>
+<l n="763">e « Fedrico e Isabella » ognun gridava.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="73r"/><l n="764">In el castello andò po’ ad allogiare;</l>
+<l n="765">la terra de omne cosa fe’ le spese.</l>
+<l n="766">La matina el vicerè de Terra de Bare</l>
+<l n="767">venne / in Aquaviva e lo marchese.</l>
+<l n="768">Le donne che la venne a visitare,</l>
+<l n="769">io ve ’l dirrò cum voglie assai cortese,</l>
+<l n="770">perché me pare debito e rasone</l>
+<l n="771">massime avendo tanta affezïone.</l>
+</lg>
+<lg>
+<l n="772">De l’Episcopo Antonello vidi Marta,</l>
+<l n="773">bella, formosa assai, al mio parere;</l>
+<l n="774">Grisëida, che onora questa carta,</l>
+<l n="775">de Cesar(o) de l’Episcopo mogliere,</l>
+<l n="776">presso / a questi non par se disparta</l>
+<l n="777">Rosa, che ’l suo color non pò cadere,</l>
+<l n="778">de notar Marco Antonïo è consorte,</l>
+<l n="779">quale bella è, e fia fino a la morte.</l>
+</lg>
+<lg>
+<l n="780">De Francisco de Corrado vidi Gradina,</l>
+<l n="781">e Milia moglie de notar Andrea;</l>
+<l n="782">(A)polonia, bella faccia de angelina,</l>
+<l n="783">de Antonio de l’Episcopo moglie èa;</l>
+<l n="784">de Antonello de Turo ce era Antonina;</l>
+<l n="785">Santolla, vera fazza d’una dea,</l>
+<l n="786">de Gabrïel Casamassima; e Tanza</l>
+<l n="787">de Loisi de’ Grifi, che ogni altra avanza;</l>
+<pb n="70"/><l n="788">Pasqua, moglier(e) de Cesaro Speciale,</l>
+<l n="789">donna formosa / e bene attillata;</l>
+<l n="790">una Casandra se glie facea equale,</l>
+<l n="791">(a) Cristoforo, omo d’arme, maritata.</l>
+<l n="792">Altre non vidi, che a mia opera tale</l>
+<l n="793">già se convenga fra molta brigata.</l>
+<l n="794">Qua stette la regina superchio un giorno,</l>
+<l n="795">ca quella università ne la supplicorno.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="73v"/><l n="796">(I)n questo, de Bari venne lo prïore</l>
+<l n="797">e parme ch’altri ancora ce venesse,</l>
+<l n="798">convitando la regina cum amore</l>
+<l n="799">ch’a San Nicandro mangiar li piacesse;</l>
+<l n="800">che li farïa quel maior onore</l>
+<l n="801">ch’in quel diserto loco lui potesse,</l>
+<l n="802">benché mal se / invita una tal donna,</l>
+<l n="803">(o)ve come voria de robbe no abonda.</l>
+</lg>
+<lg>
+<l n="804">(A)ccettao, per compiacerli, la regina</l>
+<l n="805">andarce nel passar facea a Botonto.</l>
+<l n="806">(E) così ce andò a mangiare la matina,</l>
+<l n="807">trovando tutte cose ben in ponto,</l>
+<l n="808">da trïunfare de omne bon cocina,</l>
+<l n="809">ch’a pasto regal saria stato a ffronto.</l>
+<l n="810">E secundo el loco fo un bel convito,</l>
+<l n="811">ma l’almo del prïor non fo adimpito.</l>
+</lg>
+<lg>
+<l n="812">Depo’ mangiar ciascun a caval monta</l>
+<l n="813">e nel partir ciascuno ià s’affretta.</l>
+<l n="814">Ciascun gridava « A Botonto, a Botonta! »,</l>
+<l n="815">(e) l’uno l’altro dei baron non aspetta;</l>
+<l n="816">a far colacïon molti dismonta</l>
+<l n="817">intro la terra e ecclesia de Bitetta,</l>
+<l n="818">dove el marchese se fece apparechiare</l>
+<l n="819">pane, vino, frutti a chi vòl mangiare.</l>
+</lg>
+<lg>
+<l n="820">Tre miglie da Botonto, e più lontano,</l>
+<l n="821">lo episcopo de Bitetta discontraro;</l>
+<l n="822">lo qual, como fo in mezo d’uno piano,</l>
+<l n="823">lui cum sua compagnïa dismontaro.</l>
+<l n="824">E a la regina, per basar la mano,</l>
+<l n="825">a pedi tutti quanti se ne andaro;</l>
+<l n="826">e ’l simil fece po’ molta altra gente,</l>
+<l n="827">che venea passo passo arditamente,</l>
+<pb n="71"/><pb edRef="#F" n="74r"/><l n="828">Quando a la terra fôr ià approssimati,</l>
+<l n="829">certi omini a cavallo stravestiti</l>
+<l n="830">trovarno / in due parte seperati</l>
+<l n="831">de tarche, lanze et armatur forniti.</l>
+<l n="832">Tutti in un punto se for(o)no assaltati,</l>
+<l n="833">combattendo gentilmente ben arditi;</l>
+<l n="834">e presente la regina, fe’ scaramuza;</l>
+<l n="835">chi salta, chi fuge e chi nel terren tuzza,</l>
+</lg>
+<lg>
+<l n="836">Li piccolin trovarno poco avanti</l>
+<l n="837">cum palme in mano, ancor arme regale</l>
+<l n="838">gridando tutti « Fedrico e Ferrante »</l>
+<l n="839">e procession cum palio che assai vale.</l>
+<l n="840">Cum festa, gioia e cum divini canti</l>
+<l n="841">l’episcopo venea pontificale;</l>
+<l n="842">la regina ingenochiata s’è a la croce;</l>
+<l n="843">« Viva Isabella! » grida ognun a voce.</l>
+</lg>
+<lg>
+<l n="844">Quando che fo appresso de la torre,</l>
+<l n="845">li scoppi de bombarde li stotdia;</l>
+<l n="846">per la terra, a viderla, ciascun corre,</l>
+<l n="847">ognun dicendo « Benvenuta sia! »;</l>
+<l n="848">fontane d’acque rose che discorre,</l>
+<l n="849">per quelli che passava se videa;</l>
+<l n="850">(a) la piaza una fontana de bon vino,</l>
+<l n="851">latte de vecchi e de ioveni venino,</l>
+</lg>
+<lg>
+<l n="852">Le strade ornate tutte de verdure,</l>
+<l n="853">de archi et altre cose dilicate,</l>
+<l n="854">e cultre e razi per alcune mure.</l>
+<l n="855">A le finestre donne assai affazate,</l>
+<l n="856">angeliche più che umane creature</l>
+<l n="857">sembravano per loro gran beltate;</l>
+<l n="858">per le mure in lettre antique e assai tersi</l>
+<l n="859">vidi descritti li presenti versi:</l>
+</lg>
+<lg>
+<pb edRef="#F" n="74v"/><l n="860"><hi rend="italic">Diva, veni, spectata diu, regina, Bituntum;</hi></l>
+<l n="861"><hi rend="italic">salve, cui Regni iusta corona datur!</hi></l>
+<l n="862"><hi rend="italic">Splendidior totum fulgebit stella per orbem,</hi></l>
+<l n="863"><hi rend="italic">affert que populis gaudia magna tuis.</hi></l>
+</lg>
+<pb n="72"/><ab type="titulus" n="t1"><hi rend="italic">Aliud</hi></ab>
+<lg>
+<l n="864"><hi rend="italic">Digna palatinis, salve, Regina, triumphis,</hi></l>
+<l n="865"><hi rend="italic">gloria que Regni es, prima et es Italie.</hi></l>
+</lg>
+<ab type="titulus" n="t2"><hi rend="italic">Aliud</hi></ab>
+<lg>
+<l n="866"><hi rend="italic">Sidus in eois felix apparuit oris,</hi></l>
+<l n="867"><hi rend="italic">et radiat nitidi de regione poli;</hi></l>
+<l n="868"><hi rend="italic">regibus orta tribus quorum de sanguine nata</hi></l>
+<l n="869"><hi rend="italic">o Regina, dedit stella salutis iter.</hi></l>
+</lg>
+<ab type="titulus" n="t3"><hi rend="italic">Aliud</hi></ab>
+<lg>
+<l n="870"><hi rend="italic">Stella, tuis radiis illustres nobile Regnum</hi></l>
+<l n="871"><hi rend="italic">et sceptrum teneas et diadema tuum;</hi></l>
+<l n="872"><hi rend="italic">in solio, Regina, tuo cum coniuge fausto</hi></l>
+<l n="873"><hi rend="italic">atque hominum cetu sis decorata tuo.</hi></l>
+</lg>
+<ab type="titulus" n="t4"><hi rend="italic">Aliud</hi></ab>
+<lg>
+<l n="874"><hi rend="italic">Te Deus Ausoniis niteas ut sidus in oris</hi></l>
+<l n="875"><hi rend="italic">pretulit, et Regno stella secunda magis</hi></l>
+<l n="876"><hi rend="italic">suscepta es variis hodie, Regina, triumphis.</hi></l>
+<l n="877"><hi rend="italic">Vivat in eternum Baucia progenies!</hi></l>
+</lg>
+<ab type="titulus" n="t5"><hi rend="italic">Saturnus composuit.</hi></ab>
+<lg>
+<l n="878">A l’episcopato andaro ad allogiare,</l>
+<l n="879">vere regale e trïunfose stanze.</l>
+<l n="880">La domenica la figlia fe’ affidare</l>
+<l n="881">Francisco de’ Planelli e fe’ far danze.</l>
+<l n="882">Presente la regina, vidi ballare</l>
+<l n="883">donne che invero omne beltate avanza,</l>
+<l n="884">e non ce ballar altri che baroni</l>
+<l n="885">cascarde et altri balli per ragioni.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="75r"/><l n="886">Don Ferdinando, de Calabria duca,</l>
+<l n="887">l(o) Baron de Campie fe’ venirse avante,</l>
+<l n="888">pregandol che la prima danza conduca,</l>
+<l n="889">com(o) quel che ne sapea più ch’altro astante.</l>
+<l n="890">Or ben monstrò che l’arte in lui reluca</l>
+<l n="891">quello baron galiardo, atto e galante!</l>
+<l n="892">Danzar(o) primamente la « Gelosia »:</l>
+<l n="893">io piglio la tua donna e tu la mia.</l>
+<pb n="73"/><l n="894">E questo perché prio se consertarno</l>
+<l n="895">insieme tutti a farnose contenti,</l>
+<l n="896">e ch’a nullo el suo desio fusse indarno</l>
+<l n="897">d’aver in mano quella avea a la mente;</l>
+<l n="898">però da la « Gelosia » incomezarno,</l>
+<l n="899">et altri balli po’ attillatamente.</l>
+<l n="900">EI duca era ’l secundo, e po’ venea</l>
+<l n="901">Don Francisco, e po’ altri baron sequea.</l>
+</lg>
+<lg>
+<l n="902">Poi ch’ebber per un pezo assai danzato,</l>
+<l n="903">venne llà avante la colacïone</l>
+<l n="904">de cento piatti, ognuno ben ornato;</l>
+<l n="905">de paste regale assai confezione.</l>
+<l n="906">Per terra la maior parte fo buttato</l>
+<l n="907">senza sparagno over discrecïone;</l>
+<l n="908">e tanta splendideza vidi usarlo,</l>
+<l n="909">che quasi equiperò el signor Ioancarlo.</l>
+</lg>
+<lg>
+<l n="910">Queste danzarno avante a la regina,</l>
+<l n="911">che de angele parean un vero coro:</l>
+<l n="912">Isotta bella, angelica e divina,</l>
+<l n="913">moglie a Angelillo de notar Santoro;</l>
+<l n="914">de Cicco baron la moglie Trosolina,</l>
+<l n="915">e un’altra per cui ardo, vivo e moro:</l>
+<l n="916">Iulïa bella che oscurar fa ’l sole</l>
+<l n="917">cum chiara vista e sue dolce parole;</l>
+</lg>
+<lg>
+<pb edRef="#F" n="75v"/><l n="918">de Tomasi Marin questa è moglier[e].</l>
+<l n="919">Un altro sole fra ogni altra stella</l>
+<l n="920">de Fra’ Ioanne parseme videre</l>
+<l n="921">esser fra tutte la moglie Isabella;</l>
+<l n="922">Laura è la zita, se la voi sapere,</l>
+<l n="923">de Sergio Bove fra tutte altre bella,</l>
+<l n="924">(e) la matre che è chiamata Carmundina,</l>
+<l n="925">(e) de Iacobo de’ Lucii Caterina;</l>
+</lg>
+<lg>
+<l n="926">Marïa de Fabricïo barone,</l>
+<l n="927">e Iulia de Leonardo Rogadeo;</l>
+<l n="928">Romana de Vincenzo De Iannone;</l>
+<l n="929">(A)ngelella de Antonello De Matteo;</l>
+<l n="930">Mariula, che de scrivere è ragione,</l>
+<l n="931">mogliere del Vulpano Bartomeo; i</l>
+<l n="932">de Iambattista la sua Idannella;</l>
+<l n="933">de Vincenzo Fra’ Ioanne Pasquarella.</l>
+<pb n="74"/><l n="934">Vidi una donna in volto assai polito,</l>
+<l n="935">più bella che gentil, secundo intendo,</l>
+<l n="936">(A)ntona chiamata, moglie ad uno Vito</l>
+<l n="937">(perdonanza se mia rima in questo offendo),</l>
+<l n="938">un viso ancor de / onestà rempito,</l>
+<l n="939">Rebecca del Scarasco cum lei essendo;</l>
+<l n="940">Maria moglier de Cola de Iannone;</l>
+<l n="941">non se estendendo più lo mio sermone.</l>
+</lg>
+<lg>
+<l n="942">Ai sei de iugno, el lunedì matina,</l>
+<l n="943">venne in Botonto lo episcopo de Malfetta,</l>
+<l n="944">per basar la bianca man a la regina</l>
+<l n="945">e monstrar che sua venuta li sia accetta;</l>
+<l n="946">e siando de partir l’ora vicina,</l>
+<l n="947">tantarïando sona la trombetta:</l>
+<l n="948">« Presto baroni, ognuno a Iovenazo! »</l>
+<l n="949">chi ’l cavallo domandava, e chi ’l ragazo.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="76r"/><l n="950">Partero per Iovenazo a la bon ora,</l>
+<l n="951">perché d’andarce l’avean suplicata</l>
+<l n="952">quelli de la cità, per fare onore</l>
+<l n="953">a la regina e tutta sua brigata.</l>
+<l n="954">De la cità, per un pezo de fore,</l>
+<l n="955">gente insio avanti tutta quanta armata;</l>
+<l n="956">li piccolin cum l’arme / e corona</l>
+<l n="957">gridando « Ferro » « Balzo » et « Aragona ».</l>
+</lg>
+<lg>
+<l n="958">Presso ad un puzo la processïone</l>
+<l n="959">cum palio e episcopo pontificale,</l>
+<l n="960">(a) l’intrare de la porta un bastïone</l>
+<l n="961">de razi ornato, e fòr d’arme regale,</l>
+<l n="962">fatto per modo che tutte persone</l>
+<l n="963">de sotto passar convenea equale,</l>
+<l n="964">e largo assai che certamente un carro</l>
+<l n="965">ce arìa passato, e nel mio dir non arro.</l>
+</lg>
+<lg>
+<l n="966">In cima de sta torre stravestiti</l>
+<l n="967">ce stavano dece omini a guardare</l>
+<l n="968">in abiti de turchi, ben forniti</l>
+<l n="969">de vestimenti et archi per menare.</l>
+<l n="970">Ahi, quanti ne apparëan forti, arditi,</l>
+<l n="971">non lassando cum profici frezegiare,</l>
+<l n="972">cum atti, cum parol turchi sembrando,</l>
+<l n="973">« Ferro » « Fedrico » « Isabella » gridando.</l>
+<pb n="75"/><l n="974">Poco più avante ce era una fontana</l>
+<l n="975">cum arte e molto bene congegnata,</l>
+<l n="976">la qual in äere e po’ in terra piana</l>
+<l n="977">se videa da quell’acqua esser buttata;</l>
+<l n="978">de poi ce vidi una maraglia strana</l>
+<l n="979">in mezo esser appiccata d’una strata,</l>
+<l n="980">de setol(e) de porco fatto un castello</l>
+<l n="981">cum gente che ’l guardava, molto bello.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="76v"/><l n="982">Intorno a quel castello gente armata</l>
+<l n="983">cum arme discoperte e lanze in mano,</l>
+<l n="984">per tal manera gli era congegnata,</l>
+<l n="985">che ben parea che scaramuza dano.</l>
+<l n="986">Un re era a cavallo ad una alfana,</l>
+<l n="987">lui prio correndo como capitano,</l>
+<l n="988">sequendolo i cavalli e po’ li fanti,</l>
+<l n="989">girando lo castel da tutti canti.</l>
+</lg>
+<lg>
+<l n="990">Discontro vidi ancora del castello</l>
+<l n="991">un cocomaro per spaco appiccato;</l>
+<l n="992">(i)n mezo ficcato vidi uno curtello</l>
+<l n="993">e un altro a lo reverso pur ficcato;</l>
+<l n="994">a li curtelli appiso era un quatrello</l>
+<l n="995">de più de trenta rotoli pesato,</l>
+<l n="996">per lo piso del qual niente tagliava</l>
+<l n="997">lo cocomaro, che tenero in mezo stava.</l>
+</lg>
+<lg>
+<l n="998">(I)magine molte ancora per le strate</l>
+<l n="999">de omini, donne a mascare sembiante</l>
+<l n="1000">de sete, velluti e oro ben ornate,</l>
+<l n="1001">cum caile e cum cappelli e qual cum guante.</l>
+<l n="1002">Presso a l’ecclesia sopra un tabulate</l>
+<l n="1003">una ce n’era molto più galante,</l>
+<l n="1004">che secundo che la gente caminava,</l>
+<l n="1005">così da omne banda se girava.</l>
+</lg>
+<lg>
+<l n="1006">Multe arme vidi poste per le mura</l>
+<l n="1007">del re, de la regina e de lo duca.</l>
+<l n="1008">A quel’ del re cum debita mesura</l>
+<l n="1009">scritti sti versi, che ’l suo nom reluca:</l>
+</lg>
+<lg>
+<l n="1010"><hi rend="italic">Rex noster Federicus</hi></l>
+<l n="1011"><hi rend="italic">triumphator et pacificus</hi></l>
+<l n="1012"><hi rend="italic">vivat in eternum!</hi></l>
+<pb n="76"/><pb edRef="#F" n="77r"/><l n="1013">Po’ reguardando cum sagace cura,</l>
+<l n="1014">vidi quest’altri a quelle de lo duca:</l>
+</lg>
+<lg>
+<l n="1015"><hi rend="italic">Rex futurus et amandus</hi></l>
+<l n="1016"><hi rend="italic">erit Tercius Ferdinandus,</hi></l>
+<l n="1017"><hi rend="italic">felix dux Calabrie.</hi></l>
+</lg>
+<lg>
+<l n="1018">E dismontò a l’ecclesia maiore,</l>
+<l n="1019">cum soni de campane un gran romore.</l>
+</lg>
+<lg>
+<l n="1020">(I)n casa de misser Angelo allogiao,</l>
+<l n="1021">dove la notte in pace demorarno.</l>
+<l n="1022">La matina a l’episcopato se n’andao</l>
+<l n="1023">e molte donne llà l’accompagnarno;</l>
+<l n="1024">lo episcopo la messa li cantao</l>
+<l n="1025">e de po’ a pedi in casa retornarno.</l>
+<l n="1026">Ora sappiate che depo’ mangiare</l>
+<l n="1027">queste e più donne la venne a visitar[e]:</l>
+</lg>
+<lg>
+<l n="1028">Altrudula, moglier al Protozio,</l>
+<l n="1029">(e) de Petro de Salerno sua Iustina;</l>
+<l n="1030">Gemma che è vera gemma de’ Ciorlio,</l>
+<l n="1031">moglier de Vito, un’angela divina;</l>
+<l n="1032">Renza de Andrea Tomeo, che laudo Dio</l>
+<l n="1033">poiché tanta beltade in lei distina;</l>
+<l n="1034">Ieronima bella che la déi sapere</l>
+<l n="1035">de Filippo Turco ella essere mogliere.</l>
+</lg>
+<lg>
+<l n="1036">De Francisco Paglia nce era Ioannella,</l>
+<l n="1037">e Betta moglier[e] de Plancaleo,</l>
+<l n="1038">de misser Antonio altra Dïanella;</l>
+<l n="1039">Constanza moglie de Iöan Matteo;</l>
+<l n="1040">Madalena de Antonello Volpecella;</l>
+<l n="1041">Pasqua de Ioan Bernardo de bel feo;</l>
+<l n="1042">Iöannella de Iacobo Ciorlia,</l>
+<l n="1043">che molto satisfe’ a la mente mia;</l>
+</lg>
+<lg>
+<pb edRef="#F" n="77v"/><l n="1044">Pasquarella de Vicenzo Cacchiarino;</l>
+<l n="1045">de Francisco Sasso la moglie Alfrana;</l>
+<l n="1046">(A)ntonella de Grifo de Saracino;</l>
+<l n="1047">Tomasa de Filippo, altra Dïana;</l>
+<l n="1048">Elisabeth de Turco a lei vicino,</l>
+<l n="1049">mogliere de Sindolfo tanto umana;</l>
+<l n="1050">e tutte queste in quel giorno ballarno</l>
+<l n="1051">e pifar(i) cum sonetti assai cantarno.</l>
+<pb n="77"/><l n="1052">Venuta l’ora che devea partire,</l>
+<l n="1053">per tutte strade sona la trombetta:</l>
+<l n="1054">«Ognuno sia a cavallo », volea dire,</l>
+<l n="1055">«per andare a la citate de Molfetta! ».</l>
+<l n="1056">Ciascuno, senza un punto differire,</l>
+<l n="1057">de ponerse a cavallo no se aspetta;</l>
+<l n="1058">chi mule, chi ronzini e chi corseri,</l>
+<l n="1059">cavalcavan(o) quei nobil(i) cavaleri.</l>
+</lg>
+<lg>
+<l n="1060">Lontan essendo da la terra un miglio,</l>
+<l n="1061">gente a cavallo assai ebber scontrata;</l>
+<l n="1062">lo capitan, cum quelli del Consiglio,</l>
+<l n="1063">la mano a la regina ebber basata.</l>
+<l n="1064">Fanciullo alcuno, né de matre figlio,</l>
+<l n="1065">non ce restò che no(n) avesse scontrata</l>
+<l n="1066">gridando « Ferro » « Isabella » e « Ragona »</l>
+<l n="1067">« Viva Fedrico Re, alta corona! ».</l>
+</lg>
+<lg>
+<l n="1068">Poco più avante la processïone</l>
+<l n="1069">cum lo episcopo venea pontificale;</l>
+<l n="1070">e per monstrare più affezïone</l>
+<l n="1071">féro un palïo ricco, inver regale,</l>
+<l n="1072">de seti verde novo, cum le bandone</l>
+<l n="1073">de taffetà russo, e arme reginale</l>
+<l n="1074">poste / in oro fino et in argento,</l>
+<l n="1075">ch’era de prezzo e grande valimento.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="78r"/><l n="1076">Ad adorar smontäo la regina,</l>
+<l n="1077">la crocetta che l’episcopo tenea;</l>
+<l n="1078">basata poi che l’ebbe, a lei s’inclina</l>
+<l n="1079">como quellei che devocion avea;</l>
+<l n="1080">la mula cavalcò ch’era vicina,</l>
+<l n="1081">e per Malfetta alegra se ne gea;</l>
+<l n="1082">canto lo fosso et anco l’altri lati,</l>
+<l n="1083">de cersi arbori assai eran piantati.</l>
+</lg>
+<lg>
+<l n="1084">Fra l’una porta e l’altra ce trovarno</l>
+<l n="1085">arbor de vernicocche cum lo frutto,</l>
+<l n="1086">che li muzi tutti quanti li scimarno;</l>
+<l n="1087">cogliendo e pome, li guastaro in tutto.</l>
+<l n="1088">A questo effetto loro li piantarno,</l>
+<l n="1089">che pigliar(e) ne potesse ciascun putto.</l>
+<l n="1090">Sopra la porta un breve sì ce stava,</l>
+<l n="1091">ch’in questo modo lo suo dir sonava:</l>
+<pb n="78"/><l n="1092"><hi rend="italic">Tandem expectata venit.</hi></l>
+</lg>
+<lg>
+<l n="1093">A l’intrar(e) de la terra in gran ingegno</l>
+<l n="1094">trovarno una fontana congegnata,</l>
+<l n="1095">dove una donna cum volto benegno,</l>
+<l n="1096">(i)gnuda fi’ a la centa assai dilicata,</l>
+<l n="1097">da le zize vin buttava per sol segno</l>
+<l n="1098">de la sua fidel cità che l’ha spettata.</l>
+<l n="1099">Da la bocca uno mutto li / usciva,</l>
+<l n="1100">che ’l suo tenore questo continia:</l>
+</lg>
+<lg>
+<l n="1101"><hi rend="italic">Sic pro te funderem sanguinem.</hi></l>
+</lg>
+<lg>
+<l n="1102">Lo vino reversava in uno vaso</l>
+<l n="1103">fatto a l’antica e pinto de verdura;</l>
+<l n="1104">dui ocelli vidi sotto star ex caso,</l>
+<l n="1105">che vernavan(o) cum gran delicatura.</l>
+<l n="1106">Se così fussi el fonte de Parnaso,</l>
+<l n="1107">li versi se farian cum più mesura;</l>
+<pb edRef="#F" n="78v"/><l n="1108">ma mal se scrive, né compone o canta,</l>
+<l n="1109">dove Cerere, Bacco e Veste manca.</l>
+</lg>
+<lg>
+<l n="1110">Sbattendo l’ale quelli dui aucelli</l>
+<l n="1111">vernavano a l’odor de quello vino;</l>
+<l n="1112">(i)ntorno a la fontana molti arboscelli</l>
+<l n="1113">de pere e vernicocche llà vicino,</l>
+<l n="1114">a ciò pigliare ne potesser quelli</l>
+<l n="1115">che ne volea, e bever in quel tino.</l>
+<l n="1116">Or auderete / una invencïone,</l>
+<l n="1117">che assai fo bella, audendo la cagione.</l>
+</lg>
+<lg>
+<l n="1118">Una colonna gli era poco avante</l>
+<l n="1119">tutta pintata a liste verde e gialle;</l>
+<l n="1120">in cima era una nassa assai galante,</l>
+<l n="1121">dove renchiusi stavano dui galli,</l>
+<l n="1122">vivi ma mesti, senza ch’alcun cante,</l>
+<l n="1123">como presoni in carcere per falli,</l>
+<l n="1124">A li pedi tenevano de sotto,</l>
+<l n="1125">in un breve, descritto questo motto;</l>
+</lg>
+<lg>
+<l n="1126"><hi rend="italic">Submissi, regina, veniam petimus.</hi></l>
+<pb n="79"/><l n="1127">A lo passar, un misser Salamone,</l>
+<l n="1128">che a pie’ col dardo avante lei camina,</l>
+<l n="1129">presentao questa supplicacïone</l>
+<l n="1130">da parte de li galli a la regina,</l>
+<l n="1131">cum comendarli cum bello sermone</l>
+<l n="1132">che liberar volessel la matina;</l>
+<l n="1133">letta che l’ebbe li fe’ liberare,</l>
+<l n="1134">e ad isso Salamò li fe’ donare:</l>
+</lg>
+<lg>
+<l n="1135"><hi rend="italic">A vus, tres noble reyna,</hi></l>
+<l n="1136"><hi rend="italic">molt plus divina — che humen,</hi></l>
+<l n="1137"><hi rend="italic">humblement — je splen et dis:</hi></l>
+<l n="1138"><hi rend="italic">«Le povre mendis — et miser galli,</hi></l>
+<pb edRef="#F" n="79r"/><l n="1139"><hi rend="italic">in carcere pour falli — sanz raison</hi></l>
+<l n="1140"><hi rend="italic">contre openion — du cuoch han fet;</hi></l>
+<l n="1141"><hi rend="italic">ye son disfet — et maicres mult,</hi></l>
+<l n="1142"><hi rend="italic">le plumes sepult — in plus part,</hi></l>
+<l n="1143"><hi rend="italic">por la gherra de ton Mart — son vinciut,</hi></l>
+<l n="1144"><hi rend="italic">i’ so venut — isi a Malfetta,</hi></l>
+<l n="1145"><hi rend="italic">i puor far vendetta — son preson.</hi></l>
+<l n="1146"><hi rend="italic">Au sol ardent son — sins boyre,</hi></l>
+<l n="1147"><hi rend="italic">et tout moyre — du gran deblesse.</hi></l>
+<l n="1148"><hi rend="italic">Votre Maiesta noblesse — admire</hi></l>
+<l n="1149"><hi rend="italic">notra raison et dire — cum parler real,</hi></l>
+<l n="1150"><hi rend="italic">que no vuol fais mal — par tal errour.</hi></l>
+<l n="1151"><hi rend="italic">Canten ad tuot hour — du nuot</hi></l>
+<l n="1152"><hi rend="italic">et signan tuot — bot del herloge.</hi></l>
+<l n="1153"><hi rend="italic">Ye sont tant sage — que puo conter,</hi></l>
+<l n="1154"><hi rend="italic">se havran de manger — et pien son ventre,</hi></l>
+<l n="1155"><hi rend="italic">du vaire tempre — faran lor ciancion,</hi></l>
+<l n="1156"><hi rend="italic">et sanz castion — staran in paice</hi></l>
+<l n="1157"><hi rend="italic">socto votra grace, — noble reyna.</hi></l>
+<l n="1158"><hi rend="italic">Ye te incline, — se a vus plais,</hi></l>
+<l n="1159"><hi rend="italic">mander na tais — que possam bour,</hi></l>
+<l n="1160"><hi rend="italic">porqué notro cuor — è je consumé;</hi></l>
+<l n="1161"><hi rend="italic">damme, pour pieté — ye te supple,</hi></l>
+<l n="1162"><hi rend="italic">doneme a zuppe; — et ye te preg</hi></l>
+<l n="1163"><hi rend="italic">ne fer neg — a votre serviteurs,</hi></l>
+<l n="1164"><hi rend="italic">que stan in doleurs — et in battaille</hi></l>
+<l n="1165"><hi rend="italic">et peine continuelle, — au mellien</hi></l>
+<l n="1166"><hi rend="italic">du questi villien, — que ne blastime.</hi></l>
+<pb n="80"/><l n="1167"><hi rend="italic">Damme reyne, — ye si’m summis,</hi></l>
+<l n="1168"><hi rend="italic">nos bouem spis — et pour ne manc</hi></l>
+<l n="1169"><hi rend="italic">que a gens franc — e gran dispit:</hi></l>
+<l n="1170"><hi rend="italic">mourem de sit — cum gran gemir.</hi></l>
+<pb edRef="#F" n="79v"/><l n="1171"><hi rend="italic">Plaise avoir — du nos compassion,</hi></l>
+<l n="1172"><hi rend="italic">pour la remission — de ton marit,</hi></l>
+<l n="1173"><hi rend="italic">el roy Don Federic, — ch’a tous trespercé</hi></l>
+<l n="1174"><hi rend="italic">ha bien pardoné — pour sa grace,</hi></l>
+<l n="1175"><hi rend="italic">et fet tregua et paice — cu notro roy.</hi></l>
+<l n="1176"><hi rend="italic">Ne sem plus que doi — galli povre,</hi></l>
+<l n="1177"><hi rend="italic">et de bon cuor et — gran sperance</hi></l>
+<l n="1178"><hi rend="italic">requirem da vus perdonance ».</hi></l>
+</lg>
+<lg>
+<l n="1179">Lo riso, la gran festa e gran piacere,</l>
+<l n="1180">che se ebbe de la supplicacïone,</l>
+<l n="1181">io non lo poria scriver(e) né redire,</l>
+<l n="1182">così la regina, como omne barone,</l>
+<l n="1183">videndo el stile varïo del dire</l>
+<l n="1184">né francese, taliano o bergognone;</l>
+<l n="1185">ma sì fo fatta per Galli deridere,</l>
+<l n="1186">e dar causa a ciascun a posser ridere.</l>
+</lg>
+<lg>
+<l n="1187">Un arco trïunfal trovaro appresso</l>
+<l n="1188">de tabule depinte e ben ornate;</l>
+<l n="1189">da quattro alte colonne era suspeso</l>
+<l n="1190">de giallo e russo ambo ben listate;</l>
+<l n="1191">düi giganti sopra, che gran peso</l>
+<l n="1192">parea tener cum atti assai forzati,</l>
+<l n="1193">tenendo in spalla / un festone antico</l>
+<l n="1194">cum l’arme dentro de Re Federico.</l>
+</lg>
+<lg>
+<l n="1195">Da omne banda quatro era quel arco</l>
+<l n="1196">a modo d’un celo dentro assai bello;</l>
+<l n="1197">de multe imprese ben fornito e carco</l>
+<l n="1198">e de arme reginal pinto era quello;</l>
+<l n="1199">pieno de meroli stava in quel varco,</l>
+<l n="1200">como stato fusse / un gran castello;</l>
+<l n="1201">ad omne merlo avea due banderole</l>
+<l n="1202">cum l’arme, che lustrava come un sole.</l>
+<pb n="81"/><pb edRef="#F" n="80r"/><l n="1203">Era / ornato de antichi festoni</l>
+<l n="1204">e varii fiori, frondi cum verdure;</l>
+<l n="1205">per le colonne alcun belli cordoni</l>
+<l n="1206">e capitelli fatti cum mesure,</l>
+<l n="1207">como se fusse a frondi de stomponi,</l>
+<l n="1208">de verdi et altri varii colore.</l>
+<l n="1209">In mezo a l’arco, trïunfoso e terso,</l>
+<l n="1210">era in antiquo scritto questo verso:</l>
+</lg>
+<lg>
+<l n="1211"><hi rend="italic">Stella soli coniungitur, ecce sponsus venit</hi></l>
+</lg>
+<lg>
+<l n="1212">Più avanti ce era un’altra alta colonna,</l>
+<l n="1213">tessuta de verdure; e como una dea,</l>
+<l n="1214">in cima vidi star nuda una donna,</l>
+<l n="1215">che latte da le zize ella spandea,</l>
+<l n="1216">spremendo cum le mano che più abonda,</l>
+<l n="1217">cum el bel mutto che questo dicea:</l>
+</lg>
+<lg>
+<l n="1218"><hi rend="italic">Effunditur gracia per tuum adventum;</hi></l>
+</lg>
+<lg>
+<l n="1219">el latte in una conca se versava</l>
+<l n="1220">(e) qualunque ne voleva ne pigliava.</l>
+</lg>
+<lg>
+<l n="1221">Or chi scriver poria tanti ornamenti,</l>
+<l n="1222">che per le strade se videa conzate,</l>
+<l n="1223">de tante varie cose i coprimenti</l>
+<l n="1224">da l’uno canto e l’altro de le strate?</l>
+<l n="1225">Le mure tutte pien de pannamenti,</l>
+<l n="1226">de varie divisione divisate,</l>
+<l n="1227">che ben parëa star in paradiso,</l>
+<l n="1228">cum tante belle donne in chiaro viso.</l>
+</lg>
+<lg>
+<l n="1229">Le strade de sporveri eran coperte</l>
+<l n="1230">e de lanzuli e panni assai sottili;</l>
+<l n="1231">de sotto in corde egli erano conserte</l>
+<l n="1232">gonnelle assai de sete cum moncili;</l>
+<l n="1233">de coralli e paternostri belle inserte,</l>
+<l n="1234">(e) coscini de zennado ben gentili,</l>
+<l n="1235">festoni, in mezo l’arme, e altro apparecchio:</l>
+<l n="1236">dove una cona e dove un bello specchio.</l>
+<pb n="82"/><pb edRef="#F" n="80v"/><l n="1237">A l’ecclesia maior andò a smontare,</l>
+<l n="1238">per fare la sua solta oracïone;</l>
+<l n="1239">stavance assäi donne per basare</l>
+<l n="1240">la mano a la regina; e omne barone</l>
+<l n="1241">non desisteva de la sua laudare</l>
+<l n="1242">de / onestà e bella complessione;</l>
+<l n="1243">ché tanto la beltà è più comendata,</l>
+<l n="1244">quanto da più onestà è accompagnata.</l>
+</lg>
+<lg>
+<l n="1245">Lo dì sequente molte gentildonne</l>
+<l n="1246">a visitare venne la regina,</l>
+<l n="1247">ben adubate, assai liete e ioconde,</l>
+<l n="1248">che ciascun’ era una angela divina;</l>
+<l n="1249">ché la beltà in questa terra abunda,</l>
+<l n="1250">perché [i]l ciel la piova e la destina;</l>
+<l n="1251">che nisun possea iudicar qual era</l>
+<l n="1252">la più formosa de sì nobil schiera.</l>
+</lg>
+<lg>
+<l n="1253">Incomenzar li pifari a sonare</l>
+<l n="1254">e nel finir cantavano quatretti,</l>
+<l n="1255">a tal[e] che ià fece rescaldare</l>
+<l n="1256">de quelle donne loro casti petti.</l>
+<l n="1257">(A)vante la regina volser ballare</l>
+<l n="1258">belle cascarde, ancor belli balletti;</l>
+<l n="1259">e per non cascat[e] /in contumacia,</l>
+<l n="1260">de dirle tutte te ne vo far gracia.</l>
+</lg>
+<lg>
+<l n="1261">Gemma la prima como cosa bella,</l>
+<l n="1262">de misser Nardo intendo sia mogliere;</l>
+<l n="1263">de Angelo Azarito Franceschella,</l>
+<l n="1264">che laudar(e) sua beltade egli è devere;</l>
+<l n="1265">de Valerio de Coletta sua Cobella,</l>
+<l n="1266">ch’esser formosa parseme videre;</l>
+<l n="1267">de Antonio Andrëa la sua Trosolina,</l>
+<l n="1268">e de Anton de Leo la bella Ursolina;</l>
+</lg>
+<lg>
+<pb edRef="#F" n="81r"/><l n="1269">de Berardino Rufulo Trusiana,</l>
+<l n="1270">et anco de Galieno Margarita;</l>
+<l n="1271">de Toma de Coletta sua Fasana;</l>
+<l n="1272">de Scipïon Lucrecïa polita,</l>
+<l n="1273">e Sibilia più diva che / umana,</l>
+<l n="1274">mogliere de / un Cola / Azarita;</l>
+<l n="1275">de notar Gasparro ancor Angelella,</l>
+<l n="1276">e de Bosco Moscato Pasquarella.</l>
+<pb n="83"/><l n="1277">De Vicenzo del Galante nc’’era Anna,</l>
+<l n="1278">che poche de più beltà ce era de essa;</l>
+<l n="1279">de Brattamundo vidi ancor Iöanna,</l>
+<l n="1280">(e) de Fedrico Passaro vidi Annessa;</l>
+<l n="1281">Ciccola de Berardin mèle e manna,</l>
+<l n="1282">de notar Ioanne Danza una cum essa;</l>
+<l n="1283">de Nuzo de la Rosa vidi Angelella;</l>
+<l n="1284">de Cola Peregrino ancor Petrella.</l>
+</lg>
+<lg>
+<l n="1285">A ciò de tutte ve ne dia noticia,</l>
+<l n="1286">ce vidi quella fazza peregrina</l>
+<l n="1287">de Scipion de Leo la moglie Claricia,</l>
+<l n="1288">e de Antonio de Iulio / Ursolina.</l>
+<l n="1289">Ahi, Vener(e) bella, quanto a te se officia,</l>
+<l n="1290">e ’l tuo divin poter ben se distina!</l>
+<l n="1291">(E) per far de tanta festa la vigilia</l>
+<l n="1292">de un Colella ce era la bella Milia.</l>
+</lg>
+<lg>
+<l n="1293">Danzando queste donne, agionse l’ora</l>
+<l n="1294">per andare in Besceglie la regina.</l>
+<l n="1295">Ognun de cavalcar non se ademora,</l>
+<l n="1296">e ver Besceglie ciascaun camina,</l>
+<l n="1297">sperando de trovar ben loco, ancora,</l>
+<l n="1298">a lor fervente amore medicina;</l>
+<l n="1299">ché sempre quello che bon pregio spera,</l>
+<l n="1300">piglia l’impresa e corre in lieta cera.</l>
+</lg>
+<lg>
+<l n="1301">(A) Santa Maria de’ Martiri smontao,</l>
+<l n="1302">e fe’ cantar la vespera in quel loco,</l>
+<l n="1303">e lei cum devocione l’ascoltao,</l>
+<l n="1304">accesa de l’amor del divin foco;</l>
+<l n="1305">poi a cavallo subito montao</l>
+<l n="1306">(a)ccostandose a Besceglie a poco a poco,</l>
+<l n="1307">dove scontrarno, un pezo da lontano,</l>
+<l n="1308">gente a cavallo per li basar la mano.</l>
+</lg>
+<lg>
+<l n="1309">Li piccolin con rami ancor de oliva</l>
+<l n="1310">oscér gridando « Balzo e Federico »;</l>
+<l n="1311">« La nostra / Isabella viva! viva!</l>
+<l n="1312">discesa da quel nostro signor antico! ».</l>
+<l n="1313">Ciascun che avante a la regina arriva,</l>
+<l n="1314">« Balzo » gridava in omne piaza e vico,</l>
+<l n="1315">cum multe arteglierie in tal sferrando:</l>
+<l n="1316">« Viva lo duca nostro, Don Ferrando! ».</l>
+<pb edRef="#F" n="81v"/><pb n="84"/><l n="1317">Cum palio e letanïa fo pigliata,</l>
+<l n="1318">lo episcopo pontifical vestito.</l>
+<l n="1319">Gionta da lor[o], subito smontata</l>
+<l n="1320">(e) certe reliquie sante reverito,</l>
+<l n="1321">verso Besceglie fo recavalcata</l>
+<l n="1322">de piacer e alegreza el cor rempito;</l>
+<l n="1323">e nel trasir che fece de la porta,</l>
+<l n="1324">como una torre ce trovar llà sorta.</l>
+</lg>
+<lg>
+<l n="1325">Él era fatto a modo d’una torre</l>
+<l n="1326">sopra quattro colonne de verdura;</l>
+<l n="1327">dui angeli era suso, che discorre</l>
+<l n="1328">da l’un capo a l’altro senza pagura;</l>
+<l n="1329">a lamïa era sotto, per esporre</l>
+<l n="1330">la veritate cum la sua mesura,</l>
+<l n="1331">che liberamente un carro ce passava</l>
+<l n="1332">(e) da loco tutta gente caminava.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="82r"/><l n="1333">Sustinea questo loco dui giganti,</l>
+<l n="1334">tutti li membri fatti de mortelle,</l>
+<l n="1335">ch’invero semigliavano arroganti,</l>
+<l n="1336">(e) parea che, lor mirando, te favelle:</l>
+<l n="1337">(u)n masculo era a destro, da l’altro canto</l>
+<l n="1338">una femina e de fòr le mammelle,</l>
+<l n="1339">da’ qual acqua / / e vino insiem spargea;</l>
+<l n="1340">(e) ’l masculo lo simil ancor facea.</l>
+</lg>
+<lg>
+<l n="1341">Passate ch’ebber quelle gente prime,</l>
+<l n="1342">(e) venuta lloco appresso la regina,</l>
+<l n="1343">li angeli cantarno queste rime</l>
+<l n="1344">cum voce non umana ma divina,</l>
+<l n="1345">dicendo a la regina: — Ora che time?</l>
+<l n="1346">(I)n tranquillo è ià reposto omne rilina,</l>
+<l n="1347">et in piacer, leticia, gaudio e canto</l>
+<l n="1348">è ritornato quello amaro pianto.</l>
+</lg>
+<lg>
+<l n="1349"><hi rend="italic">Mirate, o de Besceglie, l’alma stella,</hi></l>
+<l n="1350"><hi rend="italic">ché privi tanto tempo de sua luce</hi></l>
+<l n="1351"><hi rend="italic">stati ne sète! Or eccove Isabella,</hi></l>
+<l n="1352"><hi rend="italic">la qual verso de voi chiari conduce</hi></l>
+<l n="1353"><hi rend="italic">süi splendidi ragi, e vien regina;</hi></l>
+<l n="1354"><hi rend="italic">pace, quiete e gaudio ve produce.</hi></l>
+<pb n="85"/><l n="1355"><hi rend="italic">Ciascun cum lieto volto a lei s’inclina,</hi></l>
+<l n="1356"><hi rend="italic">mostrando gaudio de sua alegra festa,</hi></l>
+<l n="1357"><hi rend="italic">che ’l ciel a maior gloria la destina.</hi></l>
+<l n="1358"><hi rend="italic">Salve regina, diva ancor celesta,</hi></l>
+<l n="1359"><hi rend="italic">c’hai restaurata cum tuo claro avvento</hi></l>
+<l n="1360"><hi rend="italic">questa cità in leticia manifesta.</hi></l>
+<l n="1361"><hi rend="italic">Ecco che è sparso quello prio lamento,</hi></l>
+<l n="1362"><hi rend="italic">ecco disciolte e lacrime e suspiri,</hi></l>
+<l n="1363"><hi rend="italic">che se fe’ già a l’infausto partimento</hi></l>
+<pb edRef="#F" n="82v"/><l n="1364"><hi rend="italic">Ecco, adempleti son tutti desiri;</hi></l>
+<l n="1365"><hi rend="italic">ecco che gaude in tutto tua Besceglie;</hi></l>
+<l n="1366"><hi rend="italic">ecco, non teme più altri martiri.</hi></l>
+<l n="1367"><hi rend="italic">Ecco, el tuo popul tutto se resbeglia;</hi></l>
+<l n="1368"><hi rend="italic">gaudendo, te recepe cum tal fede,</hi></l>
+<l n="1369"><hi rend="italic">qual se convene et a te sol se speglia.</hi></l>
+<l n="1370"><hi rend="italic">Ecco, de gaudio tutte l’altre excede,</hi></l>
+<l n="1371"><hi rend="italic">ché de l’antiqui soi primi signori</hi></l>
+<l n="1372"><hi rend="italic">te chiara e lustra stella in alto vede.</hi></l>
+<l n="1373"><hi rend="italic">Molto è maior quel che è dentro i cori,</hi></l>
+<l n="1374"><hi rend="italic">che quel se monstra e videse palese,</hi></l>
+<l n="1375"><hi rend="italic">ma comprender(e) se pò per quel de fòri.</hi></l>
+<l n="1376"><hi rend="italic">L’omini, donne, le mure e l(o) paese,</hi></l>
+<l n="1377"><hi rend="italic">l’arbori e pietre, el cielo, ne fa festa</hi></l>
+<l n="1378"><hi rend="italic">videndo te, regina e diva, e ’l marchese.</hi></l>
+<l n="1379"><hi rend="italic">Ecco nisuno per quel pò men resta</hi></l>
+<l n="1380"><hi rend="italic">monstrare la sua fé cum tutti accenti</hi></l>
+<l n="1381"><hi rend="italic">e in te la servitù sì pronta e presta.</hi></l>
+<l n="1382"><hi rend="italic">Lieto è ciascuno, tutti son contenti</hi></l>
+<l n="1383"><hi rend="italic">vider de’ Balzo te, lucida stella,</hi></l>
+<l n="1384"><hi rend="italic">(e) receperte cum festa non son lenti,</hi></l>
+<l n="1385"><hi rend="italic">gridando « Duca, Fedrico, Isabella! ».</hi></l>
+</lg>
+<lg>
+<l n="1386">Più avante caminando per la terra,</l>
+<l n="1387">un angelin trovàr, che recitao</l>
+<l n="1388">alcuni versi che nïente scerra;</l>
+<l n="1389">avante la regina li cantao.</l>
+<l n="1390">Poco più avante un altro ne disserra,</l>
+<l n="1391">cum gentil voce l’altri pronunciao;</l>
+<l n="1392">e l’altro appresso poi, como vedrete,</l>
+<l n="1393">li quali sequitando trovarete:</l>
+<pb n="86"/><pb edRef="#F" n="83r"/><l n="1394"><hi rend="italic">Discessu, regina, tuo non lumina Phebus</hi></l>
+<l n="1395"><hi rend="italic">prebuit ulla viris.</hi></l>
+<l n="1396"><hi rend="italic">Curabant superi terras, nec Cynthia ponto</hi></l>
+<l n="1397"><hi rend="italic">donat amica vices.</hi></l>
+<l n="1398"><hi rend="italic">Omnibus in terris, vitreis, regina, vel undis</hi></l>
+<l n="1399"><hi rend="italic">foedera nulla forent,</hi></l>
+<l n="1400"><hi rend="italic">et tegimus nos vile toga; caligine dira</hi></l>
+<l n="1401"><hi rend="italic">obsitus orbis erat.</hi></l>
+<l n="1402"><hi rend="italic">En Isabella vices terris, at sydera donat</hi></l>
+<l n="1403"><hi rend="italic">coelicolisque suis;</hi></l>
+<l n="1404"><hi rend="italic">iusticie consors Federico coniuge digna</hi></l>
+<l n="1405"><hi rend="italic">nobile gestat ebur.</hi></l>
+<l n="1406"><hi rend="italic">Vigilie Nimphe at victricia regna mariti,</hi></l>
+<l n="1407"><hi rend="italic">plenius ore canunt,</hi></l>
+<l n="1408"><hi rend="italic">te regnante mare, ether, terra, ac sydera plaudunt,</hi></l>
+<l n="1409"><hi rend="italic">flumina cuncta simul.</hi></l>
+<l n="1410"><hi rend="italic">Cernimus en iterum augusti et saturnia regis</hi></l>
+<l n="1411"><hi rend="italic">aurea regna Iovis.</hi></l>
+</lg>
+<ab type="titulus" n="t6"><hi rend="italic">Alter angelus</hi></ab>
+<lg>
+<l n="1412"><hi rend="italic">Discessus, regina, tuus caligine mundum</hi></l>
+<l n="1413"><hi rend="italic">texerat; sic ibant ordine fata suo.</hi></l>
+<l n="1414"><hi rend="italic">Senserat omne genus lachrimis et pectora matres</hi></l>
+<l n="1415"><hi rend="italic">tundunt. Has sensit vigiliense solum.</hi></l>
+<l n="1416"><hi rend="italic">Vilis erat Phebus nobis ac vilia lune</hi></l>
+<l n="1417"><hi rend="italic">lumina; Vigiliis crede, Isabella, tuis.</hi></l>
+<l n="1418"><hi rend="italic">Sol rediit, regina, tuus, redimita coronis!</hi></l>
+<l n="1419"><hi rend="italic">Solvimus eterno munera grata Iovi!</hi></l>
+</lg>
+<ab type="titulus" n="t7"><hi rend="italic">Alter angelus</hi></ab>
+<lg>
+<l n="1420"><hi rend="italic">Leta dabunt, Isabella, suis nunc arva colonis</hi></l>
+<l n="1421"><hi rend="italic">fruges: et veteri stillabunt ilice mella.</hi></l>
+<l n="1422"><hi rend="italic">Augusti Lacio Federici cognita Regno</hi></l>
+<l n="1423"><hi rend="italic">pax redit, et Siculi coniunx regina Tonantis</hi></l>
+<pb edRef="#F" n="83v"/><l n="1424"><hi rend="italic">mox Isabella suum patriis miratur in aulis</hi></l>
+<l n="1425"><hi rend="italic">grande decus. Tibi nec porte vincuntur abeno</hi></l>
+<l n="1426"><hi rend="italic">cardine, plaudit humus; tibi surgunt equora ponti</hi></l>
+<l n="1427"><hi rend="italic">Aegei; atque simul plaudunt tibi sydera, flavus</hi></l>
+<l n="1428"><hi rend="italic">Aufidus asurgit, tendunt ad sydera voces</hi></l>
+<l n="1429"><hi rend="italic">Ausonii populi, litant de more juvencos</hi></l>
+<l n="1430"><hi rend="italic">ante Iovem. Siculis iterum pax reddita terris</hi></l>
+<l n="1431"><hi rend="italic">est homines, silve, montes, animalia queque</hi></l>
+<l n="1432"><hi rend="italic">ore canunt patulo: solvunt tibi grana sabei</hi></l>
+<l n="1433"><hi rend="italic">thuris et Aonio celebrant nunc atria cantu</hi></l>
+<l n="1434"><hi rend="italic">regia telluri, pelago, manifestaque celo.</hi></l>
+</lg>
+<pb n="87"/><ab type="titulus" n="t8"><hi rend="italic">Alter angelus</hi></ab>
+<lg>
+<l n="1435"><hi rend="italic">Dives avis, regina, tuis te gente potentem</hi></l>
+<l n="1436"><hi rend="italic">stellifera genitam sentit uterque polus.</hi></l>
+<l n="1437"><hi rend="italic">Iura regas hominum Federico digna marito</hi></l>
+<l n="1438"><hi rend="italic">nobile Parthenope cui diadema dedit;</hi></l>
+<l n="1439"><hi rend="italic">Vigiliasque tuas solito nunc suscipe nutu,</hi></l>
+<l n="1440"><hi rend="italic">ac fidos videas nos, Isabella, tuos.</hi></l>
+<l n="1441"><hi rend="italic">Te montes, te silve, te submissus adorat</hi></l>
+<l n="1442"><hi rend="italic">Aufidus, atque solum vigiliense canit.</hi></l>
+</lg>
+<ab type="titulus" n="t9"><hi rend="italic">Alter angelus</hi></ab>
+<lg>
+<l n="1443"><hi rend="italic">Non premit urna viros ceca sub mole sepultos,</hi></l>
+<l n="1444"><hi rend="italic">Pluto nec Manes verberat agno suos.</hi></l>
+<l n="1445"><hi rend="italic">Nam regina suis victricia Regna latinis</hi></l>
+<l n="1446"><hi rend="italic">reddidit, et populos erigit ipsa suos.</hi></l>
+<l n="1447"><hi rend="italic">Regis et occidui victa mox gente tyranni</hi></l>
+<l n="1448"><hi rend="italic">stellifera fasces gestat et ipsa manu.</hi></l>
+<l n="1449"><hi rend="italic">Viderat haud Tomiris tales nec Gnosia fasces,</hi></l>
+<l n="1450"><hi rend="italic">quos modo Vigiliis nunc, Isabella, vides.</hi></l>
+</lg>
+<ab type="titulus" n="t10"><hi rend="italic">Alter angelus</hi></ab>
+<lg>
+<l n="1451"><hi rend="italic">Vigiliis certent nec fascibus alta Tarenti</hi></l>
+<l n="1452"><hi rend="italic">menia, Aragonio reddita digna Iovi</hi></l>
+<pb edRef="#F" n="84r"/><l n="1453"><hi rend="italic">— montes exultent locri — nec clara Botonti</hi></l>
+<l n="1454"><hi rend="italic">Pergama, diviciis nunc animosa suis</hi></l>
+<l n="1455"><hi rend="italic">(stellifere domine quisquis insignia certant).</hi></l>
+<l n="1456"><hi rend="italic">Andria Vigiliis cedat et ipsa suis;</hi></l>
+<l n="1457"><hi rend="italic">tu, Melfitta, licet, Federici grandia nostri</hi></l>
+<l n="1458"><hi rend="italic">Regna Iovis, liceat subcubuisse mihi.</hi></l>
+<l n="1459"><hi rend="italic">Vigilie sumus antique nos stirpis avite,</hi></l>
+<l n="1460"><hi rend="italic">stellifere sole gentis et arma sumus.</hi></l>
+</lg>
+<ab type="titulus" n="t11"><hi rend="italic">Alter angelus</hi></ab>
+<lg>
+<l n="1461"><hi rend="italic">Stegmata qui coluit, fida de gente Marinus</hi></l>
+<l n="1462"><hi rend="italic">stirpis aragonie Tharzius arma tenet.</hi></l>
+<l n="1463"><hi rend="italic">Reliquieque dego, galla de cede superstes,</hi></l>
+<l n="1464"><hi rend="italic">erigor ad superos nunc, Isabella, deos;</hi></l>
+<l n="1465"><hi rend="italic">nam redis ipsa mihi voto spectata diurno,</hi></l>
+<l n="1466"><hi rend="italic">que facis eternum vivere sola virum.</hi></l>
+</lg>
+<ab type="titulus" n="t12"><hi rend="italic">Symonides composuit</hi></ab>
+<lg>
+<pb n="88"/><l n="1467">Da la porta fi’ a l’ecclesia, de vele</l>
+<l n="1468">era coperta tutta quella strata,</l>
+<l n="1469">dove trovarno certe pie’ de mele</l>
+<l n="1470">per la gente che venea rescaldata;</l>
+<l n="1471">le mure, ornate d’altri panni e tele,</l>
+<l n="1472">iubilando in quella terra omne brigata.</l>
+<l n="1473">E, dismontata a far oracïone,</l>
+<l n="1474">(i)n castel po’ cavalcò, a la sua masone.</l>
+</lg>
+<lg>
+<l n="1475">La strada, da la porta fi’ al castello,</l>
+<l n="1476">era parata molto dignamente;</l>
+<l n="1477">li / archi de verdure era per quello,</l>
+<l n="1478">numerar non li possetti certamente.</l>
+<l n="1479">Questo so dir: che era molto bello,</l>
+<l n="1480">l’uno po’ l’altro molto ornatamente,</l>
+<l n="1481">et ad omne arco tre arme pintate</l>
+<l n="1482">del re [e] de la regina miscolate.</l>
+</lg>
+<lg>
+<pb edRef="#F" n="84v"/><l n="1483">Lo iovedì, che fo lo dì sequente,</l>
+<l n="1484">la messa quel episcopo cantao,</l>
+<l n="1485">(o)ve la regina, el duca et altra gente</l>
+<l n="1486">cum gran contrizïone l’ascoltao;</l>
+<l n="1487">po’ li Martiri in quel loco esistente</l>
+<l n="1488">un preite a tutta gente li monstrao,</l>
+<l n="1489">cioè Sergio, Maüro / e Pantaleo,</l>
+<l n="1490">dal duca de Andri posti in quel trofeo.</l>
+</lg>
+<lg>
+<l n="1491">Cum tanta più devocïon ce andao</l>
+<l n="1492">la regina, e adorarli l’ebbe a caro,</l>
+<l n="1493">quanto che fo suo avo li trovao,</l>
+<l n="1494">et in quel monumento i collocato;</l>
+<l n="1495">questo Francisco fo, in cui monstrao</l>
+<l n="1496">tanta virtù lo ciel senza aver paro,</l>
+<l n="1497">de carità, de fede, de prudencia,</l>
+<l n="1498">d’ogni virtù, santità e clemencia.</l>
+</lg>
+<lg>
+<l n="1499">Stette in Besceglie tutto quello giorno</l>
+<l n="1500">per al voto de quel popul satisfare;</l>
+<l n="1501">donne gentil assai, che molte férno,</l>
+<l n="1502">venne la regina /a visitare.</l>
+<l n="1503">Mäi se vide uno drappel più adorno,</l>
+<l n="1504">quale / unito insiem vidi lustrare,</l>
+<l n="1505">che Paris arìàa mancato a far iudicio</l>
+<l n="1506">de queste dee in sì bel artificio.</l>
+<pb n="89"/><l n="1507">Del Fusaro misser Francisco Franceschella,</l>
+<l n="1508">presencia veramente d’una diva;</l>
+<l n="1509">Zagaria Stanga, qual è molto bella,</l>
+<l n="1510">de Mauro. Cavalier fontana viva;</l>
+<l n="1511">de Dominico Barone Ioannella,</l>
+<l n="1512">e Dïopea de Alfeo cum lëi giva;</l>
+<l n="1513">de misser Nicola vidi Berardina</l>
+<l n="1514">(e) de Metusalem ce era Morosina;</l>
+</lg>
+<lg>
+<pb edRef="#F" n="85r"/><l n="1515">de ierolmo Cavaler Feliciana;</l>
+<l n="1516">de Gaspar Frisaro Antonia mogliere;</l>
+<l n="1517">Camilla, de beltà viva fontana,</l>
+<l n="1518">moglie a misser Marino Cavalere;</l>
+<l n="1519">(A)ngelella de Guglielmo tanto umana,</l>
+<l n="1520">(e) Lucia del Marinel parse vidire,</l>
+<l n="1521">(e) la virgine lor figlia Idannella,</l>
+<l n="1522">cum chiome sciolte, vera Diana bella.</l>
+</lg>
+<lg>
+<l n="1523">Annesola de Perantonio Saracino,</l>
+<l n="1524">vera discesa dal superno coro;</l>
+<l n="1525">Cara, quel volto angelico e divino,</l>
+<l n="1526">moglie al Spalluza, da sculpirse in oro;</l>
+<l n="1527">Pasqua de Mauro ce era in tal distino,</l>
+<l n="1528">e Isannella Cavaler cum loro;</l>
+<l n="1529">Cobella de Rello, ben fornio la tanza</l>
+<l n="1530">cum la moglie de notar Petro Zanza.</l>
+</lg>
+<lg>
+<l n="1531">Lo venerdì a li nove (e fo la festa</l>
+<l n="1532">principal de Andri, cioè San Riccardo)</l>
+<l n="1533">partïo la regina a ora de sesta</l>
+<l n="1534">per non trasir ad Andri troppo tardo.</l>
+<l n="1535">Ora nisun de cavalcar non resta,</l>
+<l n="1536">excepto Salamò v’a pie’ col dardo;</l>
+<l n="1537">verso Andri ciascaun fermo camina,</l>
+<l n="1538">cui cum lo duca e cui cum la regina.</l>
+</lg>
+<lg>
+<l n="1539">Circa due miglie fòra de la terra,</l>
+<l n="1540">appresso / una ecclesia in mezo un piano,</l>
+<l n="1541">la qual se chiama, se ’l mio dir non erra,</l>
+<l n="1542">l’antiquo templo Santa Maria de Iano,</l>
+<l n="1543">a la regina incontro, in una serra,</l>
+<l n="1544">venne el gentil gubernator de Trano</l>
+<l n="1545">el qual se chiama misser Pier Marcello</l>
+<l n="1546">in veste carmosina e anche ’l cappello.</l>
+<pb n="90"/><pb edRef="#F" n="85v"/><l n="1547">Cum lui portava trenta balestreri</l>
+<l n="1548">tutti a cavallo / e tanti stradioti,</l>
+<l n="1549">da dudece over quindece ronconeti,</l>
+<l n="1550">(e) cinquanta lanze longhe, tutte accote.</l>
+<l n="1551">Vidice ancor, fra lor, cavallegeri,</l>
+<l n="1552">e fanti assai de Trani a noi so’ noti,</l>
+<l n="1553">cum gentilomini assai pur de Trani,</l>
+<l n="1554">che a la regina e duca basar le mani.</l>
+</lg>
+<lg>
+<l n="1555">Vicin che fo da presso la regina,</l>
+<l n="1556">quel veneto gentil gubernatore,</l>
+<l n="1557">smontando da caval, illo s’inclina</l>
+<l n="1558">per basar a la regina la man co’ onor[e];</l>
+<l n="1559">ma lei, avante che se glie avicina,</l>
+<l n="1560">umano li parlao e cum amore:</l>
+<l n="1561">— Se vöi / a caval non montarete,</l>
+<l n="1562">la man per cosa nulla me toccarete —.</l>
+</lg>
+<lg>
+<l n="1563">Quel magnifico misser Piero prudente</l>
+<l n="1564">per umiltà non volse cavalcare,</l>
+<l n="1565">ma se ne andò da lei incontinente</l>
+<l n="1566">e volse omnino la sua man basare;</l>
+<l n="1567">po’ cavalcò e molto amorevolmente</l>
+<l n="1568">lo illustrissimo mio duca andò a basare;</l>
+<l n="1569">poi sì se pose a manco a la regina,</l>
+<l n="1570">e insiem parlando tre miglie camina.</l>
+</lg>
+<lg>
+<l n="1571">Licencïose po’ cum grande amore</l>
+<l n="1572">da la regina, duca e altri baroni;</l>
+<l n="1573">da l’una e l’altra parte se facea onore:</l>
+<l n="1574">« Ferro » « Fedrico » « Marco » et « Aragona »,</l>
+<l n="1575">e de « Isabella » e « Balzo » gran gridore,</l>
+<l n="1576">che la campagna ancor credo ne intona.</l>
+<l n="1577">(E) così li gentilomini de Trani</l>
+<l n="1578">se licenciar, basato gli ebber le mani.</l>
+</lg>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
