@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Planctus Italie: nuovo frammento</title>
+    <author ref="https://www.mirabileweb.it/author/eustachius-de-mateola-fl-1266-1270-author/19824 https://www.wikidata.org/wiki/Q3735041 https://viaf.org/viaf/15161145">Eustachius de Mateola</author>
+    <editor>Jean M. D’Amato</editor>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-31">Generato da Textor 3.0.2 il 2026-12-31</date>
+    <idno type="URI">https://www.cesura.info/textor/eustazio-da-matera-planctus-italiae-frammento-damato</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <listWit>
+     <witness xml:id="N" n="N" type="ms"></witness>
+    </listWit>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese, a cura di Jean M. D’Amato. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="altamura1948">A. Altamura, «I frammenti di Eustazio da Matera», Archivio storico per la Calabria e la Lucania, 15 (1948), pp. 133-140.</bibl>
+   <bibl xml:id="damato1984">Jean M. D’Amato, «A New Fragment of Eustasius of Matera’s Planctus Italie», Mediaeval Studies, 46 (1984), pp. 487-501.</bibl>
+   <bibl xml:id="veselovski1907">A. N. Veselovski, Eustachio di Matera (o di Venosa) e il suo Planctus Italiae, trad. F. Verdinois, a cura di R. Briscese, Melfi 1907.</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-nota-al-testo" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Nota al testo</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="nota-al-testo-testo"><head>Il testo</head>
+<p>Si riproduce il frammento del <hi rend="italic">Planctus Italie</hi> di Eustazio da Matera scoperto da Jean M. D’Amato nel margine inferiore del f. 31v del codice Napoli, Biblioteca Nazionale, IV E 9 (Virgilio, <hi rend="italic">Georgiche</hi> e <hi rend="italic">Bucoliche</hi> con glosse, fine sec. XIV – inizio XV) e pubblicato in <ref target="#damato1984">D’Amato 1984</ref>, pp. 498-499: venti versi elegiaci in lode della Puglia, tratti, secondo la nota del glossatore, dal terzo libro del poema, e quattro versi di un lamento introdotti da «Item inter cetera de deplorando». L’editore introduce punteggiatura e maiuscole moderne e conserva la grafia del manoscritto; le note del glossatore che accompagnano i versi, stampate in corpo minore, sono date qui come rubriche (le due postille marginali come note).</p>
+<p>Le note d’apparato riportano, in forma abbreviata, le osservazioni testuali dell’editore (correzioni del copista, letture incerte, rasure); le osservazioni metriche, linguistiche e d’interpretazione sono escluse, come l’introduzione e l’appendice (pp. 499-501), che ristampa per confronto gli altri cinque frammenti noti, già in Textor nell’edizione di Altamura: <ref target="https://www.cesura.info/textor/pdi-eustachio-da-matera-planctus-italiae">Planctus Italiae, ed. Altamura</ref>.</p></div>
+<div xml:id="nota-al-testo-pagine"><head>Pagine e testo digitale</head>
+<p>I numeri di pagina sono quelli del fascicolo di <hi rend="italic">Mediaeval Studies</hi>. Il testo è stato trascritto dallo strato OCR del PDF e controllato interamente sull’immagine delle pagine (i vv. 15-18, guasti nello strato OCR, sono stati letti sull’immagine).</p></div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="frammento">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<pb n="498"/>
+<div type="fragmentum" n="1"><head>Laus Apulie (Napoli, Biblioteca Nazionale, IV E 9, f. 31v)</head>
+<ab type="rubrica" n="r1">De laudibus Italie scribendo canit Eustashius de Matera in libro tercio sui <hi rend="italic">Plantus Italie</hi> et inter alia laudat Apuleam.</ab>
+<lg>
+<l n="1">Panditur hinc binis regionibus Itala<note type="apparato">«ytala has been corrected to Itala in the manuscript» (D’Amato).</note> tellus,<note type="note">In margine, accanto ai vv. 1-2: «Eustachius Mate/ranus».</note></l>
+<l n="2">Extendit metas amplificata suas:</l>
+<l n="3">Namque sinistrorsum fertur Lucania lucis</l>
+<l n="4">Montibus unde suis fluminibusque uiget,</l>
+<l n="5">Ad Mediterraneum uersus mare litora ponit</l>
+<l n="6">Ostentans fructus diuitiosa suos;</l>
+<l n="7">Inque latus dextrum pendentia litora uersus<note type="apparato">«a horizontal stroke above the second u has been cancelled in the manuscript» (D’Amato).</note></l>
+<l n="8">Adriacosque sinus Apula rura iacent.</l>
+</lg>
+<lg>
+<l n="9">Apula planicies, dux et caput ante<note type="apparato">«the abbreviation is difficult to decipher» (D’Amato).</note> uocata,<note type="note">In margine, accanto ai vv. 9-10: «laus Apulie».</note></l>
+<l n="10">Italie decus es, o regionis apes<note type="apparato">apes per apex (D’Amato).</note>!</l>
+<l n="11">Te limes montana tenens et Petra Roseti</l>
+<l n="12">Diuidit a Calabris, certaque meta tua est.</l>
+<l n="13">Alta tegunt silue, sed planum sole<note type="apparato">«the reading appears to be sole (ablative)», benché ci si attenda soli (D’Amato).</note> patescit</l>
+<l n="14">Et celo campus. Nomen et inde tibi:</l>
+<l n="15">Nam <hi rend="italic">sine</hi> denotat <hi rend="italic">a uiridis</hi>que <hi rend="italic">pul</hi><note type="apparato">pul: «these three letters seem to be what is now left in the manuscript after an erasure that removed the remainder of the line» (D’Amato).</note> (<hi rend="italic">ras.</hi>)</l>
+<l n="16">Quo primum coluit gr<note type="apparato">gr: nel manoscritto c’è una rasura dopo gr- («gramen»? «grecus»?, D’Amato).</note> (<hi rend="italic">ras.</hi>)</l>
+<pb n="499"/>
+<l n="17">Aer, terra, mare – cumulus tot deliciarum –</l>
+<l n="18">Hic statuit cumeram qua cumulantur opes.</l>
+<l n="19">Patria patrum, regia regum, Cesaris aula,</l>
+<l n="20">In mensis<note type="apparato">In mensis: «this seems to be the correct reading»; «another possible reading, less satisfactory I believe, is Inmensis mensis» (D’Amato).</note> mensis deliciosa cibis.</l>
+</lg>
+</div>
+<div type="fragmentum" n="2"><head>Planctus</head>
+<ab type="rubrica" n="r2">Item inter cetera de deplorando</ab>
+<lg>
+<l n="1">Nunc cruciata fame non prebes pabula natis</l>
+<l n="2">Pectoraque ostendis; ubera sicca iacent.</l>
+<l n="3">Tot destructa bonis, tot nunc euersa ruinis</l>
+<l n="4">Ac orbata uiris undique mesta gemis.</l>
+</lg>
+<ab type="rubrica" n="r3">Nota quod iste Eustachius scripsit librum de uirtutibus balneorum que sunt Cumis et Bays. Item nota quod Eustachius et Alanus fuerunt de Apulia de ciuitate Matere.</ab>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
