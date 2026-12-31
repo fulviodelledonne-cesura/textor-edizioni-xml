@@ -1,0 +1,538 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Sumula dictaminis</title>
+    <author ref="https://www.mirabileweb.it/author/guido-faba-magister-n-ante-1190-m-1250-ca--author/20245 https://www.wikidata.org/wiki/Q983064 https://viaf.org/viaf/24561532 https://portail.biblissima.fr/ark:/43093/pdata011e05c825729343cbf7c928c64ca1ab485b2a40">Guido Faba magister</author>
+    <editor>Elisabetta Bartoli</editor>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-31">Generato da Textor 3.0.2 il 2026-12-31</date>
+    <idno type="URI">https://www.cesura.info/textor/guido-faba-sumula-dictaminis-bartoli</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <listWit>
+     <witness xml:id="E" n="E" type="ms">Modena, Biblioteca Universitaria Estense, Campori 26 (γ E 7,7), membr., in ottavo, 93 cc.: la Sumula ai ff. 68r-73v (testimone unico)</witness>
+    </listWit>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese, a cura di Elisabetta Bartoli. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="alim">Sumula dictaminis a magistro Guidone, trascrizione dal ms. Modena, Biblioteca Estense, Campori 26, in ALIM, Archivio della latinità italiana del Medioevo (2017).</bibl>
+   <bibl xml:id="bartoli2019">La Sumula attribuita a Guido Faba, edizione critica a cura di Elisabetta Bartoli, Spoleto, Fondazione Centro italiano di studi sull’alto medioevo, 2019 (Studi, 20), pp. 29-62.</bibl>
+   <bibl xml:id="pinicampbell2000">Magistri Guidonis Fabe Rota nova, curantibus A. P. Campbell et V. Pini, Bologna, Istituto per la storia dell’Università di Bologna, 2000 (Opere dei maestri, IX).</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-nota-al-testo" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Nota al testo</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="nota-al-testo-testo"><head>Il testo</head>
+<p>Il testo e l’apparato critico sono quelli dell’edizione di Elisabetta Bartoli (<ref target="#bartoli2019">Bartoli 2019</ref>, pp. 29-62), che si fonda sul testimone unico, il codice Modena, Biblioteca Universitaria Estense, Campori 26 (<hi rend="italic">E</hi>). Il testo è stato ricavato dallo strato di testo nativo del PDF editoriale e controllato sulla disposizione della pagina; si conservano la grafia, la punteggiatura, le integrazioni tra parentesi uncinate, le espunzioni tra quadre e le croci dell’editrice. I corsivi della stampa (rubriche, parole citate, lettere rubricate dei <hi rend="italic">dictamina</hi>) sono resi in corsivo.</p>
+<p>Le 42 sezioni del trattato seguono la numerazione romana dell’edizione (I-XLII, con VI a); le due appendici (<hi rend="italic">De casibus</hi> e <hi rend="italic">Dictamina</hi>) formano due sezioni a sé, senza le brevi presentazioni in italiano dell’editrice. I paragrafi sono numerati dentro ogni sezione; nella sezione XIX il numero è quello dei proverbi nella stampa.</p></div>
+<div xml:id="nota-al-testo-apparato"><head>Apparato</head>
+<p>Le 73 voci dell’apparato critico (numerate nella stampa 80-131 nel trattato e 1-21 nelle appendici) sono collegate alla parola del testo a cui rinviano e riportate come nella stampa (lemma, due punti, lezione del codice o nota dell’editrice). Non è riprodotto il secondo apparato, quello dei rimandi intertestuali (lettere a, b, c…), né la capitulatio ricostruita dall’editrice.</p></div>
+<div xml:id="nota-al-testo-pagine"><head>Pagine e carte</head>
+<p>I numeri di pagina della stampa (29-62; la p. 56 è bianca) sono segnati nel testo; le carte del codice indicate in margine dall’editrice (ff. 68r-73v) sono registrate all’inizio della riga corrispondente. L’indicazione marginale «ff. 70v-71r» nella sezione XVIII non è stata riprodotta.</p></div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="sumula">
+<teiHeader><fileDesc><titleStmt><title>Testo critico</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="capitulum" n="I">
+<pb n="29"/>
+<head><hi rend="italic">I. Incipit sumula dictaminis a magistro Guidone alto stilo</hi><pb edRef="#E" n="68r"/> <hi rend="italic">propter rudes et non vitiosos</hi></head>
+<p n="1">
+Dictamen est ad unamquamque rem congrua et decora locutio et dicitur <hi rend="italic">dictamen</hi> a <hi rend="italic">dicto</hi><note type="apparato">dicto: <hi rend="italic">bis scripsit E</hi></note> <hi rend="italic">-dictas</hi>; <hi rend="italic">prosaicum</hi> dicitur a <hi rend="italic">proson</hi> quod est <hi rend="italic">longum</hi>.</p>
+<p n="2">
+Epistola est libellus absenti<note type="apparato">absenti: <hi rend="italic">bis scripsit E</hi></note> vel absentibus destinatus et dicitur epistola ab <hi rend="italic">epi</hi> quod est <hi rend="italic">supra</hi> et <hi rend="italic">stolon</hi> quod est <hi rend="italic">missio</hi>.</p>
+<p n="3">
+Epistola fuit inventa duabus de causis, videlicet per eam amicorum secreta celentur et ut melius quam nuncius exprimat que mandatur.</p>
+</div>
+<div type="capitulum" n="II">
+<pb n="30"/>
+<head><hi rend="italic">II. Quid sit theuma et quid materia et qualiter capiatur</hi></head>
+<p n="1">
+Theuma est factum in genere propositum. Materia est plena et artificiosa verborum ordinatio ex his<note type="apparato">ex his: exis <hi rend="italic">E</hi></note> que in temate asumuntur; quamque materiam sic debes capere sapienter in animo tuo duas personas taliter ad loquendum constituendo ad invicem sicut dicerent si presentes essent et facie ad faciem se viderent.</p>
+</div>
+<div type="capitulum" n="III">
+<head><hi rend="italic">III. De salutationibus</hi></head>
+<p n="1">
+Salutatio est quidam titulus scribentium nomina manifestans<note type="apparato">manifestans: manifestas <hi rend="italic">E</hi></note> et dicitur salutatio quasi salutis optatio. Et in salutatione ista considerentur: que sit persona mittentis et que recipientis et quod vel quale sit illud quod mittitur vel optatur. Item nota quod in salutatione semper debet poni nomen loci, nomen persone, nomen dignitatis et offitii.</p>
+<pb n="31"/>
+<p n="2">
+Item nota quod in salutatione non debet poni nomina que pertineant ad laudem mittentis, sed tantum recipientis. Nota <hi rend="italic">omnis laus in proprio ore sordescit</hi>.</p>
+<p n="3">
+Item nota quod nomen recipientis in salutatione debet poni in dativo casu, et nomen mittentis in nominativo casu, cum dictionibus et adiectivis utrique persone convenientibus.</p>
+</div>
+<div type="capitulum" n="IV">
+<head><hi rend="italic">IV. De pluribus relativis non ponendis et quare in salutationibus prima vel secunda persona locum non habet</hi></head>
+<p n="1">
+Item nota quod in salutatione non debet poni relativa dictio nec habet ibi locum dicte prime vel secunde persone, quod ideo contigit quod epistola mittitur in<pb edRef="#E" n="68v"/> absentes tamquam inter presentes.</p>
+</div>
+<div type="capitulum" n="V">
+<head><hi rend="italic">V. Quot modis proprium nomen taceatur</hi></head>
+<p n="1">
+Proprium nomen quattuor de causis in salutatione tacetur: primo quando ignoratur; secundo<note type="apparato">secundo: secunda <hi rend="italic">E</hi></note> quando <pb n="32"/>scribitur dignitati et non persone, tertio pro malivolentia vitanda in preposti<note type="apparato">preposti: preposte <hi rend="italic">E</hi></note> ordine nominis quando scribitur duobus equalibus; quarto propter confusionem tollendam cum scribitur universitati.</p>
+</div>
+<div type="capitulum" n="VI">
+<head><hi rend="italic">VI. Quod verbum taceatur</hi></head>
+<p n="1">
+Item nota quod verbum in salutatione non ponitur ad denotandum nimium mentis affectum quem voce vel actu exprimi non potest.</p>
+</div>
+<div type="capitulum" n="VIa">
+<head><hi rend="italic">VI a. Quod verbum intelligatur</hi></head>
+<p n="1">
+Item nota quod ista verba in salutatione intelligantur vel similia que ad mitendum pertineant: mittit, mandat, legat, delegat, cupit, optat, desiderat vel afectat.</p>
+</div>
+<div type="capitulum" n="VII">
+<pb n="33"/>
+<head><hi rend="italic">VII. Que persone non salutantur</hi></head>
+<p n="1">
+Item nota quod non<note type="apparato">non: <hi rend="italic">add. sup. lin. E</hi></note> salutantur excomunicati, Iudei, Saraceni, Patareni, sed dicunt &lt;quod&gt; habeant spiritum consilii sanioris</p>
+</div>
+<div type="capitulum" n="VIII">
+<head><hi rend="italic">VIII. Quando salutatio non debet poni</hi></head>
+<p n="1">
+Item nota quod salutatio non ponitur in epistola vel in litteris<note type="apparato">in litteris: illitteris <hi rend="italic">E</hi></note> de licentia data, dimissoris mandatu et generalibus et quando scribentes secreta nolunt cognosci si epistola caperetur, ut sunt amatores, proditores, fures et alii malefactores et tunc sola narratione incipiens vel propria nomina in salutatione non ponas.</p>
+</div>
+<div type="capitulum" n="IX">
+<head><hi rend="italic">IX. De partibus epistole et qualiter ordinentur</hi></head>
+<p n="1">
+Partes epistole constitutive sunt multe, inter quales tres vero sunt tantum scilicet exordium, narratio et petitio.<pb n="34"/> Exordium est sermo preambolus ad dicenda<note type="apparato">dicenda: diceda <hi rend="italic">E</hi></note> et dicitur <hi rend="italic">exordium</hi> ab <hi rend="italic">exordior exordiris</hi>, quia in exordio<note type="apparato">exordio: exordium <hi rend="italic">E</hi></note>, id est in principio, debet poni. Item nota quod exordium in tertia fit persona et in finali sillaba dicitur concordare et in penultima discrepare.</p>
+<p n="2">
+Arenga est quedam prefatio que ad benivolentiam captandam premittitur et ornatu, qua utuntur Lombardi et eclesia Romana in suis epistolis et loquelis.</p>
+<p n="3">
+<pb edRef="#E" n="69r"/> Narratio est rerum gestarum vel proinde ut gestarum expositio et nota quod narratio debet esse brevis, dilucida et probabilis.</p>
+<p n="4">
+Petitio est oratio per quam petimus quod iustum sit, utile, necessarium et honestum. Et nota quod in petitione ista considerentur: que sit persona petentis et que illa que petitur et temporum qualitas, loci et rei dispositio et abilitas.</p>
+<p n="5">
+Salutatio debet precedere quia, nisi premiteretur, homo ne sciret de quo dictator narraret. Secundo locatur narratio, quia nullus sciret ad quod salutatio precessisset nisi narratio revelaret.</p>
+<pb n="35"/>
+<p n="6">
+Ultimo loco ordinatur petitio, quia mittentis intentio nesciretur nisi post relationem aliquid sub<note type="apparato">sub petitionis: suppetitionis <hi rend="italic">E</hi></note> petitionis specie poneretur.</p>
+</div>
+<div type="capitulum" n="X">
+<head><hi rend="italic">X. De quibus epistola constare potest</hi></head>
+<p n="1">
+Nota quod espistola constare potest ex sola narratione vel petitione.</p>
+</div>
+<div type="capitulum" n="XI">
+<head><hi rend="italic">XI. De punctis distinctionum, virgulis et clausulis</hi></head>
+<p n="1">
+Distinctio est quedam cuiuslibet clausule particula que quandoque punto plano, quandoque suspensivo terminatur.</p>
+<pb n="36"/>
+<p n="2">
+Puntum est signum distinctionum locutionis et recreatio spiritus fatigati. Clausula est quedam cuiuslibet tractatus particula que ad minus duas et plus septem distinctiones continet ne obscuritas generetur.</p>
+<p n="3">
+Et nota quod idem &lt;est&gt; puntum quam distinctio; et tres sunt distinctiones et punta secundum quae omnis scriptura distinguitur et puntatur<note type="apparato">puntatur: putatur <hi rend="italic">E</hi></note>. Primum puntum et prima distintio dicitur <hi rend="italic">coma</hi>: est particula sensus decisa, et scribitur cum virgula superius ducta.</p>
+<p n="4">
+Secunda &lt;est <hi rend="italic">cola</hi>&gt;: est alium puntum; in eo auditor quiescit, licet aliquid addi possit et cum punto sine virgula designatur. Tertia est <hi rend="italic">periodus</hi>: est autem periodus puntus in quo requiescit tam recitans quam auditor et describitur cum virgula inferius<note type="apparato">inferius: infra <hi rend="italic">E</hi></note> ducta.</p>
+</div>
+<div type="capitulum" n="XII">
+<head><hi rend="italic">XII. De cursu qui debet hodie se caveri</hi></head>
+<p n="1">
+Nota quod pulcriores dictiones locari debent in principio et in fine, medium vero locum tenet minus digne. <pb n="37"/>Item nota quod taliter ad ornatum dictiones debes in distinctionibus ordinare.</p>
+<p n="2">
+Nota si finalis dictio trisillaba fuerit cum penultima<pb edRef="#E" n="69v"/> longa, dictio que precedit debet suam penultimam prolongare ut: “munera virtutum acrescant”.</p>
+<p n="3">
+Si vero fuerit brevis penultima, precedens dictio similiter suam<note type="apparato">suam: sua <hi rend="italic">E</hi></note> penultimam breviat, ut: “vestra subveniat bonitas” vel “annuet pietas”.</p>
+<p n="4">
+Si ergo fuerit quattuor sillabarum cum penultima longa precedentis dictio suam penultimam breviabit ut: “mihi dignemini suvvenire” vel “mihi suvvenire dignemini”. Quod si penultima sit correpta precedentis partis penultima prolongatur ut: “suvvenire dignemini” vel “dignemini suvvenire”.</p>
+<p n="5">
+Item nota quod in periodo semper debet esse dictio quattuor sillabarum cum penultima longa.</p>
+</div>
+<div type="capitulum" n="XIII">
+<pb n="38"/>
+<head><hi rend="italic">XIII. De signis post exordia</hi></head>
+<p n="1">
+Item nota quod ista sunt signa post arengas, proverbia, autoritates, prefationes: “hinc”, “inde”, “igitur”, “itaque”, “ergo”, “sane”, “nimirum”, “equidem”, “siquidem”, “ideo”, “idcirco”, “proinde”, “quare”, “namque” et similia.</p>
+</div>
+<div type="capitulum" n="XIV">
+<head><hi rend="italic">XIV. De signis peticionum</hi></head>
+<p n="1">
+Item nota quod ista sunt signa petitionis<note type="apparato">petitionis: petitonis <hi rend="italic">E</hi></note>: “eapropter”, “cuius rei causa” vel “cuius rei gratia” vel “cuius causa” vel “quam ob rem”, “hinc est profecto”, “verum quia”, “quocirca”, “qua de re”, “qua re”, “ergo”, “igitur”, “itaque”, “idcirco”, “unde”, “hinc est”, “proinde est”, “ideo” et similia.</p>
+</div>
+<div type="capitulum" n="XV">
+<head><hi rend="italic">XV. De signis divisivis</hi></head>
+<p n="1">
+Nota quod ista sunt signa divisiva: “ad hec”<note type="apparato">ad hec: ad eh&lt;c&gt; <hi rend="italic">E</hi></note>, “preter hoc”, “preterea”, “insuper”, “super eo”, “vero” et similia.</p>
+</div>
+<div type="capitulum" n="XVI">
+<pb n="39"/>
+<head><hi rend="italic">XVI. De regulis occurrentibus in dictamine</hi></head>
+<p n="1">
+Nota quod in dictamine debes<note type="apparato">debes: debet <hi rend="italic">E</hi></note> esse brevis et non obscurus. Brevitas est in qua nullum nisi necesarium asumitur verbum.</p>
+<p n="2">
+Item nota quod dictator semper debet prospicere a quo verbo regatur participium in dictamine positum. Item nota quod participium semper debet esse in eadem clausula cum illo verbo a quo regitur.</p>
+<p n="3">
+Item nota quod inter participium et verbum, a quo verbo regitur, non debet esse copula.</p>
+<p n="4">
+Item nota quod isti<note type="apparato">isti: in <hi rend="italic">E</hi></note> genitivi “harum” et “presentium” sunt talis nature quod semper in se comprehendunt istud substantivum “litterarum” et id debet propter ornatum taceri.</p>
+<p n="5">
+Item nota quod in dictamine semper debemus uti<pb edRef="#E" n="70r"/> verbis propriis ad aliam similitudinem decenter translatis ut “pratum ridet”, “litus aratur”. Item nota quod in verbis prime et secunde persone intelligi certus vel determinatus<pb n="40"/> nominativus et ideo non debet aponi pronomen prime vel secunde persone nisi causa discretionis et determinationis.</p>
+<p n="6">
+Item nota quod si duo verba occurunt tibi eiusdem persone, alterum verte in participium.</p>
+<p n="7">
+Quod si tria tibi dicenda occurrant, pone unum<note type="apparato">unum: utrum <hi rend="italic">E</hi></note> verbum et duo participia copulata, quod si plura occurrunt verba ponas participia et gerundia et ablativos<note type="apparato">ablativos: abllavos <hi rend="italic">sed correxit E</hi></note> absolutos.</p>
+<p n="8">
+Nota quod ad hanc dictionem tantum debes reddere hunc terminum “quantum”, “adtamen”, “quanto”, “adeo”, “quod ad quantum”, “ideo”, “ad quia”, “idcirco”, “ad totum quotum”, “ad talem qualem”<note type="apparato">adeo... ad talem qualem: addeo... ad tale qualem <hi rend="italic">E</hi></note>.</p>
+</div>
+<div type="capitulum" n="XVII">
+<head><hi rend="italic">XVII. &lt;De vitiis in dictamine cavendis&gt;</hi></head>
+<p n="1">
+Nota quod illut dictamen dicitur vitiosum verbi positione, cum in principio plures dictiones ponuntur <pb n="41"/>ab eadem literatura inchoantes ut “Sosias in solario soleas sartiabat suas”.</p>
+<p n="2">
+Item nota quod vitiosum est quando plures dictiones vel distinctiones in eadem sillaba determinantur.</p>
+<p n="3">
+Item nota quod in nostro dictamine ricthmica species est vitanda. Item nota quod nulla dictio semel posita sepius iteretur nisi sit<note type="apparato">sit: add. s. lin. <hi rend="italic">E</hi></note> de natura sermonis et causa necessitatis rudis<note type="apparato">rudis: rudes <hi rend="italic">E</hi></note> hoc requirant.</p>
+<p n="4">
+Nota quod tibi V vitia precipue sunt vitanda: primum est <hi rend="italic">collisio</hi>, id est stridens et rixosa contentio sillabarum. Secundum est <hi rend="italic">frenum</hi>, scilicet quando dictio desinit in R et sequens incipit ab R. Tertium est <hi rend="italic">hiatus</hi>, ex sequenti vocalium concursione<note type="apparato">concursione: conclusione <hi rend="italic">E</hi>; facilior</note>.</p>
+<p n="5">
+Quartum est <hi rend="italic">metacismus</hi> scilicet quando dictio desinit in M et sequens incipit a vocali.</p>
+<pb n="42"/>
+<p n="6">
+Quintus est <hi rend="italic">laudacismus</hi> scilicet cum dictio desinit in L et sequens incipit ab L.</p>
+<p n="7">
+Nota quod quattuor modis comititur vitium in sententia. Primo scilicet partes epistole non respondent. Secundo cum dictator, materia dimissa, volat. Tertio quando pro nimia brevitate confusionem et obscuritatem incurrimus. Quarto modo quando mutato mediocri stilo, humilem materiam in sublimem vel altam in mediocrem aut h&lt;umilem&gt; variamus.</p>
+<p n="8">
+Pretera vitiosum V modis censetur exordium: &lt;primo&gt; <pb edRef="#E" n="70v"/> si dificilis sermo fuerit et verba inusitata, secundo quod ex verbis constat nimium apparatis, tertio quando non coheret narrationi nec oriri vel procedere videatur a causa; quarto quod nec benivolum, docilem et atentum reddit animum auditoris; quinto vitiosum est exordium quod in plures causas potest acomodari.</p>
+<p n="9">
+Narratio prolixa nimis dicitur vitiosa item si sit confusa, quod accidit<note type="apparato">accidit: acidat <hi rend="italic">E</hi></note> cum ordo rei geste omittitur; <pb n="43"/>item si non fit probabilis nec vera nec verisimilis demostratur; item vitiosa dicitur si non explicat locum vel temporis qualitatem.</p>
+<p n="10">
+Nota quod petitio est vitiosa quando in se nec iustum continet nec utile nec necessarium, nec honestum finaliter. Eiectis<note type="apparato">Eiectis: Aiectis <hi rend="italic">E</hi></note> vitiis, teneas quod perfectum dictamen tria requirit: bonam gramaticam, bonum sensum locutionis et verborum ornatum</p>
+</div>
+<div type="capitulum" n="XVIII">
+<head><hi rend="italic">XVIII. Incipiunt colores rethorice</hi></head>
+<p n="1">
+<hi rend="italic">Repetitio</hi> est quotiens plures orationes continue ab eadem incipiunt dictione, hoc modo: “liberalitas placat<note type="apparato">placat: placa <hi rend="italic">E</hi></note> Dominum, liberalitas confert famam, liberalitas dat honores”.</p>
+<pb n="44"/>
+<p n="2">
+<hi rend="italic">Conversio</hi><note type="apparato">Conversio: Conversioni <hi rend="italic">E</hi></note> est cum plures orationes continue fine simili terminantur hoc modo: “seipsum odit<note type="apparato">odit: od odit, <hi rend="italic">sed</hi> od <hi rend="italic">delet. E</hi></note> avarus; honesta et inhonesta parat avarus; nichil est in mundo scelestius quam avarus”.</p>
+<p n="3">
+<hi rend="italic">Complexio</hi> utrumque continet predictorum colorum videlicet repeticionis et conversionis, ut: “quis liberabit nos de manu hostis? Christus. Quis pro nobis apud patrem continuo intercedit? Christus. Quis est venturus ad iudicandum vivos et mortuos? Christus”.</p>
+<p n="4">
+<hi rend="italic">Articulus</hi> est cese orationis per singula verba cumstanter<note type="apparato">cumstanter: <hi rend="italic">lectio incerta</hi></note>, hoc modo: “hic pius, prudens, humilis, pudicus”.</p>
+<pb n="45"/>
+<p n="5">
+<hi rend="italic">Correptio</hi> est que, prima sublata, id quod videtur magis idoneum subsequenter apponi hoc modo: “&lt;invi&gt;dia plerumque bono sequitur immo nequiter insectatur”.</p>
+<p n="6">
+<hi rend="italic">Occupatio</hi> simulat se nolle dicere quod tamen maxime dicit, hoc modo: “&lt;furtum&gt; quod olim fecisti non dicam, sed de perpetrato a te adulterio non &lt;silebo&gt;”.</p>
+<p n="7">
+<hi rend="italic">Conduplicatio</hi> est geminatio unius dictionis vel plurium<pb edRef="#E" n="71r"/> hoc modo ut: “fuit, fuit<note type="apparato">fuit, fuit: fui fui <hi rend="italic">E</hi> hac republica virtus!”» Cic., <hi rend="italic">In Cat</hi>. I, 1-11: « Fuit, fuit quondam in hac republica virtus!»</note> quondam in hac republica virtus”!</p>
+<pb n="46"/>
+<p n="8">
+<hi rend="italic">Promissio</hi> est cum voluntati<note type="apparato">voluntati: volumptati <hi rend="italic">E</hi></note> alicuius nos ex toto subicimus, ut si dicam: “de persona rebusque meis facite sicut<note type="apparato">sicut: <hi rend="italic">add. in mar. dx. E</hi></note> placet”.</p>
+<p n="9">
+<hi rend="italic">Dissolutio</hi> est cum singulis membris reditur suum verbum, nulla interponita coniunctione, hoc modo: “succumbit vitium, virtus regnat, natura triumphat”.</p>
+<p n="10">
+<hi rend="italic">Similiter cadens</hi> est duarum vel plurimum casualium dictionum sub eisdem casibus similiter terminatio, hoc modo: “odit malitiam qui diligit iustitiam”.</p>
+<pb n="47"/>
+<p n="11">
+<hi rend="italic">Similiter desinens</hi> est dictionum casu carentium<note type="apparato">desinens... carentium: cadens, <hi rend="italic">sed correxit E</hi>; caretium <hi rend="italic">E</hi></note> similis exitus, hoc modo: “hic docet, ille nocet. Hic sapit, ille rapit”.</p>
+<p n="12">
+<hi rend="italic">Sententia</hi> est proverbium generale ut si dicam: “is est vere liber qui nulli turpitudini servit, vel sicut vere bonus est, qui alliis prodest et nemini nocet, et iniuria lacessitus”.</p>
+</div>
+<div type="capitulum" n="XIX">
+<head><hi rend="italic">XIX. Ista sunt proverbia</hi></head>
+<p n="1">
+Non est ab incepto opere disistendum donec fructus respondeat laboranti.</p>
+<p n="2">
+Naturale quodam modo esse dignoscitur ut ubi specialiter est fidutia spetialis recuratur.</p>
+<p n="3">
+Amicus fidelis protectio fortis qui autem invenit illum invenit tesaurum.</p>
+<p n="4">
+Sincere dilectionis nesibus alligati intercluduntunr propensius vicissitudinibus<note type="apparato">vicissitudinibus: vicissitudinis <hi rend="italic">E</hi></note> amicorum.</p>
+<p n="5">
+Alteri conferens plus honoris consequitur quam cui gratum honoris<note type="apparato">honoris: hononoris <hi rend="italic">E</hi> 1. Guido Faba, <hi rend="italic">Dictamina</hi>, I, p. 361: « nec est ab incepto opere desistendum, donec fructus respondeat laboranti» 2. Guido Faba, <hi rend="italic">Dictamina</hi>, I, p. 360: « Naturale quodammodo dignoscitur, ubi specialis est fiducia, specialium recreatur». Recuratur, cfr. Isid. Hisp., <hi rend="italic">Etym</hi>.,19, 22, 23 3. Guido Faba, <hi rend="italic">Dictamina</hi>, I, p. 360: « Amicus fidelis protectio fortis: qui autem invenit illum, invenit thesaurum» 5. Guido Faba, <hi rend="italic">Dictamina</hi>, I, p. 361: « Alteri conferens plus honoris consequitur, quam cum gratum officium impertitur» 6. Guido Faba, <hi rend="italic">Dictamina</hi>, I, p. 361: « Nam paterni roboris non est denegandum auxilium, ubi debilium postulat necessitas filiorum» 7. p. 272 <hi rend="italic">Ars</hi> « Filius sapiens letificat patrem: filius vero stultus est mestitia matris sue»; <hi rend="italic">Proverbia</hi> W 9505 « Filius est patris sapiens et gloria matris»</note> officium usurptatur.</p>
+<pb n="48"/>
+<p n="6">
+Paterni roboris non est denegandum auxilium ubi debilium postulat necessitas filiorum.</p>
+<p n="7">
+Filius sapiens letificat patrem, filius stultus mestitia est matris sue; ira patris filius stultus et dolor matris que genuit eum.</p>
+<p n="8">
+In corde sapientis non afigit radices quod ad aurem pertulit audatia mentientis.</p>
+<p n="9">
+Quisquis iuditium &lt;refugit&gt;, de sua plenaria &lt;iustitia&gt; non confidit.</p>
+<p n="10">
+Ordo rationis expostulat ut amicorum alter<note type="apparato">alter: alliter <hi rend="italic">E</hi></note> alterius precibus condescendat.</p>
+<p n="11">
+Res cara est danti de qua gaudet amicitia postulantis.</p>
+<p n="12">
+Si fieri non potest quod petitur, petentis sapientia non turbetur quia non habet legem necessitas nec incusatur impotentia<note type="apparato">impotentia: imotentia? <hi rend="italic">lectio incerta</hi> 9. Guido Faba, <hi rend="italic">Dictamina</hi> I, p. 363: « Quisquis iudicium refugit, de sua plene iustitia non confidit» 10. Guido Faba, <hi rend="italic">Dictamina</hi> I, p. 364:« ordo rationis expostulat, ut amicorum alter alterius precibus condescendat» 11. Guido Faba, <hi rend="italic">Dictamina</hi> I, p. 364: « Res cara est danti de qua gaudet amicitia postulantis» 12. Guido Faba, <hi rend="italic">Dictamina</hi> I, p. 365: « Unde si dari non potest quod petitur, petitoris sapientia non turbetur; non enim habet legem necessitas, nec voluntas sed impotentia potius incusatur»; <hi rend="italic">topos</hi>, cfr. Bichil. da Spello, <hi rend="italic">Pom. Reth</hi>. 2,8: « Si fieri non potest quod nunc petitur ad presens, petentis sapiencia non turbetur»; Bruno Astensis, <hi rend="italic">Comm. In Matth</hi>., PL 169, col. 0296C: « Quod igitur me non defendo, non est impotentia sed voluntas» 13. Guido Faba, <hi rend="italic">Dictamina,</hi> I, p. 365: « Unde, quia iuris ordo iubet hoc fieri, ut semper actor adeat forum rei (...) ad vos mittimus...» 14. Guido Faba, <hi rend="italic">Dictamina</hi>, I, p. 365: « Euxaudiende sunt preces animo diligenti, quas informat caritas, et amor non deserit honestatis». 15. Guido Faba, <hi rend="italic">Dictamina</hi>, I, p. 366: « Frustra sibi debitum exigit, qui aliis debitum non impendit» 16. Guido Faba, <hi rend="italic">Dictamina</hi>, I p. 367: « res publica perseverat incolumis, cuius cursus docti committitur arbitrio gubernantis»</note>, sed voluntas.</p>
+<pb n="49"/>
+<p n="13">
+Iuris ordo iubet hoc fieri ut actor rerum adeat<note type="apparato">adeat: adeo <hi rend="italic">E</hi></note><pb edRef="#E" n="71v"/> forum rei.</p>
+<p n="14">
+Exaudiende sunt preces animo diligenti, quas informat caritas et amor non deserit honestatis</p>
+<p n="15">
+Frustra sibi debita exigit qui debitum non impendit<note type="apparato">impendit: impedit <hi rend="italic">E</hi></note>.</p>
+<p n="16">
+Res publica perseverat incolumis cuius cursus docti comittatur arbitrio<note type="apparato">arbitrio: albitrio <hi rend="italic">E</hi></note> gubernantis.</p>
+<p n="17">
+Eorum intellectus<note type="apparato">intellectus: intelleccto <hi rend="italic">E</hi></note> deficit bonitatis, suplebunt merita subditorum</p>
+<p n="18">
+Excusatio incusatione non patitur, quam digna ratio comitatur</p>
+<pb n="50"/>
+<p n="19">
+Si navis perito rectori<note type="apparato">rectori: <hi rend="italic">add</hi> re <hi rend="italic">E</hi></note> comittitur, numquam de facili ventorum incursibus cumquasatur.</p>
+<p n="20">
+Nullum potest esse operis edifitium cui Christus suum subicit fundamentum.</p>
+<p n="21">
+Plana fugere et sequi sublimia, res est saluti sepius inimica.</p>
+<p n="22">
+Sicut iniustis petitionibus non licet annuere, ita precamina que sunt iusta non decet fatigationibus protellare.</p>
+<p n="23">
+Illius portus amenitas frequentatur, ad quem venientes, sperata gratitudine &lt;non&gt; privantur.</p>
+<p n="24">
+Non quid quisque tribuit sed qua mente rationabiliter quis intendit<note type="apparato">intendit: intedit <hi rend="italic">E</hi></note> &lt;intuendum est&gt;.</p>
+</div>
+<div type="capitulum" n="XX">
+<head><hi rend="italic">XX. Nota quod ista sunt adiectiva que conveniunt summo pontifici</hi></head>
+<p n="1">
+“Sanctissimus”, “clementissimus”, “beatissimus”, “pacificus”, “piissimus” et similia.</p>
+</div>
+<div type="capitulum" n="XXI">
+<pb n="51"/>
+<head><hi rend="italic">XXI. Ista sunt adiectiva que conveniunt romano principi</hi></head>
+<p n="1">
+“Serenissimus”, “xristianissimus”, “invictissimus”, “excellentissimus”, “gloriosissimus” et “semper augustus” et similia.</p>
+</div>
+<div type="capitulum" n="XXII">
+<head><hi rend="italic">XXII. Adiectiva que conveniunt prelatis</hi></head>
+<p n="1">
+“Venerabilis”, “reverendus”, “inclitus”, “almus”, “clemens”, “pius”, “iustus”, “prudens”, “honestus” et similia.</p>
+</div>
+<div type="capitulum" n="XXIII">
+<head><hi rend="italic">XXIII. Adiectiva regalia</hi></head>
+<p n="1">
+“Illustris”, “excelsus”, “sublimis”, “magnificus”, “gloriosus” et similia.</p>
+</div>
+<div type="capitulum" n="XXIV">
+<head><hi rend="italic">XXIV. Adiectiva que conveniunt militibus</hi></head>
+<p n="1">
+“Nobilis”, “prudens”, “egregius”, “gloriosus”, “strenuus”, “potens”, “famosus” et similia.</p>
+</div>
+<div type="capitulum" n="XXV">
+<head><hi rend="italic">XXV. Adiectiva dominarum</hi></head>
+<p n="1">
+“Nobilis” et “sapiens” vel “nobilissima” et “sapientissima”, “formosissima”, “speciosissima”, “prestantissima”,<pb n="52"/> “splendidissima”, “dulcissima”, “dilectissima”, “ami&lt;cissima&gt;” et similia.</p>
+</div>
+<div type="capitulum" n="XXVI">
+<head><hi rend="italic">XXVI. Adiectiva amicorum</hi></head>
+<p n="1">
+<pb edRef="#E" n="72r"/> &lt;†&gt; “honorabilis”, “dilectus”, “precipuus”, “carus”, “intimus”, “sincerus” et similia.</p>
+</div>
+<div type="capitulum" n="XXVII">
+<head><hi rend="italic">XXVII. Adiectiva sapientum</hi></head>
+<p n="1">
+“Sapiens”, “eloquens”, “facundus”, “probus”, “providus” vel “discretus”, “laudandus”, “honorandus”, “commendandus”, “benignus” et similia.</p>
+</div>
+<div type="capitulum" n="XXVIII">
+<head><hi rend="italic">XXVIII. Adiectiva amicorum vel subditorum</hi><note type="apparato">subditorum: de subditum <hi rend="italic">E</hi></note></head>
+<p n="1">
+“Humilis”, “fidelis”, “subditus”, “probus”, “suppositus”, “conservus”, “famulus”, “devotus”.</p>
+</div>
+<div type="capitulum" n="XXIX">
+<head><hi rend="italic">XXIX. Adverbia que pertineant ad laudem</hi></head>
+<p n="1">
+“Laudabiliter”, “commendabiliter”, “delectabiliter”, “decenter”, “provide”, “discrete”, “secure”, “honeste”.</p>
+</div>
+<div type="capitulum" n="XXX">
+<pb n="53"/>
+<head><hi rend="italic">XXX. Adverbia que pertineant ad largitatem</hi></head>
+<p n="1">
+“Habundanter”, “largiflue”, “copiose”, “gratenter”, “iocundanter”, “epulanter”<note type="apparato">epulanter: <hi rend="italic">apax, lectio incerta</hi></note> “gaudenter” vel similia.</p>
+</div>
+<div type="capitulum" n="XXXI">
+<head><hi rend="italic">XXXI. Adverbia que pertinent ad iniusticiam</hi><note type="apparato">iniusticiam: iusticiam <hi rend="italic">E</hi></note> <hi rend="italic">et malivolenciam</hi></head>
+<p n="1">
+&lt;†&gt; “fraudolenter”, “false”</p>
+</div>
+<div type="capitulum" n="XXXII">
+<head><hi rend="italic">XXXII. Adverbia ad expetensiva veritatis</hi></head>
+<p n="1">
+&lt;†&gt; “aperte”, “manifeste” et similia</p>
+</div>
+<div type="capitulum" n="XXXIII">
+<head><hi rend="italic">XXXIII. Adverbia laudis et benivolencie</hi></head>
+<p n="1">
+“Honorifice”, “magnifice”, “gratissime”, &lt;†&gt;</p>
+</div>
+<div type="capitulum" n="XXXIV">
+<head><hi rend="italic">XXXIV. Adverbia viatoris et festinationis</hi></head>
+<p n="1">
+“Statim”, “illico”, “continuo”, “presentialiter”, “protelanter”<note type="apparato">protelanter: <hi rend="italic">lectio incerta</hi></note>, “celeriter”, et similia.</p>
+</div>
+<div type="capitulum" n="XXXV">
+<head><hi rend="italic">XXXV. Ista adverbia subiectionis et devote instancie</hi></head>
+<p n="1">
+&lt;†&gt; “Suppliciter“, “humiliter“, “reverenter”, &lt;†&gt; “instantissime“, “affectuosissime” et similia.</p>
+</div>
+<div type="capitulum" n="XXXVI">
+<pb n="54"/>
+<head><hi rend="italic">XXXVI. Verba</hi><note type="apparato">Verba: Adverbia <hi rend="italic">E</hi></note> <hi rend="italic">deprecativa et habentia inter amicos et equales personas</hi></head>
+<p n="1">
+“Rogo“, “rogito“, “precor“, “deprecor“, “exoro“, “flagito“, deposco“, “supplico”, “commendo” et similia.</p>
+</div>
+<div type="capitulum" n="XXXVII">
+<head><hi rend="italic">XXXVII. Verba maiorum ad minores et habentia locum non solum inter clericos</hi><note type="apparato">clericos: clerico <hi rend="italic">E</hi></note> <hi rend="italic">sed etiam inter prelatos</hi></head>
+<p n="1">
+“Mando”, “demando”, “precipio”, “inungo”, “iubeo”, “impero”, et similia</p>
+</div>
+<div type="capitulum" n="XXXVIII">
+<pb edRef="#E" n="72v"/><head><hi rend="italic">XXXVIII. Verba amicabilia et obligatoria pro se et pro aliis</hi></head>
+<p n="1">
+“Intercedo”, “intervenio”, “interpono”, “fidei iubeo”, “satis do”, “spondeo”, “promitto”, “polliceor”, “obligo” et similia.</p>
+</div>
+<div type="capitulum" n="XXXIX">
+<head><hi rend="italic">XXXIX. Verba novitatis et insinuationis</hi></head>
+<p n="1">
+“Nuntio”, “annuntio”, “denuntio”, “significo”, “insinuo”, “illucido”, “aperio”<note type="apparato">aperio: apio E</note>, “declaro”, “manifesto” et similia.</p>
+</div>
+<div type="capitulum" n="XL">
+<head><hi rend="italic">XL. Verba</hi><note type="apparato">Verba: Ger <hi rend="italic">add. et delet. E</hi></note> <hi rend="italic">leticie et exultationis</hi></head>
+<p n="1">
+“Gaudeo”, “exulto”, “iubilo”, “tripudio”, “letor”, “iocundor”, “glorior”, “gratulor”.</p>
+</div>
+<div type="capitulum" n="XLI">
+<pb n="55"/>
+<head><hi rend="italic">XLI. Verba libere voluntatis</hi></head>
+<p n="1">
+“Dignemini”, “velitis”, “dignetur”, “placeat”, “libeat”, “ad beneplacita veniat”, “descendat”, “derivetur”, “procedat” et similia.</p>
+</div>
+<div type="capitulum" n="XLII">
+<head><hi rend="italic">XLII. Verba contrarie voluntatis</hi></head>
+<p n="1">
+“Renuo”, “respuo”, “resisto”, “refuto”, “repugno”, “renuntio”, “obnuo”, “oppono”, “contradico” et similia.</p>
+</div>
+<div type="appendix" n="App1">
+<pb n="57"/>
+<head>Appendix 1</head>
+<ab type="head"><hi rend="italic">&lt;De casibus&gt;</hi></ab>
+<p n="1">
+<hi rend="italic">Clare sit in tractatibus asignatum perfecte quot modis et quibus omnis casus possit regi, tamen in presenti opusculo dei gratia ministrante brevius demonstrabo.</hi></p>
+<ab type="head"><hi rend="italic">&lt;De nominativo&gt;</hi></ab>
+<p n="2">
+Primo de nominativo, postea de obliquis per ordinem, sicut mihi melius videbitur expedire, quod talis est regula de nominativo et de obliquis.</p>
+<p n="3">
+Nominativus enim regitur a verbo unionis, scilicet ex vi copule verbalis, ut “Iohannes est bonus”.</p>
+<ab type="head"><hi rend="italic">De genitivo</hi></ab>
+<p n="4">
+Genitivus vero regi &lt;potest&gt; iiii modis: ex natura possessionis, ut “huius caput, eius sors”; ex vi accidentis,<pb n="58"/> ut “equus albi coloris”; ex verbi virtute, ut “tui<note type="apparato">tui: te <hi rend="italic">E</hi></note> miseror”; ex vi cause materialis ab duobus modis: a nomine ut “dives auri”, a verbo ut “redarguo &lt;†&gt;”.</p>
+<ab type="head"><hi rend="italic">De dativo</hi></ab>
+<p n="5">
+Dativus regi &lt;potest&gt; iii modis: ex vi aquisitionis et his duobus modis. A nomine, ut “non est<note type="apparato">non est: <hi rend="italic">lectio incerta</hi></note> bonus tibi”, a verbo ut “do tibi equum”; ex natura conditionis ut “hoc dico tibi”; ex vi relativi reflectus ut “sim pater tibi” †.</p>
+<ab type="head"><hi rend="italic">De accusativo</hi></ab>
+<p n="6">
+Accusativus regi &lt;potest&gt; quattuor modis: per similitudinem ut “sicut bonam animam”; ex vi copule infiniti<note type="apparato">infiniti: infinite <hi rend="italic">E</hi></note>, ut “nequeo me amare sed verum est me amari”<note type="apparato">sed...amari: <hi rend="italic">add. in marg. inf. E</hi></note>; ex vi inquisitionis ut “hoc velitis, decet me”. Ex natura funtionis et hec duobus modis: a verbo, ut “avertere”, a prepositione ut “vado ad urbem”.</p>
+<ab type="head"><hi rend="italic">&lt;De vocativo&gt;</hi></ab>
+<p n="7">
+Vocativus vero regi &lt;potest&gt; solum assoluto punctu.</p>
+<ab type="head"><hi rend="italic">De ablativo</hi></ab>
+<p n="8">
+Ablativus regitur VII modis. Ex vi accidentis, ut <pb edRef="#E" n="73r"/> “equus albo colore currit”; ex vi cause formalis et hoc <pb n="59"/>duobus modis: a nomine ut “equus albo colore currit”, a verbo ut “diligo te puro corde”. Ex vi comparationis ut “sum maior te uno pede”; ex vi determinationis excessus transitive et hoc duobus modis: cum propositione ut “amor a te”; sine prepositione ut “careo pane”; ex vi cause materialis ut “isti pugnant ferro”; ex vi cause finalis ut “ieiunio causa abendi<note type="apparato">abendi: abedi <hi rend="italic">E</hi></note> vitam eternam”; ex vi cause efficientis ut “scientia crescit studio”, vel “profiteor te mercede”.</p>
+</div>
+<div type="appendix" n="App2">
+<head>Appendix 2</head>
+<ab type="head"><hi rend="italic">&lt;Dictamina&gt;</hi></ab>
+<p n="1">
+<hi rend="italic">Sc</hi>ientes quod nihil nobis gratius opperari<note type="apparato">operari: opperari <hi rend="italic">E</hi></note> possetis et unde nobis gratia fortius teneremur.</p>
+<p n="2">
+<hi rend="italic">Sc</hi>ientes quod nihil possetis nobis gratius, nihil carius, [nihil avarius] operasti<note type="apparato">operasti: operari <hi rend="italic">E</hi></note>.</p>
+<pb n="60"/>
+<p n="3">
+<hi rend="italic">Sc</hi>ientes quod nihil avarius, nihil<note type="apparato">nihil: <hi rend="italic">bis scripsit in marg. dx. E</hi></note> gravius posset exixstere †nad...† cordi mei<note type="apparato">mei: meus <hi rend="italic">E</hi></note>...</p>
+<p n="4">
+<hi rend="italic">Sc</hi>ientes quod nihil possit accidere gravius et unde fortius moveretur...</p>
+<p n="5">
+<hi rend="italic">Qu</hi>idquid autem sibi feceritis nostre persone factum et numquam alii reputetis...</p>
+<p n="6">
+<hi rend="italic">Nam</hi> quidquid feceritis erga eum nobis reputabimus ante factum...</p>
+<p n="7">
+<hi rend="italic">...Vel</hi> obligeremur vobis semper ad merita gratiarum.</p>
+<p n="8">
+<hi rend="italic">... Vel</hi> precibus vestris semper assurgere teneamur.</p>
+<p n="9">
+<hi rend="italic">... Vel</hi> rogatibus unde semper ad iudices asurgamus.</p>
+<p n="10">
+<hi rend="italic">... Vel</hi> teneamur vobis, nostris temporibus, ad<note type="apparato">ad: a <hi rend="italic">E</hi></note> maiora.</p>
+<p n="11">
+<hi rend="italic">... Vel</hi> nos obligetis ad vestra servitia debitores...</p>
+<p n="12">
+<hi rend="italic">... Vel</hi> nos ad<note type="apparato">ad: a <hi rend="italic">E</hi></note> beneplacita vestra quasi ex debito provocetis.</p>
+<p n="13">
+<hi rend="italic">...Ut</hi> vestra precamina sibi sentiant fructuosa.</p>
+<p n="14">
+<hi rend="italic">... Vel</hi> afectum quem erga nos gratum mea<note type="apparato">mea: meo <hi rend="italic">E</hi></note> dicant opera per effectum.</p>
+<p n="15">
+<hi rend="italic">... Vel</hi> ex hoc dilectio mutua conserveretur illesa, immo<note type="apparato">immo: <hi rend="italic">lectura incerta E</hi></note> amicabili satisfactione grandescat.</p>
+<p n="16">
+<hi rend="italic">... Vel</hi> dilectio, que semper inter nos viguit, ex hoc undique amplietur.</p>
+<p n="17">
+<hi rend="italic">...Ne</hi> aliquid agere nihil amicabile compleatur.</p>
+<p n="18">
+<hi rend="italic">...Ne</hi> licet invitos nos ad vestrorum offensionem civium provocetis.</p>
+<p n="19">
+<hi rend="italic">...Ne</hi> cives nostri de merito conquerantur.</p>
+<pb n="61"/>
+<p n="20">
+<hi rend="italic">...Ne</hi> disimilibus certe ad similia procedamus.</p>
+<p n="21">
+<hi rend="italic">...Ne</hi> de persona vestra detur occasio querelanti.</p>
+<p n="22">
+<hi rend="italic">...Ne</hi> cogitatur ideo denuo replicare querela.</p>
+<p n="23">
+<hi rend="italic">...Ne</hi> videamini nostrorum precaminum contentores.</p>
+<p n="24">
+<hi rend="italic">...Ne</hi> inter nos gratiandos<note type="apparato">gratiandos: gratiandis <hi rend="italic">E</hi></note>, dilecte, aliqua ratione pavescat.</p>
+<p n="25">
+<hi rend="italic">... Ne</hi> magna potentia vestra nostra parvipendere videatur.</p>
+<p n="26">
+<hi rend="italic">...Ne</hi> sintilla tali igne ullatenus inflametur.<pb edRef="#E" n="73v"/></p>
+<p n="27">
+<hi rend="italic">...Vel</hi> in hoc merito tuam prudentiam commendamus...</p>
+<p n="28">
+<hi rend="italic">... Vel</hi> ex hoc tua fidelis devotio nobis fidelior inotescat...</p>
+<p n="29">
+<hi rend="italic">... Vel</hi> fide qua incredules<note type="apparato">incredules: increduli <hi rend="italic">E, sed lectura incerta</hi></note> experimento probabili cognoscamus...</p>
+<p n="30">
+<hi rend="italic">... Vel</hi> in voluntatibus tuis nos securissime expletare<note type="apparato">expletare: <hi rend="italic">lectura incerta</hi></note>...</p>
+<p n="31">
+... <hi rend="italic">Vel</hi> inter alios dilectos nostros ††</p>
+<p n="32">
+... <hi rend="italic">Vel</hi> † tue semper nostra<note type="apparato">nostra: <hi rend="italic">lectura incerta</hi></note> parvitas †</p>
+<p n="33">
+<hi rend="italic">... Vel</hi> misericordia Dei merito conservata † semper obsequiis innotescat.</p>
+<p n="34">
+<hi rend="italic">... Vel</hi> me vestre dominationi subiectum de subduco menditiis<note type="apparato">menditis, <hi rend="italic">sed lectura incerta E</hi></note> an servitiis...</p>
+<p n="35">
+<hi rend="italic">... Vel</hi> penes<note type="apparato">penes: <hi rend="italic">lectura incerta E</hi></note> &lt;ae&gt;gritudinem vestram suplicationis mee precamina novum &lt;eff&gt;ectum...</p>
+<pb n="62"/>
+<p n="36">
+<hi rend="italic">... Vel</hi> quod me gratiam nunc diligitis, preces contemni<note type="apparato">contemni: contentui <hi rend="italic">E</hi></note> non audeatis<note type="apparato">audeatis: audatis <hi rend="italic">E, sed lectura incerta</hi></note>...</p>
+<p n="37">
+<hi rend="italic">... Vel</hi> penes ded&lt;ition&gt;em vestram merito gaudeam exauditus...</p>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
