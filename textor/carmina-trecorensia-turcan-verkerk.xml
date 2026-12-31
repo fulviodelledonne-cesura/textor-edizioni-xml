@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Carmina Trecorensia</title>
+    <author>Anonimo</author>
+    <editor>Anne-Marie Turcan-Verkerk</editor>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-31">Generato da Textor 3.0.2 il 2026-12-31</date>
+    <idno type="URI">https://www.cesura.info/textor/carmina-trecorensia-turcan-verkerk</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <listWit>
+     <witness xml:id="cod" n="cod." type="ms">Paris, Bibliothèque nationale de France, nouv. acq. lat. 426 (inizio del sec. XIV), 21 ff.: Formulario di Tréguier, 157 pezzi; M1 e M2 sono le due mani distinte dall’editrice</witness>
+    </listWit>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese, a cura di Anne-Marie Turcan-Verkerk. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="prigent1923">R. Prigent, «Le Formulaire de Tréguier», Mémoires de la Société d’Histoire et d’Archéologie de Bretagne, 4, 2 (1923), pp. 275-413 (edizione pp. 321-401).</bibl>
+   <bibl xml:id="turcan1994">Anne-Marie Turcan-Verkerk, «Le Formulaire de Tréguier revisité. Les Carmina Trecorensia et l’ars dictaminis», Archivum Latinitatis Medii Aevi, 52 (1994), pp. 205-252 (edizione alle pp. 212-226 e 250-252).</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-nota-al-testo" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Nota al testo</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="nota-al-testo-testo"><head>Il testo</head>
+<p>Si riproducono i testi latini editi da Anne-Marie Turcan-Verkerk (<ref target="#turcan1994">Turcan-Verkerk 1994</ref>) dal <hi rend="italic">Formulario di Tréguier</hi>, raccolta di modelli epistolari compilata in Bretagna verso il 1320 e conservata nel solo codice Paris, Bibliothèque nationale de France, nouv. acq. lat. 426. Sono le «pièces d’imagination» del formulario: i tre componimenti ritmici 151, 153 e 155, che l’editrice ricostruisce in versi sulla base della punteggiatura del codice (copiati di seguito come prosa, erano stati stampati come prosa da R. Prigent nel 1923), e i testi 152, 154, 156 e 157, che l’articolo dà in appendice come trascrizioni, con le barre oblique che segnano le possibili cesure e gli accenti che segnano il <hi rend="italic">cursus velox</hi>.</p>
+<p>L’ordine è quello dell’articolo (151, 153, 155, poi l’appendice). Si conservano la grafia del codice, la punteggiatura che l’editrice riproduce dal manoscritto (punti, <hi rend="italic">punctus elevatus</hi>, trattini di fine verso), le parentesi quadre e i <hi rend="italic">[sic]</hi>; la cesura dei versi, che la stampa segna con uno spazio, è codificata con <hi rend="italic">milestone unit="caesura"</hi>. Non si riproducono l’introduzione e lo studio, le traduzioni francesi, le note di commento, le indicazioni metriche tra parentesi (8p, hex. dact. ecc.) e, nella pièce 153, la seconda disposizione dei versi «O Glœgena comede…» proposta in alternativa in corpo minore.</p></div>
+<div xml:id="nota-al-testo-apparato"><head>Apparato</head>
+<p>Le note dell’apparato (lettere a-k nella pièce 153, a nella pièce 155) sono collegate alla parola a cui rinviano. Vi si aggiungono, come note d’apparato, le poche note numerate dell’articolo che riguardano il testo e non il commento: la mano della nota iniziale della pièce 151 (n. 21), l’aggiunta di <hi rend="italic">semper</hi> (n. 43), e nell’appendice le correzioni e le aggiunte del copista e il confronto con Prigent (nn. 151, 155, 163, 165, 166, 167), riportate per la sola parte testuale.</p></div>
+<div xml:id="nota-al-testo-pagine"><head>Pagine e fonte</head>
+<p>Sono segnati i numeri di pagina della rivista (213-226, 251-252) e la carta 11 del codice indicata dall’editrice nella pièce 152. Il testo è stato ricavato dallo strato OCR del PDF (OmniPage), poco affidabile in questi passi, ed è stato interamente riletto e corretto sulle immagini delle pagine.</p></div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="carmina">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="carmen" n="151"><head>Pièce 151, f. 5<hi rend="sup">v</hi></head>
+<pb n="213"/>
+<ab type="head">f. 5<hi rend="sup">v</hi>: nota vituperatio ciencie testis est ignorancie<note type="apparato">Cette note, encadrée maladroitement, est de M1.</note></ab>
+<lg type="strophe" n="1a">
+<l n="1">[C]leri universitas</l>
+<l n="2">solve laudes debitas</l>
+<l n="3">beato ioanni.</l>
+</lg>
+<lg type="strophe" n="1b">
+<l n="4">vt per eum sicita <hi rend="italic">[sic]</hi></l>
+<l n="5">ceset et umiditas</l>
+<l n="6">asit bonis anni.</l>
+</lg>
+<lg type="strophe" n="2a">
+<l n="7">gaude cleri concio</l>
+<l n="8">letare cum gaudio</l>
+<l n="9">ioannem implora.</l>
+</lg>
+<lg type="strophe" n="2b">
+<l n="10">ut eius subsidio</l>
+<l n="11">estuum et fusio</l>
+<l n="12">ceset absque mora.</l>
+</lg>
+<lg type="strophe" n="3a">
+<l n="13">ioannis nativitas</l>
+<l n="14">per sortes esibitas</l>
+<l n="15">claruit preclare :</l>
+</lg>
+<lg type="strophe" n="3b">
+<l n="16">cui laudes debitas</l>
+<l n="17">populi immensitas</l>
+<l n="18">debet decantare :·</l>
+</lg>
+<lg type="strophe" n="4a">
+<l n="19">dum iuventa floruit</l>
+<l n="20">maculari respuit</l>
+<l n="21">vaniloquo felle;:</l>
+</lg>
+<lg type="strophe" n="4b">
+<l n="22">hic heremum coluit</l>
+<l n="23">et pro pastu habuit</l>
+<l n="24">locustas cum melle;·</l>
+</lg>
+<lg type="strophe" n="5a">
+<l n="25">vitam ducens asperam</l>
+<l n="26">docuit ad literam</l>
+<l n="27">huunc quem baptizavit ∴</l>
+</lg>
+<lg type="strophe" n="5b">
+<l n="28">vestem gerens bigeram</l>
+<l n="29">nec vinum nec ciceram</l>
+<l n="30">nec mulsum potavit ∴</l>
+</lg>
+<lg type="strophe" n="6a">
+<l n="31">mondo volens subici</l>
+<l n="32">nominis angelici</l>
+<l n="33">voce nominatur ::</l>
+<pb n="214"/>
+</lg>
+<lg type="strophe" n="6b">
+<l n="34">carne spernens infici</l>
+<l n="35">laurea centuplici</l>
+<l n="36">celo laureatur ::</l>
+</lg>
+<lg type="strophe" n="7a">
+<l n="37">lux lucerne previa</l>
+<l n="38">hos hestus abrevia</l>
+<l n="39">pulsa livione :·</l>
+</lg>
+<lg type="strophe" n="7b">
+<l n="40">hac in celi curia</l>
+<l n="41">ubi pax et gloria</l>
+<l n="42">nos tecum repone...</l>
+</lg>
+</div>
+<div type="carmen" n="153"><head>Pièce 153, f. 12<hi rend="sup">v</hi></head>
+<pb n="216"/>
+<lg>
+<l n="1">Sue spei, <milestone unit="caesura"/> cordis dimidio,</l>
+<l n="2">cum qua vivit <milestone unit="caesura"/> in<note type="apparato">in] <hi rend="italic">om.</hi> Prigent</note> magno gaudio</l>
+<l n="3">et sine qua <milestone unit="caesura"/> repletur tedio,</l>
+<pb n="217"/>
+<l n="4">sue sponse, <milestone unit="caesura"/> Glœguene nomine,</l>
+<l n="5">super omnes <milestone unit="caesura"/> decenti femine,</l>
+<l n="6">nisi viro <milestone unit="caesura"/> cognite nemine,</l>
+</lg>
+<lg>
+<l n="7">carnaliter nec corrupte</l>
+<l n="8">•preparo nunc nupte <milestone unit="caesura"/> velamina mollia sub te•</l>
+</lg>
+<lg>
+<l n="9">Ogerus vir suus fidisimus mandat « ave »</l>
+<l n="10">et sibi quod querat prandia iusa, « fave »•</l>
+</lg>
+<lg>
+<l n="11">O Glœgena, <milestone unit="caesura"/> me mihi carior,</l>
+<l n="12">condam pulcra, <milestone unit="caesura"/> sed modo pulcrior,</l>
+<l n="13">omni lacte <milestone unit="caesura"/> mihi suavior,</l>
+<pb n="218"/>
+<l n="14">et melle quolibet <milestone unit="caesura"/> et favo dulcior,</l>
+</lg>
+<lg>
+<l n="15">-si mihi feceris <milestone unit="caesura"/> que sint<note type="apparato">sint] <hi rend="italic">sunt</hi> Prigent. Cf. n° 157 : <hi rend="italic">sint</hi> est copié en toutes lettres dans la même expression</note> grata•</l>
+</lg>
+<lg>
+<l n="16">Nunc te rogo <milestone unit="caesura"/> prece dulciflua</l>
+<l n="17">quod non queras <milestone unit="caesura"/> mihi que nocua,</l>
+<l n="18">sed dulcia queque <milestone unit="caesura"/> atque<note type="apparato">atque] <hi rend="italic">ac</hi> Prigent</note> proficua</l>
+</lg>
+<lg>
+<l n="19">guloso carniprivio•</l>
+</lg>
+<lg>
+<l n="20">Queras lardum <milestone unit="caesura"/> tu cum sinapio</l>
+<l n="21">et olera, <milestone unit="caesura"/> poros cum brodio,</l>
+<l n="22">fabas frasos<note type="apparato">frasos] sic cod. : <hi rend="italic">frasas</hi> corr. Prigent</note> <milestone unit="caesura"/> cum molli fongio,</l>
+</lg>
+<lg>
+<l n="23">ova frixa <milestone unit="caesura"/> et carnes eduli</l>
+<l n="24">cum laganis, <milestone unit="caesura"/> et aquam rivuli</l>
+</lg>
+<lg>
+<l n="25">quam potemus <milestone unit="caesura"/> omnes pro Bromio;</l>
+<l n="26">tibi vero <milestone unit="caesura"/> dabo pro premio,</l>
+<l n="27">si sic ages <milestone unit="caesura"/> prout precipio,</l>
+<l n="28">hunc morsellum <milestone unit="caesura"/> de lardo proprio,</l>
+<l n="29">tinctum salsa <milestone unit="caesura"/> quam feci gremio,</l>
+<pb n="219"/>
+<l n="30">in scutella <milestone unit="caesura"/> et non mortario,</l>
+<l n="31">cum cutelli <milestone unit="caesura"/> nostri manubrio<note type="apparato">manubrio] <hi rend="italic">manubero</hi> Prigent</note>•</l>
+</lg>
+<lg>
+<l n="32">O Glœgena, <milestone unit="caesura"/> surge velociter,</l>
+<l n="33">pone mensam, <milestone unit="caesura"/> comede obiter,</l>
+<l n="34">pro candela <milestone unit="caesura"/> faciem<note type="apparato">faciem] sic cod.</note> leniter</l>
+</lg>
+<lg>
+<l n="35">tibi ignem, <milestone unit="caesura"/> et ofas faciem<note type="apparato">faciem] sic cod.</note>,</l>
+<l n="36">et comede [semper]<note type="apparato">semper] add. M1.</note>; <milestone unit="caesura"/> nonquam deficiam,</l>
+<l n="37">nisi venter <milestone unit="caesura"/> hic superficiam</l>
+</lg>
+<lg>
+<l n="38">tangat terre</l>
+<l n="39">•et ventris serre <milestone unit="caesura"/> non possint pondera ferre•</l>
+</lg>
+<lg>
+<l n="40">O Glœgena <milestone unit="caesura"/> comede•</l>
+<l n="41">comede ! Quit comedis</l>
+</lg>
+<lg>
+<l n="42">Lardum ? Non• sed <milestone unit="caesura"/> credo stercus canis.</l>
+<l n="43">Quit fers insanis ? Non stercus, sed bona sanis<note type="apparato">sanis] sic cod. : <hi rend="italic">satis</hi> Prigent</note>•</l>
+</lg>
+<lg>
+<l n="44">O Glœgena, <milestone unit="caesura"/> heu ! ventrem doleo !</l>
+<l n="45">Quare ?</l>
+</lg>
+<lg>
+<l n="46">Quia lardum <milestone unit="caesura"/> edendo<note type="apparato">edendo] <hi rend="italic">ededo</hi> cod. : <hi rend="italic">edere</hi> Prigent</note> nequeo.</l>
+<pb n="220"/>
+</lg>
+<lg>
+<l n="47">Exi foras ! <milestone unit="caesura"/> <hi rend="italic">para memparium</hi><note type="apparato">para memparium] <hi rend="italic">pamemp(ar)ium</hi> cod. : <hi rend="italic">om.</hi> Prigent</note>,</l>
+<l n="48">ne tu fedes <milestone unit="caesura"/> uxoris gremium.</l>
+<l n="49">Absorbisti <milestone unit="caesura"/> tu nimis brodium.</l>
+</lg>
+<lg>
+<l n="50">Non hec causa fuit• <milestone unit="caesura"/> Sed credo nimium</l>
+<l n="51">fabas frasas edi <milestone unit="caesura"/> unde hoc vicium</l>
+</lg>
+<lg>
+<l n="52">soror cara</l>
+<l n="53">nunc mihi strata para <milestone unit="caesura"/> nam<note type="apparato">nam] sic cod. : <hi rend="italic">ne</hi> Prigent</note> suis utor<note type="apparato">utor] sic cod. <hi rend="italic">utar</hi> corr. Prigent.</note> ara...</l>
+</lg>
+</div>
+<div type="carmen" n="155"><head>Pièce 155, f. 16</head>
+<pb n="224"/>
+<lg type="strophe" n="1">
+<l n="1">Scolarium omnium <milestone unit="caesura"/> universitati</l>
+<l n="2">scolas excercencium <milestone unit="caesura"/> ville montis lati</l>
+<l n="3">.G. eorum intimus <milestone unit="caesura"/> doctor dat beati.</l>
+<l n="4">numinis obsequium <milestone unit="caesura"/> gratum unitati.</l>
+<l n="5">Iusa paterna pati <milestone unit="caesura"/> memores estote parati.</l>
+</lg>
+<lg type="strophe" n="2">
+<l n="6">O scolares seduli <milestone unit="caesura"/> Ihoannis in festo :</l>
+<l n="7">Estote vos singuli <milestone unit="caesura"/> parati et presto :</l>
+<pb n="225"/>
+<l n="8">doctori casiduli <milestone unit="caesura"/> caseos quos gesto:</l>
+<l n="9">deferre / manipuli <milestone unit="caesura"/> sint pleni- adesto :</l>
+<l n="10">caseus et cepe quos glisco <milestone unit="caesura"/> corde modesto.</l>
+</lg>
+<lg type="strophe" n="3">
+<l n="11">Deferatis pariter <milestone unit="caesura"/> ova et butirum.</l>
+<l n="12">omnes unanimiter <milestone unit="caesura"/> ut supra papirum-</l>
+<l n="13">sedeatis leviter <milestone unit="caesura"/> edentes in girum-</l>
+<l n="14">formellas teneras et vinum <milestone unit="caesura"/> post ea mirum-</l>
+</lg>
+<lg type="strophe" n="4">
+<l n="15">Qui formellas largius <milestone unit="caesura"/> det suo doctori.</l>
+<l n="16">hic erit egregius <milestone unit="caesura"/> rector vestri chori.</l>
+<l n="17">et vocetur « filius <milestone unit="caesura"/> meus es<note type="apparato">es] <hi rend="italic">est</hi> Prigent.</note> tu ». ori.</l>
+<l n="18">huius dentur amplius <milestone unit="caesura"/> laudes summi fori-</l>
+<l n="19">Fata Core miseri <milestone unit="caesura"/> parere monent meliori-</l>
+<pb n="226"/>
+</lg>
+<lg type="strophe" n="5">
+<l n="20">Ergo puer propera <milestone unit="caesura"/> deferre magistro.</l>
+<l n="21">butirum cum formella <milestone unit="caesura"/> tenera aut Istro-</l>
+<l n="22">mergeris. ni federa <milestone unit="caesura"/> serves et capistro-</l>
+<l n="23">ligeris ni supera. <milestone unit="caesura"/> crucieris sistro-</l>
+<l n="24">Invenies aliquit quod te vitare / magistro-</l>
+</lg>
+<lg type="strophe" n="6">
+<l n="25">Caseos si dederis <milestone unit="caesura"/> abebis cerasa-</l>
+<l n="26">et non verberaberis <milestone unit="caesura"/> licet in hac casa-</l>
+<l n="27">strepitum tu feceris <milestone unit="caesura"/> et fregeris vasa-</l>
+<l n="28">vitri. coronaberis <milestone unit="caesura"/> sub corona rasa-</l>
+<l n="29">Est nimis exosa mulier que vendit omasa...</l>
+</lg>
+<ab type="head"><hi rend="italic">hec sunt dictamina et c[etera]</hi></ab>
+</div>
+<div type="carmen" n="152"><head>Pièce 152, f. 10<hi rend="sup">v</hi></head>
+<pb n="251"/>
+<p n="1">Aquiloni fratrum sevisimo / pulsanti flatu nubila / sub vertenti montibus robora / équora conkasánti<note type="apparato">Corr. de la même main : <hi rend="italic">concasanti</hi>.</note> / et orbem tremoribus horidis nives in gandine <hi rend="italic">[sic]</hi> induranti / — quercus prunus et corulus / pomus pirus et cerasus / esculus et sambucus / prinnus cinus bodegares / iuniperus cornus alnus / laurus populus holeaster / cetere que arbores que terra radicibus in figuntur querimoniam lácrimis defluéntem / seve vente boreas horide / cuius flatu defluunt folia / audi preces nostras cum lacrimis / parce nobis parce iam foliis / ne<note type="apparato">Ce mot est ajouté, de la même main.</note> nostri ramusculi foliis / denudentur quibus avicule / que nituntur pennis in ae<pb edRef="#cod" n="11"/>re / nidificare p[ó]terunt et garíre / ne reprimat citaram vocis amorifere filomena cetere que avicule ni flatus tui horidi et frigore intollerabili congelate garitum dulcisonum deserant horida ieme in urgente aliter dete fratrum sevisimo conqueremur ad amorem iúdicem latinórum</p>
+</div>
+<div type="carmen" n="154"><head>Pièce 154, f. 13<hi rend="sup">v</hi></head>
+<p n="1">universis pennatis avibus que susurro tenui diem preveniunt in aurora diem nitidum lucifero retegente et noctis témpora efugánte – filomena filo manans amoris reflui nocte dieque intenta cantui pro salute citaram vocis amorifere inreprésam . vernalis florum lascivia et arborum turgencium botriones et vitulamina spuria earumdem nos ad laudem in citant cupidinis decantandam qui nos sua gratia revocavit ad sua gaudia de asperitate iemis iam transacta . quare vos et vestrum singulas garritum <hi rend="italic">[sic]</hi> mellifluo móneo et indúco ut unaquaque vestrum cantum incipiens et garitum cum pennis decentisime ordi<pb n="252"/>natis compareat ad conspectum divini cupidinis in suo pallacio amoris viribus picturato ante faciem veneris sue matris karisime residentis ubi flores florent et lilia et nigre viole tincte nigra rubigine<note type="apparato">Rubigine] sic ante corr. <hi rend="italic">ferrugine</hi> post corr.</note> verbenis croceis maritantur ubi flora floret perpetuo ubi omnia arborum génera in serúntur (f ?) ubi nec langor nec senium nec senes nec decrepiti admituntur sed soli iuvenes et ephebi quorum corda amoris glutino non inhercie sénio aligántur ut memores acepti beneficii valeamus per concentus dulcifluos deo nostro cupidini detam grandi merito graciarum reddere acciones sub nemore foliis viréntibus investíto</p>
+</div>
+<div type="carmen" n="156"><head>Pièce 156, f. 20 (M2)</head>
+<p n="1">[i]nstitori peritissimo . foro rerum venalium omnibus venumdipiris preferenti matronarum universitas talis loci prosalute amorem perpetuum totius dote multitúdinis habundántem. cum dies lune ad venerit qui dicitur heri papastus quo matrone egregie iusta vicisitudines temporum et statuta ab antiquis temporibus aquibus iam in stat memoria attenus vobis<note type="apparato">On lit <hi rend="italic">obis</hi>.</note> servata tenentur heris suis largiflue cibis legalibus providere prorecompensatione laudabilis servitii per tocius anni curriculum his inpénsi ut abeamus ferculorum habundanciam quibus refici poterunt nostri heri vos rogamus vobis interim misso nodo <hi rend="italic">[sic]</hi> quod in nostris sumptibus émere non tardétis. oves boves pinguisimos. celi volatilia- pisces maris – lucios et salmones . edos. pullos. anseres et capones. ornices. acias- et perdrices- grues et ardeas – alciones et pares turturum . et pullos teneros. columbarum. nuces. et caseos. poma pira castaneas – ac etiam avellanas. insuper nectaris copiam- et ambrósie largitátem. ob defectum peccunie émere non tardétis. ut ventre herorum nostrorum talibus saginato super femur nostrum atendant potentisime nobis carnale debitum protálibus tribuéntes. vobis vero pro servicio huiusmodi janua secretionis . nostri tálami reserétur</p>
+</div>
+<div type="carmen" n="157"><head>Pièce 157, f. 20 (M2)</head>
+<p n="1">matronarum collegio venerabili talis loci talis venumdipirus in stitor specialis pro salute promt[um] servicium et amoris perpetui firmitat[em] . o. matrone probisime ne vos deseram discurrere perambages certissime cognoscatis omnia vestra mandata a me efectui débito mancipáta parate<note type="apparato">parate] <hi rend="italic">parato</hi> Prigent.</note> in his et inaliis nobis<note type="apparato">nobis] <hi rend="italic">om.</hi> Prigent.</note> fácereque sint gráta.</p>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
