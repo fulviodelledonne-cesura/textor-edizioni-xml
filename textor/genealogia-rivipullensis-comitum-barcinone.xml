@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Genealogia comitum Barcinone</title>
+    <author>Anonymus</author>
+    <editor>Stefano Maria Cingolani</editor>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-31">Generato da Textor 3.0.2 il 2026-12-31</date>
+    <idno type="URI">https://www.cesura.info/textor/genealogia-rivipullensis-comitum-barcinone</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <listWit>
+     <witness xml:id="A" n="A" type="ms">Paris, Bibliothèque nationale de France, Baluze 107, ff. 451r-456v</witness>
+     <witness xml:id="B" n="B" type="ms">Madrid, Biblioteca Nacional, ms. 1609, ff. 1-36</witness>
+     <witness xml:id="C" n="C" type="ms">Madrid, Biblioteca Nacional, ms. 2013, ff. 3r-11v</witness>
+    </listWit>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese, a cura di Stefano Maria Cingolani. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Testo e note d’apparato dall’edizione di S. M. Cingolani (2012), pp. 217-225; testo nativo del PDF. [ ] integrazioni dell’editore. Esclusi studio introduttivo, traduzione e note di commento.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="cingolani2012">Les Gesta Comitum Barchinonensium (versió primitiva), la Brevis historia i altres textos de Ripoll, edició a cura de Stefano Maria Cingolani, València, Universitat de València, 2012 (Monuments d’Història de la Corona d’Aragó, IV).</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-nota-al-testo" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Nota al testo</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="nota-al-testo-testo"><head>Il testo</head>
+<p>Si riproduce la <hi rend="italic">Genealogia comitum Barcinone</hi> (<hi rend="italic">Genealogia rivipullesa dels comtes de Barcelona</hi>) secondo l’edizione di Stefano Maria Cingolani (<ref target="#cingolani2012">Cingolani 2012</ref>), pp. 217-225. Il testo è tramandato da tre copie del Seicento (ABC) di un estratto perduto fatto nel 1600 da Jaume Ramon Vila da «antiquissimi libri» del monastero di Ripoll. Le sezioni [I]-[XXIII] e i paragrafi [II,1], [II,2]… sono quelli della stampa; il preambolo («Genealogia comitum Barcinone. Describere cogitans…») è la sezione 0. La stampa numera due volte [IX]: il secondo [IX] è qui il paragrafo 2 della sezione IX.</p>
+<p>Testimoni (sigle dell’editore): A = Paris, Bibliothèque nationale de France, Baluze 107, ff. 451r-456v; B = Madrid, Biblioteca Nacional, ms. 1609, ff. 1-36; C = Madrid, Biblioteca Nacional, ms. 2013, ff. 3r-11v.</p>
+<p>La grafia è quella dell’edizione; tra quadre [ ] le integrazioni dell’editore. I numerali romani, in maiuscoletto nella stampa, sono in minuscolo. I numeri di pagina della stampa sono segnati nel testo. Il testo è stato estratto dal PDF dell’edizione (testo nativo), senza OCR; alcune maiuscole del carattere Bembo (L, P, B, N), codificate male nel PDF, sono state ricostruite dalla larghezza dei glifi.</p></div>
+<div xml:id="nota-al-testo-apparato"><head>Apparato</head>
+<p>Nell’edizione le varianti dei testimoni e le note di commento stanno nella stessa serie di note a piè di pagina. Si riportano solo le note (o le parti di nota) d’apparato: 41 su 83; le altre, di commento storico, sono omesse con il loro richiamo. Le note conservano il numero della stampa, perciò la numerazione ha lacune. Le note sono in catalano, come nell’edizione.</p></div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="genealogia">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="capitolo" n="0">
+<p n="1"><pb n="217"/>Genealogia<note type="apparato" n="1">B Geneologiam.</note> comitum Barcinone. Describere cogitans a quo primus comes obtinuit dictum<note type="apparato" n="2">A <hi rend="italic">om</hi>.</note> comitatum, deliberavi quodammodo necessarium fore pręmittere quę sequuntur:</p>
+</div>
+<div type="capitolo" n="I">
+<p n="1">Zacharias papa, natione grecus, sedem incipit anno Domini dccxxxxi, et sedit annis decem, mensibus tribus, diebus quindecim. Hic deposuit regem Francorum a regno suo eo quod erat inutilis, et Pipinum, patrem Caroli imperatoris, in eius locum subsituit.</p>
+</div>
+<div type="capitolo" n="II">
+<p n="1">Carolus imperator, pręfati Pipini regis filius, cuius Caroli mater vocabatur Berta, incipit regnare anno Domini dcclvii, Era dccxcvi.<note type="apparato" n="4">A escriu els anys sempre amb lletres, B comença amb números romans pèr passar a xifres àrabes, restitueixo els números romans.</note> Hic Carolus dictus Magnus, anno Domini dcclxxxvi cępit civitatem Gęrundę, vincens in pręlio Machometum regem ipsius civitatis, et dum cępit ipsam civitatem multi viderunt sanguinem pluere, et apparuerunt acies in celo in vestimentis hominum et signo crucis, et apparuit crux ignea in aere supra locum ubi nunc est altare beatę Virginis et propter hoc mutavi sedem, quę tunc erat in ecclesia Sancti Felicis, in loco ubi nunc est.</p>
+<p n="2">Et anno dominicę incarnationis dccci, Era dcccxxxviiii, Ludovicus eius filius abstulit civitatem Barcinonę sarracenis et ędificavit ibidem sedem <pb n="218"/>ad honorem<note type="apparato" n="7">A <hi rend="italic">om</hi>.</note> beatissimę Crucis Christi, eo quod crux ignea apparuerat dicto patri suo, ut prędictum est. Obiit autem dictus Carolus quinto kalendas februarii, anno Dominicę incarnationis dcccxiiii. Regnavit ut Francię rex annis xlvii et mensibus tribus, imperavit annis xiii et mense uno, diebus quatuor.</p>
+</div>
+<div type="capitolo" n="III">
+<p n="1">Ludovicus filius eius successit in regno et concessit civitatem Barcinonę et eius comitatum cuidam Guifredo. Qui Guifredus fuit quidam<note type="apparato" n="9">B quidem.</note> miles de castro seu villa quę vocatur Arrianum, quę sita est in territorio Confluentis, iuxta rivum seu flumen vocatum de la Tet, non procul a monasterio Sancti Michaelis Cuxanensis. Hic igitur miles divitiis, armis et consilio opinatissimus, accepto comitatu, quodam tempore, cum ad videndum legatos regis Francię, cum filio quem susceperat ex uxore sua, qui Guifredus nominatus est cognominatusque Pilosus, Narbonam occurrisset, in seditione militare per barbam a quodam franco tractus, educto gladio, eum qui hoc fecerat<note type="apparato" n="11">A fecit.</note> interimit. Ob quod<note type="apparato" n="12">A Ad quo ad.</note> illico comprehensus, cum ad regem in Franciam duceretur, commota iterum in via seditione, volens<note type="apparato" n="13">A videns.</note> se de sua captione ulcisci, ab his qui eum ducebant<note type="apparato" n="14">A dicebunt.</note> non procul a Podio Sancte Marię interfectus esse narratur, anno Dominicę incarnationis dccclxxii, kalendas decembris, et fuit sepultus in monasterio Sancti Michaelis Cuxanensis.</p>
+<p n="2">Prefatus rex Ludovicus obiit anno Domini dcccxxxvii, regnavit annis viginti tribus.</p>
+<p n="3">Prędictus autem filius eius Guifredus Pilosus, qui cum eo ducebatur, regi Francorum oblatus est, et eidem regi relatum quid de patre ipsius Guifredo accidisset in via. Contristatus itaque rex factum vituperavit et, quia hoc ita facta fuerant, honore Guifredi regi Francorum in proditione posse in posterum venire expositum extitit. Ex<note type="apparato" n="17">A Et.</note> hinc rex pręfatus de comitatu iamdicto quendam Francum nomine Salomonem providit.</p>
+<p n="4">Susceptum siquidem puerum cuidam<note type="apparato" n="19">A <hi rend="italic">om</hi>.</note> comiti, ut fertur, de Flandres ad nutriendum, commendare studiosissime curavit. Cuius comitis filiam, factus adolescens, gravidavit, nullo tamen conscio pręter matrem puellę, quę hoc sagaciter agnovit, agnitumquę pudore magis quam facinoris assensu celavit. Hęsitans <pb n="219"/>igitur mater cuinam posset viro filiam suam tradere, timens etiam ne, si hoc aliquando in notitiam pervenerit, puellę in opprobrium inciderit, hoc tandem consilium adinvenit: prędictum enim puerum ad iusiurandum coegit ut si aliquando, volente Domino, honore paterno, comitatum scilicet Barcinonę, reinduceretur, prędictam puellam in matrimonio sibi copularet. Quo facto, sordidis eum vestibus induit, et sub habitu peregrini cum quadam vetulam ad matrem suam, quę adhuc vidua in viduitate permanebat in Barcinonę territorium, delegavit. Quem mater<note type="apparato" n="20">B matrem.</note> cognoscens, in eo quod in quibusdam insolitis in corpore hominis partibus pilosus erat, unde et Pilosi nomen accepit, convocatis magnatibus ac proceribus totius patrię suę qui patrem eius noverant et ei fideles extiterant, filium suum eis occulte ostendit. Recogitantes illi magnates et optimates quanta fraude et opprobrio pater eius occisus fuerit et iste exhęredatus, pro domino eum susceperunt et ei fidem tamquam domino suo se servaturos iuraverunt. Constituto igitur die, convenerunt omnes simul cum puero in locum ubi Salomonem, natione gallicum, comitem tunc Barcinonę, debere interęsse dedicaverant. Ibique communi consilio, prędictus puer manibus propriis pręfatum comitem, evaginato gladio, coram omnibus interimit, eiusque comitatum a Narbona usque in Hispaniam solus, dum vixit, obtinuit.</p>
+<p n="5">Missis deinde legatis in Galliam, filiam supradicti comitis de Flandres, sicut promiserat, in matrimonium accepit, occurrens illi congruo loco. Et de consilio amicorum puellę actum est ut gratiam et amicitiam regis haberet, et accipiens per manum eius honorem suum, in ipsius curia diutius remansit.</p>
+<p n="6">Cumque adhuc ibi commoraretur,<note type="apparato" n="25">B commorraret, gcb i: commoraret<hi rend="italic">ur</hi>.</note> currit ad eum relatio sarracenos in suam patriam venisse totamque fere simul pervasisse et obtinuisse. Intimans igitur et ipse hoc regi auxilium ab eo ad depellendos sarracenos poposcit. Sed rex, aliis impeditus negociis, pręstare ei auxilium non potuit. Hoc tamen eius postulationi atribuit, ut si a prędictis finibus suis agarenos ipse per se Guifredus et consimilium expellere valeret, Barchinonae honor in eius dominium et totius generis sui in perpetuum deveniret, nam antea nemini per successionem generis idem comitatus dabatur, sed cui et quanto temporis spatio Francorum rex voluisset.</p>
+<p n="7">Congregatis igitur Guifredus hinc inde gallicorum procerum copiis, agarenos ab universis finibus suis expulsos, usque in fines Illerdę expulit totumque<pb n="220"/> prefatum honorem suum, [strenuissime]<note type="apparato" n="29">A re cum (B <hi rend="italic">om</hi>) tenuisset; B tenuisse.</note> recuperatum, in dominium possedit. Ecce quomodo de potestate regali in manum<note type="apparato" n="30">B manu.</note> dicti comitis Guifredi et posterum suorum comitatum Barcinonę devenit.</p>
+<p n="8">Et expulsis a patria sua dictis sarracenis, in honorem Dei monasterium Rivipulli a fundamento ędificavit, anno Dominicę incarnationis dccclxxxviii ipsumque gratiis et donis divitiisque nobilitavit.</p>
+</div>
+<div type="capitolo" n="IV">
+<p n="1">Ipse Guifredus Pilosus ex uxore sua nobilissima, nomine Amatilla, filia comitis de Flandres, ut dictum est, quatuor habuit filios: Radulphum, Guifredum, Mironem et Sunyarium. Prius<note type="apparato" n="34">A Primum.</note> itaque Radulphus fuit monachus Rivipulli et episcopus Urgellensis; Guifredum ve[nen]o<note type="apparato" n="35">ABC vero.</note> interfectus sine filio obiit, et sepultus est in monasterio Rivipulli, Sunyarius fuit primus comes Urgelli. Quorum predictum pater, scilicet Guifredus Pilosus obiit anno Domini dccccxii, tertio idus augusti, erat comes et marchio et sepultus est in monasterio Rivipulli.</p>
+</div>
+<div type="capitolo" n="V">
+<p n="1">Cui successit Miro in comitatu Barcinone et genuit tres filios: Sinofredum, Olibam Cabreta et Mironem; et mortuus est anno Domini dccccxxviiii et sepultus est in monasterio Rivipulli.</p>
+</div>
+<div type="capitolo" n="VI">
+<p n="1">Cui successit in comitatu Barchinonę Seniofredus filius eius primus, et Oliba Cabreta successit patri suo in comitatu Bisilduni et Seritanię, et fuit primus comes horum comitatuum, Miro vero tertius filius supradicti Guifredi Pilosi fuit Gerundensi episcopus et comes, qui apud monasterium Rivipulli sepultus est anno Christi dcccclxxxiiii. Sub quo prędicto Sunyario comite Urgelli fuit secundo dedicatum monasterium Rivipulli, anno Christi dccccxxxv, et mortuus est pręfatus Sunyarius anno dccccl et sepultus est in monasterio Rivipulli.</p>
+</div>
+<div type="capitolo" n="VII">
+<p n="1">Sinofredus vero comes prędictus Barcinone mortuus est sine filio anno Christi dcccclxvii et sepultus est in monasterio Rivipulli. Et eo mortuo sine prole, Borrellus filius prędicti Sunyarii comitis Urgelli successit ei in comitatu Barcinonę, et tradidit comitatum Bisuldunensis et Seritanensis Olibano Cabreta.<pb n="221"/><note type="apparato" n="39">B Olibam Cabretam.</note> Qui ideo Cabreta nominatus est quoniam<note type="apparato" n="40">B quod.</note> cum iratus aliquid loqueretur, uno sepius pede quasi cavare videbatur. Et obiit anno Christi dcccclxxxx et sepultus est in monasterio Rivipulli, relictis tribus filiis, scilicet Bernardo, Olibano et Guifredo, et obiit sub Borrello comite Barcinone.</p>
+</div>
+<div type="capitolo" n="VIII">
+<p n="1">Cui successit in comitatu Bisulduni Bernardus pręfatus, in comitatu vero Seritanię Guifredo. Sub quo Borrello comite Barcinonae dedicatum fuit<note type="apparato" n="42">A est.</note> tertio monasterium Rivipulli, anno Christi dcccclxxvii. Hic Borrellus expulit agarenos<note type="apparato" n="43">B sarrasenos.</note> a civitate Barcinonae et ab aliis eius<note type="apparato" n="44">B suis.</note> finibus, et genuit duos filios: Borrellum et Ermengaudum; obiit vero anno dccccxciii et sepultus est in monasterio Rivipulli.</p>
+</div>
+<div type="capitolo" n="IX">
+<p n="1">Cui successit Raymundus Borrellus eius filius in comitatu Barcinone, in comitatu vero Urgelli successit Hermengaudus filius eius. Dictus vero Raymundus obiit anno Christi mxvii et sepultus est in monasterio Rivipulli, et reliquit filium Berengarium. Et dictus Hermengaudus obiit anno Domini mx et sepultus est in monasterio Rivipulli.</p>
+<p n="2">Dictus vero Berengarius comes Barcinone obiit apud Baltargam bello interfectus,<note type="apparato" n="47">A nam bello interfectus est.</note> anno Domini mxxxv et sepultus est in monasterio Rivipulli, relictis tribus filiis: Raymundo Berengario,<note type="apparato" n="48">A <hi rend="italic">om</hi>.</note> Guilermo<note type="apparato" n="49">A <hi rend="italic">om</hi>.</note> Berengario et Sancio Berengario.</p>
+</div>
+<div type="capitolo" n="X">
+<p n="1">Bernardus vero comes Bisuldunensis Rodanum transmeans in flumine periit, anno Domini mxx, corpus eius in monasterio Rivipulli sepultum est.</p>
+</div>
+<div type="capitolo" n="XI">
+<p n="1">Oliba vero, qui fuit tertius filius supradicti comitis Olibani Cabreta, fuit monachus Rivipulli et abbas, deinde episcopus Vicensis, cui etiam fuit commissum<pb n="222"/> regimen monasterii Sancti Michaelis de Cuxano, sedit in episcopatu annis xxviii, rexit coenobium Rivipulli xxxviii annis et fuit septimus abbas istius<note type="apparato" n="52">A huius.</note> coenobii, sub quo quarto fuit dedicatum istud<note type="apparato" n="53">A <hi rend="italic">om</hi>.</note> monasterium Rivipulli cum plurima episcoporum caterva sub Berengario prędicto comite Barcinonę, anno Christi mxxxii. Hic multa per se bona contulit monasterio et ab aliis plurima<note type="apparato" n="54">B aliis predicto multum.</note> acquisivit. Obiit autem prędictus pater eximius anno Domini mxlvii, maximum huic monasterio relinquens luctum, pro eo videlicet quia hunc locum speciali<note type="apparato" n="55">B speciale.</note> dilexit amore, ecclesiam quę modo<note type="apparato" n="56">A ut modo.</note> est construens, et altare eodem modo construxit auro et argento et preciosis lapidibus nobiliter insignivit.<note type="apparato" n="58">A <hi rend="italic">om</hi>. et preciosis [...] insignivit.</note> Sepultus vero fuit in monasterio Cuxanensi eo quod ibi<note type="apparato" n="59">B ibidem.</note> decessit. Sed fertur quod corpus eius<note type="apparato" n="60">A ipsius.</note> fuit translatum in monasterio<note type="apparato" n="61">A monasterium.</note> Rivipulli et sepultum in parietem<note type="apparato" n="62">A pariete.</note> iuxta imaginem sancti Christophori.</p>
+</div>
+<div type="capitolo" n="XII">
+<p n="1">Mortuo namque Berengario supradicto comite Barcinonę, remanserunt ei<note type="apparato" n="64">B comitatu Barcinone.</note> tres filii: Raymundus Berengarius qui Vetulus dicebatur, hic fecit Usaticos et sepultus est in ecclesia cathedrali Barcinonę.</p>
+</div>
+<div type="capitolo" n="XIII">
+<p n="1">His temporibus obiit Hermengaudus, filius Hermengaudi comitis Urgelli, et obiit anno incarnationis Christi mlxv et sepultus est in monasterio Rivipulli.</p>
+</div>
+<div type="capitolo" n="XIV">
+<p n="1">Item, obiit alius Hermengaudus comes Urgelli anno Domini mxcii et sepultus est in monasterio Rivipulli.</p>
+</div>
+<div type="capitolo" n="XV">
+<p n="1">In comitatu vero Bisulduni fuit quidam comes dictus Guilelmus Berengarius cognominatus Crassus, et mortuus<note type="apparato" n="68">A mortuo.</note> est anno Domini mlii et sepultus est in monasterio Rivipulli in uno eodemque tumulo cum patre.</p>
+</div>
+<div type="capitolo" n="XVI">
+<p n="1"><pb n="223"/>Cui successit Bernardus Guillermus filius eius, et mortuus<note type="apparato" n="70">A mortuo.</note> est anno Domini mcxi et sepultus est in monasterio Rivipulli, et comitatum dedit Raymundo Berengario comiti Barcinonę.</p>
+</div>
+<div type="capitolo" n="XVII">
+<p n="1">Raymundus comes Seritanię, filius prędicti Guifredi comitis, obiit et fuit sepultus in monasterio Rivipulli.</p>
+</div>
+<div type="capitolo" n="XVIII">
+<p n="1">Bernardus vero filius dicti Raymundi successit in dicto comitatu Seritanię. Quia dictus Raymundus decessit sine prole et mortuus est anno Domini mcxvii et dimisit comitatum Raymundo Berengario comiti Barcinonensi et sepultus est in monasterio Rivipulli.</p>
+</div>
+<div type="capitolo" n="XIX">
+<p n="1">Et omnes prędicti comites et uxores eorundem comitum, et fere omnes alii comites, tam per lineam ascendentem quam descendentem, et omnes alii affines et consanguinei eorumdem, tam per lineam collateralium quam transversalium, cum omni eorum prole sepulti sunt in sepulcro dicti domini Guifredi Pilos comitis, ubi est epitaphium tenoris sequentis sculptum in silice sepulchri: «a quo dotatus locus est hic et edificatus», et in septem sepulchris situatis iuxta fores ęcclesię dicti claustri [et] intus ecclesiam monasterii.</p>
+</div>
+<div type="capitolo" n="XX">
+<p n="1">Post Raymundum Berengarium comitem Barcinonę supradictum suscepit comitatu Raymundus Berengarius, eius filius, [vocatus] Cap de Stopa, eo quod haberet capitis cesariem maximam atque grossam. Et obiit anno Christi mlxxxii, et sepultus est in monasterio Rivipulli in sepulchro magno iuxta fores ecclesię claustri, et reliquit fletum pariter et dolorem quia fuit interfectus per Berengarium Raymundum fratrem suum in loco qui vocatur Pertica inter Gerundam et Sanctum Cęlidonium.</p>
+</div>
+<div type="capitolo" n="XXI">
+<p n="1"><pb n="224"/>Et post mortem eius, filius dicti comitis successit vocatus Raymundus Berengarius nobilissimus comes Barcinonę et marchio Provincię, mente pius, militia strenuus, pacis amator, in bellis inclitissimus triumphator, suę vitę exitum cognoscens in fine seipsum Deo et Hierosolimitanę militie offerens apud Barcinonem in domo pauperum sine proprio vitam finivit anno Christi mcxxxi, corpus suum ad Rivipullense monasterium fuit transportatum, ibique honorifice tumulatum in sepulchro patris sui. Rexit comitatus praedictos quinquaginta annos, dimisitque duos filios quos instituit heredes: Raymundum Berengarium videlicet Barcinonę, Bisulduni et Seritanię comitatibus, Berengarium Raymundum namque Provincię comitatus.</p>
+</div>
+<div type="capitolo" n="XXII">
+<p n="1">Raymundus igitur Berengarius princeps et comes Barcinonae et Cathalonię rexque Aragonię qui in ecclesia dicti monasterii in sepulchro argenteo tumulatus est, in dicto comitatu Barcinonę successerat dicto Berengario patri suo quia<note type="apparato" n="77">B qui.</note> erat primogenitus (et dictus Berengarius fuit tumulatus, ut dictum est, in sepulchro patris sui Berengarii nuncupati Cap de Stopa), in regno autem Aragonię, ut in suo epitaphio continetur. Multa enim magnifica fecit, et contraxit matrimonium cum Urraca, sed Petronilla, filia regis<note type="apparato" n="78">A regis regis</note> Aragonię Raymiri anno Chrsiti mxxx[v]ii. Tandem vero apud Burgum Sancti Dalmatii, iuxta Genuesem urbem in Italia, plenus glorię anno Domini mclxii, octavus idus augusti, humanis rebus exemptus obiit in Domino, corpusque dicti serenissimi principis ad suam est patriam reportatum et in Rivipullensi monasterio, quod ipse plurimum dilexerat, honorifice est sepultum. Qui, cum adhuc viveret, ad colloquium proficisceret constitutum inter eum et Romanum imperatorem apud civitatem de Taurinis, in dicto Burgo Sancti Dalmatii condidit testamentum in quo elegit et dimisit corpus suum ad sepeliendum Sancte Marię Rivipullensi, actum pridie nonas augusti anno ab incarnatione Domini mclxii, deinde ingravescente languore ab hoc sęculo ad Deum migravit dicto die, et instituit heredem Ildefonsum regem Aragonię, et dictus Ildefonsus in suo test[ament] o<note type="apparato" n="82">A <hi rend="italic">om</hi>.</note> in recompensatione sepulturę patris sui reliquit dicto monasterio molendina de Ripis et multa alia bona.</p>
+</div>
+<div type="capitolo" n="XXIII">
+<p n="1"><pb n="225"/>Ildefonsus filius eius fuit undecimus comes Barcinonę et rex Aragonum ut supra. Finis huius Geneologię</p>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
