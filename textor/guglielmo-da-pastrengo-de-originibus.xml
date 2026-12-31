@@ -1,0 +1,1229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>De originibus</title>
+    <author>Guglielmo da Pastrengo</author>
+    <editor>Guglielmo Bottari</editor>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-31">Generato da Textor 3.0.2 il 2026-12-31</date>
+    <idno type="URI">https://www.cesura.info/textor/guglielmo-da-pastrengo-de-originibus</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <listWit>
+     <witness xml:id="Al" n="Al" type="ms">Verona, Biblioteca Capitolare, CCCVIII (283)</witness>
+     <witness xml:id="Ca" n="Ca" type="ms">Verona, Biblioteca Capitolare, XXII (20)</witness>
+     <witness xml:id="E" n="E" type="ed">De originibus rerum libellus authore Gulielmo Pastregico…, Venetiis 1547</witness>
+     <witness xml:id="M" n="M" type="ms">Venezia, Biblioteca Nazionale Marciana, lat. X 51 (3503)</witness>
+     <witness xml:id="O" n="O" type="ms">Città del Vaticano, Biblioteca Apostolica Vaticana, Ottob. lat. 92</witness>
+     <witness xml:id="V" n="V" type="ms">Città del Vaticano, Biblioteca Apostolica Vaticana, Vat. lat. 5271</witness>
+    </listWit>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese, a cura di Guglielmo Bottari. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Testo e apparato critico dell’edizione Bottari (1991), da OCR corretto; esclusi introduzione, apparato delle fonti, note di commento e indici; numeri di pagina della stampa nel testo.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="bottari1991">Guglielmo da Pastrengo, De viris illustribus et De originibus, a cura di G. Bottari, Padova, Antenore, 1991 (Studi sul Petrarca, 21).</bibl>
+   <bibl xml:id="ed1547">De originibus rerum libellus authore Gulielmo Pastregico Veronensi, Venetiis, 1547.</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-nota-al-testo" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Nota al testo</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="nota-al-testo-testo"><head>Il testo</head>
+<p>Si riproducono il testo e l’apparato critico del <hi rend="italic">De originibus</hi> di Guglielmo da Pastrengo nell’edizione di Guglielmo Bottari (<ref target="#bottari1991">Bottari 1991</ref>, pp. 247-386). Non si riproducono l’introduzione, la nota al testo, i criteri editoriali, l’apparato delle fonti, le note di commento (e i relativi richiami numerici nel testo) e gli indici. L’opera fa parte dello stesso volume del <ref target="/textor/guglielmo-da-pastrengo-de-viris-illustribus/">De viris illustribus</ref>, pubblicato in Textor come edizione a sé.</p>
+<p>Sigle dei testimoni (dall’elenco dell’edizione): <hi rend="italic">Al</hi>, <hi rend="italic">Ca</hi> (Verona, Bibl. Capitolare), <hi rend="italic">E</hi> (stampa di Venezia 1547), <hi rend="italic">M</hi> (Marciana), <hi rend="italic">O</hi> (Ottoboniano), <hi rend="italic">V</hi> (Vaticano). Nell’apparato critico, che nella stampa è riferito ai numeri di riga di ogni pagina, ogni voce è collegata alla parola del testo a cui si riferisce e conserva il numero di riga della stampa.</p></div>
+<div xml:id="nota-al-testo-metodo"><head>Come è stato ottenuto il testo</head>
+<p>Il volume disponibile è una scansione senza testo: testo e apparato sono stati ricavati con OCR (Tesseract, latino) e corretti in modo sistematico: eliminazione dei richiami alle note di commento, ricomposizione delle parole divise in fin di riga, correzione dei numeri romani in maiuscoletto (<hi rend="italic">libros ii</hi>, <hi rend="italic">xii</hi> ecc.), normalizzazione delle sigle nell’apparato. Il testo e l’apparato sono stati poi confrontati parola per parola con un secondo OCR indipendente (modello diverso, apparato ingrandito); le discordanze non risolvibili con il lessico latino sono state verificate una per una sulle immagini della stampa e corrette. Le parentesi uncinate dell’editore sono rese con ⟨ ⟩. Le voci d’apparato sono state ancorate alla parola-lemma della riga indicata; quando il lemma non si è potuto riconoscere, la voce è collegata alla fine della riga. Restano possibili errori di lettura, soprattutto nell’apparato (corpo minore) e nelle voci senza lemma esplicito: il testo va riletto sulla stampa. In tutto: 1148 paragrafi, 479 voci d’apparato.</p>
+<p>Divisione: i paragrafi seguono gli a capo della stampa (una voce biografica o una notizia per paragrafo); i titoli delle sezioni sono resi come titoli. I numeri di pagina della stampa sono segnati nel testo.</p></div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="orig">
+<teiHeader><fileDesc><titleStmt><title>Testo critico</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="sectio" n="1">
+<pb n="247"/><head>[DE ORIGINIBUS]</head>
+<p n="1">Quia iuxta Vopisci sententiam nil respuit curiositas, michi et curiosis libellum statui conceptum suum sex particulis, ut sequitur, explicantem: videlicet qui primi quarundam rerum vel artium inventores fuerunt<note type="apparato">4. fuerint M</note> vel institutores; qui certarum provinciarum vel urbium fundatores<note type="apparato">5. fundatoris O</note>; a quibus provincie quedam, gentes, insule, urbes, flumina, montes et res certa<note type="apparato">6. certa] E, certas M O</note> traxere vocabula primum; quibus in locis, provinciis, insulis aut urbibus res quedam primum invente sunt; quique certis dignitatibus aut officiis functi sunt primi; qui magnifica quedam gessere primi aut instituerunt insolita.</p>
+</div>
+<div type="sectio" n="2">
+<head>Incipit<note type="apparato">11. Incipit-pars] om. O</note> prima pars</head>
+<p n="2">Adam, primus homo, animantibus cunctis primus vocabula indidit, ut Geneseos liber tradit<note type="apparato">13. tradidit O</note> et<note type="apparato">et] ut O</note> Iosephus.</p>
+<p n="3">Abel, Ade filius, primitias Deo primus obtulit: ibidem.</p>
+<p n="4">Asur<note type="apparato">15. Agur O</note>, filius Sem, purpuram et unguenta corporum atque crinium primus invenit: ibidem.</p>
+<p n="5">Abraham<note type="apparato">17. Araam M</note> primus a Deo signum quesivit, inde inolevit mos quod Iudei signa petunt. Hic primus pronunciavit Deum unum creatorem esse cunctorum, ut scribit Iosephus; arismetricam et astrologiam primus Egiptiis tradidit; Syras et Chaldeas litteras <pb n="248"/>primus invenit; de primitiis decimas obtulit; mandatum circumcisionis<note type="apparato">rt primitiis] E, primis O, primus M</note> primus accepit: ibidem.</p>
+<p n="6">Anna, socer Esau, primus equis asinas copulavit, ut Iudei asserunt: Isidorus.</p>
+<p n="7">Appollo medicine artis repertor apud Grecos perhibetur<note type="apparato">5. perhibetur] E, prohibetur M O</note>; hanc eius filius Esculapius laude et opere ampliavit. Cythare repertorem Appollinem fuisse Grecorum habet opinio; phytonibus nomen dedit eo quod ipsis fuit divinandi auctor: idem.</p>
+<p n="8">Alea<note type="apparato">9. Alia O</note> quidem, miles Grecus, in Troiano exercitu alee usum primus<note type="apparato">n4Atheniensis O</note> invenit: idem. Varro Palamedem auctorem perhibet, ut tradit Servius.</p>
+<p n="9">Argivi terrea vasa fabricaverunt primi, unde terra illa postea argilla nuncupata est: idem Isidorus.</p>
+<p n="10">Athenienses lanificii, olei, vini usum docuere primi; arare quoque et frumenta serere ac glandem monstrarunt vescentibus; littere Grece ac facundia et civilis discipline ordo veluti templum Athenas habent: Iustinus. Palestre usus ibi primo repertus est: Servius. Bonos cives corona duobus olee ramulis<note type="apparato">18. ramulis] E rumulus M O</note> connexis inserta decorandi primi consuetudinem induxere: Valerius. Theatrum et theatrales ludos primi instituerunt: Isidorus.</p>
+<p n="11">Argonaute<note type="apparato">21. Argonaute] E, Argonante (⟨A⟩r-M) M O</note>, qui Iasone<note type="apparato">Iasone] Al, Iosane M O</note> duce in Cholchos<note type="apparato">Cholchos] scripsi, Cholches M O</note> profecti<note type="apparato">profecti ex profecte corr. O</note> sunt, copertarum navium usum instituere primi: Cassiodorus. <pb n="249"/></p>
+<p n="12">Anacreon<note type="apparato">1. Ancreon O</note>, Asianus poeta, Anacreontica metra primum tradidisse creditur: Isidorus.</p>
+<p n="13">Archesilaus, philosophus Cyrenaicus, Achademicorum sectam primus professus est, cuius sectator fuit Democritus, unde Achademici philosophi dicti sunt: idem.</p>
+<p n="14">Achilles herbam balaustion, que et gentifolia<note type="apparato">6. centifolia E</note> dicitur, primus invenit, cuius foliorum pulvis omnia antiqua vulnera et fumosa curat: Gallienus.</p>
+<p n="15">Archilochus, poeta Lacedemonius, Archilotica metra condidit primus: Isidorus.</p>
+<p n="16">Aristofanes primus asteriscum reperit: stella enim Grece aster dicitur, unde asteriscus: idem.</p>
+<p n="17">Arporum gens arpam, musicum instrumentum, prima invenit: Papias<note type="apparato">14. Papias] papias Papias O</note>.</p>
+<p n="18">Almeus Crotoniensis, exercitatus in philosophicis, exsectionem membrorum humani corporis primus aggredi ausus est: Calcidius.</p>
+<p n="19">Achates Milesius eroycum carmen apud Grecos primus exposuisse dicitur; ut reputant alii, Ferecides: Isidorus.</p>
+<p n="20">Alcimon Crotoniensis primum scripsisse fabulas traditur: idem. <pb n="250"/></p>
+<p n="21">Atalus Asiaticus tesserarum usum primus invenit: Macrobius.</p>
+<p n="22">Aristeus Archas apum et mellis usum et lactis ad coagula primum hominibus tradidit solstitialisque ortus sideris primus invenit: Iustinus.</p>
+<p n="23">Apicius quidam coquine apparatum primus instituit et absumpta in eo substantia propria voluntaria morte vitam finiit: Isidorus et ante eum Senecha.</p>
+<p n="24">Aristotiles Peripatetice secte auctor extitit; partes orationis<note type="apparato">9. orationis] E, orationes M O</note> duas, nomen scilicet et verbum, primus excogitavit; Donatus vero postmodum octo diffinivit<note type="apparato">11. finivit M</note>: idem.</p>
+<p n="25">Avidius Cassius, ex Cassiorum familia, atrocium suppliciorum nova quedam et insolita genera primus exercuit.</p>
+<p n="26">Apius Claudius Cecus actiones de usurpationibus in iure civili primus scripsit; R literam primus reperit; solutam orationem adversus Pirrum primum<note type="apparato">16. primum] om. O</note> exercuit; senatum electis libertinorum filiis inquinavit: Livius.</p>
+<p n="27">Amonius, Alexandrie episcopus, Evangeliorum Canones primus excogitavit, quem secutus Cesariensis Eusebius plenius composuit: Isidorus.</p>
+<p n="28">Anacletus papa ne clerici comam aut barbam nutriant primus sanxit: Damasius papa.</p>
+<p n="29">Alexander papa, huius nominis primus, aquam in domo cum <pb n="251"/>sale aspergi<note type="apparato">1. aspergi] scripsi (cf. et. Martin. Oppav.), aspersi M O, aspersit E, asperxit Al</note> et in missa cum vino misceri ad designandum Christi et ecclesie unionem et in azimo confici primus statuit: idem.</p>
+<p n="30">Anicetus papa ut clerici coronam in modum sperule defferant et ut episcopus a minus quam a tribus episcopis consecrari non debeat primus decrevit: idem.</p>
+<p n="31">Antherus, Romanus pontifex, episcopos de sede ad sedem posse transferri<note type="apparato">7. transferre O</note> primus ordinavit: idem.</p>
+<p n="32">Anastasius, summus pontifex, huius nominis primus, quando cantatur Evangelium clericos curvos iussit stare et non sedere et qui uno caret membro clericum esse non posse: idem.</p>
+<p n="33">Anastasius secundus clericos ira et rancore divinum officium preter missam omittere primus vetuit: idem.</p>
+<p n="34">Adrianus, huius nominis tertius, primus decreto suo ne imperator de electione pape se intromitteret edixit: idem.</p>
+<p n="35">Ambrosius, Mediolanensis episcopus, ritum canendi antiphonas<note type="apparato">15. antiphonas] E, antiphanas M O</note> in ecclesia primus apud Latinos a Grecis transtulit; post Hylarium, Pictaviensem episcopum, ymnos canendos primus composuit: Sigibertus et ante eum Isidorus.</p>
+<p n="36">Africanus iurisconsultus actionum librum, qui De usurpationibus dictus est, primus edidit.</p>
+<p n="37">Anaxagoras, Asianus philosophus, primus omnium rerum descriptionem et modum mentis infinite vie ratione designari et confici voluit: Tullius.</p>
+<p n="38">Atreus, pater Agamenonis, eclipsim solis apud Micenas primus invenit: Servius. <pb n="252"/></p>
+<p n="39">Belus, Assiriorum rex, ferreum gladium primus produxit; bella primus finitimis intulit a quo et bellum nominari placuit: Isidorus.</p>
+<p n="40">Bachus vitem<note type="apparato">4. vitem] corr. ex vitam M, vitam O</note> in Athica primus ostendit; baculum, quo homines vino alienati mitterentur, primus exhibuit: idem. Bachum mellis repertorem tradunt: Ovidius.</p>
+<p n="41">Balearium<note type="apparato">7. Balearium] Al (cf. et. Veg), Balearicum (⟨B⟩a-M) M O</note> insularum cultores funde usum, qua lapides emittuntur, tradidere primi, ut scribit Vegetius, unde et insule sic dicte sunt: bali enim Grece emittere sonat: Isidorus.</p>
+<p n="42">Belge, Gallica gens, usum curruum invenere primi: idem.</p>
+<p n="43">Caym primus omnium terram coluit; terminos posuit; mensuras et pondera primus invenit; homines ad latrocinia invitavit: Genesis et Iosephus.</p>
+<p n="44">Carindus Chananeus falsorum testium primus considerationem fecit: Aristotiles.</p>
+<p n="45">Carmentis nimpha Latinas prima Italis litteras tradidit: Virgilius.</p>
+<p n="46">Ceres aratoria instrumenta et vasa ad mensurandum primum invenit; frumenta invenisse primo dicitur: Virgilius et Naso.</p>
+<p n="47">Cecrops Saturno et coniugi eius Opi primus in Athica aram statuit, ut Phylocorus tradit; Iovem deum appellavit<note type="apparato">21. appellaverit O</note>, simulacra reperit, victimas ymolavit, istius modi rebus in Grecia nunquam <pb n="253"/>visis; marem femine primus matrimonio iunxit, ideoque biformem eum fuisse traditum est: Iustinus.</p>
+<p n="48">Caldei astrologie disciplinam et nativitatis observantiam docuere primi. Greci astrologie artem ab Athlante prius excogitatam ferunt, ideoque celum substinuisse dicunt: Isidorus.</p>
+<p n="49">Capaneus, unus ex regibus qui fuit in obsidione Thebarum, expugnationem urbium scalis muro<note type="apparato">7. maro O</note> admotis primus excogitavit: Vegetius perhibet.</p>
+<p n="50">Cadmus, Agenoris filius, Grecas litteras primus reperit, Solino teste, quas a Phenice in Greciam primus attulit, ut scribit Iosephus.</p>
+<p n="51">Cadmus alter, Sicionius ex<note type="apparato">11. ex] et O</note> Mileto, primus prosayce orationis disciplinam invenit: Solinus.</p>
+<p n="52">Cisternes Sicionius<note type="apparato">14. Gicionius O</note> equos quadrigarum medios eosque singulos ex utraque parte simplici vinculo primus applicuit: Isidorus.</p>
+<p n="53">Clipius et Scilus Cretenses in scalpendo marmore primi omnium claruerunt: Plinius.</p>
+<p n="54">Cretenses primi sagittis usi sunt et remis; iura litteris primi sanxerunt; equestres turmas docuere lascivas vertigines implicare, ex qua<note type="apparato">20. quo O</note> disciplina bellice rei ratio convaluit; musicum studium ibidem inchoavit: Solinus.</p>
+<p n="55">Colophonius quidam Colophonica metra primus exercuit: Isidorus. <pb n="254"/></p>
+<p n="56">Cirenes Centaurus centauream herbam primus invenisse traditur: idem.</p>
+<p n="57">Ciclos quidam ciclomenos herbe virtutem primus invenit, a cuius nomine herba sumpsit vocabulum.</p>
+<p n="58">Celius Sergius Orata pensilia balnea primus instituit: Florus ex Livio.</p>
+<p n="59">Cato Censorius apud Romanos tractatum De agricultura primus composuit, quem Marcus Varro postmodum expolivit, mox Virgilius laude carminum extulit, inde Cornelius Celsus et Iulius Atticus atque Columella, orator insignis, qui totum discipline eiusdem corpus complexus est: Isidorus.</p>
+<p n="60">Cletus, Romanus episcopus, primus in apostolicis litteris apposuit salutem et apostolicam benedictionem: Damasus.</p>
+<p n="61">Calistus papa quatuor temporum ieiunium primus instituit: idem.</p>
+<p n="62">Cornelius, Romanus pontifex, ut sacerdotes pro certis causis iurare possint primus decrevit.</p>
+<p n="63">Chyron Centaurus de herba Arthemisia primus medicinam instituit, cuius virtutem Homerus ex ipso dicitur expressisse: <pb n="255"/>Ypocras. Medicinam iumentorum invenit; inde dimidia parte homo, dimidia equus dictus: Isidorus.</p>
+<p n="64">Cornelius Gallus, prefectus Egipti, genus carte, quam Cornelianam vocant, primus confecit: Isidorus.</p>
+<p n="65">Chyrrus quidam murenarum<note type="apparato">5. murenarum] Al, maurenarum M O</note> vivarium Rome ante alios excogitavit, ut tradit Plinius.</p>
+<p n="66">David propheta ymnos in Dei laudem primus cecinit<note type="apparato">7. cecinit] creavit O</note>; urbem, que prius Solima dicebatur, Iebuseis expulsis, Ierosolimam nuncupavit: Iosephus. Psalmos post Moysem primus composuit: Isidorus.</p>
+<p n="67">Dedalus parietum fabricas atque tectorum, ut Grai perhibent, primus reperit; mensam et sellam fecit et fabricam a Minerva didicisse tradunt: Isidorus.</p>
+<p n="68">Dares Frigius apud gentiles primus scripsit hystoriam, post quem Herodotus, inde Ferecides: idem.</p>
+<p n="69">Dedoris, Herculis<note type="apparato">16. Herculis] E, Hercolis M O</note> filius, primus Grecis leges tradidit.</p>
+<p n="70">Draco Atheniensis primus omnium leges dedit Atheniensibus: Iosephus. <pb n="256"/></p>
+<p n="71">Dionisius papa, huius nominis primus, presbiteros dedit ecclesiis; cymiteria, parrochias et dyoceses constituit et divisit<note type="apparato">2. dimisit O</note> primus: Damasus<note type="apparato">3. Damasus] Al, Damasius M O</note>.</p>
+<p n="72">Damasus<note type="apparato">4. Damasius O</note>, Romanus antistes, nominis huius primus<note type="apparato">primus] nominis O</note>, psalmodiam die noctuque per ecclesias fieri et choros in duas partes alternando cantare primus statuit.</p>
+<p n="73">Donatus gramaticus partes orationis gramatice, que ab Aristotile due tantum excogitate fuerant, primus omnium octo diffinivit: Isidorus. Quam apud Latinos quidam primum conscripserat.</p>
+<p n="74">Decius Ausonius, Romanus abbas, annos computari ab incarnatione Domini primus instituit.</p>
+<p n="75">Debutades, Sicionius figulus, terra et argilla ymagines et similitudines Corinthie filie sue opera fingere, quod plasticen vocant, primus instituit: Plinius.</p>
+<p n="76">Enos, filius Seth, primus Dei nomen invocavit: Genesis x.</p>
+<p n="77">Erictonius primus<note type="apparato">16. primus] primus Appollini in actica primos ludos instituit O</note> quadrigam iunxit in Grecia, de quo Virgilius tertio Georgicorum: «Primus Erictonius etc.». Apollini in Actica primus ludos instituit: beatus Augustinus. Iunoni currum dedicavit. <pb n="257"/></p>
+<p n="78">Eudoxus<note type="apparato">1-2. Eudoxus-Seneca] om. O</note> quinque syderum motus ab Egypto primus in Greciam transtulit: Seneca.</p>
+<p n="79">Euferion, Calcidensis poeta, Calcidicum<note type="apparato">3. Calcidicum] E, calciduum M, calcedicum O</note> metrum primus composuit.</p>
+<p n="80">Ennius, Terrantinus poeta, apud nos metro primus usus est elegiaco; apud Grecos de auctore certatur; vulgares notas M.C. primus invenit; apud Latinos exametra condidisse primum creditur: Isidorus.</p>
+<p n="81">Eacum aurum primum reperisse et humanis contulisse usibus Cassiodorus refert.</p>
+<p n="82">Eliophantis apud Lacedemonios<note type="apparato">11. lacedemoines O</note> primus exercuit ydolatriam: Glosa super xi Genesis.</p>
+<p n="83">Esiodus Lasserites<note type="apparato">13. Laressites Al</note>, poeta Grecus, rusticarum rerum scribendi solertiam apud Grecos primus exhibuit; Boetius nostris studiis contulit Democritus ampliavit, Magnus Carthaginensis in xxviii voluminibus studium agriculture<note type="apparato">16. agricultura O</note> conscripsit; apud Romanos Cato primus instituit; quam Marcus Varro postmodum exposuit, mox Virgilius laude carminum extulit, nec deinde minori <pb n="258"/>cura Cornelius Celsus et Iulius Atticus atque Columela, insignis orator, complexi sunt: Isidorus.</p>
+<p n="84">Epicurus secte Epicuree auctor fuit: Isidorus. Solus deos primum esse vidit, ut refert Cicero. Ortos primum Athenis instituit, magister ortorum.</p>
+<p n="85">Egiptii ex solis cursu primi menses reperierunt; cartarum ministrarunt usum, apud urbem Memphiticam ceptum; geometrie et astronomie disciplinam invenisse traduntur; picturam primo excogitasse creditum est: Isidorus.</p>
+<p n="86">Euframor inter pictores olimpiade<note type="apparato">10. olimpiade] scripsi, olimpide M O</note> L longe emicuit et, ut refert Plinius, signa heroum primus expressit usurpavitque sumetriam, de qua et coloribus volumina edidit.</p>
+<p n="87">Esculapius, Appollinis filius, quem Archades colunt, speculum primum invenisse et vulnus alligasse dicitur. Alter vero Esculapius purgationem alvi<note type="apparato">15. alvi] Al, alur M, om. O (sed rel. spat.) emulsionem O</note> et dentis evulsionem primus excogitavit: Tullius. Secundam medicine heresim, quam experimentissimam nominant, invenit: Isidorus.</p>
+<p n="88">Filii Seth celestium disciplinam earumque ornatum primitus invenerunt et ne deperirent<note type="apparato">19. deperierent M</note> inventa litteris mandaverunt: Iosephus.</p>
+<p n="89">Friges avium primi invenerunt auguria. Tibias excogitatas primum in Frigia traditur: Isidorus. Inde dicte quod ex curvis tibiis hinnulorumque<note type="apparato">22. hinnulorumque] scripsi, hinnulorum (hinu-O) M O, et hinnulorum Al curribus O</note> cruribus primum fierent. Nonnulli Minervam invenisse perhibent. <pb n="259"/></p>
+<p n="90">Fidon Corinthius mensuras et pondera primus dedit Argivis: Eutropius. Et licet alii eo antiquiores fuerint, hic tamen in arte hac<note type="apparato">2. artahoc O</note> experientior fuit, ut scribit Isidorus.</p>
+<p n="91">Foroneus<note type="apparato">4. Foroneus] Al (cf. Isid), Frontus O, Feronius M</note> Grecis primus leges et iudicia dedit, locumque quo cause et iudicia exercentur forum de suo nomine dixit: Isidorus.</p>
+<p n="92">Fenices Grecarum litterarum usum tradidere primi, de quo Lucanus: «Fenices primi etc.», siderumque in navigando observationem: Plinius.</p>
+<p n="93">Ferecides Syrus oratione soluta apud Grecos primum est usus; sed et de celestibus et divinis apud eos primitus philosophatus est: Iosephus.</p>
+<p n="94">Fenix, Cadmi frater, quasdam litteras primus Fenicibus tradidit et ad scribendum<note type="apparato">13. scribendum] O (cf. et. Petr. Comest), describendum M</note> vermiculum instituit, unde Fenicius color dictus est, qui postea mutata littera Puniceus dicitur: Isidorus.</p>
+<p n="95">Fraglandus, divi Augusti ludius, amenissimam picturam primus instituit, pingere villas videlicet et portus<note type="apparato">16. portas O</note>, apiaria opera, lucos, nemora, colles, piscinas, euripos<note type="apparato">17. europos O</note>, amnes, litora, qualia quis optaret: Plinius.</p>
+<p n="96">Fulvius Lupinus coclearum vivaria in Tarquiniensi agro primus instituit: idem.</p>
+<p n="97">Glaucus ferri glutinum primus excogitavit: Eutropius.</p>
+<p n="98">Gargaris, rex Curetum Gallacie vetustissimus, colligendi mellis<note type="apparato">22. mellis] corr. ex melli V, melli M O</note> usum primus reperit: Iustinus ex Trogo. <pb n="260"/></p>
+<p n="99">Gorgias Leontinus rethorice artem primus invenisse traditur, quem Aristotiles et Hermagoras secuti sunt; Tullius autem et Quintilianus in Latinum vertere sermonem: Isidorus. Tullius autem Tisiam primum inventorem<note type="apparato">4. inventatorem O</note> perhibet.</p>
+<p n="100">Gneus Pompeius ante omnes aque<note type="apparato">5. aque] scripsi, eque M O</note> per semitas decurrentis extivum minuit calorem<note type="apparato">6. calorem] scripsi (cf. et. Val. Max.), colorem M O</note>: Valerius.</p>
+<p n="101">Gliceram, feminam Sicioniam, coronarum florum inventricem tradit Plinius.</p>
+<p n="102">Heber, abnepos Noe, a quo Hebrei nominati sunt, iubileum primus instituit: Iosephus.</p>
+<p n="103">Hirchanus, Symonis Mathei filius, Iudeorum pontifex, accepto auro ex<note type="apparato">12. ex] scripsi, et M O</note> sepulchro Davitico, ut pauperes peregrinos exciperet, primus omnium instituit xenodochia: idem et Egesipus referunt.</p>
+<p n="104">Homagirum quendam, privatum virum fulminatum a Iove, primum ad aratrum iunxisse boves plerique ferunt; quidam Osirim artis huius inventorem tradunt; nonnulli Triptolomum. Sed cum Ceres prima ferro terram<note type="apparato">18. terram] E, terra M O</note> vertisse dicatur in Grecia, intelligatur <pb n="261"/>qualicunque ferro, non vomere<note type="apparato">1. memore O</note> vel aratro: Augustinus et Isidorus.</p>
+<p n="105">Herodotus primus apud Grecos scripsit hystoriam, postea Ferecides: Isidorus.</p>
+<p n="106">Hismael, filius Abrahe, primus e luto formavit simulacrum, ut Iudei tradunt; primus cui a Deo fuit nomen impositum: Genesis xv.</p>
+<p n="107">Himeneus primus nuptiis feliciter usus est, inde in nuptiis aclamatur: Livius.</p>
+<p n="108">Heraclides Macedo in initio<note type="apparato">10. inimico O</note> naves pinxit, ut refert Plinius.</p>
+<p n="109">Hossus quidam, gente Equiculus, feciale ius<note type="apparato">11. feciale ius] scripsi (cf. ps. Aur. Vict), ficiale vas M O</note>, quo legati ad res repetendas utuntur, primus excogitavit: Plinius.</p>
+<p n="110">Hercules secundus, Egiptius Nilo natus, Frigias litteras primus conscripsisse traditur: Cicero.</p>
+<p n="111">Hilarius, Pictaviensis episcopus, ymnorum carmine floruit primus: Isidorus.</p>
+<p n="112">Hilarius, urbis Romane pontifex, primus decreto suo statuit ne<note type="apparato">17. ne] om. O</note> urbis Rome presul sibi constituat successorem<note type="apparato">18. successorem idem O</note>.</p>
+<p n="113">Iabel, filius Lamech, temptoria et pastorum<note type="apparato">19. postorum O</note> portalia primus invenit: Genesis xº et Iosephus idem.</p>
+<p n="114">Iubal, alter ex filiis Lamech, musicam primus reperit et pater citharam<note type="apparato">22. cithara M</note> et organa canentium fuit; quam in duabus columnis, lapidea <pb n="262"/>una, altera latericia, sculpsit<note type="apparato">sculsit O</note>, aque et<note type="apparato">1. et altera O</note> ignis muniens se adversus utrumque diluvium: ibidem<note type="apparato">2. ibidam O</note>.</p>
+<p n="115">Ionicus, filius Noe, astrologiam primus omnium invenisse dicitur: Methodius.</p>
+<p n="116">Ietam, filius Heber, super filios Sem primus tenuit principatum: Magister.</p>
+<p n="117">Iacob ab esu nervi primus abstinuit: Genesis.</p>
+<p n="118">Iosep, prodigiorum sagacissimus, primus sompniorum intelligentiam condidit: Iustinus.</p>
+<p n="119">Ieremias propheta trennos, idest versus lamenti, primus condidit; post eum apud Grecos Simonides: Isidorus.</p>
+<p n="120">Ipocras tertiam medicine heresim, quam rationalem vocant, primus reperit: Isidorus. <pb n="263"/></p>
+<p n="121">Ionas, Thesalie rex, es primum reperisse et monetam cudisse traditur. Unguenti coronarumque<note type="apparato">2. coronarum M</note> dandarum in convivio secundeque mense ponende consuetudinem non parva irritamenta luxurie primus invenit: Valerius Maximus.</p>
+<p n="122">Ile apud Grecos usum reperiendi aquas ubi non apparent docuisse traditur; apud Romanos Marcellus: Cassiodorus.</p>
+<p n="123">Indus, Scytharum rex, argentum primus invenisse dicitur et humanis usibus concessisse: idem.</p>
+<p n="124">Isocrates orator verba prius libera sub numeros primus ire<note type="apparato">9. ire] om. O</note> coegit: Iustinus.</p>
+<p n="125">Isis, Inachi filia, de Grecia in Egiptum trahiciens, Egiptiis, quas reperit, tradidit litteras. Sistrum<note type="apparato">12. sistrim M</note> etiam invenisse perhibetur, de quo Iuvenalis<note type="apparato">13. Iuvenilis O</note>: «Isis et irato feriat mea limina sistro». Rati primitus vela suspendit: Iustinus. <pb n="264"/></p>
+<p n="126">Ipolitus, episcopus<note type="apparato">1. post episcopus spatium M O</note> ⟨...⟩, paschalem ciclum primus conscripsit; post quem Eusebius Cesariensis, Theophilus Alexandrinus atque Victorinus ciclos multiplices edidere: Isidorus.</p>
+<p n="127">Ieronimus presbiter Hebreorum nominum interpretationem primus in Latinum vertit eloquium: idem.</p>
+<p n="128">Iulius papa ut nullus clericus<note type="apparato">6. ut nullus clericus] ut ullus O7. terminentur ex animo O</note> causam aliquam agat nisi in ecclesia sua et ut ecclesiastico terminetur examine primus statuit: Damasus.</p>
+<p n="129">Innocentius, Romanus episcopus, nominis huius primus, ad missam pacis osculum dari primus instituit: idem.</p>
+<p n="130">Kalendas, Ydus, Nonas propter festos dies Romani primo instituerunt, vel propter officia magistratuum: Isidorus.</p>
+<p n="131">Liberum patrem apud Grecos vitis inventorem perhibent et militie ordinem primum dedisse<note type="apparato">14. dedisse] om. O</note> commemorant; corone usum invenisse tradunt, dum ex nimio potu mota capita fasceolis vinciri instituit; artem scenicam invenit, quam Athenienses auxisse creduntur: idem. Coronam ex<note type="apparato">17. ex] E et M O</note> hedera primus omnium capiti suo imposuit, ut Plinius refert.</p>
+<p n="132">Livius poeta Rome fabulas primus edidit: Livius.</p>
+<p n="133">Ligurgus Lacedemoniis primus leges instituit: Isidorus.</p>
+<p n="134">Lenas quidam nomine vestis rotunde duplicis usum primus invenit eamque de suo nomine nuncupavit.</p>
+<p n="135">Lidii navem fabricarunt primi pelagique<note type="apparato">23. pelegique O</note> incerta petentes mare pervium humanis usibus reddiderunt: Isidorus idem. <pb n="265"/></p>
+<p n="136">Lacedemones rosatam vestem, quam Greci Pheniceam vocant, ad celandum sanguinem coloris similitudine, primi reperierunt: Isidorus.</p>
+<p n="137">Lucius Ceionus<note type="apparato">4. Crionus M</note> Aurelius Verus, Adriani principis adoptivus filius, varia ciborum genera primum instituisse traditur: Spartianus.</p>
+<p n="138">Lentulus<note type="apparato">7. ⟨L⟩entalus M</note> Spinter carbasina vela primus in theatro ludis Appollinaribus duxisse traditur: Plinius.</p>
+<p n="139">Moyses apud Hebreos primus precepta conscripsit; hystoriam apud nos de initio mundi composuit; Hebreorum litteras per Moysem dicunt a Lege cepisse; genti Hebree primus omnium divinas leges sacris explicuit litteris; divine hystorie cosmographiam in v voluminibus edidit; eroycum metrum in Deuteronomii cantico longe ante Ferecidem et Homerum<note type="apparato">14. Homerum] E, homorum M O</note> cecinisse probatur; pondera, numeros et mensuras primum legitur invenisse; modium xx sextariorum secundum sacre legis mensuram primus effecit; post transitum maris Rubri corum primus instituit; tabernaculum Domino primus condidit: Isidorus.</p>
+<p n="140">Mercurius prestigium primum invenisse dicitur; lyram et cytharam condidisse perhibetur; reperisse fistulam plerique tradunt; leges primus dedit Egiptiis; cordarum usum primus excogitavit; palestre auctorem fuisse plurimi autumant: idem. <pb n="266"/></p>
+<p n="141">Melchisedech sacrificium Deo panem et vinum primus exhibuit; Salem urbem post diluvium fundavit et fanum ibi construxit: Iosephus.</p>
+<p n="142">Mida, rex Phrigie, plumbum primus reperit: Cassiodorus.</p>
+<p n="143">Minos Cretensibus ordinem legum primus instituit: Aristotiles.</p>
+<p n="144">Machabeus quidam venationis erie extitit auctor: Policratus.</p>
+<p n="145">Marcius vates apud Latinos primus precepta<note type="apparato">8. precepta] om. O</note> composuit: Isidorus.</p>
+<p n="146">Magnes quidam, Indus custos armenti, magnetem<note type="apparato">10. magnetem] E, magetem M O</note> lapidem, clavis crepidarum<note type="apparato">11. trepidarum O</note> et baculi cuspide inherentem, primus invenit, unde et sumpsit vocabulum: idem et ante eum Plinius et Menander.</p>
+<p n="147">Memia mulier quedam apud gentiles, temporibus Ennii, longe post David, ymnos in Appollinem et Musas cecinit: idem.</p>
+<p n="148">Medea mediam<note type="apparato">16. Media O</note>, nigri coloris gemam, primum reperit: idem.</p>
+<p n="149">Minervam lanificii usum primum monstrasse et quadrigam invenisse gentiles predicant; hanc ordisse telas et lanam colorasse perhibent, oleique inventricem tradunt: beatus Augustinus.</p>
+<p n="150">Menianus quidam Meniana, idest solaria, primus construxit, a quo et nominati sunt: idem. <pb n="267"/></p>
+<p n="151">Melpomenem<note type="apparato">1-2. Melpomenem-idem] om. O</note>, unam Musarum, tragediam invenisse poete asserunt: idem.</p>
+<p n="152">Mefres, Egipti rex, oboliscum primus fecisse traditur: oboliscus enim sagitta<note type="apparato">4. sagista M</note> est: Isidorus.</p>
+<p n="153">Mamutram, Romanum equitem, Formiis natum, Rome primum<note type="apparato">5. primo O</note> marmoreis crustis totius domus sue parietes in Celio monte operuisse<note type="apparato">7. operuisse] scripsi, operiisse M, comperiisse O Cattulus O</note> Cornelius Nepos et Plinius referunt, additque Catullus eum primum totis edibus nullam nisi e marmore Caristeo columpnam solidam habuisse.</p>
+<p n="154">Marcus Lelius Strato aviaria, inclusis<note type="apparato">10. inclusus M</note> omnium generum avibus, Brundisii primus instituit, carcere cohercens animalia, quibus natura celum assignaverat: Plinius.</p>
+<p n="155">Noema, filia Lamech, prima texendi artem invenit: Genesis.</p>
+<p n="156">Noe primus carnes comedit, sed post diluvium, vitem rudi adhuc seculo primus plantavit et vinum bibit: Genesis. <pb n="268"/></p>
+<p n="157">Nebroth, filius Chus, tyrannidem primus exercuit.</p>
+<p n="158">Ninus<note type="apparato">2. Ninus] addidi (cf. Iustin.)</note> veterem et<note type="apparato">et] add. Al</note> avitum morem nova quasi imperii cupiditate mutavit et bellum primus finitimis intulit: Iustinus.</p>
+<p n="159">Numa Pompilius Romanis primus leges et iura constituit, nummos ymaginibus notavit, unde et dicti sunt, iuxta Isidorum; sacrorum ritum et deorum metum primus instituit; ad lune<note type="apparato">6. lune] E. lunes M O</note> cursum in menses xii descripsit annum; nefastos fastosque dies statuit; focum Veste virginibus primus dedit: Livius. Congiarium primus militibus exhibuit, ut Magister dicit. Agonaliorum repertor fuit, ut Antias tradit Valerius. Tradunt plerique Cignum quendam, Sabinorum regem, prius annum in menses divisisse, Idus atque Kalendas intercalaresque dies instituisse, sed Geneseos scriptura etiam ante diluvium menses xii fuisse commemorat: Isidorus.</p>
+<p n="160">Orpheus Trax nephandam libidinem primus a feminis in teneros transtulit mares: Ovidius. Septem circulorum celestium armoniam primus deprehendit<note type="apparato">17. deprendit orgici M</note>; orgia Bachi sacris et cetui Menadum primus instituit: Mella et Servius.</p>
+<p n="161">Offilius, vir equestris ordinis et iurisconsultus, de legibus vicesime <pb n="269"/>et de iurisditione primum scripsit; pretoris edictum primus diligenter composuit: Pomponius<note type="apparato">2. Pomponius] scripsi, Pompeius M O</note>.</p>
+<p n="162">Octavianus imperator, post Aciatum<note type="apparato">3. ariatum O</note> bellum et partam de Anthonio et Cleopatra victoriam, Urbem cum triumpho ingrediens, primum Augusti cognomen emeruit: Florus ex Livio.</p>
+<p n="163">Osiris, Egiptiorum deus, aratra primus apud Egiptios fecit; terram ferro solicitavit et inexperte semina commisit terre<note type="apparato">7. terre] addidi (cf. Tibull)</note>; poma ab ignotis legit arboribus; palis vitem adiunxit viridemque comam dura falce cedere docuit et ex matura uva suaves liquores expressit: Tibullus.</p>
+<p n="164">Ortensius primus cervicem in singulari numero protulit, cum ante in plurali tantummodo diceretur: Isidorus. Pavonem cibi gloria. Rome primus occidit: Plinius.</p>
+<p n="165">Prometheus ferreum circulum incluso lapide primus digito circumdedit, quo factum<note type="apparato">15. factam O</note> est ut anulorum usus haberi cepit. Hunc primum simulacra hominum de luto formasse gentiles perhibent; magica arte primus fecit ymagines ambulare: Augustinus et Isidorus et ante eos Plinius. Palestre repertorem fuisse tradunt. Astrologiam primus Assyriis indicavit: Servius. <pb n="270"/></p>
+<p n="166">Perdix, nepos Dedali ex sorore eiusque discipulus, serre usum circinique primus instituit: Ovidius.</p>
+<p n="167">Palamedes<note type="apparato">3. Palamedas O</note> miles in Troiano bello tres litteras Grecas adiecit prioribus: Isidorus.</p>
+<p n="168">Plato, secte Platonice auctor<note type="apparato">5. auctor] Al, auditor M O</note>, disputatione incerta vagantes mensurasque solis et lune ac ceterorum syderum totiusque mundi ambitum metientes ab indoctis erroribus primus abduxit: idem et ante eum Valerius.</p>
+<p n="169">Pergamei reges, carta indigentes, membrane usum primi excogitaverunt, inde pergamenum dicta: Isidorus.</p>
+<p n="170">Parmenides in Caucasi montis rupe dialeticam primus invenit, non tamen ad artis redegit peritiam: hanc Socrates et Plato ampliavit, sed Aristotelis produxit ad regulas: idem.</p>
+<p n="171">Proba<note type="apparato">14. Prolia O</note> Falconia, Adelphi cuiusdam uxor<note type="apparato">uxor] om. M</note>, plenissime ex Virgilio centonam expressit; sic quoque et Pomponius quidam ex Tityro et Eneyda in laudem Christi composuit: idem.</p>
+<p n="172">Pitagoras numerorum disciplinam apud Grecos primus scripsisse putatur; deinde eam diffusius exposuit Nichomachus; Apuleius et Boetius in Latinum vertere sermonem. Philosophi nomen a Pitagora perhibetur exhortum; Y literam primus formavit et animalium esum primus inhibuit: idem. De medula spine hominis mortui anguem creari primus deprehendit: Servius. <pb n="271"/></p>
+<p n="173">Pan, gentilis pastoralis deus<note type="apparato">1. deus] addidi (cf. Isid.)</note>, dispares calamos primus aptavit ad cantum; fistulam, ut quidam perhibent, primus invenit, etsi plerique Mercurium huius autument repertorem; nonnulli a Iuda quodam pastore inventam asserunt. Panem Pan primus coxit, a quo panis vocabulum sumpsit: Isidorus idem.</p>
+<p n="174">Pisistratus, tyrannus Atheniensis, bibliotecam apud Grecos primus instituisse creditur; hoc<note type="apparato">7. hoc] Al, hec M O</note> secutus studium Alexander Macedo et successores eius et precipue Ptholomeus Philadelphus ad instruendas<note type="apparato">8. instruend O</note> librorum omnium bibliotecas animum intenderunt; nam Lxx milia librorum hoc tempore Alexandrie reperta dicuntur: idem.</p>
+<p n="175">Pelasgi in Latium primum<note type="apparato">12. primum] V, primus M O</note> litteras attulerunt et togam Romanam<note type="apparato">m. reges] om. O</note> vestem antiquissimam invenerunt: Isidorus.</p>
+<p n="176">Patricius Romulus calceorum formam, quibus reges utebantur et Cesares, primus reperit: Isidorus.</p>
+<p n="177">Pilumnus quidam Italis pilum et pilam primus invenit deque eius nomine dicta est: Varro. <pb n="272"/></p>
+<p n="178">Pion medicus pionam herbam, que vel pentorosin vel datilos a<note type="apparato">2. a] om. M</note> numero digitorum vocata est, primus invenit: Homerus.</p>
+<p n="179">Peni vias lapide primi stravisse dicuntur, deinde Romani: Isidorus.</p>
+<p n="180">Pausias Sicionius, in picture arte nobilis, lacunaria pingere primus instituit: Plinius.</p>
+<p n="181">Pamphila mulier, Platee filia, vestis bombicine usum in Choe<note type="apparato">8. Choo E Al</note> insula primum invenit: idem.</p>
+<p n="182">Pollio primum Rome bibliotecas Grecas atque Latinas publicavit.</p>
+<p n="183">Quintus Navius centurio eo bello quo Fulvius Flacus Capuam obsedit usum velitum primus invenit: Valerius et Livius.</p>
+<p n="184">Quintus Catulus, Campanam imitatus luxuriam, consessum<note type="apparato">13. concessum M</note> ludos spectantium primus velorum umbraculis texit, cum Capitolium<note type="apparato">14. Capitolium] V, capitolum M O.16.publice O</note> dedicaret: Valerius et Plinius.</p>
+<p n="185">Quintilianus primus rethorum cum salario publico Rome scolam tenuit.</p>
+<p n="186">Rebecha, cum desponderetur uxor Iacob, primo interrogata consensum adhibuit: Genesis xxiiiiº<note type="apparato">19. xiiii O</note> legitur.</p>
+<p n="187">Romulus Lupercalium morem inchoavit; Pallatinum collem primus munivit; templum Feretrio Iovi primum in Capitolium <pb n="273"/>consecravit; trabee vestis usum primus reperit: Livius et Valerius.</p>
+<p n="188">Sufene super filios Iaphet regnum primus exercuit: Magister.</p>
+<p n="189">Semiramis, Nini Assiriorum regis uxor, post viri interitum, prima omnium Indis bellum intulit; bracharum usum instituit; thyaram ornatum capitis Assiriorum et Persarum regum prima reperit: Iustinus.</p>
+<p n="190">Sirophanes in Egipto primus idolatriam incepit: Glossa Genesis xiº et Anselmus in Poetario.</p>
+<p n="191">Sardanapallus, Assiriorum rex, pulvinaria primus invenit: Magister.ó</p>
+<p n="192">Sicionii Thelsioni<note type="apparato">12. Thelsioni M</note> regi suo defuncto in onorem eius ludos primi instituerunt: beatus Augustinus.</p>
+<p n="193">Solon primus leges Atheniensibus dedit: Isidorus.</p>
+<p n="194">Stercen vel Stercutius stercorandi agri usum in Italia primus induxit, cui ob<note type="apparato">16. ob] ab O</note> hoc Rome ara dicata fuit a Pico; agriculture instrumenta plurima reperit agrosque primus formavit. Hunc quidam dixere Saturnum, quo maiorem ei dignitatem addant: Beatus Augustinus et Isidorus. <pb n="274"/></p>
+<p n="195">Sothades, Cretensis poeta, metra Sothadica<note type="apparato">1. sodathadica O</note> primus invenit: Isidorus.</p>
+<p n="196">Simonides Chius, poeta liricus, Simonicum carmen primus reperit; tres litteras Grecis<note type="apparato">4. grecas O</note> adiecit: idem. Artem memorie tradidisse primum refert Cicero.</p>
+<p n="197">Sapho, poetrix femina, metra primum tradidit Saphica: Isidorus.</p>
+<p n="198">Salomon epithalamicum carmen in Christi laudem et ecclesie primus cecinit: idem.</p>
+<p n="199">Siracusii pastores, ut opinantur plurimi, carmen composuere bucolicum; nonnulli<note type="apparato">11. nonnulli] non O</note> Lacedemones putant: idem.</p>
+<p n="200">Socrates ethicam ad corrigendos mores componendosque primus instituit atque studium omne ad bene vivendi disputationem induxit: idem.</p>
+<p n="201">Saturnus ereos nummos primus instituit; Italis leges dedit et humano more ex ferino vivere<note type="apparato">16. vincere O</note> docuit: Eutropius.</p>
+<p n="202">Salius Archas Romanos adolescentes nobiles primus saltare<note type="apparato">17. saltare] Al (cf. Iustin.) saltara M O</note> docuit, ut Varro perhibet<note type="apparato">18. peribit O</note>. <pb n="275"/></p>
+<p n="203">Sergius Orata balneas pensiles primus habuit; primus ostrearia in Baiano locavit et Lucrinis ostreis optimum saporem adiudicavit: Macrobius et ante eum Plinius.</p>
+<p n="204">Silvius, magister ludi, K literam Latinis primus adiecit: Isidorus.</p>
+<p n="205">Siculi libros primi circumcidere ceperunt, cum ante pumicarentur, de quo Catulus: «Qui dono lepidum novum libellum, Arido<note type="apparato">8. arida O</note> modo pumice<note type="apparato">punice O</note> expolitum»: idem.</p>
+<p n="206">Scipio Affricanus prior, quod matre defuncta utero eius excisus est, primus Romanorum Cesar dictus est: Solinus.</p>
+<p n="207">Servius Tullius nundinas primus instituit, ut Varro refert; censum primus egit; classes centuriasque descripsit; Quirinalem et Viminalem colles Urbi primus adiecit atque aggere, fossis et muro cinxit; pomerium protulit: Livius et Plinius.</p>
+<p n="208">Scaurus, privignus Sille, primus omnium dactiloticam gemmam Rome habuit diuque nulla ibi alia fuit, quoad Pompeius illam, que Mitridatis regis fuerat, inter dona in Capitolio dicavit; cuius exemplo Cesar dictator sex in templo Veneris genetricis postmodum consecravit.</p>
+<p n="209">Tales Milesius apud Grecos primus scrutatus est physicam: Isidorus et ante eum Cicero. Defectionem solis, que Astiage regnante facta est, primus predixit.</p>
+<p n="210">Tisiam rethorice inventorem Cicero et Martianus referunt; <pb n="276"/>hanc Gorgias, Isocrates, Hermagoras et Aristotiles ampliarunt, sed Tullius et Quintilianus transtulerunt: idem.</p>
+<p n="211">Tubalcham musice repertorem scribit Moyses; Greci Pithagoram, Linum, Zetum et Amphionem. Hic primus artem invenit ferrariam, maleator et faber in omnibus operibus eris et ferri: Genesis.</p>
+<p n="212">Tagem quendam Etruscis<note type="apparato">7. Etruscis] Al, etrusas M O</note> aruspicine disciplinam tradidisse vulgatum est primum: Lucanus et ante eum Cicero.</p>
+<p n="213">Tuscos statuarum inventores in Italia primos perhibet Cassiodorus.</p>
+<p n="214">Tireni tubarum usum invenere primi, de quo Virgilius: «Tyrenusque tube mugiens per ethera clangor»; symphoniam invenisse traduntur: Isidorus.</p>
+<p n="215">Tirbam, Epiri regem, leges et senatum magistratusque annuos et reipublice formam suis primum instituisse Iustinus refert. <pb n="277"/></p>
+<p n="216">Thesali<note type="apparato">1. ⟨T⟩helali M</note> omnium primi equos freno domuerunt; mare navigio infestarunt; aureos nummos atque argenteos fabricarunt: Lucanus.</p>
+<p n="217">Triptolomus apud Eleusim frumenti sationem reperit, regnante Atheniensium Erictonio: Ovidius<note type="apparato">5. Tovidius O</note> et beatus Augustinus atque Iustinus referunt.</p>
+<p n="218">Tarquinius Superbus tormentorum genera varia primus excogitavit; Latinas ferias instituit regumque Romanorum primus exilium meruit: Plinius.</p>
+<p n="219">Theodorus coriarius primus Rome dicere ausus est Christum purum fuisse hominem: Eusebius.</p>
+<p n="220">Vulcanum in fabrili arte gentiles auctorem perhibent; currum primus reperit: Fulgentius.</p>
+<p n="221">Volsci primi omnium Attelanarum<note type="apparato">14. artelanarum O</note> usum instituere.</p>
+<p n="222">Varius Eliogabalus imperator primus omnium mulierem loco viri in senatu ingredi fecit; mensas et capsas argenteas, cacabos et centenaria vasa obscenis sculpta scematibus primus habuit; oloserica <pb n="278"/>veste primus est usus; symma in terra sternere primus invenit; libidinum nova genera quedam<note type="apparato">2. quedam genera O</note>, ut spintrias<note type="apparato">spintrias] scripsi, spintrios M O</note> malorum veterum vinceret, primus excogitavit: Lampridius.</p>
+<p n="223">Victorinus orator Ysagogas in Latinum vertit ex Greco; commentum super hiis Boetius edidit: Isidorus.</p>
+<p n="224">Xenocrates philosophie scolas primus aperuit, cum ante eum per porticus ambulantes philosophie dogmata tractabant.</p>
+<p n="225">Zenon philosophus Stoycorum sectam primus instituit: Isidorus.</p>
+<p n="226">Zoroastres<note type="apparato">10. ⟨Z⟩orrastres M</note>, Bactrianorum rex, magice discipline artes primus invenisse traditur, quas postmodum Democritus ampliavit; mundi principia syderumque motus diligentissime spectasse, ut Iustinus refert, septemque liberales artes in xiiii columnis eneis et latericiis sculpsisse adversus utrumque diluvium: Isidorus.</p>
+<p n="227">Zetus philosophus apud Grecos primus in arte musica claruisse traditur: idem.</p>
+<p n="228">Exigit ordo ut, nuncupatis quarundam<note type="apparato">17. quarundam] E, quorundam M O</note> rerum vel artium inventoribus, et conditores certarum urbium aut provinciarum adiciantur; et ut facilius urbis cuiusque aut provincie exortum et quo auctore prodierit quisque capiat, ipsarum civitatum et provinciarum nomina per litteras ordiar moxque conditoris nomen adiciam. <pb n="279"/></p>
+</div>
+<div type="sectio" n="3">
+<head>Incipit<note type="apparato">1. Incipit-pars] om. O</note> secunda pars</head>
+<p n="229">Archad<note type="apparato">2. Achad Al (cf. Gen)</note>, Assirie urbem, Nebroth gigantem fundasse Genesis scriptura admonet.</p>
+<p n="230">Arachen, urbem in Arabia, Rechem, Madianitarum<note type="apparato">4. Madianitarum O</note> rex, edificavit et de edificantis regis nomine est sortita vocabulum; hanc Greci dixere Petram: Iosephus.</p>
+<p n="231">Aroer trans Iordanem a filiis Gad conditam esse Numerorum liber continet.</p>
+<p n="232">Ariminam in terra Galadinorum construxit Moyses: Iosephus.</p>
+<p n="233">Aramei<note type="apparato">11. Aramei] Al, Aromei (⟨A⟩r-M) M O</note>, quos Greci Syros vocant, Aram, filium Sem, auctorem<note type="apparato">1 traerunt M</note> nuncupant; quorum metropolis fuit Damascus: Iosephus.</p>
+<p n="234">Arabes ab Ismaele, filio Abrahe, traxerunt originem: Iosephus.</p>
+<p n="235">Amanite ab Amon, filio Loth, in convalle Syrie instituti sunt: idem.</p>
+<p n="236">Arbe, Iudee urbs, a gigantibus condita traditur septem annis antequam Tanis ab eisdem in Egipto fundaretur: Isidorus.</p>
+<p n="237">Arochasiam<note type="apparato">19. Arachosiam Al (cf. Solin.) Erimathum O</note> urbem iuxta Erimanthum, Indie amnem, construxit Nini uxor Semiramis: Solinus.</p>
+<p n="238">Amazones Scythas progenitores perhibent: Iustinus. <pb n="280"/></p>
+<p n="239">Alexandria in Egipto, prius Noo dicta, iuxta Isidorum, a Magno conditur Alexandro: Solinus.</p>
+<p n="240">Alexandriam<note type="apparato">3. Alexandria O</note>, xxx' milia stadia ambientem in Caucaso monte instituit Alexander: idem.</p>
+<p n="241">Alexandriam tertiam in provincia Medie<note type="apparato">5. me Medie O</note> in Sogedianorum<note type="apparato">Sogdianorum Al (cf. Solin)</note> finibus, ad contestandos itineris terminos, idem condidit Alexander: idem.</p>
+<p n="242">Asor, Syrie urbem, fundavit Salomon, ut in tertio Regum legitur, Iosephus idem.</p>
+<p n="243">Archas oppidum contra Tripolim in radicibus Libani Aracheus, filius Chanaam, condidit: Isidorus.</p>
+<p n="244">Achilleon oppidum in Retheo, minoris Asie littore, ad Thesali ducis tumulum Athenienses et Miteleni constituerunt: Solinus.</p>
+<p n="245">Anthiochia in Syria a Seleucho, Syrie rege, Antiochi filio, in honorem patris fundata et nominata est: Iustinus.</p>
+<p n="246">Aeantium<note type="apparato">17. Aeuncium O</note> opidum in Retheo, Frigie littore, in honorem Aiacis Salaminii ibi sepulti, Rodii construxerunt: Solinus.</p>
+<p n="247">Apamia, prius Celene dicta, oppidum postea a Seleuco, Syrie rege, constructum<note type="apparato">20. constructo M</note>, in Apamiam transiit: idem.</p>
+<p n="248">Archelais, Capadocie urbs, a<note type="apparato">21. a] E, in M O</note> Claudio Cesare deducta est: Solinus. <pb n="281"/></p>
+<p n="249">Antipatridam in Palestina Syrie in honorem patris fundavit et nominavit Herodes: Iosephus.</p>
+<p n="250">Anchialem, Asie urbem, condidit Sardanapallus: Beda.</p>
+<p n="251">Athene in Grecia edificantur a Cecrope vocanturque Cecropia, sed Amphitrionides, qui post Cecropem tertius regnum tenuit<note type="apparato">6. tenuit] E, tenuerit M O</note>, eam urbem Minerve consecravit et de nomine eius, quod Athena est, illi vocabulum indidit: Iustinus.</p>
+<p n="252">Argos, Grecie urbem, condidit Dionysius, sed ab Argo rege, Apis filio, denominata.</p>
+<p n="253">Aenos, urbs Tracie, ab Enea profugo construitur: Pomponius Mella et Virgilius, licet alii aliter.</p>
+<p n="254">Abderam, Crete urbem, Cretensium rex Abderas condidit, qua Democritus philosophus ducens originem Abderites dictus est. Pomponius Mella, certa Tracie describens loca, inquit Abderam, Dyomedis tyranni germanam, hanc construxisse urbem et denominasse.</p>
+<p n="255">Ardea, urbs Italie, a Dane<note type="apparato">17. adone O</note>, Acrisii Argivorum regis filia, traxit originem: Solinus. Octavo decimo lapide ab Urbe distans.</p>
+<p n="256">Albalonga ab Ascanio, Enee filio, construitur in Italia: idem et ante eum Livius. <pb n="282"/></p>
+<p n="257">Anchonam, Italie urbem, Siculi condidere: idem; sed secundum Papiam Dolopes.</p>
+<p n="258">Adriam Greci in Italico construxere solo, que Adriatico mari et Adriano principi dedit nomen: idem.</p>
+<p n="259">Arpos in Apulia a Diomede fundatur: idem et post eum Servius.</p>
+<p n="260">Ariciam in Latio Archilocum Siculum<note type="apparato">7. Siculum] E, seculum M O</note> instituisse et denominasse Solinus refert, Hemine adhibens testimonium. Alibi tamen a Tiriis conditam esse tradit.</p>
+<p n="261">Archipena in Italia a<note type="apparato">10. a] E, et M O</note> Marsia, Lydorum rege, constructa est et hyatu terre in Fucinum lacum absorta: idem.</p>
+<p n="262">Agilinam, Italie urbem, condidere Pelasgi, qui primi litteras attulerunt in Latium: idem. Hec postmodum Cere dicta est: Yginus. <pb n="283"/></p>
+<p n="263">Armena provincia ab Armeno Thesalo<note type="apparato">1. thesolo O</note>, Iasonis cum ad Colchos profectus est comite, post Iasonis interitum condita et nominata est.</p>
+<p n="264">Augusta Pretoria in Italia construitur ab Augusto.</p>
+<p n="265">Alexandriam in Liguria, Italie regione, Mediolanenses, Placentini et Cremonenses in favorem Alexandri pape, huius nominis tertii, contra Papiam constituere.</p>
+<p n="266">Arelatum in Gallia proprii condidere coloni: Isidorus.</p>
+<p n="267">Ambianis, Gallie urbs, a Pio construitur Anthonino.</p>
+<p n="268">Aquilegiam, Italie urbem, in Foroiuliensi solo populus Romanus deduxit coloniam: Livius.</p>
+<p n="269">Abelani Calcidensium coloni sunt: Iustinus.</p>
+<p n="270">Alicarnassos, Carie provincie urbs, Argivos conditores habet: Mella.</p>
+<p n="271">Azecham in Iuda edificavit Roboam, ut in secundo Paralipomenon traditur.</p>
+<p n="272">Aquas Sextias, victa Salvinorum gente, Cecilius Sextus coloniam condidit et ob aquarum copiam calidis frigidisque fontibus nomine<note type="apparato">19. nomineque O</note> suo denominavit: Florus.</p>
+<p n="273">Aradium, oppidum in insula, a Fenices littore modico freto separatam, Aradius, filius Canaam, condidit et nominavit: Isidorus. <pb n="284"/></p>
+<p n="274">Argirippam in Apulia condidit Diomedes.</p>
+<p n="275">Babilon, civitatem magnam apud Eufratem, condidit Nebroth gigas, Noe pronepos, quam Semiramis, Nini uxor, muro cinxit et ampliavit; Turris Babel inchoavit edificium: Iosephus.</p>
+<p n="276">Bethleem, prius Euphrata dictam, in Iudea construxere Iebusei: Isidorus. In secundo Paralipomenon scribitur quod Roboam construxit eam et muro cinxit.</p>
+<p n="277">Bethel, Samarie urbs, que Luza antea dicebatur, Iebuseos conditores habet: idem.</p>
+<p n="278">Bactrum, oppidum in maiori Asia, Bactrianos, Scytharum exules, institutores habuit, sic eum a Bactro fluvio nominantes: Solinus. Vel Salem filium, iuxta Isidorum.</p>
+<p n="279">Bethoron, quam Iosephus Bideioram<note type="apparato">13. Bideroram O</note> vocat, et Baleth, Syrie urbes, fundavit Salomon, ut in tertio Regum legitur: Iosephus idem.</p>
+<p n="280">Baeth trans Iordanem filii Ruben constituere, ut Numerorum liber continet.</p>
+<p n="281">Bosor in Arabie finibus initiavit Moyses: Iosephus.</p>
+<p n="282">Bethanaram et Betharam trans Iordanem edificavit Gad, ut libro Numerorum legitur. <pb n="285"/></p>
+<p n="283">Belmeo et Baal, urbes Syrie trans Iordanem, filios Ruben fundatores referunt: ibidem.</p>
+<p n="284">Bucefalam urbem in India, in equi sui memoriam ibidem occisi, statuit Alexander: Iustinus.</p>
+<p n="285">Barchen<note type="apparato">5. Bachen M</note> aliam urbem in Indi fluminis hostio ob monumenta rerum a se gestarum idem Alexander instituit: idem.</p>
+<p n="286">Babiloniam in Egipto Cambises, Cyri prioris filius, condidit, Tarquinii Prisci temporibus: idem.</p>
+<p n="287">Bithiniam in Ponti exordio fundavit Fenix; que prius Bebricia, inde Migdonia, nonnunquam Mirandina dicta, sed demum a Bithino rege Bithinia nuncupata. Hanibalis sepulcro inclyta: idem.</p>
+<p n="288">Bernicen, Egipti urbem, Bernice, que tertio Ptholomeo nupsit, munivit et in maiori Syrti locavit: Solinus.</p>
+<p n="289">Betharanta, Syrie urbs, ab Herode tetrarcha muro septa est et ex nomine Iulie<note type="apparato">16. Iulie] E, Iulii M O</note>, uxoris Tyberii Cesaris, Iulia dicta: Iosephus.</p>
+<p n="290">Bethsaydam, proximam stagno Genesereth, Philippus tetrarcha edificat et dignitatem ei civitatis attribuit atque incolis replet Iuliamque omonimam a nomine Iulie, Tyberii Cesaris filie, vocitat: idem. <pb n="286"/></p>
+<p n="291">Bizantium, Tracie urbem, que postmodum a Magno Constantino Constantinopolis dicta est, Pausanias, Spartanorum dux, condidit, Tullii Hostilii tempore: Iustinus. Methodius scribit a Buza quodam Bizantium conditum.</p>
+<p n="292">Brundusium in Apulia a Diomede fundatur et Btholis dictum a brunda, quod cervi caput sonat; urbis enim huius forma cervi cornua, caput et linguam ostentat: Isidorus.</p>
+<p n="293">Brutii Grecos auctores habent, a Brutia muliere denominat: Iustinus.</p>
+<p n="294">Beneventum in Samno, Italie regione, condidit Diomedes: Solinus et Servius.</p>
+<p n="295">Brixiam Galli, Tarquinii Prisci tempore, in Italia construxere: Livius.</p>
+<p n="296">Bononia in Cisalpina Gallia, Italie parte, a Romanis Lucio Valerio Flaco, Marco Attilio Scranno, L. Valerio Cappo ex senatusconsulto colonia deducitur, ante diem tertium Kalendarum Ianuarii, anno ab Urbe condita quingentesimo: idem. <pb n="287"/></p>
+<p n="297">Berceam in Syria Seleuchus rex condidit: Beda.</p>
+<p n="298">Calach, Assyrie urbem, fundavit Assur, filius Sem, postquam egressus est de terra Sennaar, ut Genesis xº legitur.</p>
+<p n="299">Callanne in Assyria edificavit Nebroth gigas, ut in libro Geneseos habetur; hec postmodum a Seleucho, rege Syrie, Seleuchia dicta est.</p>
+<p n="300">Cizicus, urbs Asie, a Sardanapallo, Assyriorum rege, constructa traditur.</p>
+<p n="301">Ciprus insula, prius dicta Cethima, Cethim, nepotem Iaphet ex<note type="apparato">9. ex] et M</note> Iano filio, conditorem habuit: Iosephus.</p>
+<p n="302">Caldei ab Arfaxat, filio Sem, sunt exorti: Isidorus.</p>
+<p n="303">Cariatarim<note type="apparato">12. ⟨C⟩arnatarim (sed m spscr.) M</note> trans Iordanem filii Raphen construxere, ut in libro<note type="apparato">Ruben Al</note> Numerorum legitur.</p>
+<p n="304">Cirene, Libie urbs, ab Aristeo Lacedemone, qui dictus est Bactus, fundata traditur anno post Troye excidium vᶜlxxxvi: Iustinus. Sed secundum Bedam tempore Aoth, iudicis Hebreorum; <pb n="288"/>alii quod tempore Anchi, regis Romani; Isidorus a Cyrene, regina Libie, conditam et vocatam dicit.</p>
+<p n="305">Cadrusium oppidum in Caucaso monte a Magno construitur Alexandro: Solinus.</p>
+<p n="306">Carra in Mesopotamia a Parthis est condita, ubi sub duce Crasso Romanus est cesus exercitus: Isidorus.</p>
+<p n="307">Cesaream Capadocie Perseus edificavit: idem.</p>
+<p n="308">Colophon<note type="apparato">8. Colophon] Al (cf. et. Melam), Clophon (⟨C⟩l-M) M O</note>, urbem in Syria, Mopsus, filius Manthos, Tiresie vatis filie, instituit: Mella.</p>
+<p n="309">Capua a Capi, Albano rege, in Campania conditur: Virgilius.</p>
+<p n="310">Caietam in Apulia, in honorem defuncte ibidem nutricis, extruxit Eneas: idem.</p>
+<p n="311">Cume ab Euboensibus, a Calcide, Grecie urbe, profugis, edificantur in Campania: Solinus.</p>
+<p n="312">Corinthus in Achaya fundatur a Sisipho, prius Epira dicta, ut quidam volunt, vel a Corintho, Orestis filio, ut placet Isidoro.</p>
+<p n="313">Coram, Italie urbem, construxit Dardanus: Solinus.</p>
+<p n="314">Croton Miscellum quendam auctorem perhibet; urbs est Italie: idem. Ezechie, regis Iuda, tempore fundata.</p>
+<p n="315">Clupeam, Affrice urbem, construxere Siculi eamque primum nominarunt Aspidam: idem. <pb n="289"/></p>
+<p n="316">Carthaginem, Affrice urbem, alterum post Romam decus, ut in senatoria oratione Cato autumat, Ilissar mulier, gente Phenix, extruxit, quam Cartadam, quod novam Phenicum ore<note type="apparato">3. ore] scripsi (cf. Solin), more M O</note> exprimit, civitatem nuncupavit Sed mulier postmodum  Elissa, urbs Carthago dicta: Solinus. Anno cxuii post Troyanum excidium, ut scribit Beda, David regnante. De<note type="apparato">6. De] om. M</note> edificatione urbis huius, sive edificationis tempore diversa reperiuntur, ut alibi scripsi.</p>
+<p n="317">Cesaream, Syrie Palestine urbem, que prius Turris Stratonis dicebatur, in honorem Cesaris condidit et<note type="apparato">9. et] E. ut M O</note> instauravit Herodes: Iosephus.</p>
+<p n="318">Camerina in Apulia construitur a Phocensibus: Solinus. Tarquinii Prisci temporibus.</p>
+<p n="319">Cesarea Augusta, Terraconensis Hyspanie oppidum, a Cesare Augusto conditum et nominatum est: Isidorus.</p>
+<p n="320">Caralis, Sardinie urbs, ab Aristo quodam, post Sardum<note type="apparato">15. Sardim M</note> Herculis et Noracem Mercurii filios regnum ibidem occupantes, condita traditur: Solinus.</p>
+<p n="321">Caulona a Crothoniensibus inchoatur<note type="apparato">18. inchoatur] scripsi, inchoat M O, inchoata Al</note> in Italia: Solinus et Mella. <pb n="290"/></p>
+<p n="322">Carthaginem apud Hyberos condidere Peni sub Hasdrubale duce: Solinus.</p>
+<p n="323">Cere, Italie urbs, et plurimi Latinorum populi Eneam conditorem habent: Iustinus.</p>
+<p n="324">Comum in Liguria, Italie provincia, Galli Senones construxere, Rome Prisco regnante Tarquinio: Livius.</p>
+<p n="325">Calcidon, urbs Calabrie, Corinthios auctores suos perhibet, temporibus Numme.</p>
+<p n="326">Cosas in Italico solo fundavere Romani<note type="apparato">9. Romani] om. O</note>: Livius.</p>
+<p n="327">Cingulum, Piceni oppidum, a Tito Labieno temporibus Cesaris et Pompei sumit exordium: Iulius Cesar perhibet.</p>
+<p n="328">Colonia Agrippina fundatur in Germania ab Augusto.</p>
+<p n="329">Cesaream Mauritanie Iuba, Maurorum rex, in honorem Augusti Cesaris construxit et nomen dedit.</p>
+<p n="330">Choum oppidum Carphatius condidit.</p>
+<p n="331">Cocho in Iuda edidit Roboam, ut Paralipomenon rre. <pb n="291"/></p>
+<p n="332">Catina in Sicilia temporibus Romuli construitur, que vulgo Catania dicitur.</p>
+<p n="333">Cremonam in Liguria, Italie provincia, instituere Romani circa finem primi Punici belli: Livius.</p>
+<p n="334">Cales in Ausonia, Italici soli, Romanos gloriatur auctores: Livius.</p>
+<p n="335">Cocles, nobilis Syrie civitas, Amareum<note type="apparato">7. Amareum] corr. ex Amareonum M, Amoreum O</note>, filium Canaam, perhibet conditorem: Isidorus.</p>
+<p n="336">Capadoces a Mosoch, filio Iaphet, exorti sunt, unde et urbs quedam apud eos usque nunc Masecha<note type="apparato">10. Masecha] scripsi (cf. infra 327,10), Meleca M O</note> dicitur: Isidorus.</p>
+<p n="337">Cesaream Philippi, que et Paneas dicitur, provincie Fenicis, Philippus, Herodis frater, in honorem Tyberii Cesaris condidit et nominavit: idem.</p>
+<p n="338">Capsam urbem in Fenice Herculem construxisse ferunt, regiis thesauris condam<note type="apparato">15. thesauris condam] scripsi (cf. et. Oros), thesaurio contra M O</note> opulentissimam, quam Marius consul dolo circumvenit et cepit: Orosius.</p>
+<p n="339">Dasen, Assyriorum urbem, Assur filius Sem, condidit inter Ninivem et Calach: Genesis xº legitur. <pb n="292"/></p>
+<p n="340">Damascus a Damasco, filio Eliezee, procuratoris Abrahe, constructa est; que in omni Syria tenuit principatum: Isidorus.</p>
+<p n="341">Dardaniam in Syria fundavit Dardanus: idem.</p>
+<p n="342">Dio, Egipto urbs<note type="apparato">4. urbs] Al, urbis M O</note> adiacens, Alexandrum Magnum institutorem perhibet: Macrobius.</p>
+<p n="343">Daunos in Italia Cleolais<note type="apparato">6. Cleolaus Al (cf. Solin.) minoris O</note>, Minois filius, statuit: Solinus.</p>
+<p n="344">Dioscora,» Colchorum urbs, Amphiaticum et Circium, Castoris aurigas, qui dicebantur Dioscori, asserit fundatores: Solinus.</p>
+<p n="345">Dibon, urbem Syrie trans Iordanem, Gad filios edificasse Numerorum liber insinuat.</p>
+<p n="346">Dachi<note type="apparato">11. Dachi] scripsi, Dache M O</note> Gothorum se sobolem asserunt: Isidorus.</p>
+<p n="347">Dirachium, Epiri urbem, provincie Grecie, que prius Epidanius dicebatur, construxit «<note type="apparato">13. ⟨...⟩] addidi</note>...».</p>
+<p n="348">Door, urbs quondam potentissima Syrie, inde Turris Stratonis dicta, postea restaurata ab Herode in honorem Cesaris Cesarea nuncupata est: idem. <pb n="293"/></p>
+<p n="349">Enoch urbem in India Cain sub nomine Enoch filii sui edificavit, ut Genesis liber continet; quam sola multitudine<note type="apparato">2. multitudine] Al, multitudinem M O</note> sue posteritatis implevit, iuxta Isidorum<note type="apparato">3. Isidorum] Al, Isidorus M O</note>.</p>
+<p n="350">Edessam, Mesopotamie urbem, Nebroth gigas construxit, postquam de Babilone migravit; que ante Iareth fuerat cognominata: Isidorus.</p>
+<p n="351">Ebron, que et Mambre, condam Arbe dicta, in Iudea condidere gigantes: idem. In secundo Paralipomenon legitur quod Roboan extruxit<note type="apparato">9. destruxit O</note> eam et muro cinxit.</p>
+<p n="352">Egiptii Mesraim, filium Chus, filii Noe, auctorem perhibent; nam et Mersim Egiptius et Mersei omnes vocantur Egiptii: Iosephus tradit.</p>
+<p n="353">Etham in Iudea construxit Roboam, ut secundo Paralipomenon legitur.</p>
+<p n="354">Eolii, qui Greci sunt, Elisan, filium Iani, filii Iaphet, conditorem suum iactant et de nomine eius se dictos autumant: Iosephus.</p>
+<p n="355">Ethiopes Chus, filium Cham, Noe nepotem, auctorem habent et Chusei a se ipsis et Asianis omnibus nuncupantur, ut refert Iosephus. Chus enim Hebraica lingua Ethiops interpretatur, iuxta Isidorum. Qui Ethiops a Dadan<note type="apparato">20. a Dadan] scripsi, ad adan M O</note>, filio Rema, processisse sentire videtur. <pb n="294"/></p>
+<p n="356">Eliopolis in Egipto fundata est a filiis Israel: idem.</p>
+<p n="357">Esebon et Eleale<note type="apparato">2. ceale O</note> in Syria trans Iordanem filii Ruben construxere, ut<note type="apparato">3. ut] E, et M O</note> Numerorum liber insinuat.;</p>
+<p n="358">Ephesus in Asia minore ab<note type="apparato">4. ab] om. M</note> Amazonibus originem traxit: Mella et Iustinus referunt. Beda vero ab Andronico quodam editam scribit tempore David.</p>
+<p n="359">Epyrus, Tracie urbs, a Pyrro<note type="apparato">7. epyrro O</note>, Achillis filio, condita et cognominata est: Iustinus.</p>
+<p n="360">Edessam in Syria construxit Syrie rex Seleuchus secundum Bedam. Isidorus tamen scribit quod hanc condidit Nebroth gigas, ut supra in<note type="apparato">11. in-alterius] in loco alterius lateris O</note> secundo loco huius lateris alterius.</p>
+<p n="361">Eupatoria, Paflagonie civitas, a Mitridate Pontico rege sumpsit exordium; sed illo postmodum a Pompeio subacto, dicta est Pompeiopolis: Solinus.</p>
+<p n="362">Emeritam in Hyspania Augustus Cesar Lusitania capta construxit, eo dictam quod veteranos milites, qui emeriti nominantur, ibi sedes habere constituit: Isidorus.</p>
+<p n="363">Emporias in Hyspania Greci a Phocide profecti construxerunt: Livius.</p>
+<p n="364">Eleusin, Grecie urbem, Ogigus rex condidit nomenque urbi dedit et tempori; sub ipso namque ingens fuit diluvium, quod Ogigi dictum est: Isidorus.</p>
+<p n="365">Filadelphiam, Arabie urbem, condidit Raphaym, gens antiquissima, quam delevere filii Loth: Isidorus. <pb n="295"/></p>
+<p n="366">Fiton, civitatem Egipti, Fincastram in deserto edificaverunt filii Israel.</p>
+<p n="367">Fingis, civitas Affrice, Elixanteum quendam habet auctorem, quem Hercules lucte peremit certamine: Isidorus.</p>
+<p n="368">Fesceninum oppidum ab Argivis conditur in Italia: Solinus.</p>
+<p n="369">Fidene a Tyriis construuntur in Latio: idem. Vel a Veientibus<note type="apparato">6. venientibus M</note>, sic dicta quia eius conditores fidenter Tiberim transierunt: Isidorus.</p>
+<p n="370">Falisci manarunt a Calcidensibus, ut Iustinus refert; vel ab Aleso Argivo, iuxta Solini sententiam atque Nasonis et Servii.</p>
+<p n="371">Falerii ab Falerio Argivo originem traxere, iuxta Solini traditionem.</p>
+<p n="372">Fanuel, Syrie urbem, fundavit Ieroboan, ut in tertio Regum legitur.</p>
+<p n="373">Fregellas in Ausonia construxere Romani: Livius.</p>
+<p n="374">Faros in Alexandria Egipti a Cesare dictatore colonia deducta est, de qua accensis facibus nocturna dirigitur navigatio: Solinus.</p>
+<p n="375">Feraria, urbs Italie, in Lombardico solo, dato sibi a Vitaliano papa episcopo, civitas ordinata est, Constantino, huius nominis quarto, imperio presidente, anno dominice nativitatis dclv: Richobaldus. <pb n="296"/></p>
+<p n="376">Galathe, Asiatica gens, qui prius Gomorite dicti sunt, Gemer, Iaphet filium, originis sue pretendunt auctorem: Iosephus.</p>
+<p n="377">Getulli, Affrice populi, Euilei<note type="apparato">3. Suilei M</note> quandoque nominati, Euilam, filium Chus, gentis sue institutorem perhibent: Iosephus.</p>
+<p n="378">Garama, Affrice oppidum, a Garamante rege, Apollinis filio, fundatum est et Garamantes populi nominati: Isidorus.</p>
+<p n="379">Gaulalim in Bathaida, Syrie regione, fundavit Moyses: Iosephus.</p>
+<p n="380">Gazara, urbs Syrie, Salomonem conditorem originis sue refert: idem.</p>
+<p n="381">Gelam in Sicilia Heraclides condidere tempore Numme.</p>
+<p n="382">Gazam in Palestina Syria instituerunt Euei, sic dictam quod Cambises, Persarum rex, thesauros suos ibi reposuit, cum bellum inferret Egiptiis; Persarum enim lingua gaza thesaurum sonat: Isidorus et Mella prius.</p>
+<p n="383">Gabii a Gallatio<note type="apparato">16. a Gallatio] Al, in gallacio M, in gullacio O Bio Al (cf. Solin. et Bent. 138r)</note> et Ibio, Siculis fratribus, in Ausonia radicati sunt: Solinus.</p>
+<p n="384">Gelinis in Sicilia constructa est Tullii Ostilii tempore. <pb n="297"/></p>
+<p n="385">Gades Hyspanie insula est, a continenti septingentis fere passibus abscisa; in hac Tyrii, a Rubro profecti mari, urbem, quam Erithream<note type="apparato">3. Erithriam O</note> dixerunt, condidere; Peni deinde lingua sua Gadir, idest sepem, eam nominaverunt: Mella et Solinus.</p>
+<p n="386">Gesa insula est a Cyconibus condita.</p>
+<p n="387">Geth et Gith, Iudee urbes, construxit Roboan, ut secundo Paralipomenon habetur.</p>
+<p n="388">Gothi a Magog, filio Iaphet, originem traxisse creduntur: Isidorus.</p>
+<p n="389">Heraclea Pontica urbs, ut Iustinus tradit, a Boethis construitur; vel iuxta Eusebium a Lacedemoniis; vel ab Argivo Hercule, ut Melle Pomponio placet.</p>
+<p n="390">Hiponem Regium in Affrica, prius a Grecis Berion dictum, item Hiponem alium de interfluenti freto Diaritum nuncupatum, oppida nobilissima, Greci equites condiderunt: Solinus.</p>
+<p n="391">Hadrumetum, Affrice urbem, populus<note type="apparato">16. populus] E, populis M O</note> a Tyro profectus extruxit: idem.</p>
+<p n="392">Heraclium oppidum Alexander Magnus in Caspiis excitavit, quod ab incolis eversum est; sed postmodum ab Anthioco, rege Syrie, restitutum, ut is voluit, Achais nominatum est: idem.</p>
+<p n="393">Histri a<note type="apparato">21. Histri a] scripsi, Histria (⟨H⟩i-M) M O</note> Colchis, qui ad Argonautas persequendos ab Oetha rege missi fuerant, traxere originem, ab Histri amnis vocabulo, quo a mari concesserant, nuncupati: idem. Tullii Hostilii tempore. <pb n="298"/></p>
+<p n="394">Heretium in Italia in honorem Here<note type="apparato">1. Here] addidi (cf. Solin.) est] om. M</note> a Grecis conditum est; Iunonem enim sic Greci vocant: idem.</p>
+<p n="395">Hostiam in exitu Tyberis constituit Anchus: a situ dictam; que et peregrinas merces exciperet et hostes excluderet: Livius.</p>
+<p n="396">Hispalim urbem in Hyspania Iulius Cesar extruxit, sic dictam quod palustri fundata solo palis est locata: Isidorus.</p>
+<p n="397">Histrus in Ponto conditur, Tullii Hostilii tempore.</p>
+<p n="398">Herodium castrum in Syria fundavit Herodes in memoriam victorie, qua ibi potitus est et id de nomine suo dici voluit: Iosephus.</p>
+<p n="399">Ierusalem, ut Iudei asserunt, a Sem, filio Noe, in Syria constructa est dictaque Salem, quam postmodum incolentes Iebusei Iebus nuncupavere<note type="apparato">13. nuncupare M</note>, quibus nominibus iunctis, Hierusalem resultavit vocabulum. Dicunt enim hunc Sem fuisse Melchisedech, qui et rex iustus dicebatur: Iosephus, Egesippus et Isidorus.</p>
+<p n="400">Ierico, Syrie urbs, condita a Iebuseis traditur et inde sumpsisse vocabulum: idem.</p>
+<p n="401">Iazer, urbem in Syria trans Iordanem, filios Gad instituisse Numerorum liber continet.</p>
+<p n="402">Ianiculum in Italia à Iano quodam sumpsit initium: Solinus.</p>
+<p n="403">Ilion in Phrigia Ilus, Appollinis filius, construxit: Isidorus. <pb n="299"/></p>
+<p n="404">Iopem in Palestina Syria Palestini condidere, ubi Andromede saxum<note type="apparato">2. saxum] Al (cf. et. Solin), sexum M O</note> ostenditur; oppidum toto orbe antiquissimum, utpote ante terrarum inundationem conditum: Solinus et Mella.</p>
+<p n="405">Iapiga, urbs Italie, ab Iapiga, Dedali filio, exordium sumpsit et nomen: Solinus.</p>
+<p n="406">Iasula<note type="apparato">6. Iasula] ⟨I⟩nsula M, insula (Temsa) Al</note>, urbs Italica, construitur ab Ionibus: Solinus.</p>
+<p n="407">Icosium, Cesariensis Mauritanie oppidum, viginti ex comitibus Herculis ab ipso<note type="apparato">8. epso O</note> inde transeunte discedentes construxere<note type="apparato">construxere] A], construere M O</note>: et ne quis nomine a se imposito singularem gloriam quereret, e numero condentium loco dederunt nomen: Isidorus.</p>
+<p n="408">Ionii Eladicique a Iano, filio Iaphet, descendisse testantur<note type="apparato">11. testantur] scripsi, testatur M O</note>: Iosephus.</p>
+<p n="409">Imola, Italie urbs, in Romandiola a Lombardis condita est ex populo oppidi Cornelie in finibus Emilie.</p>
+<p n="410">Italie primi cultores Aborigines, Aurunci, Pelasgi Sicanique perhibentur, ut Virgilius, Solinus, Iustinus atque Macrobius asserunt,</p>
+<p n="411">Iethbaa, Syrie urbs trans Iordanem, Gadis filios fundatores habuit, ut Numerorum libro refert Moyses.</p>
+<p n="412">Iobelos, qui postea Hyberi, nunc Hyspani dicuntur, Iobel<note type="apparato">20. Iohel M</note>, Iaphet filius, instituit, ut scribit Iosephus, et si quidam ex hiis suspicentur Italos: Isidorus. <pb n="300"/></p>
+<p n="413">Indorum gens a Ietham, filio Heber, traxit originem: idem et Iosephus.</p>
+<p n="414">Idumea regio, palmarum ferax, Edon, filium Esau, originis sue auctorem perhibet: idem.</p>
+<p n="415">Libiam Futh, filius Cham, primus instituit, Futhenses nuncupans provinciales; mutato denique nomine a Libio, fratris sui Merfraim filio, Libia dicta est: Iosephus. Solinus et Isidorus sentire videntur quod a Libia, Epaphi filia, nominata sit.</p>
+<p n="416">Leptim in Affrica extruxere Tyrii: Isidorus.</p>
+<p n="417">Lacedemon in Grecia a Lacedemone, filio Semeles, condita traditur et nominata: idem.</p>
+<p n="418">Lavinium, oppidum in Latio, fundavit Eneas et de Lavinie<note type="apparato">12. Lavinie] Al, lavine M O</note> coniugis sue nomine nuncupavit: Virgilius et Solinus cum Livio.</p>
+<p n="419">Locri a Nariciis<note type="apparato">14. avariciis O</note> in Italia constituti sunt sub Numma Pompilio: Solinus.</p>
+<p n="420">Laudicia in Syria Seleuchum, unum ex regibus qui Alexandro Magno successit, auctorem habet: Isidorus.</p>
+<p n="421">Lisimacha, urbs Tracie, a Lisimacho, altero ex successoribus Alexandri, constituitur: Iustinus.</p>
+<p n="422">Lugdunum, Gallie urbs, Numacium oratorem, Ciceronis discipulum, conditorem refert. <pb n="301"/></p>
+<p n="423">Laudensem urbem Italicam in Lombardie<note type="apparato">1. lombardia O</note> provincia Pompeius ex piratis instituit.</p>
+<p n="424">Liviades<note type="apparato">3. dbinades M</note>, Syriaca urbs, a Philippo tetrarcha in honorem Livie, matris Tyberii Cesaris et Augusti coniugis, originata est: Egesippus.</p>
+<p n="425">Lachis a Roboam, rege Iuda, in Iudea construitur, ut Paralipomenon<note type="apparato">6. et O</note> secundus liber insinuat.</p>
+<p n="426">Lipara in insula sui nominis, Anchi Romani regis quarti temporibus.</p>
+<p n="427">Moschini, qui nunc dicuntur Capadoces, a Moschim, filio Iaphet, plantati sunt: Iosephus.</p>
+<p n="428">Moabite, Syrorum gens, Moab, filium Loth, habuerunt auctorem: idem.</p>
+<p n="429">Masegete a Scythis exorti sunt; dicti Masegete quasi fortes Gete: Isidorus.</p>
+<p n="430">Mauritanie princeps Antheus fuit, ut Solino placet. Mauri a Grecis dicti; mauron enim Greci nigrum vocant: Isidorus.</p>
+<p n="431">Magedon, Syrie urbem, construxit Salomon, ut in tertio Regum legitur; Iosephus idem.</p>
+<p n="432">Melitam in Capadocia fundavit Semiramis, Nini uxor: Solinus.</p>
+<p n="433">Memphis in Egipto condita est ab Api, tempore Iacob, ut tradit Beda, que nunc Damiata dicitur; vel a Mineo, rege Egipti, ut <pb n="302"/>placet Iosepho; vel secundum Isidorum et quosdam alios ab Epapho<note type="apparato">2. Epapho] E, Epapha M O</note>, Iovis filio.</p>
+<p n="434">Mantua, urbs Italie, a Mantho, Tiresie filia, instituta est Virgilio teste; dicta Mantua quod tueatur Manes<note type="apparato">4. Manes] scripsi (cf. Isid.), manu M O</note>: Isidorus.</p>
+<p n="435">Messana in Sicilia Anasilaum, tyrannum Reginorum, conditorem perhibet: Macrobius.</p>
+<p n="436">Metapontum in Italia a Piliis conditur, ut Solinus perhibet; nam et ferramenta, quibus Epios Troyanum fabricavit equum, in Minerve ostentat templo, ut Iustinus refert.</p>
+<p n="437">Massilia in Gallia a Phocensibus fundata est Tarquinii Prisci temporibus: Livius, Mella et Iustinus referunt.</p>
+<p n="438">Melo et Medam, Syrie urbes, a Salomone institutas fore libri tertii Regum prodit hystoria.</p>
+<p n="439">Mediam, urbem in provincia Media, a Madeo, filio Iaphet, constructam esse scribit Iosephus. Iustinus vero et post eum Isidorus a Medo, Egei et Medee filio, inchoasse perhibent.</p>
+<p n="440">Miletus, Asie urbs, a Mileto quodam, iudicante Debora Israeliticum populum, instituitur: Beda et Ovidius. <pb n="303"/></p>
+<p n="441">Methaurum in Italia a Zanclensibus locatum primo Solinus tradit.</p>
+<p n="442">Mesapie, Italice regioni, a Mesapo Greco datam originem Solinus refert, Liciniani adhibens testimonium, que postea in nomen Calabrie transiit<note type="apparato">5. transit M</note>, sed in eius exordio Pencentius, Oenetrii frater, eam Oenetriam nominaverat: Solinus.</p>
+<p n="443">Mediolanum, Lombardie, Italie nobilis provincie, urbs, Gallos Senones fundatores habuit sub Tarquinio Prisco: Livius et Trogus.</p>
+<p n="444">Mutinam in Cisalpina Gallia Italici soli, que nunc Lombardia dicitur, Romani deduxere coloniam: Livius.</p>
+<p n="445">Manfredoniam in Apulia, Italie regione, Manfredus, Frederici<note type="apparato">12. Federici M</note> secundi filius, constituit et nominavit.</p>
+<p n="446">Miturne<note type="apparato">14. Minturnae Al</note>, Campanie urbs, in hostio Liris fluminis, a Romanis est deducta colonia: Livius.</p>
+<p n="447">Maresam, Iudee urbem, condidit Roboan, rex Iuda, ut Paralipomenon ii scribitur.</p>
+<p n="448">Ninivem, Assyrie urbem, ab Assur fundatam esse Geneseos scriptura et Iosephus tradunt; beatus tamen Augustinus libro xvi De civitate Dei scribit Ninivem a Nino conditam et nominatam et quod in Genesi legitur dicit longe post hoc contigisse<note type="apparato">21. contigisse] Al, contingisse M O</note>: quibus<note type="apparato">quibus] E, qi M O</note> Magister in Hystoriis assentire videtur. <pb n="304"/></p>
+<p n="449">Nabathea regio a Nabath, filio Hismaelis filii Abrahe, instituta et nominata est: Iosephus.</p>
+<p n="450">Nengereth in Iudea construxere Samarite quando de Babylonia profecti sunt.</p>
+<p n="451">Nisam in India apud Indum flumen condidit Dionisius, qui et Liber pater, sic eam nominans, quasi Dionisiam<note type="apparato">6. dionisam O</note>: Isidorus.</p>
+<p n="452">Nichomedia, Bithinie urbs, a Nichomede, Bithinie rege, sumpsit initium, tempore Numme: Isidorus.</p>
+<p n="453">Nezab in India condidere Iudei.</p>
+<p n="454">Nebo, urbem<note type="apparato">10. Rubem M</note> Syrie trans Iordanem, construxere filii Ruben, ut Numerorum liber continet.</p>
+<p n="455">Nemra in regione eadem filii Gad, ut ibidem legitur.</p>
+<p n="456">Niceam<note type="apparato">13. Niceam] Al, ⟨N⟩eceam M, Nicram O</note> in India, Poro devicto, constituit Alexander: Iustinus.</p>
+<p n="457">Nicopolim in Mesopotamia Pompeius, Mithridati belli tempore.</p>
+<p n="458">Nicopolis apud Atium ab Augusto conditur post victoriam de Anthonio habitam, ut scribit Suetonius.</p>
+<p n="459">Narbonam in Gallia proprii construxere coloni: Isidorus.</p>
+<p n="460">Nola in Campania fundatur a Tiriis, ut Solinus scribit; vel a Calcidensibus, ut Iustino placet. <pb n="305"/></p>
+<p n="461">Nicopolis Palestine Syrie, que prius dicta est Emaus, anno post Christi nativitatem ccxxº construitur, Marco Eliogabalo imperante.</p>
+<p n="462">Numide a Persis derivati sunt; nam Perse, amisso duce suo Hercule in Hyspania, navibus in Affricam vecti, dum querendo sedes vagarentur, semet lingua propria Numidas nuncuparunt, idest sine oppido, vacuos et errantes: Isidorus.</p>
+<p n="463">Nardi ab Odera, filio Sale nepote Abraham, originem traxere et nomen: idem.</p>
+<p n="464">Oreg in Assyria a Nebroth gigante traxit originem, ut Geneseos liber continet.</p>
+<p n="465">On, Egipti urbem, que Eliopolis creditur, fundarunt filii Israel.</p>
+<p n="466">Olisponam in Hyspania Ulixes condidit, qua celum et maria, ut tradunt hystorici, distinguuntur a terris: Solinus.</p>
+<p n="467">Olbiam oppidum Iolaus, Herculis nepos ex Isiclie<note type="apparato">15. Ipsicle Al</note> fratre<note type="apparato">fratre] fixit M</note>, construxit: qui ingressus Sardiniam palantes incolarum animos ad concordiam eblanditus<note type="apparato">17. eblanditus] scripsi, oblanditus M O</note> est: Solinus.</p>
+<p n="468">Odolla in Iudea a Roboan, rege Iuda, constructa est, ut Paralipomenon liber secundus continet.</p>
+<p n="469">Palmiram in superiore Syria in loco solitudinis fundavit Salomon, quam nuncupavit Theodamor, sed hanc Greci dixere Palmiram, ut in tertio Regum legitur; Iosephus idem.</p>
+<p n="470">Phyliscum in Syria Palestina Alophili fundavere: ipsa est Ascalon: Isidorus. Nonnulli Cesloim, nepotem Cam, auctorem <pb n="306"/>perhibent, quos antiqui Alophilos, nos corrupte Palestinos vocamus.</p>
+<p n="471">Ptholomaidem in Egipto Egiptii reges, unde et sumpsit vocabulum: idem.</p>
+<p n="472">Peloponensem Grecie urbem Argivorum rex Pelops, unde et provincie nomen inditum: idem.</p>
+<p n="473">Paneadam circa Iordanis fontem Philippus tetrarcha construxit eamque nominavit Cesaream: Iosephus.</p>
+<p n="474">Petilium in Calabria Philotetha: Solinus.</p>
+<p n="475">Patavum, quod nunc Padua dicitur, ab Anthenore Troyano construitur in Italia: Virgilius et Solinus.</p>
+<p n="476">Pompeia ab Hercule a pompa recuperatarum<note type="apparato">12. recuperatorum Al</note> boum in Campania condita et denominata: Solinus.</p>
+<p n="477">Pise in Italia a Pelopidis<note type="apparato">14. Pelopedis M</note> construuntur: idem.</p>
+<p n="478">Parthenope<note type="apparato">15. Parthenope] E, Parthonope M O</note>, postmodum ab Augusto dicta Neapolis, a virgine quadam sic dicta ibique sepulta: idem.</p>
+<p n="479">Preneste, urbs Itala, a Preneste, Ulixis nepote, Latini autem filio, exortum cepit, ut Zenodotus quidam tradere dicitur; ut Prenestini vero libri sonant, a Ceculo, Vulcani filio, de quo Virgilius: «nec Prenestine fundator defuit urbis, Vulcano genitum etc... Ceculus»: Solinus.</p>
+<p n="480">Palinurum in Sicilia Eneas condidit et de nomine gubernatoris classis sue ibi sepulti annotavit: idem.</p>
+<p n="481">Phasellum in Palestina Syria ab Herode construitur vel restauratur: Iosephus.</p>
+<p n="482">Portus Parthenius in Italia a Phocensibus, iuxta Solini traditionem, vel a Parthenio, Partheniorum duce: Isidorus. <pb n="307"/>Perusia ab Acheis in Tuscia: Iustinus. Parma a Romanis in Cisalpina Gallia, ut placet Livio. Scribunt quidam quod a Grisopolo quodam prima iacta fuerint fundamenta. Pensaurum in Italia a Romanis est conditum: Livius. Policle a comitibus Herculis: Solinus. Pestum ab Oriensibus: idem. Polentia, Placentia, Possidonia, Pontia a Romanis fundate sunt: Livius. Palatium oppidum in unum de septem montibus Rome Archades in honorem Pallantis, principis sui, construxerunt Palatiumque nominaverunt: idem. Pictavim in Gallia proprii construxere coloni: idem. Persepolis in Perside a Perseo fundata est et regni caput instituta, a quo et nomen tota est sortita provincia: idem. Parum in Grecia Eustiphonius, Carphacii filius, condidit: idem. <pb n="308"/></p>
+<p n="483">Pellam in Syria Seleuchus: Beda. Pellam autem in Egipto condidit Alexander.</p>
+<p n="484">Phasellus in Pamphylia Numme tempore construitur a Mopso: Mella.</p>
+<p n="485">Prusias in Bithinia Anchi tempore conditur.</p>
+<p n="486">Perintus in Italia, Prisci Tarquinii tempore.</p>
+<p n="487">Politorium, Italie urbem, Polites, Priami filius, quem a Piro ante patris ora occisum Virgilius refert, construxit, ut Cato in Originibus tradit et recitat: Servius.</p>
+<p n="488">Potentia in Piceno a Romanis colonia deducta est: Livius.</p>
+<p n="489">Perseidam urbem in Poenia<note type="apparato">11. Peonia Al</note> Philippus, Macedonum rex, condidit et ut Perseo filio suo haberetur honos, illam de nomine suo dixit: idem.</p>
+<p n="490">Roma a Romulo fundata est xi Kalendas Maias ante Domini nostri Ihesu Christi adventum anno<note type="apparato">15. anno] anno domini O</note> mºccºlii, iuxta Orosii computationem. De prima autem urbis huius fundatione et fundatoribus varie sunt opiniones, quas qui noscere vult Solinum legat: sed hec est Varronis sententia. <pb n="309"/></p>
+<p n="491">Ravenna in Italia a filiis Nebroth gigantis constructa traditur tempore Heber in secunda mundi etate, post diluvium annis circiter cccc Lii, ante Urbem conditam M vri xlv vel circa.</p>
+<p n="492">Rameos in Assyria Rama, filius Chus, instituit: Iosephus.</p>
+<p n="493">Ripheis, quos Paflagones vocant, Riphat, filius Gomer, filii Iaphet, dedit originem: idem.</p>
+<p n="494">Rodos a Dodarim, filio Ianon et nepote Iaphet, fertur condita, ut placet Isidoro. Alibi videtur dicere quod a Cecrope.</p>
+<p n="495">Roboth, Syrie urbem, edificavit Assur, egrediens de terra Senaar: beatus Augustinus.</p>
+<p n="496">Roth in Syria trans Iordanem filii Gad construxere in regno Seom Amorei et Og regis Basam, ut Numerorum liber edocet.</p>
+<p n="497">Ramesen in Egipto fundarunt filii Israel<note type="apparato">13. Israel] Israel Solinus O</note>.</p>
+<p n="498">Regium in Calabria Calchidenses: Solinus<note type="apparato">14. Solinus] om. O</note>.</p>
+<p n="499">Regium in Lombardia. <pb n="310"/></p>
+<p n="500">Syri Aram, filium<note type="apparato">1. filium] Al, filius M O</note> Sem, gentis sue auctorem perhibent, a quo Aramei nominati sunt; sed Greci nunc eos Syros dicunt: Iosephus.</p>
+<p n="501">Sabeos Saba, filius Chus, instituit et nominavit: idem. Saba nunc interpretatur Arabia, ut docet Isidorus.</p>
+<p n="502">Scythas a Grecis sic dictos Magog, filius Iaphet, Magogas a se nominatos extruxit: Iosephus.</p>
+<p n="503">Sabatheni, quos Ascobaros Greci vocant, a Sabatha, filio Chus, originem traxerunt et nomen: idem.</p>
+<p n="504">Sarmathe, quos Greci Reginos vocant, Ascanas<note type="apparato">10. Aschenaz Al</note>, filium Gomer, originem eis dedisse referunt Aschenezosque cognominasse: Iosephus.</p>
+<p n="505">Scitopolis in Palestina a Libero perhibetur condita, sed dicta quod Scithas incolas primum habuit: Solinus. Egesippus autem scribit a Scithis conditam et Diane<note type="apparato">15. Diane] Al, piane M O</note> Scithice consecratam.</p>
+<p n="506">Sosa, Syrie urbs, a filiis Gad trans Iordanem constructa fuit, ut libri Numerorum prodit hystoria.</p>
+<p n="507">Sydonem, Syrie urbem opulentissimam, Phenices, a Rubro profecti mari, constituere, a piscium multitudine trahentem vocabulum; nam sydon piscem Phenices vocant: Iustinus. Iosephus scribit Sydonem, Cananei filium, civitatem sui nominis fabricasse in Phenice: quem Isidorus sequitur.</p>
+<p n="508">Seleuchiam in Syria Seleuchus condidit, unus ex proceribus <pb n="311"/>Alexandri; que prius Calamie dicta fuerat, a Nebroth gigante fundata: Isidorus.</p>
+<p n="509">Samariam, a qua omnis adiacens regio sumpsit vocabulum, Assyriorum rex Senacarib<note type="apparato">4. Senacarib] Senacano M</note> edidit: idem.</p>
+<p n="510">Sichem, quam Sicimam Greci et Latini vocant, construxit Emor, eam de nomine filii sui vocitans. Ipsa nunc Neapolis est, Samarie urbs: idem. Sichem in monte Ephrain edificavit Roboam, ut in tertio Regum legitur.</p>
+<p n="511">Susis a Susi amne, cui insidet, dicta est: quam Menonis, ut aiunt, frater vel pater in Perside condidit, ubi Cyri regia miro constructa opere visitur<note type="apparato">11. visitur] Al, insitur M, visitar O</note>: idem.</p>
+<p n="512">Seres, orientis oppidum, regioni, genti et serico quod de arboribus colligitur vocabulum indidit: idem.</p>
+<p n="513">Sebastia, primum dicta Samaria, quam Anthiocus solo equaverat, ab Herode in Augusti honorem a fundamentis erecta est Augustaque<note type="apparato">15. Austaque M</note> dicta, quod sermone Greco Sebastiam<note type="apparato">16. Sebostiam M</note> sonat: ubi Elise, Abdie prophetarum et Iohannis Baptiste corpora sepulta sunt: idem.</p>
+<p n="514">Smirnam, Homeri patriam, in minore Asia construxit Theseus<note type="apparato">19. Theseus] scripsi (cf. Isid.), Thescus M, Tescus O</note>, sic dictam quod Hermus fluvius eius secat rura: idem.</p>
+<p n="515">Seleuchiam in Isauria fundavit Alexander et Alexandriam nominavit; sed<note type="apparato">22. sed] et O</note> postea a barbaris excisam Antiochus, Seleuchi filius, reparavit et verso nomine Seleuchiam dixit: idem et ante eum Solinus. <pb n="312"/></p>
+<p n="516">Semeron in vertice montis Semerin Syrie Amri, rex Israel, edidit et de montis nomine urbem nominavit: beatus Ieronimus.</p>
+<p n="517">Sochum, Syrie vicum, Samarite de Babilonia profecti extruxisse dicuntur.</p>
+<p n="518">Salaminam in Cypro post Troye excidium Teucer, Thelamonis filius, cum post Aiacis, fratris sui, apud Troyam interitum a patre non reciperetur in patria, fabricavit: Iustinus.</p>
+<p n="519">Samos in Samo insula<note type="apparato">8. insula] insula est O</note> ab Angeo, Ligurgi filio, tempore Roboam regis Israel construitur: Isidorus.</p>
+<p n="520">Sarraa, Iudee urbs, Roboam auctorem perhibet, ut Paralipomenon liber<note type="apparato">11. liber] om. O</note> secundus continet.</p>
+<p n="521">Sparta in Achaia, Grecie provincia, a Sparto<note type="apparato">12. Spato M</note>, Foroncei filio, condita traditur, ut Beda et Isidorus referunt. Sed cum Sparta eadem sit et Lacedemon, ut dicit Isidorus, cur illa a Lacedemone, hec a<note type="apparato">15. a] add. Al</note> Sparto constructa dicatur forte non satis constat.</p>
+<p n="522">Saturnia in Italia a Saturno instituta est: Solinus.</p>
+<p n="523">Sagaris in Calabria, Italie provincia, a Locri Aiacis filio: idem.</p>
+<p n="524">Suessa a Romanis in Vescino, Campanie saltu, Falernum agrum contingente: Livius. <pb n="313"/></p>
+<p n="525">Subaris a Corinthiis vel Troezeniis, tempore Ezechie, regis Iuda: Solinus.</p>
+<p n="526">Silaceum ab Atheniensibus conditum est: idem.</p>
+<p n="527">Salentini<note type="apparato">4. Salentini-idem] om. O</note> a Litiis: idem.</p>
+<p n="528">Sipontum Locrensibus: idem. Postmodum Vibo dictum.</p>
+<p n="529">Sabinos a Grecis manasse a Sabino dictos Iustinus perhibet.</p>
+<p n="530">Sextium Argiva condidit iuventus: Solinus.</p>
+<p n="531">Samnites Grecos auctores preferunt: idem.</p>
+<p n="532">Saguntum in Hyspania Greci a Iacintho profecti construxere: que postea ab Affris Hanibale duce diruta est: Isidorus.</p>
+<p n="533">Sulmo, Nasonis patria, Solemum quendam, Enee comitem, auctorem perhibet: Naso.</p>
+<p n="534">Siracusa in Sicilia, tempore Romuli: Comestor.</p>
+<p n="535">Segestam<note type="apparato">14. Segestam] scripsi, Segesta M O</note>, Sicilie urbem, Acestes Troyanus edificavit et de matris nomine, que casu eum ibi concepit et edidit, nuncupavit: Servius.</p>
+<p n="536">Sinope in Bithinia, Anchi, Romani regis, tempore.</p>
+<p n="537">Tamnis, Egipti metropolis, ubi Moyses coram pharaone signa fecit, que leguntur in Exodo, condita fuit a Titanibus, idest gigantibus, ex quorum nomine dicta est: Isidorus. <pb n="314"/></p>
+<p n="538">Thebas Egiptiorum Cadmus<note type="apparato">1. Cadimus O</note> condidit, unde Egipti regio Thebaida nuncupatur. Thebe<note type="apparato">2. Thebe] E, thete M O</note> autem Boetie eodem auctore sunt edite; vel Boetie Thebas construxit Amphyon, non quod lira saxa demulserit, sed eloquii suavitate rupium incolas ad civilis obsequii pellexerit<note type="apparato">5. pellexerit] scripsi, plexerit M O</note> disciplinam: Solinus.</p>
+<p n="539">Thermoth urbem in deserto constituit Salomon.</p>
+<p n="540">Tharsum, Cilicie<note type="apparato">7. Sicilie M</note> urbem, Perseus, Damnes<note type="apparato">Damnes] Danes fortasse scribendum (cf. Bent. 135v), Danaes E Al</note> nobilissima proles, instituit: Solinus. Secundum Bedam<note type="apparato">8. Beda M</note> Sardanapallus, tempore Osie, iudicis Hebreorum.</p>
+<p n="541">Taroth in Syria ultra Iordanem in regno Amorei et Basan Gad filios initiasse Numerorum liber continet.</p>
+<p n="542">Tyrus in Syria a Sidoniis conditur, qui prius fuere Phenices, anno vº<note type="apparato">13. vº] uno O</note> ante Troyanum excidium: Iustinus. Ante templi Ierosolimitani constructionem annis ccLx, ut scribit Iosephus.</p>
+<p n="543">Traces a Grecis sic dictos<note type="apparato">15. dictos] Al, dictus M O</note> Tyras, filius Iaphet, primus instituit Tirensesque denominavit: Iosephus.</p>
+<p n="544">Tenedon insulam Tenes quidam incoluit et in ea urbem nominis sui condidit; diffamatus de noverce sue concubitu illuc aufugerat. <pb n="315"/></p>
+<p n="545">Tesiphontem in Parthia in emulationem Babilonis construxere Parthi: Isidorus.</p>
+<p n="546">Tiberiadem in Iudea in honorem Tiberii Cesaris construxit Herodes, a quo et lacus Tiberiadis sumpsit vocabulum: Iosephus et Egesippus referunt.</p>
+<p n="547">Thesalonicam in Grecia fundavit Thesalus, Greci filius, ubi et regnum tenuit: Isidorus.</p>
+<p n="548">Tarentum, Italie urbem, fundavit Tharas, Neptuni filius, iuxta Isidorum; vel Heraclide, ut Solinus scribit. Iustinus quod Lacedemones, qui et Partheni nuncupati sunt, Tullii Hostilii tempore. Nonnulli quod Thares, Herculis filius.</p>
+<p n="549">Tibur a Cathillo construitur in Italia, classis Evandri prefecto, ut testatur Cato et Solinus recitat. Ab Argo profectus, ut scribit Virgilius: hunc Amphyarai filium, qui apud Thebas interiit, refert Plinius.</p>
+<p n="550">Tusculum Thelegonus, Ulixis et Circes filius, in Latio condidit: Ovidius.</p>
+<p n="551">Tridentum in Italie finibus Galli Senones constituere, regnante Rome Tarquinio Prisco: Livius et Trogus. <pb n="316"/></p>
+<p n="552">Ticinum in Liguria, Italie provincia, Boy et Insubres Galli: Eutropius.</p>
+<p n="553">Tireni, Italie populi, a Tireno, Lidie rege, exorti vel dicti sunt: Solinus.</p>
+<p n="554">Terina a Crotoniensibus conditur in Italia: idem<note type="apparato">5. Italia: idem] om. O</note>.</p>
+<p n="555">Tusci a Curetis et Lidiis duxerunt originem: Valerius.</p>
+<p n="556">Tarquinam, Tuscie urbem, Spinambri et Thesali fundavere: Iustinus.</p>
+<p n="557">Turinorum<note type="apparato">9. Turinorum] scripsi (cf. et. Iustin), turmarum M O</note>, Italice urbis<note type="apparato">urbis] scripsi, urbs M O</note>, conditorem referunt Philotetem, ubi sepulchrum eius visitur et sagitte Herculis, que fatum fuere Troyanum, Appollinis templo monstrantur: Iustinus.</p>
+<p n="558">Traconitidem et Damascum Us, filius Aram, filii Sem, primus instituit<note type="apparato">13. instituit] om. M</note>, que est media Syrie Palestineque coniuncta: Iosephus.</p>
+<p n="559">Tinge, oppidum Affrice pervetus, ab Antheo, ut ferunt, fuit conditum: Mella.</p>
+<p n="560">Thecua in Iudea a Roboam construitur, ut Paralipomenon ii habetur.</p>
+<p n="561">Taracona in Hyspania a P. et Gneo Scipionibus, ut Solinus refert, est condita caputque Teraconensis provincie est: Isidorus.</p>
+<p n="562">Utica in Affrica a Tyriis constructa est: Iustinus.</p>
+<p n="563">Veneriam, urbem Affrice, condidere Siculi, in qua Ericine Veneris religiones transtulerunt: Solinus. <pb n="317"/></p>
+<p n="564">Venetia, urbs Italica Adriatico mari contermina, a Venetie, Italice provincie, cultoribus<note type="apparato">2. cultoribus patavinis (patavinis in mg) O</note> originata fuit, qui Atile et Totile, Panonie regum, fugientes<note type="apparato">3. fugentes M</note> impetum, tutas querentes sedes, illuc se contulerunt et apud Castellum stationem locarunt.</p>
+<p n="565">Veronam, Italie urbem, in provincia, que contra Venetia dicta est, Enetos condidisse comperimus. Hii namque, ut Livius refert, ex Paflagonia seditione pulsi et rege eorum Phylemene ad Troyam amisso, querentes sedes per Adriatici maris sinum in Italiam devecti sunt, ubi<note type="apparato">9. ubijut M</note> diffusi locarunt sedes et usque ad fluvium Addam tenuere loca, moxque provincia tota Venetia, addita a Latinis una littera, nuncupata est: astipulatur huic sermoni Cornelius Nepos atque Solinus. Galli deinde post longa tempora in Italiam erumpentes loca hec<note type="apparato">13. hoc O</note> tenuere, ut Livius et Trogus perhibent.</p>
+<p n="566">Vincentia ab eisdem auctoribus a quibus Verona constructa et aucta est.</p>
+<p n="567">Velia, Lucanie urbs, Italie portio, Calchidenses institutores habet, ut Iustinus perhibet.</p>
+<p n="568">Uran, Iudee urbs, Roboan, Salomonis filium, conditorem habet: Paralipomenon secundo legitur. <pb n="318"/></p>
+<p n="569">Recensitis superiore parte operis huius quarundam urbium conditoribus, tempestive iam se exhibet tertia, in qua de his agitur: a quibus vel unde provincie quedam, gentes, insule, urbes, flumina, montes, secte<note type="apparato">4. secte] scripsi,scote M O</note> et res certe traxere vocabula. Nunc itaque illam aggrediamur.</p>
+</div>
+<div type="sectio" n="4">
+<head>Incipit<note type="apparato">6. Incipit-pars] om. O</note> tertia pars</head>
+<p n="570">Asia, tertia pars mundi, ab Asia, orientis regina, nomen accepit: Isidorus. Inde et Asiaticum mare.</p>
+<p n="571">Assyria, Asie provincia, ab Assur, filio Sem, traxit vocabulum: Genesis liber et Iosephus perhibent. In qua usus purpure primum inventus est: Isidorus.</p>
+<p n="572">Armenia ab Armenio<note type="apparato">12. Armeno Al</note>, Iasonis comite, condita et nominata est, ut Iustinus refert. Iosephus scribit eam ab Cetro; filio Aram et pronepote Noe, conditam, quem Moyses Hul vocat, Isidorus autem Sur.</p>
+<p n="573">Albania a candore populi nominata est, eo quod albo crine nascantur: Isidorus.</p>
+<p n="574">Affrica, tertia pars orbis, ab Affer, uno ex posteris<note type="apparato">18. ex posteris] composteris M</note> Abrahe, denominata est. Is enim, ut scribit Iosephus, exercitu in Libiam ducto, victis hostibus, ibi consedit: cuius nepotes regionem illam incolentes <pb n="319"/>eam de eius nomine vocitarunt. Quidam Affros et Phenices et Cananeorum x gentes a Canaam<note type="apparato">2. Canaam] Canciani M</note> dictos<note type="apparato">dictos] scripsi, dictas M O</note> ferunt et exortos.</p>
+<p n="575">Ascalon ex nomine Cesloim, nepotis Cham, filii Mesloin, nuncupata<note type="apparato">4. nuncupata] om. O</note> est Phylistum: Isidorus.</p>
+<p n="576">Artotite heretici ab oblatione vocati: panem enim et caseum offerunt, dicentes primis hominibus oblationem a frugibus et a fetu ovium<note type="apparato">8. omnium M O</note> celebratam<note type="apparato">celebrata M</note>.</p>
+<p n="577">Antropomorfite<note type="apparato">9. ⟨A⟩stropomorfite M</note> heretici ex eo dicti sunt, quod rudi simplicitate Deum habere humana membra, que in divinis libris scripta sunt, arbitrantur: Isidorus.</p>
+<p n="578">Aonia a fonte quodam<note type="apparato">12. quedam O</note> eiusdem provincie Musis et Appollini consecrato sumpsit vocabulum: Isidorus.</p>
+<p n="579">Androdamantus lapis a duritia et insigni pondere traxit vocabulum; trahere autem ad<note type="apparato">15. ad] Al, a M O</note> se argentum et es dicitur: Isidorus.</p>
+<p n="580">Alpes ab altitudine dicte sunt; nam Gallorum lingua alti montes alpes vocantur: idem.</p>
+<p n="581">Amonite ab Amon, filio Loth, cognominati sunt: idem.</p>
+<p n="582">Apellite ab Apelle heretico traxere vocabulum, qui Christum ex elementis mundi carnem sumpsisse fingunt eaque deposita repetisse celum: Isidorus. <pb n="320"/></p>
+<p n="583">Amorrei<note type="apparato">1. Komorroi M</note> ab Amorreo, filio Canaam, sumpsere vocabulum.</p>
+<p n="584">Apollinariste heretici, ab Apollinare dicti, Christum corpus tantummodo sine anima suscepisse dicebant: idem.</p>
+<p n="585">Adamiani heretici<note type="apparato">4. heretici-quod] heretici ab appollinare dicti ideo sic vocati quod O</note> sic vocati, ideo quod Ade nuditatem imitentur; nudi<note type="apparato">5. nuda orant O</note> orant, nudi celebrant, nudi inter se mares femineque conveniunt: idem.</p>
+<p n="586">Athlas, Affrice mons, ab Athlante, astrologie inventore, nomen duxisse traditur: Augustinus et Isidorus.</p>
+<p n="587">Alogii heretici quasi sine verbo vocati sunt; logos enim Grece verbum sonat: Deum enim Verbum non credunt, Iohannis Evangelium respuunt et Apocalipsim: Isidorus.</p>
+<p n="588">Aiuvani heretici ab auctoris sui nomine<note type="apparato">12. Anomiani Al</note> nomen<note type="apparato">nomen] om. O</note> sortiti sunt; hii negant unius esse nature vel essentie Trinitatem<note type="apparato">13. trinitate O</note>: Filium enim Patris creaturam, Spiritum Filii existimant creaturam.</p>
+<p n="589">Apostolici heretici hoc sibi nomen ex eo sumpserunt<note type="apparato">15. assumpserunt O</note>, quod Apostolorum more nil proprium possiderent; asserunt enim coniugatos <pb n="321"/>vitam eternam non habere, nec eos qui aliquod proprium possident: Isidorus.</p>
+<p n="590">Athica, Grecie provincia, ab Athi, Carani regis indigene filia, nomen sortita est, ut Iustino placet atque Isidoro.</p>
+<p n="591">Achaia ab Acheo rege, Iovis filio, nomen assumpsit: Isidorus.</p>
+<p n="592">Aquitaniam ab obliquis aquis Ligeri, amnis Gallie, dictam esse tradit<note type="apparato">7. tradit] scripsi, traditur M O</note> Isidorus.</p>
+<p n="593">Arfaseos, qui postea Chaldei dicti sunt, Arfasat, filius Sem, instituit et nominavit: Iosephus.</p>
+<p n="594">Amalechite, Asiani populi, ab Amalech, filio naturali Esau, nuncupati sunt: idem.</p>
+<p n="595">Alani ab Alano flumine, quod trans Danubium est, traxere nomen, sicuti ab<note type="apparato">13. ab] om. O</note> Alemano Alemani: Isidorus.</p>
+<p n="596">Antropofagi, Sericum gens asperrima, quia humana carne vescitur, vocabulum tale adepta est: idem.</p>
+<p n="597">Ausoniis, Italis populis, Ausonius, Ulixis filius, cognomen imposuit.</p>
+<p n="598">Athenarum urbs a Minerva, que et Athena dicitur, nominis accepit initium: Isidorus.</p>
+<p n="599">Antedonam, Syrie urbem, quam bella vastaverant, reparavit Herodes et de Agrippe, amici sui, nomine dixit Agrippium: Iosephus.</p>
+<p n="600">Asclepiadia metra dicta sunt eo quod Asclepius frequentissime et eleganter hiis usus sit, non quod primus invenerit: Isidorus. <pb n="322"/></p>
+<p n="601">Arconciati heretici a principibus appellati sunt: archon enim Grece, Latine princeps dicitur. Hii universitatem, quam condidit Deus, operam Archangelorum esse affirmant: Isidorus.</p>
+<p n="602">Aeriani heretici ab Aerio quodam dicti sunt. Hii pro defunctis offerri sacrificium vetant nichilque proprium possident: Isidorus.</p>
+<p n="603">Arbe, Iudee civitas, a numero nomen assumpsit: Arbe enim quatuor sonat, quia ibi Abraham, Isaac et Iacob sepulti sunt et ipse generis humani princeps Adam: Ieronimus.</p>
+<p n="604">Arriani heretici, ab Arrio nuncupati, coeternum Patri Filium non agnoscentes, diversas in Trinitate substantias asserunt.</p>
+<p n="605">Anien fluvius, tertio ab Urbe distans lapide; ab Aniene, filio Apollinis, vocabulum sumpsit: Vibius.</p>
+<p n="606">Anaurus, Tesalie fluvius, sic dictus quod ex se neque auras neque nebulas emittat<note type="apparato">14. emittit M</note>: idem.</p>
+<p n="607">Acephali heretici, idest sine capite, dicti sunt quia nullus eorum<note type="apparato">15. eorum] E, earum M O</note> reperitur auctor. Hii duarum in Christo substantiarum proprietatem negant et unam in eius persona naturam predicant: Isidorus.</p>
+<p n="608">Augustus mensis, quem Sextilem antiquitas nuncupavit, ab Augusto Cesare sumpsit vocabulum. <pb n="323"/></p>
+<p n="609">Avernus, Campanie lacus, inde cognominatus est quod olim aves supervolantes ex fetore ipso exalante necabantur, quoad<note type="apparato">2. quoad] scripsi, que ad M O, quem Al</note> Augustus<note type="apparato">Augustus] E, augustas M O</note> ex pestilenti fecit amenum: Isidorus.</p>
+<p n="610">Atoici heretici ab auctoris sui nomine vocabulum sumpsere. Asserunt hii peccata<note type="apparato">5. peccata] Al, peccato M O</note> omnia equalia esse et penas pares.</p>
+<p n="611">Aquarii heretici appellati, qui aquam solam offerunt in calice Sacramenti: Isidorus.</p>
+<p n="612">Arabici heretici eo dicti quod in Arabia sunt exorti; dicunt enim animam cum corpore<note type="apparato">9. corpori O</note> mori et in novissimo die<note type="apparato">die] om. O</note> utrunque resurgi.</p>
+<p n="613">Apeninus mons a Penis in Italiam irrumpentibus dictus est: Isidorus.</p>
+<p n="614">Agareni ab Agar, ancilla Abrahe, denominati sunt: idem.</p>
+<p n="615">Alemania a Lemano lacu vel fluvio dicta est: idem.</p>
+<p n="616">Avelana a Velino; Campanie oppido, ubi habundant plurimum, denominata est: idem.</p>
+<p n="617">Amaracus, regius puer, plurima unguentorum deferens<note type="apparato">17. deferens] E, deferent M O</note> genera, casu prolapsus effudit, ex quorum commixtione maior exalavit odor; unde optima unguenta amaricina dicuntur: idem.</p>
+<p n="618">Asinei ab Asineo, filio Chanaam, nuncupati sunt. <pb n="324"/></p>
+<p n="619">Ascreum carmen, Esiodi, ab Assera insula, ubi natus fuit, denominatum est: Isidorus.</p>
+<p n="620">Albula, Italie fluvius, quem nunc Tyberim vocant, sic primum dictus fuit a colore, quod nivibus albus fiat.</p>
+<p n="621">Angelici heretici eo vocati sunt quod angelos colunt: Isidorus.</p>
+<p n="622">Aventinus, mons urbis Rome, ab Aventino, Albano rege ibi sepulto, assumpsit nomen, vel ab adventu avium, ut quidam volunt: Isidorus.</p>
+<p n="623">Araxes, Armenie flumen<note type="apparato">9. flumen] om. M</note>, eo dictum est quod rapacitate sua<note type="apparato">sua] scripsi, sui M O</note> cuncta prosternat: idem.</p>
+<p n="624">Bithinia, Asie provincia, a Bithino rege primum dicta est, cum prius Bericia, deinde Migdonia esset nuncupata: Solinus.</p>
+<p n="625">Bactriani, Asiatica gens, Scytharum exules, a Bactro orientis fluvio, a Bactro eorum rege sic dicto, super quo dum sedes quererent consederunt, denominati sunt: Isidorus.</p>
+<p n="626">Bessi, Asie populi, a boum multitudine sic vocati creduntur: idem.</p>
+<p n="627">Boetiam, Grecie provinciam, in Europa, a bove, cuius secutus Cadmus vestigia ubi decubuit sumpto omine sedem locavit, nuncupatam tradit Ovidius. Eadem et Aonia ab Aone<note type="apparato">20. Aone] scripsi, Aon M O</note> fonte, Appollini et Musis sacro, dicta est.</p>
+<p n="628">Balene, marine immense magnitudinis belue, ab emittendo<note type="apparato">22. abremictendo O</note> et <pb n="325"/>fundendo aquas dicte sunt; balim enim Grece emittere sonat: idem.</p>
+<p n="629">Boas, anguis molis immense, bobus et bubalis infestus, a quorum depellatione nomen accepit: idem.</p>
+<p n="630">Britania, oceani occidentalis insula, a Bruto, Ascanii nepote ex Filino filio, assumpsit nomen, ut antiqua Britonum prodit hystoria.</p>
+<p n="631">Burgundi, in castrorum morem a Tyberio Cesare per limites dispositi, a locis traxere vocabulum; crebra enim per vicos habitacula burgos<note type="apparato">10. burgos] Al, burges M O</note> vocant: Isidorus.</p>
+<p n="632">Borion, Affrice promontorium, Greci advene sic vocarunt, Ypone. Regium postea dictum: idem.</p>
+<p n="633">Burdegala, Vasconie urbs, provincie Gallie, quia Burgos<note type="apparato">13. Burgos] Al, burgas M O</note> Gallos primum habuit colonos, sic dicta est: idem.</p>
+<p n="634">Beliculus, gema fulgore lucens aureo, propter eius mirabilem speciem Belo, Assiriorum regi, primo dicata, unde<note type="apparato">16. unde] addidi (cf. et. Isid.)</note> nomen assumpsit: idem. <pb n="326"/></p>
+<p n="635">Betice, Hyspanie provincie, Betis fluvius nomen dedit, eo dictus quod humili solo decurrat; botim enim Greci humilem vocant: idem.</p>
+<p n="636">Baie in Campania a Baio, Ulixis comite, illic mortuo et sepulto, denominate sunt: Servius.</p>
+<p n="637">Barce, civitas Pentapoleos, que postea Ptholomays dicta est, a Barce regina primo traxit vocabulum: idem.</p>
+<p n="638">Belgis, Gallie urbs, provincie Belgice nomen imposuit: idem.</p>
+<p n="639">Basilidiani heretici a Basilide quodam appellati sunt. Hii trecentos<note type="apparato">9. trecentes M</note> Lxv celos esse asserunt et inter reliquas blasfemias passum Ihesum negant: Isidorus.</p>
+<p n="640">Bonosiaci heretici a Bonoso<note type="apparato">12. Bonoso] Al, Benoso M O</note> quodam exorti et denominati sunt. Hii Christum filium adoptivum, non proprium asserunt: idem.</p>
+<p n="641">Chananea, Asie regio, a Chananeo, filio Cham, denominata est: Iosephus.</p>
+<p n="642">Caldea a Caseth, filio Nachor, fratris Abrahe: Isidorus.</p>
+<p n="643">Cilicia a Cilice quodam ex Fenicia ducente originem, quem etas pristina pene ultra memoriam celat: Iove namque antiquior de primis<note type="apparato">19. pristina] Al, presticia M O</note> terre alumnis habetur: Solinus. Vel a Tharso, nepote Iaphet, ut Iosephus arbitratur.</p>
+<p n="644">Cigno, eius provincie amni, nomen a candore datum est; quicquid <pb n="327"/>enim candidum est cignum gentili lingua Syri nuncupant: idem.</p>
+<p n="645">Crise et Argire, Indici maris insule, ab auri et argenti copia dicte sunt; crisos enim aurum dicitur: Isidorus.</p>
+<p n="646">Canopea insula, in Nili hostio sita, à Canopo, Menelai<note type="apparato">5. Menelai] E, meneloi M O</note> gubernatore, sepulto ibidem, traxit vocabulum: Pomponius Mella.</p>
+<p n="647">Comagena, Syrie provincia, a Comage urbe, que condam ibi erat metropolis, accepit nomen: Isidorus.</p>
+<p n="648">Capadocia, Asie minoris regio, ab urbe propria dicta, vel a Mosoch, filio Iaphet, unde et urbs Masecha apud eos adhuc esse dicitur: idem.</p>
+<p n="649">Caucasus, mons orientis, a candore nivium dictus est; nam orientis lingua caucasum sonat candidum<note type="apparato">13. candicum M</note>: idem.</p>
+<p n="650">Creta insula a Crete nympha, Experidis filia, vocata est, vel a Crete rege Curetum, mox Cureta, ut Anaximandro placet: Solinus. A Creta mare Creticum nuncupatum: Isidorus.</p>
+<p n="651">Cerinthiana heresis a Cerintho<note type="apparato">17. Cerinthio O</note> heretico exorta est, qui ventri et libidini deditus post resurrectionem regnum Christi terrenum futurum esse affirmabat: Eusebius.</p>
+<p n="652">Cayniani heretici a Cayn, quem colunt, denominati sunt: dicunt <pb n="328"/>enim illum a celesti substantia, que ad dexteram est, esse profectum; Abel autem a sinistra, ideoque fuisse occisum; Iudam etiam Christi proditorem omnium Apostolorum fuisse doctiorem: cum enim ex archanis Dei cognosceret passionem Christi cunctis hominibus salutem allaturam, prodendo ipsum genus salvavit humanum: Isidorus.</p>
+<p n="653">Carpogratiani heretici a Carpograte quodam vocati, qui Christum hominem fuisse tantum de utroque sexu progenitum dixit.</p>
+<p n="654">Cathafrigarum heresi Frigia provincia nomen dedit, quia ibi huius auctores, Montanus, Prisca et Maximilla extiterunt, qui adventum Spiritus Sancti non Apostolis sed sibi traditum asserunt: Isidorus.</p>
+<p n="655">Cerdoniani heretici a Cerdone quodam nominati sunt, qui inter ceteros errores negant Christum natum, passum, vel mortuum fuisse, sed simulasse passionem existimant: idem.</p>
+<p n="656">Catari heretici a munditia se nominaverunt: mundiores enim se ceteris iactant, de suis meritis gloriantes; secundas<note type="apparato">17. secundas] E, secunda M O</note> nuptias tanquam adulteria dampnant, penitentibus veniam negant: idem.</p>
+<p n="657">Cinici heretici a canibus nuncupati sunt, eo quod canum more impudenter in vicis publicis cum uxoribus coeant: idem.</p>
+<p n="658">Circumcelliones heretici eo dicti quod agrestes sint. Hii insano quodam<note type="apparato">22. quodam] E, quedam M O</note> amore martirii semetipsos igne vel gladio perimunt, ut violenter occisi martires nominentur. <pb n="329"/></p>
+<p n="659">Cere, Etrurie oppidum, a Cerete amne inde labente sumpsit nomen.</p>
+<p n="660">Castrum eo dictum est quod in eo degentium, ne passim evagentur, castratur licentia: idem.</p>
+<p n="661">Campana a regione Italie, ubi usus eius primo repertus est, nomen accepit: Isidorus.</p>
+<p n="662">Coritus, mons Etrurie, a Corito, vitrico Dardani, nominatus: idem.</p>
+<p n="663">Carpatus insula, una ex Cicladibus, propter celerem fructuum in ea nascentium maturitatem nominata est. Ab hac<note type="apparato">10. hoc O</note> Carphacium mare et naves Carphasie, capaces<note type="apparato">11. capaces] carpaces M</note> et spatiose, traxere cognomina: Isidorus.</p>
+<p n="664">Cicladas, Egei maris insulas, eo plerique dictas autumant quod circa Delon insulam in orbem site sunt: nam orbem cyclan. Greci appellant. Nonnulli propter scopulos, qui circa eas sunt, nominatas putant: idem.</p>
+<p n="665">Cithara, una ex Cicladibus, Porphiris prius dicebatur, sed nata postea ibi Venere, ab ipsa, que Cytharea est, sumpsit vocabulum: idem.</p>
+<p n="666">Corsice, maris Tyreni insule, Corsa mulier Ligus, taurum illuc sequuta fugientem, nominis dedit causam: idem.</p>
+<p n="667">Cantabri, Hyspanie populi, ab urbis et amnis Hiberi, cui insident, nomine appellantur: idem. <pb n="330"/></p>
+<p n="668">Celtiberi ex Gallis Celticis et Hibero amne, cui insident, mixtis nominibus, dicti sunt: idem.</p>
+<p n="669">Cirene, Libie urbs, a Cirene regina denominata est: Servius.</p>
+<p n="670">Crustumia pira a Crustumio, oppido Italie, denominata sunt: Isidorus.</p>
+<p n="671">Citisus virgultum est, a Cito insula<note type="apparato">6. insula] Al (cf. et. Serv), insubi M O</note>, ubi habundat plurimum, nuncupatum: idem.</p>
+<p n="672">Crocum a Coricio, Cilicie<note type="apparato">8. Cicilie M</note> oppido, ubi plurimum et melius nascitur, denominatum est: idem.</p>
+<p n="673">Capitolinus, mons Rome, inde dictus est quod, cum ibi prima iacerentur fundamenta, caput hominis inventum est, vel quod ibi fuerit Romane urbis et religionis caput: Isidorus.</p>
+<p n="674">Dardanus e Tuscia profectus in Frigiam primus venit<note type="apparato">13. venit] addidi (cf. infra 335,14)</note>, ubi regnavit et regionem illam Dardaniam de suo nomine nuncupavit: Isidorus.</p>
+<p n="675">Danai, Grecie populi, a Danao, Grecorum rege, nominati sunt: idem.</p>
+<p n="676">Dorius, Neptuni et Elpis filius, Dorice genti Grece originem dedit et nomen; hinc<note type="apparato">19. huic O</note> tertia Grecorum lingua Dorica dicta est: idem.</p>
+<p n="677">Dalmatiam a Delmi, maxima eius provincie urbe, traxisse nomen creditum<note type="apparato">22. creticum M</note> est: idem. <pb n="331"/></p>
+<p n="678">Delos, Grecie insula, post Ogigi diluvium primum a solis radiis illustrata est<note type="apparato">2. est] om. M necte O</note>, cum pluribus antea mensibus nocte continua tenebre adiacentes terras<note type="apparato">3. terras] Al, trans M O</note> et maria obduxissent; nomen inde sortita quod prius visibus manifesta esset; delon enim Greci manifestum dicunt: Solinus.</p>
+<p n="679">David propheta Salem<note type="apparato">6. Salem] Al, samel M O</note>, Syrie urbem, Iebuseis expulsis, primus Ierosolimam nuncupavit.</p>
+<p n="680">Dor, urbs quondam potentissima, que postea Turris Stratonis est dicta, Cesarea Augusta postmodum ab Augusto Cesare cognominata est: Isidorus.</p>
+<p n="681">Donatiste heretici a Donato Affro dicti sunt. Hic de Numidia veniens totam pene Affricam sua persuasione decepit, asserens minorem Patre Filium et Filio Spiritum Sanctum et catholicos rebaptizans: idem.</p>
+<p n="682">Dionisius lapis a Dionisio Bacho nomen mutuatus est, eo quod tritus et aque mixtus vinum flagrat et, quod mirabile est<note type="apparato">16. est] om. O</note>, ebrietati resistit: Isidorus.</p>
+<p n="683">Dachi Gothorum fuere soboles et inde dictos putant Dachos, quasi Dacios, quia de eorum stirpe creati sunt: idem.</p>
+<p n="684">Danubius, Germanie fluvius, a nivium copia<note type="apparato">20. copibus copia M</note>, quibus augetur, sumpsit vocabulum: idem. <pb n="332"/></p>
+<p n="685">Dictamus herba a Dictamo, monte Grecie, in quo plurimum nascitur, dicta est: idem.</p>
+<p n="686">Egiptus, que prius dicebatur Decia<note type="apparato">3. Decia] Aeria fortasse scribendum (cf. et. Isid)</note>, ab Egipto, Danai fratre ibi regnante, nomen accepit: Isidorus et Orosius<note type="apparato">4. Orosius] scripsi, Crosius M O</note>.</p>
+<p n="687">Elamite, qui Persarum postmodum fuerunt principes, ab Elam, filio Sem, instituti et nominati sunt: Iosephus et Isidorus.</p>
+<p n="688">Eliopolis, antiquum Cilicie oppidum, Crisippi philosophi patria, victis Cilicibus Pompeius Pompeiopolim dici voluit: Solinus.</p>
+<p n="689">Euticiani heretici ab Eutice, abbate Constantinopolitano, assumpsere cognomen, qui post humanam assumptionem Christum de duabus naturis existere negavit, sed solam in eo divinam asseruit naturam: Isidorus.</p>
+<p n="690">Ephestiam, Licie urbem, monti Chymero proximam, quod monti illi natura subest ignea, Licii dicavere Vulcano et de nominis sui nuncupavere vocabulo: idem.</p>
+<p n="691">Europam, tertiam orbis partem, ab Europa<note type="apparato">16. Eropa O</note>, Agenoris, regis Libie, filia, primum nominatam<note type="apparato">17. nominatam] E, nominatum M O</note> tradunt: Isidorus.</p>
+<p n="692">Epirus, Grecie provincia, a Pirro, Achillis filio, cognominata est; cuius portio, que nunc Chaonia dicitur, a Molosso, Pirri et Andromache filio, Molossia dicta fuerat: Iustinus.</p>
+<p n="693">Egialeus, qui apud Sicionios<note type="apparato">21. Sicionios] Al, sicianios M O</note> primus imperium tenuit, Egialee urbi primus vocabulum indidit; hec postmodum Peloponensis a <pb n="333"/>rege Pelope dicta est. Eadem et Archadia ab Archade, Iovis et Calistonis filio, nuncupata: Isidorus.</p>
+<p n="694">Emathie, Grecie provincie, Emathius rex, qui primus ibi principatum tenuit, nomen imposuit: Solinus.</p>
+<p n="695">Ethiopes a Chus, filio Cham, dicti sunt; Chus enim Hebrea lingua Ethiops interpretatur: Isidorus. Alibi dicitur quod Ethiopum gens in occidentali plaga a Dadan, filio Rema<note type="apparato">7. Rema] scripsi (cf. et. supra 293,20), Remo M O, Remi E Al</note>, dicti sunt.</p>
+<p n="696">Elea, urbs Grecie, ab Elane, Deucalionis et Pyre filio, accepit nomen: idem.</p>
+<p n="697">Eolie, Tyrheni maris insule, ab Eulo<note type="apparato">10. Eolo E</note>, eorum rege, traxere vocabulum: idem.</p>
+<p n="698">Ethne, Siculo monti, ab igne et sulphure quasi thene nomen ascriptum est: idem.</p>
+<p n="699">Ebionite heretici ab Ebione dicti sunt. Hii enim Christum solum hominem putant, ex viro et femina procreatum, sed per profectum vite ac virtutis virum iustum effectum: Eusebius.</p>
+<p n="700">Eraclite heretici ab Eraclio auctore exorti et nominati sunt.</p>
+<p n="701">Egiptilla gemma ab Egipto, ubi invenitur, vocabulum sumpsit: Isidorus.</p>
+<p n="702">Eufrates, fluvius Mesopotamie, a frugibus vel ab ubertate vocabulum sumpsit; nam Hebrayce Eufrata fertilitas interpretatur: idem. <pb n="334"/></p>
+<p n="703">Esculus, arbos glandifera, inde dicta creditur quod ante frumenti usum escam mortalibus dederit: idem.</p>
+<p n="704">Ethiani heretici ab Etio quodam vocati sunt. Idem et Eunomiani, ab Eunomio, Etii discipulo. Hii dissimilem Patri asserunt Filium et Filio Spiritum Sanctum; dicunt etiam nullum imputari peccatum in fide manentium: idem.</p>
+<p n="705">Etrusci, Italie populi, ab Etrusco<note type="apparato">7. Eutrusco O</note>, eorum principe, ut quidam putant, denominati sunt. Plerique ab eorum finibus, qui Tyberino amne limitantur, dictos putant: idem<note type="apparato">9. idem] E, idem et M O</note> Isidorus.</p>
+<p n="706">Experidum insule ab Experide, Mauritanie urbe, in Affrica, dicte sunt: idem.</p>
+<p n="707">Ethei et Enei, Chananeorum<note type="apparato">12. Chananeorum] Al, cathaneorum M O</note> gentes, ab Etheo et Eneo, filiis Chanaam, derivati sunt: idem.</p>
+<p n="708">Elephas Grece a corporis magnitudine denominatus est, quod montis formam preferat; mons enim Grece elephyo dicitur: idem.</p>
+<p n="709">Ebdomada a numero septem dierum dicta est, quorum repetitione et menses et anni et secula peraguntur: idem.</p>
+<p n="710">Egeum mare inde dictum est quod saxum in mari illo positum a longe visentibus capre<note type="apparato">20. capre] Al (cf. et. Isid.), capere M O</note>, quam Greci egatem vocant, representat effigiem: idem.</p>
+<p n="711">Elespontiaco mari Helles, cum Frixo fratre novercales insidias fugiens, demersa vocabulum indidit: idem. <pb n="335"/></p>
+<p n="712">Elvidiani<note type="apparato">1. Eludiani O</note> heretici ab Elvidio dicti sunt. Dicunt post natum Christum Mariam alios filios de Ioseph peperisse: Isidorus.</p>
+<p n="713">Fenix, Cadmi frater, de Thebis Egiptiorum in Syriam veniens, apud Sydonem regnum tenuit populosque de nomine Fenices<note type="apparato">4. Fenices] Al, fenicis M O</note> et provinciam Feniciam nominavit: Isidorus.</p>
+<p n="714">Fana, idolorum templa, a Faunis dicta, quibus error gentilium templa construebat, unde consulentes demonum<note type="apparato">7. demonum] Al, demonium M O audiret O</note> responsa audirent: idem.</p>
+<p n="715">Februarium mensem a februis sacris Lupercorum gentiles nuncupaverunt, vel Februarius a Februo<note type="apparato">10. Februarius a Februo] Al (df Isid.), februisa februa M O</note> dicitur, idest Plutone, cui mense illo fiebant sacrificia: idem.</p>
+<p n="716">Frigia, Europas<note type="apparato">12. Europas] Europis fortasse scribendum (cf. Isid.), Europae E Al</note> filia, Frigie provincie nomen imposuit. Hec aliquando Dardania a Dardano, Iovis filio, dicta fuit, qui Coritho, Tuscie oppido, profectus venit in Frigiam; vel secundum Iosephum Tigram, filius Gomer, filii Iaphet, Frigiam condidit et incolas, quos Greci Friges vocant, Tigrameos nominavit.</p>
+<p n="717">Franci, Gallorum populi, a Francione duce vocati sunt vel a feritate, ut plerique tradunt: Gregorius, Turonensis episcopus, et Isidorus.</p>
+<p n="718">Fasellum, Syrie urbem, qua de Iericonte in boream itur, et turrim in Ierosolima de nomine Faselli, fratris sui, denominavit Herodes.</p>
+<p n="719">Ferrum calibem dictum a Calibi fluvio, ubi ferrum optima temperatur acie, nuncupatum est: Isidorus. <pb n="336"/></p>
+<p n="720">Fotinus, Syrmie episcopus, Fotiniane heresi vocabulum indidit. Qui Ebionitarum heresim suscitans Christum ex Maria et Ioseph nuptiali asserit coitu fuisse conceptum: Isidorus.</p>
+<p n="721">Florini heretici, a Florino denominati, dicunt Deum creasse mala contra id quod scriptum est: 'fecit Deus omnia bona': idem.</p>
+<p n="722">Fenix, avis Arabica, eo dicta quod colorem habeat feniceum, vel quod toto singularis sit orbe et unica: Arabes namque singularem fenicem vocant: Isidorus.</p>
+<p n="723">Fortunate insule inde sunt dicte, quasi felices<note type="apparato">9. felices] scripsi (cf. et. Isid.), fenices M O</note> et beate omnium fructuum ubertate: idem.</p>
+<p n="724">Falernum vinum a Falerno, monte Campanie, ubi optimum nascitur, traxit vocabulum: idem.</p>
+<p n="725">Farum inde dictum est quod flamme indicio longe a navigantibus videatur.</p>
+<p n="726">Faba a fage, Greco vocabulo, quod est comedere, sumpsit vocabulum; primo enim hoc legumine usi sunt homines.</p>
+<p n="727">Gangaride, orientis populi, prope Gangem fluvium incolentes, a Gange traxere cognomen; Ganges vero a Gangaro, Indorum rege, dictus est: Isidorus.</p>
+<p n="728">Gamala, urbs Samarie, a monte in quo sita est, quia cameli pretendit speciem, vocata creditur: Egesippus.</p>
+<p n="729">Galathe, minoris Asie gentes, a Gallis denominati sunt. Qui a Bithinie rege in auxilium vocati, post partam victoriam regnum partiti Grecisque permixti, Gallogreci primum dicti sunt, inde Galathe; provincia vero Gallatia: Isidorus. <pb n="337"/></p>
+<p n="730">Greci a rege suo nomine Greco nuncupati sunt, cum primum Thesali dicerentur a Thesalo: idem.</p>
+<p n="731">Galilea, Palestine regio, a candore populi vocabulum sumpsit: idem.</p>
+<p n="732">Gallecie, Hyspanie provincie, Theucer, Thelamonis<note type="apparato">5. Thelamonis] Al (cf. et. Iustin. et supra 312,5), thelanis M O</note> filius et Aiacis frater, cum post Troyanum bellum in patria non admitteretur, hiis apulsus litoribus, sedes locavit et nomen dedit: Iustinus.</p>
+<p n="733">Gorgodes insule a Gorgonibus feminis eas incolentibus nomen sumpsere: Isidorus.</p>
+<p n="734">Gaulauni, meridiane gentes iuxta Ethiopiam, a Gaula insula, in qua non nascitur serpens neque vivit, traxerunt nomen: idem.</p>
+<p n="735">Garamantes, Affrice populi, prope Cyrenas inhabitantes, a Garamante rege, Apollinis filio, vocati creduntur: idem.</p>
+<p n="736">Getulli, Getharum proles, a gentis sue derivatione cognominati sunt: idem.</p>
+<p n="737">Gergesei, Syriace gentes, a Gergeso, filio Canaam, sumpsere vocabulum: idem.</p>
+<p n="738">Galli a candore corporis perhibentur dicti; galla enim Grece lac dicitur: idem. <pb n="338"/></p>
+<p n="739">Gothos a Magog, filio Iaphet, nominatos fuisse Isidorus refert, cum prius Gethe dicerentur; gens moribus aspera, corporum<note type="apparato">2. corpore O4. gignendorum] Al, gigendorum (sed en expunc. M) M O</note> mole et armorum exercitatione terribilis.</p>
+<p n="740">Germania a fecunditate gignendorum populorum dicta est: idem.</p>
+<p n="741">Gaditanum fretum a Gadibus dictum est, ubi primum maris nostri, quod Magnum dicitur, limen<note type="apparato">7. lumen O</note> aperitur<note type="apparato">aperitur] Al (cf. Isid), apericius M O</note>; ubi et Gaditanus lapis inde sic dictus exciditur plurimus<note type="apparato">8. plurimus] E, plurimes M O</note>: idem.</p>
+<p n="742">Gnostici heretici propter excellentem scientiam sic se appellaverunt. Animam naturam Dei esse dicunt; bonum et malum Deum suis dogmatibus fingunt: idem.</p>
+<p n="743">Gnoite a Theodosianis exorti et ab ignorantia sic dicti: perversitati, a qua originem ducunt, illud adiciunt, Christum ignorare futura, que scripta sunt de die et hora novissima.</p>
+<p n="744">Galatides, lapis colore cynereus, gustu suavis, inde dictus quod lacteum quiddam a se dimittit: idem.</p>
+<p n="745">Gea<note type="apparato">17. Gela Al, fortasse recte (cf. Serv) Geo] Gelo fortasse scribendum, Gela Al</note>, Sicilie urbs, a Geo flumine nuncupata.</p>
+<p n="746">Hebrei ab Heber, filio Sale, nepote vel pronepote Noe, sumpsere<note type="apparato">18. sumpsere] V, sumpse O, sumpsisse M</note> cognomen: Iosephus.</p>
+<p n="747">Hircani, orientis populi, ab Hircania silva nominati sunt: Isidorus.</p>
+<p n="748">Hyspaniam ab Hibero amne Hiberiam veteres nominaverunt; deinde ab Hispala urbe Hyspaniam: Iustinus. Iosephus dicit <pb n="339"/>Hiberos<note type="apparato">1. heberos M</note>, quos nunc Hyspanos dicimus, a Iobello, filio Iaphet, primum institutos et nominatos Iobellos.</p>
+<p n="749">Histri ab Histro fluvio, per quem a Colche venientes ingressi ad loca hec navigio devenerunt, cognomen accepere: Isidorus.</p>
+<p n="750">Hiberia, minoris Asie regio, Armenie iuncta, ab Hibero rege suo nominis traxit originem.</p>
+<p n="751">Hismael, filius Abrahe, Hismahelais<note type="apparato">7. Hismaelitis Al</note> vocabulum indidit, qui nunc corrupto vocabulo Saraceni dicuntur a Sarra et Agar<note type="apparato">8. Agar] Agat M, ab Agar Agareni Al (cf. Isid)</note>: [sidorus.</p>
+<p n="752">Histria ab Histro amne nomen assumpsit. Histriones vero dicti sunt quod id genus hominum inde adductum sit, vel quod perplexas hystoriis fabulas<note type="apparato">12. fabulas] E, fabula M O</note> exprimerent, quasi hystoriones<note type="apparato">hystoriones] Al (cf Isid), histriones M O</note>: idem.</p>
+<p n="753">Horestidem, regionem Macedonum solo contiguam, Horestes, Horestis matricide filius et Hermiones<note type="apparato">14. herimones O</note>, ibidem editus<note type="apparato">editas O</note> et educatus occupavit et eam de suo nomine nuncupavit: Solinus.</p>
+<p n="754">Hiera insula, una ex Eoliis<note type="apparato">16. Eoliis] Al (cf. Isid), colis M O</note>, eo quod sit<note type="apparato">sit] om. M</note> collibus eminentissimis<note type="apparato">eminentissimis] scripsi (cf. Isid.), eminentissimus M O, eminentisima E Al</note><note type="apparato">ro. israeliticus O</note> dicta est: Isidorus.</p>
+<p n="755">India ab Indo flumine nominata est: Isidorus.</p>
+<p n="756">Israel, qui et Iacob, Israeliticis nomen dedit. <pb n="340"/></p>
+<p n="757">Idumea, regio Syriaca, que prius Edon a filio Esau – Edon quod Hebrayca lingua rubrum sonat – dicebatur, a Grecis sic dicta est: Iosephus.</p>
+<p n="758">Iudea, Syrie portio, a Iuda, filio Iacob, accepit nomen, unde et Iudei: Isidorus.</p>
+<p n="759">Ionica, regio Grecie, a Ione, Naulochi filia, quam procaciter itinera insidiantem interemit Hercules, nominis traxit originem: Iustinus.</p>
+<p n="760">Icarus, Dedali filius, Icarie insule moriens nomen tribuit atque mari: Solinus.</p>
+<p n="761">Iulius mensis, qui prius Quintilis dicebatur, a Iulio Cesare, cui mensem hunc Romani consecraverunt, nuncupatus est: Isidorus. Iunius vero a Iunone, Iovis coniuge, vel a iunioribus, ut aliis placet.</p>
+<p n="762">Inachus, Argivorum rex, qui Argive nobilitati primus exordium contulit, Inachum amnem de suo nomine dixit: idem.</p>
+<p n="763">Italia ab Italo, Siculorum rege, nominata est; vel a vitulis, ut Varro probat. Hec a Saturno dicta Saturnia, mox ab eiusdem latebra Latium; nonnunquam a Grecis possessa Magna Grecia. Ab Ausonio, Ulixis filio, Ausonia plerunque vocata; aliquando Oenetria ab Oenetrio et Hesperia ab Hespero regibus dicta: Virgilius, Naso atque Solinus.</p>
+<p n="764">Iapiga, urbs Apulie, ab Iapiga, Dedali filio, cognominata est: Solinus. <pb n="341"/></p>
+<p n="765">Iolenses, Itali, ab Iolao, Ificli filio Herculisque nepote, dicti sunt: idem.</p>
+<p n="766">Iebus, filius Chanaam<note type="apparato">3. Chanaam] Al, Chananei M O</note>, Iebuseis nomen dedit.</p>
+<p n="767">Isauria, Asiatica regio, a situ loci cognomen accepit, quod aperta undique aurarum flatibus pateat. Seleuchiam urbem habet metropolim: Isidorus.</p>
+<p n="768">Ionum mare a Ionibus (qui Greci sunt), ab Ianam, vel ab Iano, filio Iaphet, derivatis, nuncupatum putant; vel<note type="apparato">8. love M</note> ab Ione, Inachi filia, que inde transivit; vel a Ione, rege Grecie, a quo Athenienses Iones nuncupati sunt: Isidorus.</p>
+<p n="769">Iacinthus, purpureus flos, ab elegantis forme puero huius nominis dictus est: idem.</p>
+<p n="770">Ianua a Iano, gentilium deo, dicta traditur, cui omnem introitum et exitum consecrarunt; nam et Ianuarius mensis ab ipso denominatus est: idem.</p>
+<p n="771">Iovianiste<note type="apparato">16. Ionianiste O</note> heretici a Ioviano quodam monacho sumpsere nomen. Asserebant hii nuptarum et virginum nullam esse distantiam nullumque inter abstinentes et simpliciter epulantes esse discrimen: Isidorus.</p>
+<p n="772">Kathecumianus est qui doctrinam fidei audit, sed nondum baptismum accepit; nam cathecuminus Grece auditor interpretatur: Isidorus.</p>
+<p n="773">Lydia, Asie provincia, que prius Meonia<note type="apparato">23. Meonis O</note> dicebatur a Meone rege, quam Pactoli amnis unda arenis aureis divitem facit, a Lydo <pb n="342"/>rege, Tyrheni fratre, nominis sumpsit exordium: Isidorus. Vel a Lud, filio Sem, secundum Iosephum.</p>
+<p n="774">Libia, Epaphi<note type="apparato">3. Epaphi] Al (cf. et. supra 300,8), epliphi O, Eliphi M</note> filia, que aliquando Affrice regno prefuit, provincie nomen tribuit: Solinus.</p>
+<p n="775">Latini, Italie populi, a Latino, eorum rege, nominati sunt: Isidorus.</p>
+<p n="776">Lacedemon, filius Semeles, Lacedemoniis nomen dedit; sed postea Mesenico bello<note type="apparato">8. lello OO</note> ex incertis orti parentibus ex materni pudoris nota Spartani dicti fuere; vel a Sparto, filio Foronei. Sparta autem et Lacedemon idem sunt. Idem.</p>
+<p n="777">Latium, Italie portio, a Saturni latebra sumpsit vocabulum: Virgilius.</p>
+<p n="778">Lilibeum, Sicilie promuntorium, ab urbe huius nominis dictum est: Isidorus.</p>
+<p n="779">Liparis, Tyreni maris insula, a Lipare quodam, qui ibi ante Eolum<note type="apparato">15. Eolum] scripsi (df Solin.), solum M O, solus E Al</note> regnum tenuit, nominis traxit initium: Solinus.</p>
+<p n="780">Laphita, Apollinis filia, gentem circa Pellion, montem Grecie incolentem de suo nomine dixit.</p>
+<p n="781">Leucosiam, maris Tyreni insulam, a consobrina Enee nominis huius dictam Solinus perhibet.</p>
+<p n="782">Longobardi a longa et intonsa barba vocati sunt: Isidorus.</p>
+<p n="783">Luciferiani heretici a Lucifero, Syrmie episcopo, vocati sunt; qui et si catholicam fidem seu veritatem in omnibus teneant, in <pb n="343"/>hoc tamen errore pessimo delapsi<note type="apparato">1. dilapsi O</note> sunt, ut animam dicant ex transfusione generari eandemque dicant et de carne et de carnis essentia generari: idem.</p>
+<p n="784">Lixa, Mauritanie urbs, a Lixo, cui insidet, flumine cognomen accepit: idem.</p>
+<p n="785">Luculeum marmor, quod in Choo nascitur insula, Luculus, Romanus consul, Romam primus advexit eique id nomen imposuit: idem.</p>
+<p n="786">Ligusticum herba, cuius Liguria ferax est, inde cognomen assumpsit: idem.</p>
+<p n="787">Licia a Lico rege, Pandionis filio, cognominata traditur; nonnunquam Chymere ignibus infestata: Mella.</p>
+<p n="788">Larex arbor a Liricino castello dicta est, ex qua tabule tegulis affixe flammam repellunt, neque ex se carbones exuste efficiunt: Isidorus.</p>
+<p n="789">Luscinia avis inde vocabulum sumpsit quod cantu suo significat diei surgentis exortum: idem.</p>
+<p n="790">Lucrinus, lacus Campanie, inde dictus<note type="apparato">18. dictas O</note> quod olim ob piscium copiam ex vectigalibus lucra magna prestabat.</p>
+<p n="791">Media, Asie provincia, a Medo, Iasonis et Medee filio, in honorem matris nominata est: Iustinus.</p>
+<p n="792">Meones, Asiatice gentes, quos Iosephus Mesanos vocat, Mesam, filium Aram et Noe pronepotem, auctorem originis habuerunt et nominis: Iosephus.</p>
+<p n="793">Maxilli, Affrice populi, a Maxilla urbe, non longe ab Athlante monte et ortis Experidum sita, vocati sunt: Isidorus. <pb n="344"/></p>
+<p n="794">Moabite, Syriaca<note type="apparato">1-3. Syriaca-Marcionite] om. O</note> gens, a Moab, filio Loth, traxere cognomen: idem.</p>
+<p n="795">Marcionite heretici a Marcione, philosopho Stoyco, appellati, qui Cardonis dogma secutus alterum bonum, alterum iustum Deum affirmat: idem.</p>
+<p n="796">Menandriani heretici a Menandro, Symonis Magi discipulo, dicti sunt. Hii enim mundum non a Deo, sed ab angelis factum<note type="apparato">7. factam O</note> asserunt.</p>
+<p n="797">Macedoniani heretici a Macedonio, Constantinopolitano episcopo, nuncupati; et si Patrem et Filium unius substantie dicant, Spiritum tamen Sanctum creaturam affirmant.</p>
+<p n="798">Manichei heretici a Mane quodam Persa sumpsere vocabulum. Hii duo principia duasque naturas sive substantias boni et mali inter se bellantia fingunt; Christum non de virgine natum sed corpus habuisse fantasticum credunt; Vetus Testamentum respuunt; nuptias dampnant; animas ex Deo, quasi ex quodam fonte, manare asserunt: Isidorus.</p>
+<p n="799">Macharini heretici, a Machario, episcopo Anthioceno, exorti, unam voluntatem unamque operationem solum ponunt: idem.</p>
+<p n="800">Montani heretici eo dicti sunt quod tempore persecutionis in montibus latuerunt, sed ad Montanum quendam hereticum sectati sunt: idem. <pb n="345"/></p>
+<p n="801">Maritei<note type="apparato">1. Maritei] E, marito M, marite O, marianitae Al</note> heretici eo dicti sunt quod Marie virginitati contradicunt, asserentes eam post Christum natum viro suo fuisse commixtam: idem.</p>
+<p n="802">Marbonei, heretici Iudeorum, ab auctore sic nominati; dicunt enim Christum eos docuisse in omni re sabatizare: idem.</p>
+<p n="803">Melchisedechiani heretici sic dicti sunt quod Melchisedech sacerdotem Dei non hominem fuisse arbitrantur.</p>
+<p n="804">Messia<note type="apparato">8. Messia] scripsi (cf. et. Isid.), missia M O</note>, Europe provincia, a messium proventu nomen accepit: Isidorus.</p>
+<p n="805">Mirundanos, Grecie populos, a Mirundone Iovis duce Carani filio dictos Erasistenes tradit. Nonnulli ab argutia nominatos putant; Isidorus et Servius.</p>
+<p n="806">Macedones a Macedone, Deucalionis nepote, traxerunt nomen: Solinus.</p>
+<p n="807">Maleus, Argivorum rex, Maleo, Grecie promuntorio, nomen imposuit: Iustinus.</p>
+<p n="808">Melos, una ex Cicladibus insula, a rotunditate vocabulum sumpsit; hec et Pares a Pareanta<note type="apparato">18. Paron a Pareanto Al (cf. Isid.)</note>, nepote Iasonis, nominata: Isidorus. <pb n="346"/></p>
+<p n="809">Marsi, Italie populi, Apenini montis incolentes plagam, a Marsia, Liberi patris comite, qui illis vitium ostendit usum, cognominati sunt: idem.</p>
+<p n="810">Missenum, Campanie promontorium, ab Enee tibicine ibi sepulto duxisse nomen Maro et Solinus referunt.</p>
+<p n="811">Minius, Hyspanie amnis, per Galleciam<note type="apparato">6. Galliciam Al (cf. Isid)</note> in mare profluens, a minio colore, qui plurimus ibi nascitur, nominis cepit originem: Isidorus.</p>
+<p n="812">Magnes lapis a Magnete, primo illius inventore, denominatus est: Isidorus.</p>
+<p n="813">Mauri, Affrice populi, a colore nomen adepti sunt; Greci enim nigros mauros vocant: idem.</p>
+<p n="814">Mesopotamia, Assyrie regio, quod in medio aquarum sita est contraxit vocabulum; nam ab oriente Tigri clauditur, ab occasu Euphrate: idem.</p>
+<p n="815">Maius mensis a Maia<note type="apparato">16. Maia] Al (cf. et. Isid.), maga M O</note> dea, Mercurii matre, dictus est; vel a maioribus, sicut Iunius a iunioribus, ut quibusdam placet: Isidorus.</p>
+<p n="816">Mirteum mare a Mirteo quodam, illic ab Oenomao<note type="apparato">19. Oenomao] Al (df Isid), Cenomao M O</note> precipitato, sumpsit vocabulum: idem.</p>
+<p n="817">Menonides aves inde dicti sunt quod omni quinto anno ex Egipto Ilium catervatim advolare dicuntur et ad Menonis sepulcrum ineuntes pugnam rostris et unguibus ad invicem se dilacerant: idem.</p>
+<p n="818">Nabathea, Asie regio, a Nabatheo, Ismahelis filio, Abrahe nepote, cognomen accepit: Isidorus. <pb n="347"/></p>
+<p n="819">Naxon, Grecie insula, a Dionisio Bacho, quasi Dionaxon, dicta perhibetur: Solinus.</p>
+<p n="820">Nebrodes, mons Sicilie, a damarum multitudine nominatus est: idem.</p>
+<p n="821">Numidia<note type="apparato">5. Numidia] Al (cf. et. Isid), Numidici M O</note> ab incolis passim vagantibus dicta est; nam eorum lingua vage et incerte sedes vocantur numidie: Isidorus.</p>
+<p n="822">Nestoriani heretici a Nestorio, Constantinopolitano episcopo, nominati sunt, qui beatam Virginem non Dei, sed hominis tantum asseruit genitricem.</p>
+<p n="823">Nicolaite heretici, a Nicolao, Ierosolimitane ecclesie diacono, dicti, mundum non a Deo, sed a quibusdam fictis potestatibus factum asserunt.</p>
+<p n="824">Noetiani heretici a Noeto quodam vocati sunt. Hic<note type="apparato">13. hii M</note> Christum eundem esse Patrem et Spiritum Sanctum dicebat<note type="apparato">14. dicebant M</note>, ipsamque Trinitatem in officiorum nominibus non in personis accipiens; unde et Patripassiani vocantur, quia Patrem passum fuisse affirmant: Isidorus.</p>
+<p n="825">Nictages heretici a sompno nuncupati sunt, quia vigilias<note type="apparato">18. vigilius O</note> noctis respuunt, superstitiosum dicentes iura temerari divina, que noctem ad requiem tribuunt: idem.</p>
+<p n="826">Nazarei heretici eo dicti, quia dum Christum, qui a vico Nazareus est appellatus, filium Dei confitentur, omnia tamen veteris Legis custodiunt: Isidorus.</p>
+<p n="827">Novatiani heretici a Novato, Romane ecclesie presbitero, nomen <pb n="348"/>sumpsere. Hii secundas dampnunt nuptias et veniam penitentibus negant.</p>
+<p n="828">Olimpus, Macedonie mons, a nimia eius celsitudine Ololampus, idest quasi celum, dictus est. Hic dirimit Achayam a Tracia: [sidorus.</p>
+<p n="829">Oceanus a Latinis et Grecis ideo nomen accepit quod in circuli<note type="apparato">6. cicli O</note><note type="apparato">rr origine M</note> modum orbem universum ambiat: idem.</p>
+<p n="830">Offite heretici a colubro nuncupati sunt; coluber enim Grece offi dicitur. Serpentem enim colunt, dicentes ipsum in Paradisum induxisse virtutis cognitionem: idem.</p>
+<p n="831">Origeniani heretici ab Origene nuncupati sunt. Dicunt namque Filium Patrem videre non posse nec Spiritum Sanctum<note type="apparato">12. Spiritum Sanctum] E, spiritus sanctus M O</note> Filium; animas quoque in mundi principio peccasse et pro diversitate peccati a celo in terram emissas diversa corpora velut claustra meruisse obque eam causam mundum factum fuisse: idem.</p>
+<p n="832">Parthi, seditione a Scythia pulsi, iuxta Hircanie solitudines occupantes loca, provincie Parthice dedere nomen: Iustinus.</p>
+<p n="833">Pentapolis, regio contermina Arabie et Palestine, a quinque Sodomorum urbibus denominata est; penta enim Grece quinque significat: Isidorus.</p>
+<p n="834">Peni, Affrice populi, a Phenicibus, qui cum Didone in Affricam profecti sunt, traxere cognomen: Isidorus. <pb n="349"/></p>
+<p n="835">Perseus rex, a Grecia in Asiam transiens, barbaras gentes edomuit victisque nomen suum et provincie contulit: idem.</p>
+<p n="836">Pelasgos, Grecie populos, a Pelasgo, Iovis et Larisse filio, dictos Greci perhibent; vel quia passis velis verno tempore primi Italiam appulerunt, ut Varro refert.</p>
+<p n="837">Pelorus, Hanibalis navigii rector, apud unum ex Sicilie promuntoriis sepultus, eternum loco vocabulum dedit: Livius et Mella scribunt.</p>
+<p n="838">Pachinum, alterum eiusdem insule promuntorium, ab aeris crassitudine nominatum creditum est: Isidorus.</p>
+<p n="839">Pallas, dux Archadum, Palatio primus nomen imposuit et a Palantheo, Archadie oppido, Palatino, Romano colli, vocabulum indidit: Solinus.</p>
+<p n="840">Paros, Egei maris insula, prius dicta Mynoida, a Pariantha, nepote Iasonis ex Filomelo filio, nomen accepit; inde et lapis Parius, qui in ea nascitur: Isidorus.</p>
+<p n="841">Planasia, Italici maris insula, de facie supinitatis vel Ulixis erroribus dicta est: Solinus.</p>
+<p n="842">Pireneus, mons Galliam ab Hyspania dirimens, a crebra iaculatione fulminum vocitatus est; Grece enim pir ignis dicitur: Isidorus. <pb n="350"/></p>
+<p n="843">Pirites, lapis Persicus, quia prementis adurit manum, ab incluso igne sic dictus creditur: idem.</p>
+<p n="844">Padum, Italie flumen, Eridanum ab Eridano, Solis filio, quem Phetotam<note type="apparato">4. Phaetontem Al (cf. et.Isid)</note> vocant, Greci nominaverunt eo quod Iovis fulmine<note type="apparato">fulmine] Al (cf. et. Isid), flumine M O</note> ictus in illo perierit<note type="apparato">5. perierit] Al, periecit M O</note>: idem.</p>
+<p n="845">Paludes a Pale, pastorali dea, dicte sunt eo quod palea<note type="apparato">6-7. paleam... nutriant fortasse scribendum (cf. Isid)</note>, idest pabula, nutriat iumentorum: Isidorus.</p>
+<p n="846">Pan, paganorum deus, quem rerum omnium et totius nature deum volunt et in nature similitudinem formant; inde eum Pan, quasi omnia continentem, nuncupaverunt: idem.</p>
+<p n="847">Patripassiani heretici inde vocati sunt quod Patrem passum dicunt.</p>
+<p n="848">Patriciani heretici a quodam Patricio nuncupati sunt; qui substantiam humane carnis a diabolo conditam dicunt.</p>
+<p n="849">Paulini<note type="apparato">15. Pauliani Al (df et. Isid)</note> heretici a Paulo Samosateno nomen et traxere primordia, qui Christum communis nature aiebant fuisse et a Maria sumpsisse principium: Eusebius et Isidorus.</p>
+<p n="850">Pelagiani heretici, a Pelagio monacho exorti, liberum arbitrium divine gratie anteponunt, dicentes sufficere solam voluntatem ad implenda iussa divina: idem.</p>
+<p n="851">Paterniani heretici, a Paterno quodam exorti et nominati, inferiores corporis partes a dyabolo factas opinantur.</p>
+<p n="852">Peripatetici a deambulatione dicti, quod Aristotiles eorum auctor deambulans disputare solebat. Hii dicunt particulam anime esse eternam, de reliquo<note type="apparato">25. reliquo] Al (df et. Isid), reliqua M O</note> vero magna ex parte esse mortalem: idem. <pb n="351"/></p>
+<p n="853">Peon<note type="apparato">1. Peonia E (c et. Isid.)</note>, silvestris herba, a Peone medico primum inventa, inventoris sui carpsit vocabulum: idem.</p>
+<p n="854">Panonia ab Apeninis Alpibus, quibus ab Italia secernitur, nuncupatur: idem.</p>
+<p n="855">Palestina, provincia Syrie, Philistim urbem, que nunc Ascalon<note type="apparato">5. ascalo O</note> dicitur, metropolim habuit, a qua omnis ei adiacens regio Palestina dicitur: idem.</p>
+<p n="856">Pagani a pagis et compitis locorum agrestium, ubi orti sunt et ydola statuerunt, sumpserunt vocabulum: idem.</p>
+<p n="857">Pallas, que et Minerva<note type="apparato">10. Minerva] E, minura M O</note>, a Pallante gigante, quem occidit, vel ab insula Palene, in qua nutrita dicitur, nuncupata est: Isidorus.</p>
+<p n="858">Priscilianus hereticus Prisciliane heresi nomen imposuit, qui in Hyspania ex Gnosticorum et Manicheorum erroribus mixtum dogma composuit. Trinitatem confundunt et animas eiusdem esse nature cuius est Deus asserunt sponteque descendere et a quodam maligno principe, quem hunc mundum fecisse dicunt, in corporibus mitti: idem Isidorus.</p>
+<p n="859">Romanos nominatos constat a Romulo: Livius.</p>
+<p n="860">Rubrum mare a colore non solum dictum est, sed et Erithreum ab Erithro rege, Persei et Andromede<note type="apparato">20. andramade O</note> filio: Varro et Solinus perhibent.</p>
+<p n="861">Riphei<note type="apparato">22. doiphi M</note>, montes Germanie, a perenni ventorum flatu denominati sunt: Isidorus.</p>
+<p n="862">Rodos, una Cicladum insula, sic dicta est quod rose capitulum ibi inventum est, cum ibi primum civitas fundaretur; Rodie navalium commerciorum leges ab ea cognominate sunt: Isidorus. <pb n="352"/></p>
+<p n="863">Rodanus, Gallie flumen, ab oppido Rodo cognominatus est: idem.</p>
+<p n="864">Renus a societate Rodani nominatus dicitur, quia ex eadem provincia ambo nascuntur. Retia vero ideo dicta provincia, quasi iuxta Renum posita: idem.</p>
+<p n="865">Rubicon, Italie amnis, ab aque rubore dictus, inter Cisalpinam Galliam Ausoniamque decurrens, Adriatico mari miscetur.</p>
+<p n="866">Retia provincia et Gallia Belgica idem sunt; dicta est autem Retia, quod sit iuxta Renum fluvium posita: Isidorus.</p>
+<p n="867">Seres, orientis populi, a nomine proprii oppidi nomen sortiti sunt, apud quos de arboribus lana contexitur, ut scribit Isidorus.</p>
+<p n="868">Syri a Syro quodam indigena nominati perhibentur, qui fuit filius Abrahe ex Cetura: idem.</p>
+<p n="869">Saxonum gens<note type="apparato">14. gens] om. M littoribus gens M</note>, in oceani littoribus sita, a duritie et agilitate traxit vocabulum: idem.</p>
+<p n="870">Saturnini heretici a Saturnino quodam denominati sunt; qui mundum a Deo conditum negant nec corporum resurrectionem credunt; hoc et Symoniani affirmant: Augustinus.</p>
+<p n="871">Sabelliani heretici a Sabellio quodam traxere vocabulum. Hii unam personam Patris et Filii et Spiritus Sancti astruunt<note type="apparato">20. astrurat dicantque O</note> dicuntque ipsum Patrem, antequam nasceretur in carne, ipsum factum Filium, dum procedit ex Virgine, ipsum Spiritum Sanctum, dum descendit in linguas Apostolorum: Isidorus.</p>
+<p n="872">Sethiani heretici a Seth, filio Ade, nominati sunt, quem Christum esse dicunt. <pb n="353"/></p>
+<p n="873">Stoyci a Stoa, porticu Atheniensi, dicti sunt. Omne peccatum uniforme asserunt; animam cum corpore perire dicunt; affectant eternam gloriam, cum tamen se non fateantur esse eternos.</p>
+<p n="874">Suevi, extremi Aquilonis populi, a Suevo monte dicti perhibentur: idem.</p>
+<p n="875">Scotia, oceani insula, a Scothorum gente, qui eam incolunt, dicta est.</p>
+<p n="876">Sicilia a Sicano rege, diu ante Troyana bella cum amplissima Hyberorum manu advecto, est nuncupata Sicania; deinde a Siculo, filio Neptuni, Sicilia; a tribus autem eius promuntoriis nonnunquam appellata<note type="apparato">11. appellato O</note> Trinacria: Solinus et Iustinus referunt. Prima terrarum omnium iactis seminibus aratro scissa est: Isidorus.</p>
+<p n="877">Sardiniam Sardus, Herculis filius, profectus a Libia occupavit et nomen suum illi vocabulum dedit: Solinus.</p>
+<p n="878">Septa, urbs Affrice, a septem montibus Gaditano mari imminentibus, quibus cingitur<note type="apparato">17. angitur O</note>, accepit nomen: Isidorus.</p>
+<p n="879">Saraceni, ut gentiles perhibent, dicti sunt quod a Syris ducant originem, quasi Syrigene: idem.</p>
+<p n="880">Sarmate ob armorum studium nominati creduntur; prius enim quam Lentulus eos Danubio arceret, patentibus<note type="apparato">21. parentibus O</note> campis armati obequitabant: idem.</p>
+<p n="881">Sicionii, Grecie populi, a Sicionio rege vocati sunt, cum ante ab Egialeo, qui primus eis imperaverat, Egialei dicerentur; a Pelope demum Peloponenses dicti. Ipsi et Archades ab Archade, Iovis et Calistonis filio, eorum rege, quandoque cognominati: idem. <pb n="354"/></p>
+<p n="882">Symoniani heretici a Symone Mago nuncupati sunt, qui mundum non a Deo, sed a virtute quadam superna creatum dicunt, nec corporum resurrectionem futuram credunt: Isidorus.</p>
+<p n="883">Severiani heretici, a Severo quodam cognominati, vinum non bibunt, Testamentum Vetus et corporum resurrectionem abiciunt: idem.</p>
+<p n="884">Strophalides aves ab Strophadibus insulis, ubi plurimum immorantur, nominate sunt; hee secundum quosdam Arpie sunt.</p>
+<p n="885">Sica gladius inde nomen sumpsisse traditur quod, dum gladiatori in ludo pugnanti acies gladii curvata esset et ad eam corrigendam occurrisset quidam, inquid: «sic hac pugnabo»: Tranquillus.</p>
+<p n="886">Stacades, Massiliensium insule, Greco vocabulo dicte sunt, quasi in ordine posite: Isidorus.</p>
+<p n="887">Solurius, Hyspanie mons, a singularitate dictus est, quod aliis omnibus altior solus appareat: idem.</p>
+<p n="888">Sigeum, minoris Asie promuntorium, a taciturnitate Herculis accepit nomen; hospitio enim a Laumedonte vetitus simulavit fugam, deinde cum silentio rediens vindicavit iniuriam; sige enim silentium dicitur: idem.</p>
+<p n="889">Sabea regio atque Sabei a Sabo, filio Chus, denominati sunt; ipsa est Arabia: idem.</p>
+<p n="890">Salernum<note type="apparato">22. Salernum] Al (cf. et. Papiam), Salenum M O</note>, Lucanie civitas, a salis copia dictum: Papias. <pb n="355"/></p>
+<p n="891">Samius Pythagoras, Samia Sibilla, Samius lapis, Samia vasa, Samia terra a Samo, Egei maris insula, denominata sunt: Isidorus.</p>
+<p n="892">Sabini a Sabino, eorum rege, vocati sunt, ut Itali ab Italo: idem.</p>
+<p n="893">Thesalia, Grecie provincia, a Thesalo rege cognomen assumpsit: Isidorus.</p>
+<p n="894">Tenedos<note type="apparato">6. Tenetos O</note> insula, una ex Cicladibus, a Tene quodam illuc fugiente cum urbe quam ibi fundavit denominata fertur. De quo sic scribit Cicero: «Tenem ipsum, cuius ex nomine Tenedon nominatum»: idem et ante eum Servius.</p>
+<p n="895">Tros, filius Ericthonii, Dardani autem nepos, Troyane genti, que prius a Dardano dicebatur Dardania, vocabulum tribuit: Isidorus.</p>
+<p n="896">Tyberias, urbs Syriaca, quam in honorem Tyberii Cesaris Herodes tetrarcha construxit, ab ipso Tyberio nominis traxit originem: Iosephus.</p>
+<p n="897">Trochadite, Ethiopum populi, a pedum celeritate, qua<note type="apparato">16. qua] scripsi; quam M O</note> valent adeo<note type="apparato">17. adeo] E, adee M O</note> ut feras cursu premant, causam meruere cognominis: Isidorus.</p>
+<p n="898">Tile, ultima occidentalis oceani insula, a sole nomen accepit: nam in ea estivum sol facit solstitium; hyemali vero solstitio nullus in ea dies: Mella et Isidorus.</p>
+<p n="899">Tanatos, eiusdem oceani insula, a morte serpentum dicta est: nam undecunque illuc allatus continuo moritur; ipsa autem horum est nescia: Isidorus.</p>
+<p n="900">Tanaus, Scytharum rex, Tanao flumini dedit nomen: idem. <pb n="356"/></p>
+<p n="901">Tiberis, Tuscorum fluvius, prius Albula dicebatur, sed submerso in illo Tyberino rege Albano, defuncti regis nomen obtinuit: Livius. Virgilius tamen et alii ab alio Tybri, qui longe ante hunc Albanum fuit, dictum volunt.</p>
+<p n="902">Tuscorum<note type="apparato">5. Tuscorum] Al (cf. et. Isid.), Tuscarum (⟨T⟩u-M) M O</note> gens a thure et sacrificiis cognomen emeruit: Isidorus.</p>
+<p n="903">Tireni, Italie populi, maris inferi incolentes horas, a Tyreno, Lidie rege, illuc navibus devecto, cognominati dicuntur et mare id Tyrenum nuncupatum: Solinus et Isidorus.</p>
+<p n="904">Tripolis a numero urbium dicta est: Mella.</p>
+<p n="905">Tatiani<note type="apparato">11. Tuciani O</note> heretici, qui et Eucratice, a Tatiano traxere cognomen. Hii nuptias et fornicationem corruptionemque pari lege diiudicant, subtiliter accusantes eum qui ab initio masculum et feminam ad restitutionem humani generis fecit: Eusebius.</p>
+<p n="906">Teodosiani et Calanite heretici a Teodosio et Calano denominati sunt, qui Euticetis et Dioscori errorem sequentes Calcedonense concilium<note type="apparato">17. concilium] Al (df et. Isid), consilium M O</note> respuunt et ex duabus unam in Christo naturam affirmant.</p>
+<p n="907">Tertulliani heretici a Tertulliano, presbitero Carthaginensi, dicti sunt, qui animam immortalem sed corpoream predicant et peccatricem post corporis mortem in demonem verti affirmant. <pb n="357"/></p>
+<p n="908">Venetia, Italie prima provincia, ab Adriatico mari ad Aduam amnem usque protensa; ab Enetis, ex Paflagonia, Asie minoris provincia, et loco insigni Eneto in Italiam transfretantibus, vocabulum sumpsisse Cornelius Nepos perhibet et Solinus recitat.</p>
+<p n="909">Umbri, Italie populi et Gallorum veterum progenies, quia tempore aquose cladis superfuerunt ymbribus, denominati traduntur: Isidorus.</p>
+<p n="910">Vandali a Vindelico amne, ab extremis Gallie erumpente, iuxta quem consederunt, vocati sunt: Isidorus.</p>
+<p n="911">Valentiniani heretici a Valentino sumpsere cognomen. Hic secula quedam in origine Dei induxit et Christum nil corporis ex Virgine sumpsisse, sed per eam quasi per fistulam transisse asseruit: idem.</p>
+<p n="912">Vacei, Hyspanie gens, a Vacha oppido, iuxta Pireneum sito, duxere cognomen: idem.</p>
+<p n="913">Volema pira magna eo quod volam impleant dicta sunt.</p>
+<p n="914">Vites Thasie ex Thaso insula traxere vocabulum<note type="apparato">17. et O</note>.</p>
+<p n="915">Christiani a Christo cognominati sunt, quorum nomen Petrus apostolus primum in Antiochia predicavit: Isidorus. Cristus vero a crismate dictus est.</p>
+<p n="916">Ydaspes, fluvius orientis in Perside, ab Ydaspe, Medorum rege antiquissimo, denominatus est<note type="apparato">22. est] om. M</note>: Isidorus.</p>
+<p n="917">Yporberi<note type="apparato">23. Yperborei Al (cf. Isid.)</note> montes eo dicti sunt quod supra et ultra eos flat boreas: idem.</p>
+<p n="918">Ymerobatiste heretici inde sumpsere nomen quod cotidie vestimenta sua lavant et corpora. <pb n="358"/></p>
+<p n="919">Polliciti exigit fides ut quarta libelli huius particula, complectens provincias, urbes, insulas vel loca in quibus res quedam primum invente sunt, prioribus adiciatur: quam paucis expediam.</p>
+</div>
+<div type="sectio" n="5">
+<head>Incipit<note type="apparato">4. Incipit-pars] om. O</note> quarta pars</head>
+<p n="920">Armenia, Asie provincia, malum armoniacum prima vescentibus obtulit: Isidorus.</p>
+<p n="921">Achatem lapidem in Achatis fluminis ripa compertum Sicilia, Italie insula, primum dedit: Solinus.</p>
+<p n="922">Ascalona, Syrie Palestine urbs, cepe illud quod vulgo ascalonia dicitur prima produxit: Isidorus.</p>
+<p n="923">Albestonem, lapidem coloris ferrei, qui semel accensus nequit extingui, prima misit Archadia: eadem asinos<note type="apparato">12. asinos] Al, asianos M O</note> proceros et magnos, quos Archadicos vocant, prima contulit: idem.</p>
+<p n="924">Aulea, idest vela grandia picta, primum in aula Athali, regis Asie, comparata sunt et inde traxere vocabulum: idem et ante eum Servius.</p>
+<p n="925">Assiria, orientis et Asie provincia, purpure usum invenit; crinium et corporum unguenta atque odores, quibus Romanorum et Grecorum effluxit luxuria, prima monstravit: idem.</p>
+<p n="926">Arabia, quam Greci eudomonem, nostri beatam vocant, et si cynami, mirre et aliorum odorum nobiliumque gemmarum plurimum ferax sit, thus tamen et phenicem avem sola produxit: Solinus. <pb n="359"/></p>
+<p n="927">Augusteum marmor in Egipto in Augusti<note type="apparato">1. Augusti] E, Augustu M O</note> principatu primum repertum est: Isidorus.</p>
+<p n="928">Achiorum lapidicinas<note type="apparato">3. lapidicinas] scripsi, lapidicine M, lapidicie O</note> versicolores marmorum maculas primum ostendisse Plinius arbitratur.</p>
+<p n="929">Berillus, lapis virore<note type="apparato">5. Virore] scripsi, virone M O</note> quasi smaragdo similis, in India gignitur, quem incole sexangulum formant, ut angulorum repercussione excitetur hebetudo coloris: Solinus.</p>
+<p n="930">Bitumen, glutinum tenacissimum, adeo ut nulla vi nisi menstruo cruore frangatur, Asphaltidis, Iudee locus<note type="apparato">9. lacus Al (cf. Solin. et Isid.), fortasse recte</note>, solus ostentat: Solinus.</p>
+<p n="931">Belgis. Gallie urbs, essedorum usum prima reperit. Sunt autem esseda quoddam vehiculi genus, ut Servius tradit.</p>
+<p n="932">Choos<note type="apparato">13. Chaos O</note>, Egei maris insula, Ypocratem tulit et prima Varrone teste arte lanificii ornamento feminarum inclaruit et subtilioris vestis amicla in ornatum matronarum obtulit: Solinus. At Chios<note type="apparato">15. Chios] Al, Chio M O</note>, eiusdem maris insula, primos marmorum sculptores Melam et Nicheadem filium<note type="apparato">17. filiam O</note> eius atque Archenium nepotem dedit, iuxta Isidorum Eius filius Bupalus, cuius fertur Diane facies in insula <pb n="360"/>Chio et manibus facta et in sublimi posita, cuius vultum intrantes tristem, abeuntes exillaratum putant.</p>
+<p n="933">Cacochitem lapidem Corsica sola tradit: idem.</p>
+<p n="934">Corinthia vasa apud Corinthum primo fabricata sunt. Facta est autem materia ex mixtione omnium metallorum simul confluentium, statuis<note type="apparato">6. stacius M</note> omnibus per Hanibalem igne<note type="apparato">ignem O</note> admoto liquefactis: Isidorus. Ubi et episcites gemma primum reperta: Evax.</p>
+<p n="935">Comedia in Sicilia primum inventa est: hinc<note type="apparato">8. hinc] scripsi, huic M O, hic et Al</note> cavillatio mimica et comica in scena stetit: Solinus.</p>
+<p n="936">Cerasus arbor et fructus a Cereso<note type="apparato">10. Ceraso Al (df Isid)</note>, Pontica urbe, primum advecta est: Isidorus et Servius.</p>
+<p n="937">Chartarum usus apud Memphyn, civitatem Egipti, primum inventus: Lucanus et post eum Isidorus.</p>
+<p n="938">Carbasum<note type="apparato">14. Carbosum O</note>, idest velum, Tarracona, urbs Hyspanie, primum reperit: Plinius.</p>
+<p n="939">Delos, Egei maris insula, que et Ortigia quandoque dicta est, prima coturnices aves ostendit; nam et has Greci ortigias vocant: Solinus.</p>
+<p n="940">Dalmatica vestis in Dalmatia, Grecie provincia, primum est texta; est enim sacerdotalis tunica candida: Isidorus.</p>
+<p n="941">Damascena arbos prius a Damasco asportata est, unde et dicta, cuius pomum stomaco mederi dicitur, cetera vero noxia: idem. <pb n="361"/></p>
+<p n="942">Eris metallum Cyprus insula prima fodientibus tribuit, ut Orosius et Isidorus referunt. Solinus tamen, Chalidemo fretus auctore, es primum in Calchide, Euboica urbe, inventum asserit.</p>
+<p n="943">Ebenium<note type="apparato">4. ebenum Al (cf. Solin.)</note> arborem Indorum regum pro sceptro gestamen India sola transmittit: Solinus.</p>
+<p n="944">Ethiopum tellus crisopatium crisolitumque atque iacintum lapides prima dedit: Evax.</p>
+<p n="945">Fictilia vasa in Samo insula primum formata traduntur, unde et dicta Samia: Isidorus<note type="apparato">9. Isidorus] idem O</note>.</p>
+<p n="946">Fasianum avem Phasidis regio prima produxit: idem.</p>
+<p n="947">Faselum legamen Phaselus, Grecie insula, non longe ab Olimpo distans, prima in edulium contulit: idem.</p>
+<p n="948">Fingitem, lapidem durum, candidum atque lucentem, Capadocia provincia prima produxit: idem.</p>
+<p n="949">Gagatem lapidem Achelous, Acharnanie amnis, et Nilus Egipti soli tribuunt, tertius nemo: Solinus. Sed secundum Isidorum lapis hic primum in Sicilia repertus est, Gagatis fluminis fluore reiectus, unde et nominatus, sed et Britania huius est ferax. <pb n="362"/></p>
+<p n="950">India, orientalis provincia, crisopassum ametistumque lapidem mittit: Evax.</p>
+<p n="951">Lucania<note type="apparato">3. Lucania] E, Lucanie (⟨L⟩u-M) M O</note>, Italie provincia, lucanicarum usum prima vescentibus dedit: idem.</p>
+<p n="952">Lacedemonium marmor viride cunctisque hylarius apud Lacedemones primum inventum est, unde et sumpsit vocabulum: Isidorus.</p>
+<p n="953">Medicam arborem Media, orientis provincia, prima et sola produxit. Medicum<note type="apparato">9. medicum] E, medica M O</note> granum inde primum in Greciam advectum est, tempore quo Xerses, Persarum rex, mare traiecit: Solinus et Isidorus referunt.</p>
+<p n="954">Malum Punicum regio Punica primum obtulit: Isidorus.</p>
+<p n="955">Matianum malum Matiana regio primum dedit: idem.</p>
+<p n="956">Malum Cydoneum Cydonia, Crete urbe, primum evectum et nominatum est: idem.</p>
+<p n="957">Minium colorem in Ephesiorum solo Greci primum invenisse perhibentur: idem.</p>
+<p n="958">Melochitem, lapidem nigri coloris, primi Arabes invenisse feruntur: Evax.</p>
+<p n="959">Numidicum marmor Numidia mittit.</p>
+<p n="960">Persecum arborem Perseus, a quo Egiptiorum reges originem Iactitant<note type="apparato">22. iactitant] E, iacitant M, liacitant corr. ex iacitant O</note>, primus apud Egiptios sevit. Plerique e Perside malum <pb n="363"/>hoc allatum asserunt; ibi letiferum, apud nos gratum et suave: Isidorus.</p>
+<p n="961">Piper India sola gignit: Solinus.</p>
+<p n="962">Pruna Damascena Damascus, urbs Syriaca, ad nos prima transmisit, a qua arbor et fructus denominati sunt: Isidorus.</p>
+<p n="963">Plumbum in Athlantici maris insulis primum inventum est: Isidorus.</p>
+<p n="964">Parium lapidem Paros insula prima dedit et inde sumpsit vocabulum: idem.</p>
+<p n="965">Penitem lapidem gignit Macedonia: idem.</p>
+<p n="966">Punicani lecti parvi et humiles primum a Carthagine sunt advecti et inde nominati: idem.</p>
+<p n="967">Panie olive a Pane insula primo advecte sunt, unde et nominate.</p>
+<p n="968">Platanus arbor e Grecia per Ionium mare primum in Italiam in Diomedis insulam<note type="apparato">16. insulam] scripsi, insula M O</note> advecta est, inde in Siciliam a Dionisio primo translata: Plinius.</p>
+<p n="969">Sericum Seres primum miserunt et inde dictum: idem.</p>
+<p n="970">Sardam, lapidem candidissimum, Paros insula generat, qui, et si marmori prestet, inter gemmas tamen vilissimus est: Isidorus.</p>
+<p n="971">Sinopis ruber color in Sinope, Pontica urbe, primum apparuit: idem. <pb n="364"/></p>
+<p n="972">Sirtites gemma in Sirtium littore primum inventa est: Solinus.</p>
+<p n="973">Specularem lapidem cyterior Hyspania primum ostendit, sic dictum quod vitri more transluceat: Isidorus.</p>
+<p n="974">Sirus lapis a Syria originem traxit et nomen atque seriola, vas vinarium: idem.</p>
+<p n="975">Sardis<note type="apparato">6. adis M</note> gemma dicta quod primum a<note type="apparato">a] addidi (cf. et. Isid)</note> Sardis reperta sit; rubrum prefert<note type="apparato">7. prefert] E, preferre M O</note> colorem marmoribus prestans, sed inter gemmas vilissima; genera eius quinque: Isidorus.</p>
+<p n="976">Teramne, urbs Licaonie, provincie Grecie, Diane<note type="apparato">9. Diane] Al, Dyana M O</note> Phytane prima cultum<note type="apparato">10. cultum] Al, cultu M O</note> exibuit: Solinus.</p>
+<p n="977">Tirinis anulus in Bithinia primum fabricatus est, quam olim Timam vocabant<note type="apparato">12. vocabant] Al (cf. et. Isid), vocant M O</note>: Isidorus.</p>
+<p n="978">Trochoditarum regio, Libie portio, carbonem gignit lapidem: Evax.</p>
+<p n="979">Tiberici marmoris genus in Egipto Tyberii imperio primum repertum est: Isidorus.</p>
+<p n="980">Topation lapidem Arabie quedam insula prima dedit: idem.</p>
+<p n="981">Vestem sericam Seres, orientis populi, primum miserunt: Isidorus.</p>
+<p n="982">Vitrum in parte Syrie, que Phenicia dicitur, in ripa Veli fluminis inde currentis primum inventum est: Isidorus.</p>
+<p n="983">Ydromantia, quarta divinationis species, ut Varro refert, apud Persas primum reperta est: Isidorus. <pb n="365"/>Qui quintam presentis operis occupant partem iam sponte se offerunt; qui et si pauci sint numero, satis est inchoasse tam grandia. Hii sunt qui certis dignitatibus aut officiis functi sunt primi. Ascanius, Enee filius, primus regnavit Albanis: Livius. Arbatus Medorum regnum primus obtinuit: Iustinus. Ardissus apud Lidos primus regno potitus est. Atilius Calatinus dictator primus exercitum extra Italiam duxit: Livius. Antigonus post Alexandri Magni interitum Asie minoris regno prefuit primus: Iustinus. Arsaces Parthici regni imperium primus invasit: idem. Ariarathes Capadocie regno principium dedit: idem. Atalus Pergameni regni primus habenas arripuit: idem. Aristobolus, Hircani filius, post annos cccc lxxv solute Iudeorum captivitatis, translato in formam regni sacerdotii principatu, primus diadematis sumpsit insignia: Iosephus. Alectis apud Corinthios regnum primus adeptus est: Eusebius. Armenius, Iasonis comes, primus Armeniis imperavit: Iustinus. Belus Nebrothides apud Assyrios primus imperium tenuit: beatus Augustinus. Brutus post exactos ex Urbe reges primus Romanorum consulatum gessit: Livius. <pb n="366"/></p>
+<p n="984">Cecrops primus imperavit Atheniensibus: Iustinus.</p>
+<p n="985">Craneus Macedonibus: idem et Solinus.</p>
+<p n="986">Cleomenes apud Lacedemones tyrannidem primus exercuit: idem et ante eum Livius.</p>
+<p n="987">Cornelius Balbus Garamanthes subegit, de qua victoria triumphum duxit primusque de exteris<note type="apparato">6. exteris] E, exteres M O utpote de O</note>, utpote Gadibus genitus, ad gloriam triumphalem accessit: Solinus.</p>
+<p n="988">Ciclopes primi tenuere Siciliam: Iustinus.</p>
+<p n="989">Cyrus<note type="apparato">9. Ciras O</note> Persarum regnum primus instituit et in illo regnavit: idem.</p>
+<p n="990">C. Marcius Rutilus primus dictator ex plebe generatus est: Livius.</p>
+<p n="991">Cornelius Gallus, Foroiuliensis poeta, destructo<note type="apparato">13. destructa O</note> post Anthonii et Cleopatre interritum Alexandrie regno, Egiptum, Romanam provinciam, primus rexit: Eusebius et ante eum Festus. Ubi cartam, que Corneliana ab eius nomine dicta est, primus confecit: Isidorus.</p>
+<p n="992">Dionisius Syracusanus post eiectos ex Sicilia Carthaginenses tyrannidem primus arripuit: Iustinus.</p>
+<p n="993">Egialeus apud Sicionios primus ad regni conscendit<note type="apparato">20. conscendit] ostendit O</note> apicem: beatus Augustinus. <pb n="367"/></p>
+<p n="994">Emathius in Emathia, Grecie regione, primus principatum<note type="apparato">1. principatus O</note> accepit: Solinus.</p>
+<p n="995">Euristeum primum apud Lacedemonas regnasse traditum est.</p>
+<p n="996">Euristeus alter, Steneli filius, Micenarum regni solium primus conscendit.</p>
+<p n="997">Fabius Maximus primus a populo dictator creatus est: Livius liber xxii.</p>
+<p n="998">Faramundus, Marcomiri filius, qui ex Troyanorum gente, que Sicambriam tenuit, quandoque manavit, primus in Francorum regem electus fuit: Gregorius, Turonensis episcopus.</p>
+<p n="999">Gneus Scipio primus ex Romanis in Hyspania traduxit exercitum: Livius.</p>
+<p n="1000">Herodes dictus Aschalonita primus ex alienigenis Iudaici populi regnum obtinuit: Iosephus.</p>
+<p n="1001">Inachus Argivi regni primus moderavit habenas: beatus Augustinus.</p>
+<p n="1002">Ianum primum in Italia regnasse tradit<note type="apparato">17. tradit] scripsi, traditur M O</note> Eutropius.</p>
+<p n="1003">Iudei primi omnium orientalium libertatem adepti sunt, Romanis de alieno facile largientibus: Iustinus.</p>
+<p n="1004">Iacobus apostolus, frater Domini, qui et Iustus dicebatur, post Christi passionem primus ab Apostolis in Ierosolima episcopus ordinatus est: Eusebius.</p>
+<p n="1005">Karolus, Pipini secundi filius, dictus Magnus, primus ex Francorum regibus Romanum est nactus imperium. <pb n="368"/></p>
+<p n="1006">Lolius pretor Gallatiam, sub Augusto Cesare in provincie formam redactam, primus administravit: Festus.</p>
+<p n="1007">Lucius Sextius primus ex plebe consul creatus est: Livius.</p>
+<p n="1008">Licinius Stolo magisterium militum ex plebeio primus emeruit: idem.</p>
+<p n="1009">Lucius Ceyonus, Adriani imperatoris adoptione filius, primus dignitate Cesarea absque Augustali<note type="apparato">7. Augustali] om. M</note> potitus est: Spartianus.</p>
+<p n="1010">Maximinus imperator primum ex opere militari absque senatus decreto Augustus ab exercitu nuncupatus est: idem.</p>
+<p n="1011">Mauritius primus ex Grecorum gente Romano est potitus imperio: Sigibertus.</p>
+<p n="1012">Marcius Rutilus primus ex plebe dictature honore illustratus est: Livius.</p>
+<p n="1013">Maximus<note type="apparato">14-15. Maximus-Livius] om. O</note> Curio pontifex maximus primus ex plebe creatus est: Livius.</p>
+<p n="1014">Mesallam Corvinum prefectum urbis primum factum esse et die sexta se abdicasse Helinandus refert. <pb n="369"/></p>
+<p n="1015">Marchus Agrippa primus ab Augusto navali corona donatus est: Florus ex Livio.</p>
+<p n="1016">Merodach Baladam primus super Babilonios regnavit, ex quo Caldea recessit ab Assyriis: Regum quarto legitur.</p>
+<p n="1017">Mathias<note type="apparato">5-9. Mathias-Livius] om. M</note> apostolus primus ab Apostolis forte electus et ordinatus est: Isidorus.</p>
+<p n="1018">Minucius magister equitum sub Fabio Maximo dictatore primus ex senatus consulto cum ipso dictatore equavit imperium: Livius.</p>
+<p n="1019">Nebroth gigas Babilonis magne principatum primus arripuit: Genesis xº.</p>
+<p n="1020">Oetas Pontici regni primus est evectus solio: Iustinus ex Trogo.</p>
+<p n="1021">Otomel de tribu Iuda primus in Israel iudex, Deo iubente, constituitur.</p>
+<p n="1022">Publius Licinius Calvus tribunus militum primus est constitutus ex plebe: Livius.</p>
+<p n="1023">Pertinax imperator primus omnium ea die qua Augustus creatus est patris patrie nomen accepit: Iulius Capitolinus.</p>
+<p n="1024">Perdica in Macedonia rex primum nominatus est: Solinus.</p>
+<p n="1025">Ptholomeus Lagi post Alexandri mortem primus in Egipto regnavit: Iustinus. <pb n="370"/></p>
+<p n="1026">Pirrus, Achillis filius, Epiri<note type="apparato">1. Epiri] scripsi, Spiri M O</note> regnum primus inchoavit et rexit: idem.</p>
+<p n="1027">Pericles Atheniensis, vir spectate virtutis, coronam, que ex duobus olee connexis fiebat ramulis et qua boni decorabantur cives, apud Athenas primus meruit.</p>
+<p n="1028">Quintus Publius Philo primus ex plebe designatus est pretor: Livius.</p>
+<p n="1029">Romulus Romane urbis fundamina iecit et in ipsa annis vit et xxx regnavit: idem.</p>
+<p n="1030">Sextus Cassius primus omnium magister militum creatus est: idem.</p>
+<p n="1031">Titus Largius dictaturam primus omnium assecutus est: Livius.</p>
+<p n="1032">Tanaus Scythici regni primus gubernacula rexit: Iustinus.</p>
+<p n="1033">Tarquinius Colatinus Bruti primi consulis collega fuit: Livius.</p>
+<p n="1034">Tiberius imperator, post Vindelicum, Panonicum, Germanicum Reticumque bellum, ovans urbem ingrediens, triumphalibus ornamentis, novo nec cuiquam ante honoris genere tributo, honoratus est: Suetonius.</p>
+<p n="1035">Vesores. Egiptiis primus omnium imperavit: Iustinus. <pb n="371"/></p>
+<p n="1036">Prodeant nunc ingentes viri, qui magnifica quedam gesserunt, vel insolita primi instituerunt, ut, hiis adventantibus gestaque sua insignia preferentibus, libellus hic, partibus suis explicitis, policiti servata fide, claudatur.</p>
+<p n="1037">Anchus Marcius, Romanorum regum quartus, Pollitorio Latinorum urbe devicta multisque Latinorum intra urbem traductis, Aventinum<note type="apparato">7. aventirium O</note> Ianiculumque<note type="apparato">Ianiculumque] E, iaculumque M O</note> colles<note type="apparato">colles] Al, collos M O</note> urbi primus adiecit, ponte sublicio in Tiberim constructo; carcerem ad terrorem crescentis audacie primus in medio urbis foro edificavit; Hostiam urbem in Tiberis hostio condidit; silvas ad usum navium publicavit earumque vectigal primus instituit: Livius et Plinius tradunt.</p>
+<p n="1038">Apollo draconis signum post Phytonis mortem in victorie sumpsit memoriam: Isidorus.</p>
+<p n="1039">Alexander, Aminthe<note type="apparato">14. Anunthe O</note> prioris filius, Macedonum rex, primus omnium Apollini Delphos, Iovi Elidem statuas aureas dono misit: Solinus.</p>
+<p n="1040">Asinius Pollio, non minima pars Romani stili, ut attestatur Valerius, scripta sua primus convocatis hominibus recitavit, ut scribit Seneca. Bibliothecas Grecas atque Latinas Rome primus publicavit: Isidorus.</p>
+<p n="1041">Augustus pile signum instituisse traditur, ut propter nationes sibi toto orbe subiectas mali rotunditate orbis formam exprimeret: Isidorus. Tigrim in cavea mansuefactam in dedicatione theatri Marcelli Rome primus ostendit: Plinius. <pb n="372"/></p>
+<p n="1042">Adrianus imperator fisci advocatum<note type="apparato">1. advocatam O</note> primus instituit; ab epistolis et libellis equites Romanos inhibuit: Spartianus.</p>
+<p n="1043">Anthoninus Pius ne legatum pene nomine relictum maneret primus lege decrevit: Iulius Capitolinus.</p>
+<p n="1044">Atilius Serranus et Lucius Scribonius ediles ludos scenicos primi fecerunt; idem posterioris Affricani sententiam secuti, matri deum facientes ludos, senatum a populo locis secreverunt, cum ante per annos quingentos lxxxviii mixti spectaculis interfuissent: Livius.</p>
+<p n="1045">Athlans, Promethei frater, maternus avus maioris Mercurii, cuius fuit nepos Mercurius Trimegistus<note type="apparato">11. Trimegistus] E,</note><note type="apparato">Tramegistus 2. Spartianus] Al, Sarcianus M O M O</note>, astrologie artem primus excogitasse fertur: Isidorus.</p>
+<p n="1046">Affricanus prior sardonice gemma Romanorum primus usus est, que exinde apud Romanos fuit celeberrima: Plinius.</p>
+<p n="1047">Brutus, primus Romanorum consul, pulso ex Urbe Tarquinio cum universa sobole, Romanam urbem a servitute tyrannica liberavit: Livius.</p>
+<p n="1048">Curio consul ex duobus theatris ligneis primus amphiteatrum fecit: deinde Statilius<note type="apparato">19. Statilius] Statibus M</note> Taurus consul parvum lapideum condidit; demum Vespasianus imperator ingentem construxit: Isidorus. <pb n="373"/></p>
+<p n="1049">Curius Dentatus bona eius, qui citatus non responderat, vendidit; elephantes Romam, Pirro devicto, primus in triumphum duxit: Florus ex Livio et Severo<note type="apparato">3. Severo] Seneca fortasse scribendum</note>.</p>
+<p n="1050">Cornelius Ruphinus decemvir<note type="apparato">4. decemvir] decentur M</note> quod ludos ex Sibilinis libris celebrari iussit Sibilla cognominatus est, sed corrupto deinde vocabulo primus Silla vocari cepit: Macrobius.</p>
+<p n="1051">Claudius Caudex, freto classe traiecto, Penos Sicilia pepulit; primus namque Romanis suaserat navem conscendere, ob hoc ipsum appellatus Codex, quod plurium tabularum contextus apud antiquos codex vocabatur, unde et publice tabule dicuntur codices: Suetonius et Seneca.</p>
+<p n="1052">Ceso Fabius vades publicos primus dedit: Livius.</p>
+<p n="1053">Cesar Iulius Romanorum primus Germanos, qui trans Renum incolunt, fabricato ponte ingentibus affecit cladibus; peregrinarum <pb n="374"/>rerum portoria primus instituit; honore consulari inito, sanxit ut tam senatus quam populi acta diurna conficerentur atque publicarentur; monarchiam apud Romanos primus tenuit; militibus liberam testandi factionem concessit; circensibus ludis cameleopardulum, ferum animal, Rome primus ostendit: Solinus. Epistolas primum ad paginas et formam memorialis libelli convertit, cum antea consules et duces non nisi transversa carta scriptas mitterent: Suetonius. Liberi patris sacra Romam primum transtulit: Servius. Prefectos castrorum instituit, cum ante centuriones essent in castris: Isidorus.</p>
+<p n="1054">Curius proconsul Dardanos et Mesiacos subegit et primus Romanorum ducum ad Danubium usque pervenit: Festus.</p>
+<p n="1055">Cassius filium, tribunum plebis, qui agrariam legem primus tulit, affectati regni dampnatum verberibusque affectum, necari iussit eiusque peculium Cereri consecravit: Valerius.</p>
+<p n="1056">Duilius primus Romanorum maritimum egit bellum<note type="apparato">16. bellum] addidi (cf. et. Sen.)</note>; quo bello ferreas manus cum irrisu hostium primus iniecit: Plinius et Seneca.</p>
+<p n="1057">Drusus, Neronis Tyberii et Livie filius, Romanorum ducum primus septentrionalem oceanum navigio petiit: Suetonius.</p>
+<p n="1058">Decimus Iunius Brutus gladiatorium munus in defuncti patris honorem primus edidit: Florus ex Livio.</p>
+<p n="1059">Emilius Paulus, Perse Macedonum rege devicto, librorum copiam Romam primus advexit; deinde Luculus ex Pontica preda; <pb n="375"/>Cesar postea Marco Varroni maxime conscribende hystorie negotium dedit: Isidorus.</p>
+<p n="1060">Evaristus papa ut sponse publice desponsarentur et postmodum a sacerdote benedicerentur primus instituit; septem dyaconos, qui predicanti astarent episcopo, ne error ei imponeretur ab emulis, constituit: Damasus papa.</p>
+<p n="1061">Eleutherius papa ut nullus a suo deiceretur gradu, nisi convictus et ne in absentem feratur sententia et ut nulla rationabilis repudiaretur esca<note type="apparato">9. esco O</note> Apostolorum exemplo primus decreto sancivit<note type="apparato">sancivit] E, sancivi M O</note>: idem.</p>
+<p n="1062">Euticianus papa ut fruges<note type="apparato">11. fruges] Al, fruge M O</note>, fabe et uve super altare benedicerentur primus statuit: idem.</p>
+<p n="1063">Fabiorum gens, cum Romani pluribus bellis eodem tempore lacesserentur<note type="apparato">14. laciscerentur M</note>, Veiens bellum sola suscepit, cumque sepe fusis hostibus abducta preda decora multa cum summa gloria peregisset, tandem dolis hostium in insidias lapsa, post ingentem eorum contra quos ierat cedem digna gestarum rerum morte occubuit. Sex et trecenti una die pariter corruere: Livius.</p>
+<p n="1064">Felix, Romanus pontifex, huius nominis primus, missas super memoriam martyrum celebrari constituit: Damasus.</p>
+<p n="1065">Felix tertius primus ecclesias ab episcopo consecrandas esse decrevit: idem.</p>
+<p n="1066">Felix, huius nominis quartus, egrotantes ante vite excessum oleo sancto inungi primus stabilivit: idem. <pb n="376"/></p>
+<p n="1067">Fulvius Flacus, adversus Saluvios<note type="apparato">1. salvinos M</note> Gallos in auxilium Massiliensium missus, primus Transalpinos Ligures domuit: Livius.</p>
+<p n="1068">Fulvius alter, Romanus consul, Adriaticum atque Ionium mare primus ingrediens, maritimas obtinuit civitates: Festus.</p>
+<p n="1069">Greci apud Elidem, Grecie urbem, primi Olimpiam instituerunt, agonem agentes in quinquenale certamen; primi ferro in cera scripserunt; crepidis primum usi sunt: Isidorus.</p>
+<p n="1070">Gneus Flavius scriba ius civile, per multa secula intra sacra deorumque mortalium cerimonias abditum solisque pontificibus notum, primus vulgavit ac fastos pene toto foro exposuit: Livius et Valerius.</p>
+<p n="1071">Gneus Domitius censor primus ex plebe lustrum condidit: Florus ex Livio.</p>
+<p n="1072">Gorgias Leontinus primus in conventu profiteri ausus est ut de quacunque re audire quis<note type="apparato">15. quis] scripsi, quos M O</note> vellet posceretur: Tullius. Cui universa Grecia in templo Delphici Apollinis statuam solido ex auro posuit, cum ceterorum ad id tempus auratas collocasset, ut tradit Valerius.</p>
+<p n="1073">Gordianus senior, qui fuit postmodum imperator, primus Romanorum adhuc privatus palmatam tunicam et togam pictam propriam habuit, cum antea imperatores de Capitolio vel Palatio sumerent: Iulius Capitolinus.</p>
+<p n="1074">Gregorius papa, huius nominis primus, in litteris apostolicis 'servus servorum Dei' se primitus scripsit; septiformem letaniam <pb n="377"/>primus instituit; 'diesque nostros in tua pace disponas' in missa addidit; Kyrieleyson in missa cantari precepit; orationem dominicam super hostia dici censuit; ut alleluia cantaretur in missa, quod a Damaso papa citra obmissum fuerat, restituit.</p>
+<p n="1075">Gregorius papa, nominis huius nonus, Decretalium quo tota Europa utitur librum ex multis compilationibus per fratrem Raymundum, Predicatorum ordinis, capellanum suum, in unum redegit volumen, illoque uti de cetero primus sanxit.</p>
+<p n="1076">Hostus Hostilius, Fidenam<note type="apparato">9. Fidenam] federam O</note> urbem, dum expugnaretur, primus irrupit, ob idque a Romulo frondea corona donatus est: Plinius.</p>
+<p n="1077">Hercules in honorem materni avi Pelopis Olimpicum certamen instituit: Solinus. Apium herbam, qua antiquorum triumphantium capita coronabantur, capiti prius circumtulit: Isidorus. Stadium (id est octava<note type="apparato">14. octavam partem EA]</note> pars milliarii) primus statuit: idem.</p>
+<p n="1078">Hano, Penorum dux, primus omnium leonem manu tractare et mansuefactum ostendere ausus traditur<note type="apparato">16. traditur] scripsi (cf et. Plin.), tradit M O</note>: Plinius.</p>
+<p n="1079">Ianus, Italie rex, primus diis templa dicavit in Italia, ut in primo Italicon Xenon tradit: Macrobius.</p>
+<p n="1080">Iason humanorum primus post Herculem et Liberum patrem, qui orientis reges fuisse traduntur, eam celi plagam domuisse dicitur; templum etiam in Italia Iunoni Argive construxisse fertur: <pb n="378"/>Iustinus. Longe nave primum navigasse Phylostephanus auctor est, Plinio teste.</p>
+<p n="1081">Ipodamus Milesius civitatis divisionem primus constituit et suburbia incidit, ut perhibet Aristotiles.</p>
+<p n="1082">Lamech primus adulterium commisit et bigamiam<note type="apparato">5. bigaminam O</note> induxit: Genesis iiiiº.</p>
+<p n="1083">Liber pater, debellata India orienteque subacto, triumphi primus extitit auctor; de hostium spoliis primitias et libamina diis obtulit, unde et liba a Libero<note type="apparato">9. Libero] E, libera M O</note> dicta sunt. Hunc Greci repertorem vitis autumant et militie ordinem primum dedisse tradunt: Macrobius.</p>
+<p n="1084">Ligdamus Syracusanus, quem concretis ossibus ortum tradunt, olimpiade tertia et xxx pancrati palmam primus reportavit; cuius ossa medullis caruisse compertum est: Solinus.</p>
+<p n="1085">Lacedemones bellorum experimenta colligentes preliorum artem primi scripsisse probantur: Vegetius.</p>
+<p n="1086">Lucius Luculus trans Taurum montem primus Romana arma transmisit: Festus.</p>
+<p n="1087">Lucius Crassus orator peregrinas columpnas Rome primus habuit: Plinius.</p>
+<p n="1088">Lucius Sergius Fidenas citra Anienem cum Veyentium rege primus secundo bello conflixit. <pb n="379"/></p>
+<p n="1089">Lucius, Vitelii imperatoris pater, primus Gayum Cesarem ut deum adorari instituit: Suetonius.</p>
+<p n="1090">Lucius Sylla leones solutos in circo primus dedit, cum antea alligati darentur, ad conficiendos eos missis a rege Boco iaculatoribus: Seneca.</p>
+<p n="1091">Mathathias Machabeus belli sabbato adoriundi auctor extitit: Iosephus.</p>
+<p n="1092">Mago, Carthaginensium dux, primus omnium, ordinata disciplina militari, Penorum imperium condidit viresque urbis non minus bellandi arte quam virtute firmavit: Iustinus.</p>
+<p n="1093">Metellus Cecilius, victis in Sicilia Penis, centum xx elephantes ante currum triumphans primus duxit: Livius et Seneca.</p>
+<p n="1094">Marcus et Decimus, Bruti filii, patris cineres<note type="apparato">13. cineris M</note> funebri honorando memoria gladiatorium<note type="apparato">14. gladiatorum M</note> munus Rome in foro boario primi dederunt: idem.</p>
+<p n="1095">Mole rethor, qui Ciceronis studia acuisse traditur, primus omnium exterarum gentium absque interprete in senatu Rome auditus est: Valerius.</p>
+<p n="1096">Marcus Luculus per Tracias cum Bessis primus conflixit<note type="apparato">19. conflixit] Al (cf. et. Festum), confluxit M O</note> ipsamque caput gentis Thraciam vicit: Festus.</p>
+<p n="1097">Manlius Torquatus Capitolinus primus a patribus descivit ad plebem: Livius.</p>
+<p n="1098">Marcus Fulvius ludis, quos Etholico bello noverat, ut tradit Livius, athletarum instituit certamina.</p>
+<p n="1099">Marcus Scaurus hypochamos<note type="apparato">25. hippopotamos atque crocodilos Al (cf. Solin.)</note> atque cochodrillos Romam primus invexit: Solinus et Plinius. Belue ossa longitudinis pedum xl, <pb n="380"/>cui Andromeda apud Iopem exposita fuisse traditur, in edilitate sua inter cetera mirabilia ostendit; belue illius spina sexquipedalis fuit.</p>
+<p n="1100">Marcus Acilius Glabrio inauratam statuam equestrem patri in aede Pietatis primus apposuit: Livius et Valerius.</p>
+<p n="1101">Marcus Lepidus, Catuli in consulatu collega, primus omnium Rome domus sue limina ex Numidico marmore posuit.</p>
+<p n="1102">Maleolus Publicius primus omnium matre occisa insutus culeo in mari precipitatus est: Florus ex Livio.</p>
+<p n="1103">Marcus Agrippa navalem coronam primum a Cesare dono meruit: idem.</p>
+<p n="1104">Mefres, Egiptius rex, oboliscum, idest certi generis sagittam, primus instituisse traditur: Isidorus.</p>
+<p n="1105">Marcus Prisci, Romanus episcopus, Hostiensem episcopum pallio uti et Romanum consecrare episcopum statuit<note type="apparato">15. statuit] om. M</note>.</p>
+<p n="1106">Marcus Marcellus Hanibalem vinci posse et Syracusas capi primus docuit: Valerius.</p>
+<p n="1107">Marcus Anthonius Rome primus leones iugo subdidit et iunxit ad currum: Plinius.</p>
+<p n="1108">Nero Grecorum more quinquenale certamen Rome primus instituit; Antium iuxta mare coloniam deduxit; christicolis primam persecutionem intulit: Suetonius.</p>
+<p n="1109">Nebroth gigas tyrannidem primus omnium exercuit super suos, sed facta<note type="apparato">24. facta] Al, facti M O</note> confusione linguarum in Persidem migrans illos ignem colere docuit: Iosephus.</p>
+<p n="1110">Ninus, Assyriorum rex, arma foris primus arcu; bello finitimos <pb n="381"/>lacessivit et avitum morem nova imperii cupiditate mutavit: Iustinus.</p>
+<p n="1111">Oratius, unus ex tergeminis, cum inter Albanos Romanosque de imperio disceptaretur, post trium Curiatiorum cedem victor, Romano populo primus imperium peperit: Livius.</p>
+<p n="1112">Oratius Cocles, Etruscis cum Persona<note type="apparato">6. Porsenna Al</note> duce Urbem ponte sublicio irrumpentibus<note type="apparato">7. irrumpentibus] scripsi, irrupentibus M O</note>, primus et solus in ponte restitit, donec reciso post se ponte aditus hostibus precluderetur: tunc de ponte demissus in Tyberim ad suos cunctis admirantibus enatarat<note type="apparato">9. enatar O</note>.</p>
+<p n="1113">Pirrus, Epiri rex, primus totum exercitum sub eodem vallo continuit, cuius castris potiti Romani illius exemplo castra sua postmodum metiti<note type="apparato">12. mentiti O</note> sunt; elephantes contra Romanos primus adduxit in Italiam: Iustinus et ante eum Livius.</p>
+<p n="1114">Publius Lacinius Varrus Apollinis<note type="apparato">14. apollinus O</note> ludos, ut ante diem tertium nonarum Quintilium fierent in perpetuum, primus vovit: Livius.</p>
+<p n="1115">Publius Sempronius Tuditanus edilis ludos scenicos primus instituit: idem.</p>
+<p n="1116">Publius Rutilius consul, ex ludo Gay Aurelii Scauri doctioribus gladiatorum accersitis, vitandi atque inferendi ictus subtiliorem rationem legibus ingeneravit: Valerius.</p>
+<p n="1117">Pompeius Magnus Mitridatio triumpho Rome ebenum primus exhibuit; elephantorum deinde viginti pugnam commissis <pb n="382"/>prelii more hominibus perditis edidit, eiusdemque generis beluas in triumpho Affrico Rome currui suo vinctas primus subdidit, quod prius India victa triumphante Libero patre factum<note type="apparato">3. factam O</note> fuisse traditur. Rancerotem feram, thaum et cephum, quas ante ludos eius Romana spectacula nesciebant, primus ostendit, ut Seneca et Solinus tradunt. In Hyrcanum, Caspium, Rubrum et Arabicum maria primus Romanorum intravit; ad margaritas et gemmas mores inclinavit: Plinius. Omnium ante se primus ponte ex navibus facto transivit Eufratem: Florus. Itureos<note type="apparato">9. Itareos O</note>, orientis populos, primus Romano subiecit imperio.</p>
+<p n="1118">Pilatus primus omnium Cesaris ymagines Ierosolime edibus intulit: Egesippus.</p>
+<p n="1119">Philippus, Ihesu Christi apostolus, Samaritane genti primus verbum Dei predicavit tanta divine gratie efficacia, ut etiam Magum Simonem consternaret: Eusebius.</p>
+<p n="1120">Pamphylus martir, dum Pisistratum in sacre bibliotece numero adequare<note type="apparato">17. adequare] Al, adequate M O</note> contendit, prope xxx millia librorum in bibliotheca sua primus ex nostris habuisse perhibetur: Isidorus.</p>
+<p n="1121">Publius Servilius, consul Romanorum, primus Thaurum montem pervium fecit exercitui: Livius.</p>
+<p n="1122">Quintus Ortensius pavones Augustali cene primus apposuisse traditur: Varro. <pb n="383"/></p>
+<p n="1123">Quintus Fabius ydibus Iuliis trabeatos equites ab ede Honoris in Capitolium transvehi primus instituit: Valerius et Livius.</p>
+<p n="1124">Quintius Cincinatus victos hostes sub iugum primus egit: Orosius<note type="apparato">4. Orosius] Al, Crosius M O</note>.</p>
+<p n="1125">Romulus raptis Sabinis virginibus circense<note type="apparato">5. circense] scripsi, cretense M O</note> spectaculum apud Urbem Consualium nomine celebravit; milites ex populo et tribu primus sumpsit et nominavit; Romanis leges dedit: idem.</p>
+<p n="1126">Romani adversus Philippum primo Macedonico bello elephantibus<note type="apparato">8. elephantibus] E, elephantis M O</note> usi sunt primo; toge usum invenerunt primo: idem.</p>
+<p n="1127">Scipio Affricanus, omni Hyspania ultra citraque Hiberum edomita, Romanorum ducum primus victor ad Gades et oceani ora pervenit: Florus.</p>
+<p n="1128">Scipio Emilianus, in Hyspania sub Luculo militans, Theatiam, prevalidum oppidum, primus pugnando conscendit: Valerius.</p>
+<p n="1129">Spurius Carvilius apud Romanos primus divortium fecit; uxorem enim sterilitatis causa dimisit: Valerius.</p>
+<p n="1130">Scevola, Publii filius, in edilitate curruli leontofonas feras populo primus ostendit: Solinus. Leonum simul plurium pugnam primus dedit: Plinius.</p>
+<p n="1131">Scithe spectaculum pugne hominum cum feris<note type="apparato">20. cum feris] scripsi, ceferis M O</note> primi in honorem Diane Scithice constituerunt; quod<note type="apparato">21. qui M</note> postea Athenienses ad civitatis sue duxere culturam: Iustinus. <pb n="384"/></p>
+<p n="1132">Suetonius Paulinus ultra Athlantem primus et pene solus Romana arma circumtulit: Solinus.</p>
+<p n="1133">Sillanis temporibus uniones Romam primum advecti sunt: idem.</p>
+<p n="1134">Severus imperator procuratorem<note type="apparato">5. procuratorem] om. O</note> privatarum rerum primus instituit: Macrobius et Spartianus.</p>
+<p n="1135">Stephanus in Testamento Novo primus martirum passus est: Isidorus et ante eum Eusebius.</p>
+<p n="1136">Servilius proconsul, ad predonum bellum missus, Cilices et Isauros, qui se piratis et predonibus iunxerant, subegit deque hiis triumphavit et per Thaurum montem viam primus instituit. Sed Lucius Luculus ultra eundem Thaurum primus Romana arma transmisit: Festus.</p>
+<p n="1137">Tullius Hostilius curulem<note type="apparato">14. curulem] Al, currulam M, curalam O</note> sellam, lictores, togam pictam atque pretextam, magistratuum Etruscorum<note type="apparato">15. Etruscorum] scripsi (cf. Macr.), eccustorum M O, et custodum E Al insigna O</note> insignia, Rome ut haberentur primus instituit; Celium montem Utbi adiecit; questores in rem publicam primus indixit: Livius et Plinius.</p>
+<p n="1138">Tyberius Corumcanius<note type="apparato">18. corucanius O</note> iuris civilis scientiam primus omnium professus est; responsa plurima et memorabilia in iure civili tradidisse <pb n="385"/>fertur; nullum tamen scriptorum eius extat monumentum, ut Pomponius refert. Pontifex maximus primus ex plebe creatus est: Florus ex Livio.</p>
+<p n="1139">Tullius Tyro, Ciceronis libertus, Rome primus commentatus est notas<note type="apparato">5. notas] addidi (cf. Isid.) prepositionum] Al (cf Isid.), proposicionum M O</note>, sed prepositionum tantum; post quem Virsaminus, Phylargius et Aquila, Mecenatis libertus<note type="apparato">6. libertus] Al (cf. Isid.) libertas M O</note>, aliquas addiderunt: Isidorus.</p>
+<p n="1140">Tarquinius Priscus regnum Romanorum primus ambitione petiit: Livius. Primusque ludos, qui Compitalia dicebantur, Laribus diis familiaribus instituit, ut tradit Plinius.</p>
+<p n="1141">Theopompus, Spartanorum rex, ut ephori Lacedemonie crearentur primus instituit, ita future regie potestati oppositi; quem ad modum Rome tribuni plebis<note type="apparato">13. plebis] E, plebio M O</note> imperio consulari obiecti: Iustinus ex Trogo et ante illos Valerius.</p>
+<p n="1142">Thebani venaticam artem instituere primi: Policratus.</p>
+<p n="1143">Ventidius Bassus primus de Parthis egit triumphum: Suetonius.</p>
+<p n="1144">Valerius Corvinus, Messana devicta, primus ex Valeriorum familia Messana vocatus est, sed paulatim mutata litera Messala<note type="apparato">19. Messala] Messana M</note> est dictus: Livius et Seneca.</p>
+<p n="1145">Vinditio, servus Tarquiniorum, coniuratione detecta primus <pb n="386"/>vindicta manumissus est: quo factum est ut ceteri qui manumissi sunt vindicta manumissi dicantur: idem.</p>
+<p n="1146">Vespasianus imperator Latinis Grecisque rethoribus primus ex fisco annua centena constituit: Suetonius.</p>
+<p n="1147">Vesores, rex Egipti, Scythis bellum primus indixit: Iustinus.</p>
+<p n="1148">Explicit liber De originibus editus a Guillelmo Pastrengico, cive Veronensi eiusque urbis fori causidico. Deo sit laus<note type="apparato">11. manumissas O</note><note type="apparato">ceteri] E, cetera M O</note><note type="apparato">3. ex] Al (cf. Suet.), et M O</note><note type="apparato">6. Pastrengico] scripsi, postrengico M O</note>.</p>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
