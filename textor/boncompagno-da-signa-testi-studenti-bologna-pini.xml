@@ -1,0 +1,666 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.cesura.info/textor/assets/tei/textor.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Testi riguardanti la vita degli studenti a Bologna</title>
+    <author ref="https://www.mirabileweb.it/author/boncompagnus-de-signa-magister-n-1165-1175-m-post--author/20016 https://www.wikidata.org/wiki/Q542434 https://viaf.org/viaf/42637591 https://portail.biblissima.fr/ark:/43093/pdata636421656fb83ced063b59a96832b27ba59eeec3">Boncompagnus de Signa magister</author>
+    <editor>Virgilio Pini</editor>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>CESURA</publisher>
+    <date when="2026-12-31">Generato da Textor 3.0.2 il 2026-12-31</date>
+    <idno type="URI">https://www.cesura.info/textor/boncompagno-da-signa-testi-studenti-bologna-pini</idno>
+    <availability status="free">
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <listWit>
+     <witness xml:id="C" n="C" type="ms">Roma, Biblioteca Corsiniana, 36 E 1, sec. XIII (codice seguito dall’editore)</witness>
+    </listWit>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <projectDesc>
+    <p>Edizione digitale realizzata con Textor per CESURA – Centro Europeo di Studi su Umanesimo e Rinascimento Aragonese, a cura di Virgilio Pini. Il testo è codificato in TEI-XML e pubblicato con traduzione, apparato, commento e indici, quando presenti.</p>
+   </projectDesc>
+   <editorialDecl>
+    <p>Il testo è codificato in TEI-XML secondo la personalizzazione di Textor (ODD), che documenta elementi e attributi usati.</p>
+   </editorialDecl>
+   <schemaRef key="textor" type="odd" url="https://www.cesura.info/textor/assets/tei/textor.odd"/>
+   <schemaRef key="textor" type="rng" url="https://www.cesura.info/textor/assets/tei/textor.rng"/>
+  </encodingDesc>
+ </teiHeader>
+ <standOff>
+  <listBibl>
+   <bibl xml:id="pini">Boncompagno da Signa, Testi riguardanti la vita degli studenti a Bologna nel sec. XIII (dal Boncompagnus, lib. I), a cura di Virgilio Pini, Bologna, Grafiche Mondo, 1968 (Biblioteca di «Quadrivium». Testi per esercitazioni accademiche, 6), pp. 5-50.</bibl>
+  </listBibl>
+ </standOff>
+
+<TEI xml:id="pagina-nota-al-testo" n="pagina">
+<teiHeader><fileDesc><titleStmt><title>Nota al testo</title></titleStmt><publicationStmt><p>Pagina dell’edizione</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text type="pagina" xml:lang="it"><body>
+<div xml:id="nota-al-testo-testo"><head>Il testo</head>
+<p>Si riproducono i testi del primo libro del <hi rend="italic">Boncompagnus</hi> pubblicati da Virgilio Pini (<ref target="#pini">Pini</ref>, pp. 5-50): i capitoli III-VI, IX-XVI, XVIII-XXII e XXIV dell’opera, numerati dall’editore I-XVIII; i capitoli XV (= XX) e XVIII (= XXIV) sono dati solo in parte (8 titoli su 18 e 5 su 11). Il testo segue da vicino il codice Corsiniano 36 E 1 (sec. XIII), di cui l’editore rispetta per quanto possibile grafia e punteggiatura; l’edizione non ha apparato critico. Ogni capitolo comprende l’indice dei titoli e i singoli testi, ciascuno con il suo titolo; i titoli sono in maiuscoletto come nella stampa (qui in maiuscolo).</p>
+<p>Non si riproducono la breve avvertenza dell’editore (p. 51) e l’indice. Non sono riprodotti i numeri delle frasi, che la stampa dà ad esponente, né i corsivi dei titoli di opere (per esempio <hi rend="italic">Palma</hi>).</p></div>
+<div xml:id="nota-al-testo-fonte"><head>Pagine e fonte</head>
+<p>Sono segnati i numeri di pagina della stampa. Il testo è stato ottenuto con un nuovo OCR (tesseract, latino, 300 dpi) confrontato parola per parola con lo strato OCR del PDF e con il lessico delle edizioni Basso e Piavento del <hi rend="italic">Boncompagnus</hi>; le divergenze e le forme sospette (circa 130) sono state corrette, quelle dubbie dopo controllo sulle immagini (in particolare le grafie con <hi rend="italic">ç</hi>: <hi rend="italic">çare</hi>, <hi rend="italic">stultiçat</hi>, <hi rend="italic">cithariçanti</hi>, <hi rend="italic">Çençalimach</hi>, <hi rend="italic">gargariçant</hi>, <hi rend="italic">çucurbita</hi>). Sono state riunite le parole divise a fine riga.</p></div>
+</body></text>
+</TEI>
+
+<TEI xml:id="testo" n="testi-studenti">
+<teiHeader><fileDesc><titleStmt><title>Testo</title></titleStmt><publicationStmt><p>Testo critico</p></publicationStmt><sourceDesc><p/></sourceDesc></fileDesc></teiHeader>
+<text xml:lang="la" type="testo"><body>
+<div type="capitolo" n="I">
+<pb n="5"/><ab type="head" n="r1">I. DE ADMONITIONIBUS QUE RUDIBUS SCOLARIBUS TRANSMITTUNTUR</ab>
+<div type="index" n="ind">
+<ab type="index" n="r2">1. ADMONITIO AD INFORMANDUM RUDES MORIBUS HONESTIS.</ab>
+<ab type="index" n="r3">2. RESPONSIVA QUA COMMENDATUR ADMONITOR ET REFERUNTUR GRATIE CUM RESPONSIONE OBEDIENTIE.</ab>
+<ab type="index" n="r4">3. ADMONITIO QUA DOCTRINA DATUR QUOMODO SCOLARES VITARE DEBEANT PRAVARUM CONSORTIA MULIERUM, LUDUM, GULAM ET INTEMPERANTIAM EXPENSARUM.</ab>
+<ab type="index" n="r5">4. RESPONSIVA QUA COMMENDATUR ADMONITOR ET PROMITTITUR OBEDIRE.</ab>
+<ab type="index" n="r6">5. DE LAUDE SAPIENTIE ATQUE SAPIENTIUM ET CONFORTATIONE AD DOCTRINAM.</ab>
+<ab type="index" n="r7">6. RESPONSIVA OBEDIRE VOLENTIS PREMISSA LAUDE ADMONITORIS.</ab>
+<ab type="index" n="r8">7. DE ADMONITIONE PRO STUDIO ET DOCTRINA RUDIUM.</ab>
+<ab type="index" n="r9">8. RESPONSIVA OBEDIRE VOLENTIS.</ab>
+<ab type="index" n="r10">9. NOTULA DOCTRINALIS.</ab>
+</div>
+<div type="epistola" n="1">
+<ab type="head" n="r11">1. ADMONITIO AD INFORMANDUM RUDES MORIBUS HONESTIS.</ab>
+<p n="1">Carbunculum tibi addiscere cupienti radiantem ostendo cum te sollicite premoneo, ut in litterali studio tam utiliter quam laudabiliter perseveres, palatium hedifices in urbe virtutum ut honestas morum cum litteratura et litteratura cum honestate morum accrescat pariter et procedat. Alioquin frustra litteratus laborat, quia scientia cum pravitate morum est velut cibus in stomacho egrotantis, et sicut navicula que sine temone turgida circumfertur. Ante omnia supplica pura mente Deo ut tibi conferre dignetur scientie incrementum. Honora et time doctorem qui tibi debet scientie pocula propinare. Non recumbas in primo loco ne forte honoratiori recedere compellaris. Utile quidem est cuilibet in principio eruditionis credere se omnibus esse minorem. Disce sed a docto et scientiam a quolibet capescere adnitaris, quia non potest adeo inscius reperiri cui aliquis doctrine ramusculus non possit inesse. Elicitur quidem oleum de <pb n="6"/>petra, ignis de mola et pannus de miricis. Sis autem in habitu et in incessu modestus, tardus in loquendo, in audiendo sedulus, remotus ab ira et procul a furore. Quemlibet facie alacri et iocunda saluta, et sine risu nimio te salutanti responde, providens cautius ut post aliquem non subsannes, nec alicuius malefacta ridiculose narrare presumas. Nam risus clandestinus vel manifesta subsannatio et narratio ridiculosa odium pariunt et inimicitias capitales, Maiori te caput inclina et ipsum cum reverentia et devotione saluta. Non sis arrogans neque superbus quoniam arrogantes et superbi facile cadunt in fabulam populorum et humiles exaltantur et fiunt ubique celebres et famosi. Conversatio tua sit cum viris sapientibus et honestis et pravorum consortium studeas quantumcumque poteris evitare, quoniam conversatione mores formantur. Tuum secretum noli cuilibet revelare, et detrahere aliquibus non attemptes quia proni sunt sensus hominum ad malum, et cum invidi secreta vel detractiones dictas revelant superaddunt propter odium frequenter nociva, vel ut esse videantur sagaces, aut quoniam prestare obsequium auditoribus arbitrantur. Ammonitiones ergo meas perlege diligenter, et memorie commenda perlectas, quoniam per eas proficere valebis in moribus et doctrina.</p>
+</div>
+<div type="epistola" n="2">
+<ab type="head" n="r12">2. RESPONSIVA QUA COMMENDATUR ADMONITOR ET REFERUNTUR GRATIE CUM RESPONSIONE OBEDIENTIE,</ab>
+<p n="2">Carbunculi splendore admonitionum vestrarum series prosiluit, in quibus non fuistis vos locuti sed spiritus philosophicus qui loquitur in vobis, unde omnes qui legerunt litteras mirabantur pariter et stupebant dicentes quod nullius facundia vestre potest eloquentie comparari. Ego vero de sincera dilectione quam in admonitionibus vestris erga me ostendere voluistis vobis grates refero subiectivas, gerens firmiter in proposito vestris parere monitis et obedire preceptis.</p>
+</div>
+<div type="epistola" n="3">
+<ab type="head" n="r13">3. ADMONITIO QUA DOCTRINA DATUR QUOMODO SCOLARES VITARE DEBEANT PRAVARUM CONSORTIA MULIERUM, LUDUM, GULAM ET INTEMPERANTIAM. EXPENSARUM.</ab>
+<p n="3">Aurum studii et studentis mundum ab omni rubigine infamie poterit conservari si ea penitus evitentur que in huius narrationis ordine prenotabo. <pb n="7"/>In primis quidem spernatur conversatio mulieris que mollis est, et mollitie sua mollificat et demulcet animos incautorum. Nam, sicut in libro Amicitie annotavi, cor mulieris est velut argentum vivum quod immutat omnia corpora et convertit ad suam naturam, unde illum qui suam voluntatem mulieri submittit in genere posui orbatorum. Sane dolositas mulieris protoplaustum decepit, violavit sapientiam Salomonis, A confregit Sansonis vires, et misit manum ad desiderabilia plurimorum; unde</p>
+<p n="4">accuratius studere debet per amorem scientie mulieris vitare amorem, quia unum cum altero esse non potest: habent enim se ut contraria, et contrariorum eadem est disciplina. Nec dico quod aliquis non debeat summotenus diligere mulieres et ad tempus cum eis nature impetum refrenare, quia quod ipsi corpori naturaliter est annexum vitari aliquando potest, sed non ex toto mutari. Ceterum de multis prudentibus non sine causa miror cum Deus viro tantam contulerit dignitatem quod caput esse femine mereatur et sibi eadem ipsa natura in coniunctione subiciat, et illi de muliere faciunt predicatum, contra naturam vocis et rei se ponentes in parte subiecti. Transi ergo super mulierem et maxime super meretricem et noli super illam ponere spem tuam, sed in ea tamquam in latrina depone sibique refugias adherere, quoniam qui adheret meretrici fit unum corpus cum ea, unde non potest non erubescere, quia per accidens immutatur forma, nec mirum, quoniam omnia corpora sese tangentia quantalibet alteratione se alterare noscuntur. Et si quandoque instigante natura delinquis, sub velamine cautele occulta delictum, ne pariat fama pudorem. Sane multi sunt qui magnos excessus freno cautele restringunt et alii qui habenis improvidentie relaxatis quod parum «est vel nichil] ampliant et divulgant, unde vulgus ostentationem per coniecturam infamiam producit. Peccatum insuper ludi, alearum vel çare studium impedit et studentium animam perimit, corpus dehonestat, oportuna importune consumit, et tenebrat famam, dum ludentem reddit infamem. Insuper gula et intemperantia expensarum multos faciunt in studiis oberrare, unde cuilibet duxi propensius consulendum ut suum studeat ab hiis et predictis animum removere.</p>
+</div>
+<div type="epistola" n="4">
+<ab type="head" n="r14">4. RESPONSIVA QUA COMMENDATUR ADMONITOR ET PROMITTITUR OBEDIRE.</ab>
+<p n="5">Ab ore aureo aurea epistola emanavit, cuius materia sicut unus de fluviis paradisi preciosos lapides producebat, unde vestrarum admonitionum <pb n="8"/>paginam tamquam doctrine speculum semper ante occulos retinebo et ita per viam mandatorum vestrorum currere non desistam.</p>
+</div>
+<div type="epistola" n="5">
+<ab type="head" n="r15">5. DE LAUDE SAPIENTIE ATQUE SAPIENTIUM ET CONFORTATIONE AD DOCTRINAM.</ab>
+<p n="6">Argentum fame per litterature doctrinam fulgore mirifico deauratur, ponitur corona celebris in capite sapientis, nobilis per scientiam exaltatur, nobilitatur ignobilis, et natus in tugurio rusticano cum nanciscitur sapientiam principatur, doctus mirabilis efficitur et famosus et de quacumque sit prole prosapiam superat generosam, quia nulla est nobilitas alicuius respectu scientie naturalis. Profecto maior est hodie per sapientiam gloria Salomonis, quam per coronam regalem, quia multi reges ante ipsum et post fuerunt et tamen eorum fama cum sonitu periit, et etiam illis viventibus vix permansit; philosophi quidem orbem sapientia moderantur, disponunt actus principum terrenorum, per eos viget iustitia, fit retributio meritorum, et sumitur iuditium ultionis Non sunt ergo condigne pasSiones, paupertates, tribulationes, angustie, nuditates ad superventuram gratiam vel gloriam? que supervenient eruditis. Ad inextimabilem igitur sapientie thesaurum acquirendum satagite, ad sciendum et intelligendum scripturam et misteria scripturarum curetis vires et operas exhibere, quia felicissimus erit qui poterit bravium promereri, et inter felices computabitur^ qui prodire tenus valebit, etsi maiorem nequiverit habere progressum.</p>
+</div>
+<div type="epistola" n="6">
+<ab type="head" n="r16">6. RESPONSIVA OBEDIRE VOLENTIS PREMISSA LAUDE ADMONITORIS.</ab>
+<p n="7">Ex argenteo eloquio inenarrabilis candor admonitionum processit, et mira eloquentie dulcedo profluit, unde in respondendo non debeo repetere singula sed vobis in singulis obedire.</p>
+</div>
+<div type="epistola" n="7">
+<ab type="head" n="r17">7. DE ADMONITIONE PRO STUDIO ET DOCTRINA RUDIUM.</ab>
+<p n="8">Ferrum studii terre studentis primitus infigatur, fiat ex eo fossorium quo vepres et spine de novitiis tamquam de novalibus radicibus evellantur, cum sarculo exercitationis ruditatis gleba teratur, aretur iterum et iterum fricetur ut semen iniectum per minutissimas partes assumat, quia in substantie <pb n="9"/>continuitate partium non potest fieri commixtio minimarum. Postmodum autem continue meditationis, diuturne sollicitudinis, exercitii sollemnis et frequentium vigiliarum humoribus irrigetur, ut germinet materia primitiva, germinata crescat ut in tempore suo fructum afferat peroptatum, non transferatur ad plura ingenium alicuius, quia cuiuscumque sensus ad plura distrahitur, minor ad singula reperitur. Doctorem addiscens preelectum in facultate qualibet imitetur, quia tutius est de corpore fontis aquam haurire quam per decurrentes rivulos querere suffragia mendicata et maxime cum aque rivulorum ex diversis revolutionibus turbidentur et efficiantur limose. Ceterum si doctor fuerit in aliquo vitiosus, vitium abhorreas non virtutem, quia neminem undique natura beavit. Nam lapillus est in dactilo tamquam pars inutilis, et rosa que redolet crescit cum spina que pungit.</p>
+</div>
+<div type="epistola" n="8">
+<ab type="head" n="r18">8. RESPONSIVA OBEDIRE VOLENTIS.</ab>
+<p n="9">Inter metalla nil ferro acutius reperitur, de quo philosophicum vomerem fabricastis terram ariditatis mee taliter monendo sulcantes quod in ea indisciplinationis tribulos crescere non permittam.</p>
+</div>
+<div type="epistola" n="9">
+<ab type="head" n="r19">9. NOTULA DOCTRINALIS.</ab>
+<p n="10">Nota quod illi qui admonentur breviter debent admonitionibus respondere, vel tacere prorsus, aut referre grates ne videantur esse verbosi aut cum eis de scientia litigare.</p>
+</div>
+</div>
+<div type="capitolo" n="II">
+<ab type="head" n="r20">II. DE NIMIETATE STUDII</ab>
+<div type="index" n="ind">
+<ab type="index" n="r21">1. LITTERE IN QUIBUS NOTANTUR GRAVAMINA QUE POSSUNT DE NIMIETATE STUDII PROVENIRE.</ab>
+<ab type="index" n="r22">2. NOTULA QUA DOCTRINA DATUR QUID SIT YRONIA ET EIUS EFFECTUS.</ab>
+</div>
+<div type="epistola" n="1">
+<ab type="head" n="r23">1. LITTERE IN QUIBUS NOTANTUR GRAVAMINA QUE POSSUNT DE NIMIETATE STUDII PROVENIRE.</ab>
+<p n="11">Commotus relationibus plurimorum tibi duxi has litteras destinare, in quibus dilectioni tue significo que michi de tuo studio referuntur. <pb n="10"/>Dicitur enim quod ante pulsationem initialis tintinnabuli surgis preter consuetudinem ad legendum, in ingressu scolarum es primus et ultimus in regressu. Postquam autem reverteris ad hospitium diem totum continuas in lectionibus quas audisti, immo quod plus est variis cogitationibus dum comedis anxiaris, et etiam in sompno in quo animalium virtutum quies esse deberet sub quadam ymaginatione disputas et lectiones repetis dormiendo, quoniam cooperante virtute immitativa ipsi anime per ymaginem presentatur forma studendi, unde virtutum naturalium impetus invalescit, qui linguam promere ymaginata contra naturam compellit. Preterea nutris barbam, comam et ungues, mundis non uteris vestimentis, non visitas socios, non salutas amicos, non interponis gaudia curis, quibus de causis famam tuam plurimum dehonestas. Considerare namque deberes quod omnis plenitudo vicina est effusioni et quod plus et quod minus idem operari cernuntur. Natura quidem non vult plus neque minus sed moderamine gaudet, unde omne multum vel repletum plenitudinem et indigentiam abicit et contempnit. Multi enim per studii nimietatem incurabiles egritudines et morbos incurrunt, de quibus aliqui moriuntur et aliqui substantiali humiditate consumpta de die in diem vergunt ad interitum, quod est deterius quam privatio ipsa vitalis. Alii vero efficiuntur maniaci, quorum aliqui se ad astra. provehi et angelorum sociari agminibus verisimiliter arbitrantur, et aliqui credunt se consistere iuxta cadavera et tumulos defunctorum ac infernalia monstra videre, unde flebiles voces emittunt, quia mininge cerebri humore melancolico sunt replete, sed quando materia melancolica reprimitur ad inferiores partes rident, et cum iterato ascendit plangunt sicque vitam suam in risu et in luctu consumunt. In quibusdam autem oppilatur nervus opticus per quem transeunt radii visuales, et ita visibili virtute privantur. Precor te itaque, fili, ut ita modum habeas in studendo quod non capiaris propter studium extra modum, quia malo quod dicatur «filius tuus revertitur competenti scientia redimitus» quam referatur «sine dubio philosophus erat, sed propter nimietatem studii debitum humanitatis exsolvit» (vel «sine spe liberationis egrotat», seu «visum amisit», vel «iam stultiçat»).</p>
+</div>
+<div type="epistola" n="2">
+<ab type="head" n="r24">2. <pb n="11"/>NOTULA QUA DOCTRINA DATUR QUID SIT YRONIA ET EIUS EFFECTUS.</ab>
+<p n="12">Nota quod premissa narratio destinari potest etiam illi qui huc et illuc vagatur et studere contempnit, et dicitur hec species yronie, in qua delinquens afficitur maiori pudore. Yronia enim est plana et demulcens verborum positio cum indignatione animi et subsannatione. Verumtamen si videretur ille qui proponit yroniam, per gestus comprehendi posset vo-</p>
+<p n="13">loquentis. In absentia nempe manifestum delictum et immunda conscientia recipientem accusat. Gestus autem illorum qui subsannant et yronias proponunt, subtiliter et utiliter in libro quem feci de gestibus et motibus corporum humanorum notavi. Ceterum vix aliquis adeo fatuus reperitur qui non intelligat si de eo quod non est laudetur. Nam si commendares Ethyopem de albedine, latronem de custodia, luxuriosum de castitate, de facili gressu claudum, cecum de visu, pauperem de divitiis, et servum de liberalitate, stuperent inenarrabili dolore laudati, immo vituperati, quia nil aliud est vituperium quam alicuius malefacta per contrarium commendare vel iocose narrare. Profecto quidam filio suo qui non studebat sepum transmisit se asserens audivisse quod tantum sepum consumpserat in studio quod non inveniebatur infra civitatem venale. Alter misit ludenti filio tabulas et taxillos, iubens ei quod postposito aliquando studio litterarum ludendo suum animum recrearet. Item quidam intellexerat quod filius eius erat inter speculum et pectinem occupatus et faciem suam iuxta mulierum consuetudinem dealbabat, sicut faciunt hodie quamplures. Unde misit ei armillam, speculum et cerussam, iubens ut superintenderet operi muliebri quoniam ex quo erat in feminam transmutatus illum honorabiliter maritare volebat. Similiter scolari cithariçanti posset ad pudorem cithara destinari, et huiusmodi quidem reprehensiones Sicut acuti gladii excedentium corda transfigunt, nisi forte qui reprehenduntur fuerint obstinati.</p>
+</div>
+</div>
+<div type="capitolo" n="III">
+<pb n="12"/><ab type="head" n="r25">III. DE OPPINIONIBUS ADDISCENTIUM</ab>
+<div type="index" n="ind">
+<ab type="index" n="r26">1. DE ILLO QUI SIGNIFICAT ALICUI QUOD SINE COGNITIONE GRAMATICE NON DEBEAT SE AD DIALETICAM TRANSFERRE.</ab>
+<ab type="index" n="r27">2. RESPONSIVA QUA DICITUR QUOD CUM IN GRAMATICA PROFICIT DIALETICAM NON OMITTIT.</ab>
+<ab type="index" n="r28">3. DE ILLO QUI REPREHENDIT ALIQUEM EX EO QUOD NIMIUM STUDUIT IN GRAMATICA.</ab>
+<ab type="index" n="r29">4. DE ILLO QUI DICIT ESSE UTILE STUDERE IN SEPTEM LIBERALIBUS ARTIBUS.</ab>
+<ab type="index" n="r30">5. DE ILLO QUI REPREHENDIT ALIQUEM QUOD ARTES QUASLIBET PROFITETUR.</ab>
+<ab type="index" n="r31">6. DE ILLO QUI REPREHENDIT ALIQUEM QUOD NIMIUM STUDUIT IN LIBERALIBUS ARTIBUS.</ab>
+<ab type="index" n="r32">7. SENTENTIA AVARITIE.</ab>
+</div>
+<div type="epistola" n="1">
+<ab type="head" n="r33">1. DE ILLO QUI SIGNIFICAT ALICUI QUOD SINE COGNITIONE GRAMATICE NON DEBEAT SE AD DIALETICAM TRANSFERRE.</ab>
+<p n="14">Cum sit gramatica lac primarium quo addiscentium ingenia nutriuntur, miror quod sine ipsius notitia te ad dialeticam transtulisti. Nam qui partes ignorat se ad artes transferre non debet, quia non convalescit plantula que humore indiget primitivo.</p>
+</div>
+<div type="epistola" n="2">
+<ab type="head" n="r34">2. RESPONSIVA QUA DICITUR QUOD CUM IN GRAMATICA PROFICIT DIALETICAM NON OMITTIT.</ab>
+<p n="15">Ars gramatica potest mole asinarie similari, que dum laborioso impulsu volvitur grana in farinam convertit, de qua fit nutritivus panis per adiutoria successiva; unde cupio per auxilium dialetice gramaticam adiuvare. Sane qui proficit in dialetica gramaticam non omittit.</p>
+</div>
+<div type="epistola" n="3">
+<ab type="head" n="r35">3. DE ILLO QUI REPREHENDIT ALIQUEM EX EO QUOD NIMIUM STUDUIT IN GRAMATICA.</ab>
+<p n="16">Miror quod tantum in arte gramatica permansisti, non attendens quod propter hoc de ingenii duritie infamaris. Dicet enim aliquis: «O si quis videret hyrcum annosum ubera capre sugentem non rideret? Ecce senex elementarius octo regna orationis et sex provincias casuum perlustravit, et ita cum interiectione dolentis sepelietur in tumulo ablativi».</p>
+</div>
+<div type="epistola" n="4">
+<ab type="head" n="r36">4. <pb n="13"/>DE ILLO QUI DICIT ESSE UTILE STUDERE IN SEPTEM LIBERALIBUS ARTIBUS.</ab>
+<p n="17">Studere in septem liberalibus artibus gloriosum cuilibet esse videtur, et maxime cum sorores a philosophis appellentur. Unde una sine qualibet sciri non potest.</p>
+</div>
+<div type="epistola" n="5">
+<ab type="head" n="r37">5. DE ILLO QUI REPREHENDIT ALIQUEM QUOD ARTES QUASLIBET PROFITETUR.</ab>
+<p n="18">Qui facultates quaslibet profitetur se scimiam esse proponit, in cuius effigie virtus formativa ita delinquit quod ipsi derisibili substantie quedam adulterina pars humanitatis inesse videtur, et quia humana opera sectari molitur, mortalium est irrisionibus deputata. Antiquitus enim quilibet principaliter unam artem profitebatur, sed nunc habita paucarum notitia regularum se omnia scire asserunt bestie scimiales.</p>
+</div>
+<div type="epistola" n="6">
+<ab type="head" n="r38">6. DE ILLO QUI REPREHENDIT ALIQUEM QUOD NIMIUM STUDUIT IN LIBERALIBUS ARTIBUS.</ab>
+<p n="19">Cum sint artes alumne salutande, non est alienum ab admiratione quod tuam etatem consumis in liberalibus disciplinis. Profecto huiusmodi artium documenta cooperantur ad vitam, si fuerint in meliores usus assumpta.</p>
+</div>
+<div type="epistola" n="7">
+<ab type="head" n="r39">7. SENTENTIA AVARITIE.</ab>
+<p n="20">Audivi frivolas oppiniones et ludicra plurimorum, intellexi orationes de artibus et facultatibus disputantes. Nunc vero intellectis allegationibus partium utrarumque sententiam profero finitivam, iudicans quod omnes et singuli superintendunt scientiis lucrativis, quia in orbe terrarum sola peccunia principatur. Sed dic michi, philosophe, ubi est vis inferentie vel philosophica inventio cum non habeas quid manduces et portes palliolum depilatum? Maledicta enim est ars illa que suum opificem non pascit. Ecce Gallienus ut eques falleratur gemmis et auro, et Aristotiles cum Platone pedes incedit. Videtis etiam quod clerici me tota devotione sequuntur, theologiam spernunt et adherent scientiis lucrativis, cernentes quod derisibilis facundia ex ore progreditur indigentis. Divites ergo et mediocres addiscunt iura, et pauperes phisicam, quia iste scientie lucra conferunt et honores.</p>
+</div>
+</div>
+<div type="capitolo" n="IV">
+<pb n="14"/><ab type="head" n="r40">IV. DE CURATORIBUS SCOLARIUM</ab>
+<div type="index" n="ind">
+<ab type="index" n="r41">1. DE CURATORE QUI MITTIT LITTERAS PATRI VEL PATRUO SCOLARIS OBEDIRE NOLENTIS.</ab>
+<ab type="index" n="r42">2. LITTERE QUIBUS IUBETUR SCOLARI UT OBEDIAT CURATORI.</ab>
+<ab type="index" n="r43">3. LITTERE SCOLARIS CONTRA CURATOREM.</ab>
+<ab type="index" n="r44">4. NOTULA DOCTRINALIS DE MATERIIS INVENIENDI».</ab>
+</div>
+<div type="epistola" n="1">
+<ab type="head" n="r45">1. DE CURATORE QUI MITTIT LITTERAS PATRI VEL PATRUO SCOLARIS OBEDIRE NOLENTIS.</ab>
+<p n="21">Quando filium vestrum misistis ad studia litterarum, illum custodie mee fiducialiter commisistis, unde super illius negotiis omnem diligentiam adhibui et cautelam. Verum quia meis admonitionibus et consiliis acquiescere dedignatur, dominationem vestram exoro attentius ut sibi dare dignemini firmiter in mandatis quod parere meis admonitionibus non postponat.</p>
+</div>
+<div type="epistola" n="2">
+<ab type="head" n="r46">2. LITTERE QUIBUS IUBETUR SCOLARI UT OBEDIAT CURATORI.</ab>
+<p n="22">Intellexi quod magistro I. quem tuum curatorem institui et alumpnum recusas penitus obedire. Ideoque tibi per presentia scripta precipio ut mandata eius in omnibus et per omnia studeas observare.</p>
+</div>
+<div type="epistola" n="3">
+<ab type="head" n="r47">3. LITTERE SCOLARIS CONTRA CURATOREM.</ab>
+<p n="23">In vestre paternitatis litteris intimastis quod magistrum I. constituistis meum curatorem pariter et alumpnum, sed ipse non est curator immo excoriator, quia peccuniam quam sibi occasione mea dedistis in extraordinarios usus consumit, sed est alumpnus quoniam se ipsum et suam focariam alere non desistit.</p>
+</div>
+<div type="epistola" n="4">
+<ab type="head" n="r48">4. NOTULA DOCTRINALIS DE MATERIIS INVENIENDIS.</ab>
+<p n="24">Ex hoc loquendi genere materie plurime oriuntur quia fiunt replicationes accusationum et excusationum, interponunt se pro utraque parte amici et etiam invidi ad scribendum.</p>
+</div>
+</div>
+<div type="capitolo" n="V">
+<pb n="15"/><ab type="head" n="r49">V. DE INVECTIVIS QUE FIUNT CONTRA ILLOS QUI AD STUDIUM IRE DIFFERUNT</ab>
+<div type="index" n="ind">
+<ab type="index" n="r50">1. LITTERE QUIBUS ALIQUIS EXHORTATUR IUVENEM NE IRE DIFFERAT AD STUDIA LITTERARUM.</ab>
+<ab type="index" n="r51">2. INVECTIVA CONTRA ILLUM QUI DISPOSUIT IRE NEC VADIT AD STUDIA LITTERARUM.</ab>
+<ab type="index" n="r52">3. INVECTIVA CONTRA ILLUM QUI CUM FERVORE STUDERE INCIPIT ET CUM PUDORE DIMITTIT.</ab>
+<ab type="index" n="r53">4. LITTERE QUIBUS REPREHENSUS PROMITTIT SE ITURUM CUM ILLO QUI EUM REPREHENDIT.</ab>
+<ab type="index" n="r54">5. PREORDINAT REPREHENSOR TERMINUM REPREHENSO.</ab>
+</div>
+<div type="epistola" n="1">
+<ab type="head" n="r55">1. LITTERE QUIBUS ALIQUIS EXHORTATUR IUVENEM NE IRE DIFFERAT AD STUDIA LITTERARUM.</ab>
+<p n="25">Frequenter dilectionem tuam viva voce premonui ut non differas ad litterarum studia properare, quod facere penitus neglexisti, non considerans quod in principio iuventutis ingenium hominis est velut cera calida que apta est recipere quamlibet formam sigilli. Postquam vero ad diuturnitatem fit progressus vena studentis arescit, erubescit insistere initialibus documentis. Porro mora trahit ad se ignorantie periculum, ubi negligitur et spernitur etatis et temporis aptitudo.</p>
+</div>
+<div type="epistola" n="2">
+<ab type="head" n="r56">2. INVECTIVA CONTRA ILLUM QUI DISPOSUIT IRE NEC VADIT AD STUDIA LITTERARUM.</ab>
+<p n="26">Ad annum iam vigesimum pervenisti et ante quintum decimum ire disposueras ad studia litterarum dicens assidue «in anno futuro studebo», et aliquando referebas «cras ibo», volens imitari corvos et volatum spernere aquilarum, unde in fabulam populi es conversus.</p>
+</div>
+<div type="epistola" n="3">
+<ab type="head" n="r57">3. INVECTIVA CONTRA ILLUM QUI CUM FERVORE STUDERE INCIPIT ET CUM PUDORE DIMITTIT.</ab>
+<p n="27">Circa tui studii principium eras in lectionibus et repetitionibus animosus, nocturnas quietes crebris vigiliis conturbabas, et in exercitio litterali fervere sicut aqua bulliens videbaris. Sed paulo post vigilias respuisti, et nunc frigidior glacie inveniris, unde proverbialiter plurimi dicere iam <pb n="16"/>ceperunt: «Quid facit in prato ille vitulus novellus, qui circa scientiam. cornua et ungulas producere videbatur, et nunc velut taurus evagari non desinit per armentum?».</p>
+</div>
+<div type="epistola" n="4">
+<ab type="head" n="r58">4. LITTERE QUIBUS REPREHENSUS PROMITTIT SE ITURUM CUM ILLO QUI EUM REPREHENDIT.</ab>
+<p n="28">Tollerare non valens improperia diuturna disposui firmiter Bononiam regredi ad studendum, unde vos deprecor ut michi significare velitis qua die disposuistis iter arripere quia vobiscum venire peropto.</p>
+</div>
+<div type="epistola" n="5">
+<ab type="head" n="r59">5. PREORDINAT REPREHENSOR TERMINUM REPREHENSO.</ab>
+<p n="29">Die mercurii proximo sis paratus si mecum venire peroptas.</p>
+</div>
+</div>
+<div type="capitolo" n="VI">
+<ab type="head" n="r60">VI. DE PROSPERIS EVENTIBUS QUI SCOLARIBUS IN PRIMORDIO ITINERIS OCCURRERUNT</ab>
+<div type="index" n="ind">
+<ab type="index" n="r61">1. DE SCOLARI QUI SIGNIFICAT QUOD IN EUNDO AD STUDIUM SIBI CUNCTA PROSPERE SUCCESSERUNT.</ab>
+<ab type="index" n="r62">2. RESPONSIVA CUM EXPRESSIONE GAUDII.</ab>
+<ab type="index" n="r63">3. MISSIVA DE SIMILI MATERIA..</ab>
+<ab type="index" n="r64">4. RESPONSIVA CUM EXPRESSIONE GAUDII.</ab>
+<ab type="index" n="r65">5. MISSIVA DE CONSIMILI MATERIA.</ab>
+<ab type="index" n="r66">6. NOTULA DOCTRINALIS.</ab>
+</div>
+<div type="epistola" n="1">
+<ab type="head" n="r67">1. DE SCOLARI QUI SIGNIFICAT QUOD IN EUNDO AD STUDIUM SIBI CUNCTA PROSPERE SUCCESSERUNT.</ab>
+<p n="30">Benedictus dominus Deus qui michi sicut filio Tobie misit angelum suum ad dirigendum gressus meos in viam pacis, unde Parisius cum optata prosperitate deveni et ibidem sine aliquo incommodorum eventu incepi studere.</p>
+</div>
+<div type="epistola" n="2">
+<ab type="head" n="r68">2. RESPONSIVA CUM EXPRESSIONE GAUDII.</ab>
+<p n="31">Exordium optate salutis et narrationem gaudii peroptati michi obtulit tuarum pagina litterarum, quia per earum significata plenius intellexi quod de tuo statu et continentia desiderabam audire.</p>
+</div>
+<div type="epistola" n="3">
+<ab type="head" n="r69">3. <pb n="17"/>MISSIVA DE CONSIMILI MATERIA.</ab>
+<p n="32">Letetur cor vestrum et inenarrabili iocunditate letetur quia Deus pater iter meum dignatus est in omnibus et per omnia prosperari, addens ita prosperitati favorem quod nichil in scolis michi deesse videtur ad plenitudinem gaudiorum.</p>
+</div>
+<div type="epistola" n="4">
+<ab type="head" n="r70">4. RESPONSIVA CUM EXPRESSIONE GAUDII.</ab>
+<p n="33">Tuarum pagina litterarum nos fecit plurimum congaudere, quia per eam nobis innotuit quod in eundo Bononiam omnia tibi prospere successerunt et ibidem in scolis prosperaris, unde nobis letitia ineffabilis geminatur.</p>
+</div>
+<div type="epistola" n="5">
+<ab type="head" n="r71">5. MISSIVA DE CONSIMILI MATERIA.</ab>
+<p n="34">A vobis licentia impetrata et recepto benedictionis vestre munere cepi ad studium properare, sicque cum successivo fortune incremento intravi Bononiam, ubi a socis et amicis fui cum ingenti alacritate receptus et ab eis multipliciter honoratus. Postmodum vero conduxi hospitium, preelegi michi magistrum et socios competentes cum quibus lego et proficio iugiter in moribus et doctrina. Hec ideo vobis intimare curavi ut nulla de meo statu in vestris vel carorum nostrorum animis dubitatio generetur. Consuevit enim plurimis de filiis qui morantur in provinciis alienis inextimabilis dubietas provenire. Insuper me ad has litteras destinandum lacrime quas in procinctu itineris mei fudistis plurimum invitarunt.</p>
+</div>
+<div type="epistola" n="6">
+<ab type="head" n="r72">6. NOTULA DOCTRINALIS..</ab>
+<p n="35">Nota quod de huiusmodi gaudiorum expressione in multis poteris titulis invenire copiosas materias respondendi.</p>
+</div>
+</div>
+<div type="capitolo" n="VII">
+<pb n="18"/><ab type="head" n="r73">VII. DE CONTRARIIS EVENTIBUS QUI SCOLARIBUS IN PRIMORDIO ITINERIS OCCURRERUNT</ab>
+<div type="index" n="ind">
+<ab type="index" n="r74">1. DE ILLO QUI SIGNIFICAT EVIDENS IMPEDIMENTUM QUOD SIBI OCCURRIT DUM IRET AD SCOLAS, UNDE QUERIT CONSILIUM QUID EI SIT AGENDUM.</ab>
+<ab type="index" n="r75">2. NOTULA DOCTRINALIS.</ab>
+<ab type="index" n="r76">3. RESPONSIVA, CUM DUBITATIONE.</ab>
+<ab type="index" n="r77">4. NOTULA DOCTRINALIS.</ab>
+<ab type="index" n="r78">5. DE ILLO QUI SUADET QUOD PROPTER ILLUD IMPEDIMENTUM NON EST RELINQUENDUM INCEPTUM.</ab>
+<ab type="index" n="r79">6. DE ILLO QUI SUADET IN CONTRARIUM.</ab>
+</div>
+<div type="epistola" n="1">
+<ab type="head" n="r80">1. DE ILLO QUI SIGNIFICAT EVIDENS IMPEDIMENTUM QUOD SIBI OCCURRIT DUM IRET AD SCOLAS, UNDE QUERIT CONSILIUM QUID EI SIT AGENDUM.</ab>
+<p n="36">Eram in procinctu itineris et Bononiam properabam ob amorem studii litteralis, unde si essent in homine vie illius meum duxissem propositum ad effectum, sed comparuit evidens impedimentum quo cogor a proposito resilire. Sane cum essem in transitu Alpium, occurrerunt quidam latrones qui peccuniam, libros, vestes et equos michi penitus abstulerunt, me nudum, verberatum et vulneratum, lugubrem et abiectum in solitudine dimittentes. Postmodum autem diverti ad quoddam monasterium in quo tam diu proposui commorari, donec quid michi sit agendum vestris litteris intimetis.</p>
+</div>
+<div type="epistola" n="2">
+<ab type="head" n="r81">2. NOTULA DOCTRINALIS.</ab>
+<p n="37">Ad complementum huius tituli sit recursus ad titulum De impedimentis evidentibus et variationi quilibet orator insistat, et studeat supervenientia gravamina enarrare.</p>
+</div>
+<div type="epistola" n="3">
+<ab type="head" n="r82">3. RESPONSIVA CUM DUBITATIONE.</ab>
+<p n="38">A me super dubio consilium postulasti, unde plurimum dubito quid tue dilectioni debeam respondere. Nam si dixero «vadas et propterea non tardes», incumbit persone periculum et confusio que provenit a pudore. <pb n="19"/>Porro qua fronte posses ingredi civitatem, amicos et socios revidere, frequentare scolas? et maxime cum sis nudus et nullam spem habeas in amicis. Dicerent enim quamplures quod aut spoliatus esses ad zaram, aut nichil tecum de propriis attulises. Si autem dixero «non vadas», in regressu patieris pudorem nec audebis coram illis alacri facie apparere, a quibus nuper licentiam postulasti, et qui tibi sua munera contulerunt. Nam invidi tui rei eventum semper in deteriorem partem convertent, nec dicent quid fuerit sed quid potuerit in consimilibus evenire. Post te insuper plurimi subsannabunt dicentes: «Hic est qui repente poeta prodiit et rediit in momento». Ego vero tibi nescio consilium exhibere, nisi quod tu ipse deliberes an magis velis in patria quam in scolis pati pudorem.</p>
+</div>
+<div type="epistola" n="4">
+<ab type="head" n="r83">4. NOTULA DOCTRINALIS.</ab>
+<p n="39">Nota quod ipse scolaris potest duobus membris premisse narrationi respondere si sciverit regulariter variare.</p>
+</div>
+<div type="epistola" n="5">
+<ab type="head" n="r84">5. DE ILLO QUI SUADET QUOD PROPTER ILLUD IMPEDIMENTUM NON EST RELINQUENDUM INCEPTUM.</ab>
+<p n="40">Item aliquis consulere potest quod non debet relinquere propter illud impedimentum ut non properet ad studia litterarum et maxime cum omne solum sit forti patria, sicut piscibus equor. Item proponat orator commendationem sapientie quantave sapientes gloria decorentur. Item inducat exemplum de aliquo cui simile aliquando evenerit, et postmodum gradiens per itinera tribulationum ad philosophie pervenerit gloriam et culmen honoris.</p>
+</div>
+<div type="epistola" n="6">
+<ab type="head" n="r85">6. DE ILLO QUI SUADET IN CONTRARIUM.</ab>
+<p n="41">Item suadere potest orator quod se non supponat fortune nec pro scientia capescenda mendicet, quia posset facile deperire, et inducat similitudinem de aliquo cui simile acciderit.</p>
+</div>
+</div>
+<div type="capitolo" n="VIII">
+<pb n="20"/><ab type="head" n="r86">VIII. DE BONIS ET MALIS INGENIIS, STUDIIS ET MEMORIIS ADDISCENTIUM</ab>
+<div type="index" n="ind">
+<ab type="index" n="r87">1. DE COMMENDATIONE FILII HABENTIS BONUM INGENIUM, STUDIUM ET MEMORIAM,</ab>
+<ab type="index" n="r88">2. ROGAT PATER UT DE FILIO STUDENTE SIBI VERITAS INTIMETUR.</ab>
+<ab type="index" n="r89">3. RESPONSIO QUA INTIMATUR STUDENTIS LAUS.</ab>
+<ab type="index" n="r90">4. ALIA RESPONSIO QUA REMISSIUS INTIMATUR STUDENTIS LAUS.</ab>
+<ab type="index" n="r91">5. ALIA RESPONSIO QUA INTIMATUR DE DURITIE INGENII.</ab>
+<ab type="index" n="r92">6. NOTULA DOCTRINALIS DE DIVERSITATE INGENIORUM, STUDIORUM ET MEMORIARUM.</ab>
+<ab type="index" n="r93">7. NOTULA QUA DISTINGUITUR QUID SIT INDOLIS.</ab>
+</div>
+<div type="epistola" n="1">
+<ab type="head" n="r94">1. DE COMMENDATIONE FILII HABENTIS BONUM INGENIUM, STUDIUM ET MEMORIAM.</ab>
+<p n="42">Mirificavit Dominus dilectissimum filium vestrum A. in scolasticis disciplinis conferens ei facilitatem in addiscendo, in studendo perseverantiam et in retinendo memoriam excellentem. Nam licet parum adhuc studuerit, in ipsa temporis brevitate adeo iam profecit quod omnes et singuli admirantur. Non est ei par in ingenio, non est ei similis in studio nec in memoria coequalis. Refirmat illis qui primitus didicerunt, repetit eis qui credebantur esse magistri, miro modo construit, legit, intelligit, proloquitur, disputat, obicit et respondit, facit carmina, componit rithmos, dictat in prosa, et ita proficit in qualibet facultate, quod multi credunt eum implorare suffragia spirituum immundorum.</p>
+</div>
+<div type="epistola" n="2">
+<ab type="head" n="r95">2. ROGAT PATER UT DE FILIO STUDENTE SIBI VERITAS INTIMETUR.</ab>
+<p n="43">Industrie vestre duxi rogamina porrigere subiectiva, ut de ingenio et studio filii mei michi veritatem sine alicuius taciturnitatis nebula intimare curetis.</p>
+</div>
+<div type="epistola" n="3">
+<ab type="head" n="r96">3. RESPONSIO QUA INTIMATUR STUDENTIS LAUS.</ab>
+<p n="44">Rogastis me quod de ingenio et studio filii vestri meis deberem vos reddere litteris certiores. Noveritis ergo et nullatenus dubitetis quod filius vester tamquam famosum germen pullulat addiscendo, claret ingenio <pb n="21"/>naturali quod per studii assiduitatem exornat. Unde vobis annuntio preconium laudis et inditium glorie peroptate.</p>
+</div>
+<div type="epistola" n="4">
+<ab type="head" n="r97">4. ALIA RESPONSIO QUA REMISSIUS INTIMATUR STUDENTIS LAUS.</ab>
+<p n="45">Filius vester A. competens habet ingenium, et competenter adheret studio litterali, et creditur quod per consuetudinem et exercitium proficiet addiscendo. Nemo enim repente fit summus, et in brevi spatio temporis de novitiis non possumus iudicare.</p>
+</div>
+<div type="epistola" n="5">
+<ab type="head" n="r98">5. ALIA RESPONSIO QUA INTIMATUR DE DURITIE INGENII.</ab>
+<p n="46">Sauciastis cor meum et precordia duris iaculis vulnerastis cum de ingenio et studio filii vestri michi duxistis proponere questionem. Ego enim si mentiri voluero commendationi eius insistam et si dixero veritatem conturbabitur anima vestra. Nam die noctuque studet, suspirat, vigilat, anxiatur, sed quicquid faciat ita sibi adheret scientia litteralis tamquam faba marmori et sicut cibum defuncto. Verumtamen ei non est aliquatenus imputandum, quia nemo potest obtinere per vim quod sibi est a natura negatum; profecto sine divite vena labor et pena deperire noscuntur.</p>
+</div>
+<div type="epistola" n="6">
+<ab type="head" n="r99">6. NOTULA DOCTRINALIS DE DIVERSITATE INGENIORUM, STUDIORUM ET MEMORIARUM.</ab>
+<p n="47">Circa hec et consimilia infinite possent materie reperiri quia plures sunt qui habent ingenium, memoriam et studium, et quidam qui pollent ingenio naturali sed studere non possunt, nec valent aliquid memorie commendari. Sunt et alii qui habent ingenium et studium sed memorari non possunt. Item sunt quidam qui habent ingenium et memoriam sed studere non valent. Insuper aliqui reperiuntur quibus ingenium, memoria et studium sunt penitus denegata.</p>
+</div>
+<div type="epistola" n="7">
+<ab type="head" n="r100">7. NOTULA QUA DISTINGUITUR QUID SIT INDOLIS.</ab>
+<p n="48">Nota quod puer potest dici bone vel male indolis. Est enim indolis future probitatis imago, quam in pueris videmus in quibus adhuc non est virtus, sed signum ostenditur virtutis. Item est indolis future pravitatis imago, quam in pueris videmus in quibus adhuc non est vitium, sed vitii presagium demonstratur.</p>
+</div>
+</div>
+<div type="capitolo" n="IX">
+<pb n="22"/><ab type="head" n="r101">IX. DE HONESTIS ET PRAVIS MORIBUS ADDISCENTIUM</ab>
+<div type="index" n="ind">
+<ab type="index" n="r102">1. DE HONESTIS MORIBUS COMITIS MATHEI BRANCALEONIS.</ab>
+<ab type="index" n="r103">2. COMMENDATIO ALICUIUS DE HONESTIS MORIBUS.</ab>
+<ab type="index" n="r104">3. DE PRAVIS MORIBUS GRISOLITI MONACHI.</ab>
+<ab type="index" n="r105">4. NOTULA DOCTRINALIS DE HUIUSMODI MATERIIS INVENIENDIS.</ab>
+</div>
+<div type="epistola" n="1">
+<ab type="head" n="r106">1. DE HONESTIS MORIBUS COMITIS MATHEI BRANCALEONIS.</ab>
+<p n="49">Mathee Brancaleonis, amabilis et dilecte mi scolaris, Mathee Brancaleonis, credere te volo et habere pro certo quod duplicata positio vocativi aut sincerum exprimit de medulla cordis amorem, aut indignationem vel admirationem denotat sub specie yronie. Ad hec habeo tibi aliqua intimare, de quibus mea diu stetit ymaginatio gravidata, sed nunc parere optat et pariendi tempus accedit, ut que concepta sunt et ymaginata ex diligentis fervore ad honorem et gloriam tui nominis oriantur. Scio nempe quod blanditias non diligis venativas, neque inanes applausus, quare dilectioni tue loquor numero singulari, sciens te scire quod pluralitas numeri aliquem non facit esse plura, neque singularitas nisi forsitan ex consuetudine minorat gloriam alicuius: nam qui uni «vos» dicit aperte mentitur, et qui de se «nos» ponit sufflat in sue singularitatis vesicam. Verumtamen infiniti oleo adulationis ungunt et demulcent capita sublimium personarum, et earundem ulcera lambere satagunt lucri gratia vel timoris. Ceterum, sicut tua prudentia non ignorat, tantum in diversis mundi partibus huiusmodi adulationis abusus excrevit, quod iam pervenit frivola pluralitatis dignitas usque ad tabernarios et tonsores, immo, quod ridiculosum est, servis domini «vos» dicere assuescunt, Hiis autem postpositis ad ea regredior que tibi duxi specialius proponenda. Omitto si) quidem altissimam genealogiam principum de qua originem contraxisti, divitias, formam corporis, et ingenii claritatem quibus non modicum illustraris, et referam que patruo tuo domino Leoni tituli sancte Crucis presbitero cardinali apostolice sedis legato de tuis moribus et conversatione retuli cum in Alamanniam pro facto ecclesie ac imperii properaret. Interroganti <pb n="23"/>quidem sine meditatione respondi quod in te confluxerunt universe. nature dotes, prosapie tue nobilitas per morum tuorum nobilitatem nobilitatur, et famosum recipit incrementum. Profecto nobilitas prolis est quedam laus ex altitudine ac magnificentia parentum procedens unde non transit absque paribus effectibus in heredes, immo est potius ludibrio quam honori, quia sine virtutibus meritorum usque ad rusticitatis lares pudorosis gressibus retrocedit. Porro ille qui se denobilitat per malam conversationem et morum inhonestatem summe ignobilitatis efficitur, unde singulorum irrisionibus deputatur et in fabulam convertitur populorum. Est autem tamquam lolium quod reicitur a frumento et sicut abies tortuosa que cum suo generi non respondet non ponitur in hedificio sed igni traditur comburenda. Asserui quod cum viris prudentibus et discretis assidue conversaris, mores a convictu formando. Affirmavi quod eras in consilio providus, modestus in habitu, in dilectione fidelis, in exhibendo ilaris, in cotidianis usibus liberalis, in quibus discretius liberalitatem exercens vota scis potentium celerius prevenire, quia cum hos indigentis ad rogandum paratur et rubore suffunditur vel pallore penam et tormentum petendi remittis, in quo munus tuum nosceris duplicare, quoniam si vir probus petit sibi aliquod beneficium exhiberi, in ipso petitionis primordio erubescit et si non valet impetrare quod petit inenarrabili pudore tabescit. Si autem quod postulat impetraverit satis emisse videtur, quia nil carius emitur quam quod precibus et pretio verecundie comparatur. Omnis enim qui rogat pretium offert et perdit illud si non meruerit exaudiri. Verumtamen dignum est ut petita frequenter negentur indignis, ob hoc quod dignis possit dignius provideri. Nam quod ad supplicia rogamina exhibetur dignitatem et auctoritatem significationis naturalis amittit, unde non debet dici donum sed datum quasi elemosinarium, quare ille qui sic exhibet dator non donator dicetur, quoniam protractio temporis et precum instantia voluntatem liberam ancillarunt, et donandi privilegium abstulerunt. Sane illud proprie dicitur esse donum quod de arbitrii libertate procedit. Preterea te dixi tanta discretione pollere quod sine defectu scis eligere quid sit in humanis actibus eligendum, et quid odii nota dignum. Constantiam denique tue nobilitatis dignis laudibus commendavi, ex eo quod patulas aures non habes nec facile credis persuasionibus aliquorum, sed in statera conscientie tue ponderas et libras audita, sicque in laudabilis propositi robore <pb n="24"/>perseverans quos diligere incipis per adulationes frivolas non dimittis, in quo multi errare cernuntur, qui omni vento suasionum sicut arundines commoventur. Post istas namque relationes claruit cardinalis aspectus et gaudium quod in animo conceperat cepit in facie demonstrare. Ad hanc equidem virtutum perseverantiam te amplius non exhortor quoniam es de genere leonum et leones animalia dominabilia sunt, quare sicut leo in tuo laudabili proposito dominabiliter permanebis.</p>
+</div>
+<div type="epistola" n="2">
+<ab type="head" n="r107">2. COMMENDATIO ALICUIUS DE HONESTIS MORIBUS.</ab>
+<p n="50">Annuntio vobis preconium gloriosum, exordium exultationis propono, et. narrationem immense iocunditatis affirmo. Filius quidem vester, quem ad litterarum studia direxistis, propter morum honestatem ab omnibus commendatur, crescit laudis opinio cum incremento virtutum.</p>
+</div>
+<div type="epistola" n="3">
+<ab type="head" n="r108">3. DE PRAVIS MORIBUS GRISOLITI MONACHI.</ab>
+<p n="51">Grisolitus monachus vester agitat furioso pugno taxillos, zaram vocibus altis implorat dicens «invito et reinvito», quod deberet penitus evitare. Proicit quandoque nummum in altum super tabulam infra signum; demoniosa quidem et clamosa voce invocat sinum, quinum, quaternum, ternum, binum et assum, et cum ei puncta non respondent ad votum clamosius blasfemat Deum, iniuriatur Virgini matri et sanctis omnibus maledicit. Veneratur namque Bacchum et scaccum, exponit denarium fortune muscarum vel ipsum proicit ad signum infixum: nam quandoque clavos ferreos, amigdala, nuces et ova ponit in ludo, ludit etiam ad ossula et sophisma corrigiole non omittit. Pro certo cum sepius esset in conspectu omnium rebus omnibus denudatus lusoribus capillos et testiculos obligavit; in nundinis quidem retulit libros alienos et vestes exposuit ad ludendum. Nunc vero nudus per tabernas et meretricum prostibula pervagatur, in quibus nummulos quos de furtis consequitur et rapinis bibendo, ludendo et fornicando consumit. Preterea sepe iuravit et votum emisit quod animum suum ab huiusmodi sceleribus removeret, sed iuramentum et votum penitus vilipendens totiens peieravit quotiens iuravit, unde velut canis ad vomitum est reversus.</p>
+</div>
+<div type="epistola" n="4">
+<ab type="head" n="r109">4. <pb n="25"/>NOTULA DOCTRINALIS DE HUIUSMODI MATERIIS INVENIENDIS.</ab>
+<p n="52">.'De pravis moribus addiscentium sunt lingue detractorum magistre, que non solum nefaria vulgant sed etiam bonos actus depravant; unde sepe in admiratione stupesco, quod detractores et invidi sic sciunt inopinabiles detrahendi materias invenire. Sed licet propter omnia crimina ordo valeat scolasticus infamari, ista tamen principaliter agmina studen.tium dehonestant videlicet immoderata gulositas, manifesta fornicatio, ebrietas, ludus, intemperantia expensarum, avaritia, inconstantia, fermentum sodomiticum, commixtio gomorrea et furtum. Oriuntur etiam de huiusmodi excedentibus materie infinite quia dici potest qualiter dimisso studio aliquis evagetur, dimiserit habitum et tonsuram, incedat cum iuratoribus qui ad supplantandum alios consueverunt peccuniam sepellire, arma deferat interdicta, moveat scandala, excitet contentiones, lites et guerras, vulneret, occidat, sit consul meretricum, de nocte transcurrat, citharizet, saltet et cantet cum ioculatoribus et meretricibus in choreis, Item de aliquo dici potest quod, cum nullo valeat perseverare magistro, conturbet socios, omnes derideat, et sicut scimia artes temptare nitatur. Item quod audiverit gramaticam et postmodum transtulerit se ad leges, et iterum de legibus ad gramaticam sit reversus, et sicut musardus nominativo hec musa declinet.</p>
+</div>
+</div>
+<div type="capitolo" n="X">
+<pb n="26"/><ab type="head" n="r110">X. DE EXCUSATIONE SCOLARIUM</ab>
+<div type="index" n="ind">
+<ab type="index" n="r111">1. DE EXCUSATIONE SCOLARIS QUI PROPTER DETESTABILES MORES EST INFAMIS.</ab>
+<ab type="index" n="r112">2. DE EXCUSATIONE ALICUIUS AD ILLAM QUE ALTERA VENUS REPUTABATUR IN TERRIS.</ab>
+<ab type="index" n="r113">3. NOTULA DOCTRINALIS ET COPIOSA IN EXCUSATIONIBUS PROPONENDIS QUE IN NOVEM MEMBRIS DIVIDITUR.</ab>
+</div>
+<div type="epistola" n="1">
+<ab type="head" n="r114">1. DE EXCUSATIONE SCOLARIS QUI PROPTER DETESTABILES MORES EST INFAMIS.</ab>
+<p n="53">Antequam comedam suspiro et anima mea inenarrabili dolore tabescit, ex eo quod viri dolosi accuerunt contra me linguas suas velut serpentes inaudita mendacia proponendo. Sed o crudelis immanitas, o cogitatio execrabilis et penitus abhorrenda, quomodo presumpsisti referre que non solum in actum verum etiam in cor nullatenus ascenderunt? Supplico igitur et lacrimosa vos prece non desino exorare, quatinus dedignemini fidem talium relationibus adhibere, quia dicunt non que feci vel merui sed que solent.</p>
+</div>
+<div type="epistola" n="2">
+<ab type="head" n="r115">2. DE EXCUSATIONE ALICUIUS AD ILLAM QUE ALTERA VENUS REPUTABATUR IN TERRIS.</ab>
+<p n="54">De medulla cordis et vena doloris verba mea procedunt, quia firmiter intellexi quod aliquot viri dolosi quibus hora fetent et nascitur agrifolium inter dentes, aures deitatis vestre mendatiis fatigarunt me dixisse mendaciter asserentes, quod amoris vestri privilegium obtinebam, quod procul fuit ab omni specie veritatis, quoniam illud vel simile numquam ascendit vel descendit in cor meum nec aliquo tempore cogitavi, sed invidie livore proscripti ex familiari colloquio et ostensione gratie plenioris loquuntur opinabiliter ut me possint benivolentia vestra privare. Sed omnes qui aurum dilectionis mundum cupiunt ab omni rubigine conservare debent surde aspidis vestiga imitari, que unam aurem in terram defigit et reliquam summitate caude obturat, ut non audiat nec exaudiat vocem venefici sapientius incantantis.</p>
+</div>
+<div type="epistola" n="3">
+<ab type="head" n="r116">3. <pb n="27"/>NOTULA DOCTRINALIS ET COPIOSA IN EXCUSATIONIBUS PROPONENDIS QUE IN NOVEM MEMBRIS DIVIDITUR.</ab>
+<p n="55">Primum membrum.</p>
+<p n="56">Hos peccatoris et hos dolosi super me apertum est et proposuit quod nullam habuit a veritate radicem (vel utaris plurali, ut: Hora peccatorum etc.).. Secundum.</p>
+<p n="57">Locutus est adversum me amicus vitreus lingua dolosa et sermonibus odii circumdedit amicum realem pariter et fidelem.</p>
+<p n="58">Tertium.</p>
+<p n="59">Super cotem mendatii contra me suas linguas acuerunt versipelles amici cum cauda sicut scorpiones detractionis venena fundentes et in hiis me temere accusarunt in quibus conscientia non deliquit.</p>
+<p n="60">Quartum.</p>
+<p n="61">Odio habuerunt me gratis qui meam innocentiam super tam abhorrendis criminibus accusarunt, quia non recolo me aliquos offendisse.</p>
+<p n="62">Quintum..</p>
+<p n="63">Fucatus amicus qui se prius me diligere fatebatur contra innocentiam meam turpiter allegavit.</p>
+<p n="64">Sextum.</p>
+<p n="65">Non expavit superstitiosus amicus et in omni promissione vocalis meam famam apertis mendatiis denigrare.</p>
+<p n="66">Septimum.</p>
+<p n="67">Futilis amicus tamquam perforata cucurbita vaporavit, mendatii ventum sicut vesica que crepat emittens. Ipse autem sicut retrogradus postposito studio litterarum ad propria remeavit, et nunc meam famam ad hoc infamare molitur ut sub tali umbra et velamine suam valeat infamiam occultare.</p>
+<p n="68">Octavum,</p>
+<p n="69">Orbatus amicus meam honestatem de fornicationis vitio nititur infamare cupiens habere in malitia sua consortem. Profecto notum est universis <pb n="28"/>et fama in hore omnium iam plebescit quod illi meretrici non pertimuit adherere, que viro legitimo derelicto in diversis provinciis nundinas circuivit, postulans a quolibet nummum singularem pro suppositionis tributo. Nonum.</p>
+<p n="70">Utinam appenderentur commissa mea, et foret accusatio ponderata in iudicii veri statera, quoniam accusatores mei essent perpetuo pudore confusi. Verumtamen dicere ante me non auderent, sed retro et ubi temporibus istis esse non possum valent mendatia ruminare. Sed veniam, et Domino auxiliante revertar, et tunc apparebit quomodo in sua capita excogitata mendatia retorquebuntur. (vel: tunc in eos retorque-: bitur compositio falsitatum. vel: si non potuerint probare quod in absentia obiecerunt, erubescere poterunt in presentia de obiectis. vel: de obiectis non immerito erubescent. vel: detestabili afficientur rubore.: vel: tunc poterunt erubescere, cum in multorum presentia illos probabo fuisse mentitos. vel: tunc illos mendaciorum suorum pudebit, cum aperte probabo illos fuisse mentitos. vel: si michi potuerint obiecta probare proiciar vivus in rogum spectante omni populo comburendus. vel: michi pena secundum accusantium arbitrium inferatur. vel: si aliquid michi probare poterunt de obiectis reus efficiar singulorum. vel: o indignatio inaudita, cur esse me dicitis de tam nefariis criminibus accusatum et accusantium nomina occultatis? vel: et de nominibus accusantium certitudinem habere non possum?) Videmini quidem propter hoc velle occasionem calvam in fronte requirere capillata. Sed ista simulatio ab equitatis origine procedere non videtur, immo contra iuris ordinem facere comprobatur qui nititur in illum sententiam promulgare, qui numquam fuit sponte confessus neque manifeste convictus.</p>
+</div>
+</div>
+<div type="capitolo" n="XI">
+<pb n="29"/><ab type="head" n="r117">XI. DE HONORE AC VITUPERIO CONVENTATORUM</ab>
+<div type="index" n="ind">
+<ab type="index" n="r118">1. INTIMATUR PARENTIBUS QUOMODO EORUM FILIUS DEBEAT IN PROXIMO CONVENTARI.</ab>
+<ab type="index" n="r119">2. SIGNIFICATUR CUM QUANTO SIT CONVENTATUS HONORE.</ab>
+<ab type="index" n="r120">3. DE ILLO QUI MALE CELEBRAVIT CONVENTUM ET DE ALIO QUI BENE SOLVIT QUESTIONEM, ET DE TERCIO QUI MALE.</ab>
+</div>
+<div type="epistola" n="1">
+<ab type="head" n="r121">1. INTIMATUR PARENTIBUS QUOMODO EORUM FILIUS DEBEAT IN PROXIMO CONVENTARI.</ab>
+<p n="71">Germen quod a vestra radice processit in plantulam sollempnibus exercitiis pertransivit et ita in arborem est conversus, quod ex ea fructus desiderabiles colligetis. Cito enim debebit ad magisterii gloriam promoveri, unde tam vobis quam suis consanguineis et amicis volui tante letitie preconium enarrare.</p>
+</div>
+<div type="epistola" n="2">
+<ab type="head" n="r122">2. SIGNIFICATUR CUM QUANTO SIT CONVENTATUS HONORE.</ab>
+<p n="72">Cantate Domino canticum novum, psallite in cordis et organo, cum cymbalis bene sonantibus iubilate, quia filius vester venerabilissimum celebravit conventum in quo fuit numerosa magistrorum et scolarium multitudo. Ipse vero querentibus et questionibus absque defectu aliquo satisfecit, nullus ei concludere potuit opponendo, sed ille universis obiciendo conclusit, et nemo fuit qui suis potuerit argumentis instare. Preterea famosum convivium celebravit, in. quo tam pauperes quam divites melius quam unquam auditum fuerit honorati fuerunt. Item cum sollempnitate scolas celebres iam regere incepit, vacuavit scolas cultorum et habet plurimos auditores.</p>
+</div>
+<div type="epistola" n="3">
+<ab type="head" n="r123">3. DE ILLO QUI MALE CELEBRAVIT CONVENTUM ET DE ALIO QUI BENE SOLVIT QUESTIONEM, ET DE TERCIO QUI MALE.</ab>
+<p n="73">Contrario dici valet: talis celebravit conventiculum non conventum, in quo sedit tamquam hyrcus in cathedra, et «rabbi» fuit derisorie appellatus, quia non erat puer qui sibi de quolibet sophismate non concluderet manifeste, et ipse in obiciendo procedere non sciebat. Invitati autem ad convivium taliter comederunt quod non habuerunt voluntatem <pb n="30"/>bibendi. Item cepit regere cum quibusdam conducticiis et novitiis quia nullum valet habere profectum, nisi velit illum precio nummario comparare. Item talis non facit conventum sed fuit proposita questio quam philosophice determinavit, unde omnes in admiratione stupebant. Item e contrario ipsemet fecit proponi cunctis videntibus questionem, credens recte iacere ante oculos pennatorum. Verumtamen ad sui pudoris augmentum eandem penitus solvere ignoravit, unde post eum omnes et singuli subsannabant.</p>
+</div>
+</div>
+<div type="capitolo" n="XII">
+<ab type="head" n="r124">XII. DE MAGISTRIS QUI VOCANTUR AD REGENDUM</ab>
+<div type="index" n="ind">
+<ab type="index" n="r125">1. LITTERE SCOLARIUM AD MAGISTRUM QUEM AD SE DE LONGINQUIS PARTIBUS VOCANT.</ab>
+<ab type="index" n="r126">2. ALIE DE CONSIMILI MATERIA CUM VARIATIONE REGULARI.</ab>
+<ab type="index" n="r127">3. RESPONSIO MAGISTRI VENIRE VOLENTIS.</ab>
+<ab type="index" n="r128">4. RESPONSIO MAGISTRI VENIRE NOLENTIS.</ab>
+<ab type="index" n="r129">5. NOTULA DOCTRINALIS.</ab>
+</div>
+<div type="epistola" n="1">
+<ab type="head" n="r130">1. LITTERE SCOLARIUM AD MAGISTRUM QUEM AD SE DE LONGINQUIS PARTIBUS VOCANT.</ab>
+<p n="74">Optaremus quod nardus nostra daret odorem suavitatis, et ut eloquentie nostre compositio in vestra presentia redoleret. Sed nemo unquam de spinis uvas aut de tribulis poma collegit. De rudibus ergo ingeniis rudem et rusticanam epistolam vestre sapientie destinamus, humiliter supplicantes ut insufficientie nostre parcatis votum nostrum benignitatis oculis intuentes. Summo namque desiderio peroptamus cum situlis nostre parvitatis de fonte vestro aquam haurire, qua rudia ingenia humectemus, et nos ipsi vireamus, florere possimus et fructus reddere in tempore oportuno. Ideoque vobis humiliter supplicamus, quatinus cum nobilibus viris quos ad vos direximus ad parvitatem nostram vestra dignetur accedere magnitudo. In fide quidem sincera et devotione pura spondemus quod in exhibitionibus expensatum, donis et provisionibus oportunis secundum vestram voluntatem et consilium procedemus.</p>
+</div>
+<div type="epistola" n="2">
+<ab type="head" n="r131">2. <pb n="31"/>ALIE DE CONSIMILI MATERIA CUM VARIATIONE REGULARI.</ab>
+<p n="75">Cupientes de splendore vestre sapientie serenari vos postulamus in dominum et doctorem habere (vel: Serenari de splendore vestre sapientie cupientes communi voto et unanimi voluntate vos in magistrum elegimus et doctorem, vel post cupientes: illum cum inenarrabili gaudio expectamus qui nobis artis gramatice itinera demonstrabit, vel: nobis insinuabit artis gramatice documenta, vel: expectamus alterum Priscianum, vel: illum qui nodosas questiones dialetice facultatis solvet ad unguem, vel: illum qui gloriose vocis munimine roboratus nos artem dignabitur oratoriam edocere, vel: prestolamur alterum Ypocratem, vel: illum qui secreta secretorum nature nobis dignabitur revelare, vel: illum qui nobis revelabit abscondita scripturarum, et discooperiet septem liberalium artium tegumenta, vel: illum qui dubios et sollempnes casus iuris canonici vel civilis exponet, vel: illum qui de lippitudine Lye nos pertrahet ad Rachelis amorem, ostendendo pariter quomodo Martham debeamus in frequenti ministerio imitari et ad pedes Domini cum Maria sedere).</p>
+</div>
+<div type="epistola" n="3">
+<ab type="head" n="r132">3. RESPONSIO MAGISTRI VENIRE VOLENTIS.</ab>
+<p n="76">De nardo vestra recepi suavitatis odorem, et eloquentie vestre dignitas michi uberius redoluit et flagravit quia de copiosis ingeniis urbanam epistolam destinastis urbanius et iocundius meum servitium postulantes. Unde firmiter disposui ad vos venire quandocumque placebit et expendere cunctas vires ut mecum possitis proficere in moribus et doctrina.</p>
+</div>
+<div type="epistola" n="4">
+<ab type="head" n="r133">4. RESPONSIO MAGISTRI VENIRE NOLENTIS.</ab>
+<p n="77">Si dicerem ad vos «nolo» vel «non possum venire» sufficiens responsio videretur. Ceterum qui sub nimia brevitate respondet aut videtur proposita contempsisse aut de propositis non curare. Credo quidem quod ex dilectione sincera me ad vestrum servitium invitastis non habentes respectum ad mee scientie parvitatem, unde vos computo in numero fidelium et realium amicorum. Verumtamen vestre nequeo condescendere voluntati, quoniam familiare negotium imminet quod votum et desiderium impedit veniendi.</p>
+</div>
+<div type="epistola" n="5">
+<ab type="head" n="r134">5. <pb n="32"/>NOTULA DOCTRINALIS.;</ab>
+<p n="78">Doctores etiam et addiscentes de facultatibus quas profitentur debent aliquando suis interserere orationibus ad hoc quod in talibus instructi esse cernantur. Preterea possunt scolares intimare magistris quod bene habebunt salarium constitutum, et illi e contrario: «pro tam parvo salario minime veniremus». Item dici potest: «si Palenciam veneritis ad regendum, magnificus et illustris rex Castelle vobis manu largiflua providebit». Item: «non est parvum notitiam et gratiam regiam promereri». Item: «fructuosum est et honorabile gratiam nobilium civium et favorem populi promereri». Item: «non videtur esse tutum sine securitatibus et certis pactis ire in regionem longinquam». Et ita possunt fieri suasiones et dissuasiones quarum copiam per libros huius voluminis poteris invenire.</p>
+</div>
+</div>
+<div type="capitolo" n="XIII">
+<ab type="head" n="r135">XIII. DE ILLIS QUI PER VANAM CREDULITATEM DELUDUNTUR</ab>
+<div type="index" n="ind">
+<ab type="index" n="r136">1. NARRATIO INTERLOCUTORIA AD MATERIAM PRIME DELUSIONIS EXPRIMENDAM.</ab>
+<ab type="index" n="r137">2. LITTERE QUAS SUB NOMINE ROBERTI TRANSMISI.</ab>
+<ab type="index" n="r138">3. NARRATIO QUE SECUNDARIO FACTUM EXPONIT.</ab>
+<ab type="index" n="r139">4. LITTERE QUAS POST ILLAS MEO NOMINE DESTINAVI.</ab>
+<ab type="index" n="r140">5. NARRATIO QUE FINEM FACTI EXPONIT.</ab>
+<ab type="index" n="r141">6. NARRATIO SECUNDE DELUSIONIS.</ab>
+<ab type="index" n="r142">7. LITTERE QUAS SUB NOMINE W. ORTONENSIS DIREXI.</ab>
+<ab type="index" n="r143">8. NARRATIO QUE FACTUM EXPONIT.</ab>
+<ab type="index" n="r144">9. NARRATIO QUE PRONUNTIAT MATERIAM TERTIE DELUSIONIS.</ab>
+<ab type="index" n="r145">10. LITTERE QUAS ABSQUE TITULO IN SEPTEM CLAUSULIS DESTINAVI, QUARUM QUELIBET INCEPTIONEM HABEBAT A «FINXI ME LONGIUS IRE».</ab>
+<ab type="index" n="r146">11. NARRATIO QUE INSINUAT FINEM FACTI..</ab>
+<ab type="index" n="r147">12. DE ILLIUS MAGISTRI DELUSIONE QUI DEDIT MICHI MATERIAM DE CORNIBUS ET PENNA.</ab>
+<ab type="index" n="r148">13. <pb n="33"/>NARRATIO QUARTE DELUSIONIS.</ab>
+<ab type="index" n="r149">14. LITTERE QUIBUS SUB H. BAUGUARI NOMINE INTIMAVI QUOD ASINUS DEBEBAT IN LEONEM MUTARI ET POSTMODUM IN AQUILAM ET VOLARE ET ALIA MIRA FIERI.</ab>
+<ab type="index" n="r150">15. NARRATIO QUE FINEM DELUSIONIS EXPONIT.</ab>
+</div>
+<div type="epistola" n="1">
+<ab type="head" n="r151">1. NARRATIO INTERLOCUTORIA AD MATERIAM PRIME DELUSIONIS EXPRIMENDAM.</ab>
+<p n="79">Ante adventum meum pullulabat in prosatoribus heresis cancerosa, quia omnis qui pollicebatur in prosa exhibere doctrinam litteras destinabat quas ipse in magno spatio temporis vel alius picturato verborum fastu et auctoribus philosophicis exornarat cuius testimonio probatus habebatur orator, unde rudes et inscii pro auro cuprum deauratum emebant, magistri vero et eorum fautores ex eo quod depreciabar proverbia et obscura dictamina contempnebam dicebant me litteratura carere, nec ascribebant virtuti sed vitio et levitati quod semper in presentia dictare volebam. Videns ergo quod sine publica verecundia eorum non poterat temeritas refrenari, finxi quod quidam eximius orator Bononiensem intraverat civitatem cui nomen Robertus erat, et ita sub ipsius velamine ac nominis umbra contra me ipsum litteras texui pudorosas.</p>
+</div>
+<div type="epistola" n="2">
+<ab type="head" n="r152">2. LITTERE QUAS SUB NOMINE ROBERTI TRANSMISI.</ab>
+<p n="80">Disparilis proportionis libramine michi stilus respondet, subest causa sed forma non imitatur causarum, accedit sententia dispar accidens alterabile circumferentia tripertita et illatum. solubile antecedenti destructo per equivocationem relationis conclusio subsequetur, et instare non poterit argumento si concedatur premissum, neque postcedat tempus rei veritatem nemo poterit diffiteri. Pharetram igitur et arcum eloquentie apprehendere iam constringor ut illum in manifesto sagittem qui omnium scientias vilipendit quia dignum est ut stulto debeam iuxta suam stultitiam respondere, ne sibi vel minus providis fore sapiens videatur. Nam puer abecedarius se philosophis cunctis profert, se maiorem Tullio esse proponit, seminat in testis fictilibus athomos philosophie, globum veterem ligatus per oppositionem in arcto dissolvit, iam posuit stateram suam in celo et semet secundum proprii arbitrii dispositionem ponderat <pb n="34"/>inter cecos. Sic enim secum loquitur qui non invenit aliquando cum quo contendat. Sed adhuc non lusit mecum in palestra, quia de Palladis pallatio vituperabiliter fuisset eiectus. Verumtamen ne diem videar detinere sermone appareat ille philosophus Boncompagnus et respondeat michi si audet quia hodie secum in conspectu vestro disposui perorare, atque sibi clarius ostendere quod de Francie thesauro procedere consuevit. Ecce apparebit quomodo ei suffragari valebit rethorica, quam vidit per sompnium in Parnaso. Circumcidat cartam, scribat in ipsius principio quicquid velit in medio et in fine quecumque sciverit meditari, et ego sicut ipse intellectus et litteras taliter copulabo quod nedum litteram vel sillabam sed etiam punctum unum non corrumpam. Postmodum vero de trivio, quadrivio, theologia, phisica, iure canonico et civili dabo sibi calicem ad bibendum, in cuius gustu ita erunt ipsius labia intercisa, quod mutire de cetero non audebit, et ego videbor tam. quam unus de Francie thesaurariis Italicorum principem superasse.</p>
+</div>
+<div type="epistola" n="3">
+<ab type="head" n="r153">3. NARRATIO QUE SECUNDARIO FACTUM EXPONIT.:</ab>
+<p n="81">Auditis quidem litteris ceperunt magistri et amici mei vocales versipelles atque fucati extollere famam putativi Roberti et famam deprimere Boncompagni.</p>
+</div>
+<div type="epistola" n="4">
+<ab type="head" n="r154">4. LITTERE QUAS POST ILLAS MEO NOMINE DESTINAVI.</ab>
+<p n="82">Conclusus ab inconcessis stabo per expositoriam et non prevalebunt hodie contra me iacula invidorum. De victoria demum confisus me preparo ad certamen dummodo Gallicus appareat cum mortario et pistillo et falsam positionem deducat in medium, et iam apparebit utrum rethoricam viderim per sompnium in Parnaso.</p>
+</div>
+<div type="epistola" n="5">
+<ab type="head" n="r155">5. NARRATIO QUE FINEM FACTI EXPONIT.</ab>
+<p n="83">Auditis quidem secundis litteris, ceperunt amici mei reales contra invidos proclamare dicentes: «Hodie apparebit quid facere poterit contra Boncompagnum Robertus». Et ceperunt ad invicem se cedere alapis. Tunc amici propter inimicum facto ingenti clamore ad maiorem ecclesiam devenerunt et ita fuit magistrorum et scolarium: universitas congregata. Ego autem accessi ad locum et sedens pro tribunali ridebam, querens aliquando: «Quando veniet iste Robertus?» Canes vero mei nullum <pb n="35"/>tamquam aliquem excusabant dicentes: «Impeditus fuit aliquantum, sed cito veniet. Expectate». Adstantes nempe quemlibet et ignotum digito demonstrabant proclamantes: «Ecce Robertus, ecce Robertus!» Demum cur esset pre diuturne more tedio fatigatus surrexi clamans: «Veniat Robertus, surgat Robertus qui nos tanquam animalia bruta vocavit pariter et derisit». Et continuo plurimi responderunt: «Nullus est hic qui vocetur hoc nomine». Facto itaque silentio tale insolubile promulgavi. Elapso tempore positum erat me Robertum esse. «Cedat tempus. Rei veritas est quod ego sum Boncompagnus, et credidistis venire ad vocationem Roberti et venistis ad vocationem Boncompagni. Ergo est vobis per falsam positionem conclusum». Invidi namque mei et alii cum summo ludibrio et pudore perpetuo recesserunt et ego a dilectis meis fui super ulnas usque ad hospitium pre gaudio deportatus.</p>
+</div>
+<div type="epistola" n="6">
+<ab type="head" n="r156">6. NARRATIO SECUNDE DELUSIONIS.</ab>
+<p n="84">Elapso vero unius anni spatio consideravi quod perfectum odium et perfectus amor rerum iudicium non cognoscit. Unde finxi advenisse quendam qui vocaretur W. Ortonensis, sub cuius velamine litteras destinavi.</p>
+</div>
+<div type="epistola" n="7">
+<ab type="head" n="r157">7. LITTERE QUAS SUB NOMINE W. ORTONENSIS DIREXI.</ab>
+<p n="85">Cum ex prime contagionis vitio humana conditio ad reprehendendum nimium sit proclivis, inveterati delicti vinculum dissolvere iam non possum ,quia de antiquo germine ramusculus pullulans compellitur nature debito respondere. Restringam tamen stilum in quantum possibilitas optinet freno temperantie, nec ea proponam que minus provide aliquem dehonestent. Intellexi nempe quod quidam nomine Boncompagnus multo se maiorem facit quam eum libra veritatis appendat, se ponderat super omnes philosophos in statera, depreciatur scientiam singulorum, immo ut breviter comprehendam sicut ioculator se habet quia magis insistit derisionibus quam doctrine, unde me qui fui semper a sacrosancte Romane ecclesie uberibus enutritus cum eo contendere non deceret, Habens namque respectum ad eum voco sitientes ad aquas, et qui non habent argentum non desinant properare, quia non spe questus nec alicuius lucri gratia tam divites quam pauperes secundum formam curialem facultatem proposui oratoriam edocere, arbitrans obsequium prestare Deo, si scientie itinera scolaribus demonstrabo, qui per false doctrine semitam vagis et tortuosis passibus gradiuntur.</p>
+</div>
+<div type="epistola" n="8">
+<ab type="head" n="r158">8. <pb n="36"/>NARRATIO QUE FACTUM EXPONIT.</ab>
+<p n="86">Litteras quidem istas magistri et scolares magnis preconiis efferebant, asserentes quod nichil respectu ipsius W. valebat in dictamine Boncompagnus. Quid plura? in termino constituto ad plateam sancti Stephani properarunt interrogantes attentius de W. Denique cum neminem invenirent fatebantur se turpiter fuisse delusos.</p>
+</div>
+<div type="epistola" n="9">
+<ab type="head" n="r159">9. NARRATIO QUE PRONUNTIAT MATERIAM TERTIE DELUSIONIS.</ab>
+<p n="87">Quinque salutationum tabulas quas habere volentibus exhibueram, invidi hoc modo fumigio tenebrarant: humectaverunt cartas sicut madescit pannus de quo pilositas removetur, et eas altius collocantes fumum fecerunt sub eis fieri diuturnum et sic a centum annis retro composite videbantur. Postea fecerunt generalem conventum in quo Tabulas illas me non composuisse firmiter asserebant, testimonium sophistice vetustatis coram omnibus ostendentes, et me furem et corniculam appellabant moventes capita et dicentes: «Triginta annos nondum habes et Habraham vidisti, sed depositis alienis plumis remanebis ut cornicula denudatus». Postulavi audientiam quam impetrare nequivi quoniam ita fuerat machinatum et ita pudorosus et confusus recessi. Habebam tunc plurimos auditores quos incontinenti dimisi, et latui novem diebus in quibus dictavi librum qui Palma vocatur. Sed firmiter credebatur quod auffugerim pro pudore, unde tam apud invidos quam amicos reputabar sicut ille qui propter latrocinium fustigatur.</p>
+</div>
+<div type="epistola" n="10">
+<ab type="head" n="r160">10. LITTERE QUAS ABSQUE TITULO IN SEPTEM CLAUSULIS DESTINAVI, QUARUM QUELIBET INCEPTIONEM HABEBAT A «FINXI ME LONGIUS IRE».</ab>
+<p n="88">Finxi me longius ire ut in clipeo iustitie ymaginem pingerem veritatis quia invidi et emuli contra me odii et mendatii gladium extraxerunt. Finxi me longius ire ut illos tenebrem atque confundam qui Salutationum tabulas induerunt sophisticam vetustatem. Finxi me longius ire ut illos qui me de inconstantie vitio arguebant de levitate stultitie reprehendam. Finxi me longius ire ut invidi copiosam haberent materiam detrahendi et maior esset illis confusio in regressu. Finxi me longius ire ut cornicule remaneant denudate et hirci lucernarii erubescant. Finxi me longius ire ut opera que faciam testimonium perhibeant veritati. Finxi me longius ire ut saporiferos eloquentie dactilos Palma producat quam hodie in vestra presentia recitabo.</p>
+</div>
+<div type="epistola" n="11">
+<ab type="head" n="r161">11. <pb n="37"/>NARRATIO QUE INSINUAT FINEM FACTI.</ab>
+<p n="89">Auditis quidem litteris invidi stupuerunt, et amici gaudio inennarrabili exultabant, et si bene laus in hore proprio resonaret, dicerem cum quanto gaudio et tripudio merui opusculum recitare. Taceo etiam qualiter corniculis denudatis me sequebantur scolarium multitudines numerose.</p>
+</div>
+<div type="epistola" n="12">
+<ab type="head" n="r162">12. DE ILLIUS MAGISTRI DELUSIONE QUI DEDIT MICHI MATERIAM DE CORNIBUS ET PENNA.</ab>
+<p n="90">De cornibus cornute materiam exhibuisti cornutam, et sic eris bicornis atque cornutus quia te de cornuta epistola cornutabo. Sepe cornua evacuat penna et sic te insipientia vacuavit quod altera de te faciet cornicula risum.</p>
+</div>
+<div type="epistola" n="13">
+<ab type="head" n="r163">13. NARRATIO QUARTE DELUSIONIS.</ab>
+<p n="91">Quodam vero tempore non longe a civitate morabar, verumtamen credebatur quod ivissem in regionem longinquam. Estas quidem erat et calor intendebatur sicut in mense iulii consuevit intendi et tunc universitati magistrorum et scolarium litteras destinavi, fingens H. Bauguarum esse rei auctorem.</p>
+</div>
+<div type="epistola" n="14">
+<ab type="head" n="r164">14. LITTERE QUIBUS SUB H. BAUGUARI NOMINE INTIMAVI QUOD ASINUS DEBEBAT IN LEONEM MUTARI ET POSTMODUM IN AQUILAM ET VOLARE ET ALIA MIRA FIERI.</ab>
+<p n="92">In partibus Arabie ac Tolleti tam in astronomia quam in omnibus magicis operibus operam exhibui diuturnam quia per decem annorum spatium sum inter Arabas et Satrapas conversatus, ivi ultra Sauromatas et Glaciales apud quos legi Uranech, qui aspidem surdam fumigiis et incantationibus faciebat audire, et serpentes omnes convertebat in muscas. Legi etiam fantasticum Ramafitoni qui per Almicatarath multa distinxit in astrolabio Salamonis, transcurri Faunes et Almuchamir qui sunt precipui libri magice facultatis. Intelligo per Çençalimach latratus canum et voces avium usque ad passerem et cardellum. Item novi mirabilia per ymagines operari sed non sunt quelibet in publico revelanda, quoniam qui vulgat mistica minuit maiestatem et que producuntur in turbam non possunt manere secreta. Verumtamen quia ignorantibus impossibilia huiusmodi esse videntur, ideo vobis intimo quatinus hodie circa vel parum ultra meridiem quia tunc sol esse incipiet in suo fervore ad plateam sancti Ambrosii veniatis, ubi transmutari prius faciam asinum in leonem et cum in asinum revertetur sicut <pb n="38"/>yrcocervus apparebit cornutus et tunc assumet pennas ut aquila et vobis videntibus per aera volitabit, verumtamen in fine asinus remanebit. Serpentes quidem arabunt ibi litus cum vulpe, vaticinabuntur scimie de futuris que ludi facient memoriam derisivam. Provideat etiam quilibet ne sibi caput operire presumat sed vertat nudam faciem contra solem, quoniam aliter nemo posset videre mirabilia secretorum.</p>
+</div>
+<div type="epistola" n="15">
+<ab type="head" n="r165">15. NARRATIO QUE FINEM DELUSIONIS EXPONIT.</ab>
+<p n="93">Auditis quidem litteris fuit rumor per civitatem diffusus et ita magistrorum et scolarium universitas, iuvenes et virgines, senes cum iunioribus preoccupaverunt ante horam statutam plateam et tecta domorum, venerunt et steterunt diutius, effectus impossibiles prestolantes. Demum intollerabili calore atque pudore affecti recesserunt publice profitendo se consimiles fuisse asinis ex eo quod asinos volare credebant. Per has nempe delusiones invidorum hora frenavi relinquens posteris memoriam sempiternam quod aures non habeant nimium patulas ad credendum.</p>
+</div>
+</div>
+<div type="capitolo" n="XIV">
+<ab type="head" n="r166">XIV. DE CANTORIBUS</ab>
+<div type="index" n="ind">
+<ab type="index" n="r167">1. LITTERE QUIBUS CANTOR INVITAT SCOLARES AD. CANTANDI SCIENTIAM.</ab>
+<ab type="index" n="r168">2. ALIE DE CONSIMILI MATERIA.</ab>
+<ab type="index" n="r169">3. NOTULA IN QUA DOCTRINA DATUR DE CONSUETUDINIBUS ET NATURIS CANTORUM.</ab>
+</div>
+<div type="epistola" n="1">
+<ab type="head" n="r170">1. LITTERE QUIBUS CANTOR INVITAT SCOLARES AD CANTANDI SCIENTIAM.</ab>
+<p n="94">Cum ad decorem domus Domini spectet scientia modulandi, et ecclesia que sponsa Christi est per cantores iugiter veneretur, dignum est et consonum rationi quod omnis qui desiderat in vita ecclesiastica militare cantandi artem addiscat, ut servire Deo et ecclesie celebrius mereatur. Sane qui artificiose ac dulciter modulatur populum Christianum ad audiendum sacra misteria non sine animarum hedificatione invitat, et qui per dissonoritates cantando transcurrit gregem Dominicum reicit extra caulas. Cantavit nempe David cum psalterio et cythara, cecinit in cordis et <pb n="39"/>organo et nos in multis locis cantare invitat. Verumtamen iubet psallere sapienter quod fieri non potest absque sollempni exercitio et doctrina. Vos ergo qui cupitis ecclesiastico cetui aggregari ad addiscendum modulamina vocum secundum musicam artem invito, promittens firmiter quod cantum firmum, regularem succentum, suprema organa et modulos variatos quoslibet fideliter edocebo.</p>
+</div>
+<div type="epistola" n="2">
+<ab type="head" n="r171">2. ALIE DE CONSIMILI MATERIA.</ab>
+<p n="95">Vere dignum et iocundum est atque solatiabile in cuius principio animata quelibet revirescunt et germinare incipiunt ex temperantia qualitatum ipsius que premortua yemis presentia videbantur. Nam singule aves dictante natura tempori condescendunt et iuxta suum genus incipiunt modulari, unde homo qui est rationabilis creatura hoc tempus debet cantui et artificioso modulamini dedicare. Ego vero qui cantandi artificium profiteor per artem et consuetudinem approbatam, proposui erudiendos cantum firmum et variabilem fideliter et utiliter edocere.</p>
+</div>
+<div type="epistola" n="3">
+<ab type="head" n="r172">3. NOTULA IN QUA DOCTRINA DATUR DE CONSUETUDINIBUS ET NATURIS CANTORUM.</ab>
+<p n="96">Mirandum est non minus quam notandum quod diverse nationes et dispares gentes diversimode sibi displicent in cantando. Greci Latinos dicunt ut canes latrare et Latini dicunt quod Greci ganniunt sicut vulpes. Sarraceni quidem Christicolas non cantare sed delirare fatentur, e contrario referunt Christiani quod Sarraceni voces transglutiunt, et cantus in faucibus gargariçant. Asserunt Gallici quod Ytalici semper in crebra vocum fractione delirant, unde illos dedignantur audire. Ytalici e contrario perhibent quod Gallici et Teutonici ad modum febricitantium tremulas voces emittunt, et cum per immoderatam vocum emissionem celum propulsare nituntur, aut arbitrantur Deum esse surdum, aut illum post se aliqua vocum rabiditate placari. Ceterum in hoc debent placere cantores, quod ad invicem se contempnunt, et semper unus errorem suum per alienum excusat et dicit: «Organum illius non dimisit me perficere melodiam»; frequenter enim insufficientiam sui cantus imputant voci vel dissuetudini. Et est notandum quod cantores omnes volunt de ordinata positione vocum laudari quia quantumcumque displicent auditoribus sibimet placere noscuntur, quoniam cantus est actio anime et nisi ex morbo proveniat aut aliquis canere compellatur, semper de letitia cordis procedit, quod notari <pb n="40"/>potest in risu et iocundis motibus corporum humanorum. Nam fere omnes electi cantores esse videntur mobiles et lascivi consuetudinem a delectatione cantandi trahentes. Mulieres etiam annose in suis melodiis reiuvenari videntur, et pastores cum per deserta et nemora modulantur se putant in celestibus commorari. Nam omnis qui cantat ex iocunditate quam habet vel sperat habere prorumpit in vocem quod habet ex motu anime provenire. Sed est instantia in doctoribus cantuum qui, cum docent, sepe tedio afficiuntur ex nimia repetitione cantandi et in his qui fatigantur in ecclesiasticis officiis vel in ioculatoribus qui propter cantum volunt esse lucrosi, aut in illis qui aliquando cantant in nemoribus et locis dubitabilibus ne timorosi esse credantur.</p>
+</div>
+</div>
+<div type="capitolo" n="XV">
+<ab type="head" n="r173">XV. DE SUBSIDIIS POSTULANDIS</ab>
+<div type="index" n="ind">
+<ab type="index" n="r174">1. DE ILLO QUI NUPER IVIT AD SCOLAS ET PETIT SUBSIDIA PARENTIBUS.</ab>
+<ab type="index" n="r175">2. RESPONSIO CUM REDARGUTIONE.</ab>
+<ab type="index" n="r176">3. REMISSIVE LITTERE CONTRA PARENTES.</ab>
+<ab type="index" n="r177">4. ALIE DE CONSIMILI MATERIA.</ab>
+<ab type="index" n="r178">5. LITTERE SPECIALES AD PATREM.</ab>
+<ab type="index" n="r179">6. LITTERE SPECIALES AD MATREM.:</ab>
+<ab type="index" n="r180">7. LITTERE SPECIALES AD FRATRES CUM VARIATIONE REGULARI.</ab>
+<ab type="index" n="r181">8. NOTULA IN QUA DISTINGUNTUR DIVERSI EFFECTUS USURE.</ab>
+</div>
+<div type="epistola" n="1">
+<ab type="head" n="r182">1. DE ILLO QUI NUPER IVIT AD SCOLAS ET PETIT SUBSIDIA PARENTIBUS.</ab>
+<p n="97">Elegistis me de numero filiorum et me litterarum studio dedicastis promittentes quod me vultis ponere in principio leticie vestre unde michi deberetis accuratius providere. Parisius quidem sunt omnia victualia solito cariora, quare sic cito compellor vestrum auxilium implorare. Supplico igitur ut insufficientie mee neccessaria dirigatis.</p>
+</div>
+<div type="epistola" n="2">
+<ab type="head" n="r183">2. RESPONSIO CUM REDARGUTIONE.</ab>
+<p n="98">Primum carmen scolarium est petitio expensarum nec unquam erit epistola que non requirat argentum. Debuisses quidem per biennium fecisse primo moram in scolis antequam ita importune subsidia postulares.</p>
+</div>
+<div type="epistola" n="3">
+<ab type="head" n="r184">3. <pb n="41"/>REMISSIVE LITTERE CONTRA PARENTES.</ab>
+<p n="99">.'Qui remorantur domi iudicant de absentibus prout volunt, et dum sedent super ollas carnium in saturitate panem edentes, illorum nullatenus recordantur qui fame, siti, frigore ac nuditate opprimuntur in scolasticis disciplinis. Ecce Parisius dego ubi quicquid michi dedistis utiliter iam expendi, et XXX marchas sub usuris accepi pro quibus libros et animam obligavi.</p>
+</div>
+<div type="epistola" n="4">
+<ab type="head" n="r185">4. ALIE DE CONSIMILI MATERIA.</ab>
+<p n="100">Si parentum suffragia michi defuerint quis mei recordari debebit, quis auxiliabitur michi? Habebo recursum ad barbaras nationes, aut queram subsidia paganorum. Dicam ergo «pater meus et mater mea dereliquerunt me, unde non est mirum si fratres, noti et amici me penitus derelinquunt». In hoc enim feritatem superare videmini bestiarum que de suis natis habent diligentiam naturalem.</p>
+</div>
+<div type="epistola" n="5">
+<ab type="head" n="r186">5. LITTERE SPECIALES AD PATREM.</ab>
+<p n="101">Ad vos, metuende pater, specialius converto sermonem qui me tanquam os de ossibus vestris et carnem de carne vestra fovere debetis. Misistis me quidem ad studia litterarum in quibus, ut credo, vultis quod debeam fame ac nuditate perire. Iam enim quadriennium est elapsum quod non solum michi subsidia denegastis verum etiam noluistis me vestris litteris visitare.</p>
+</div>
+<div type="epistola" n="6">
+<ab type="head" n="r187">6. LITTERE SPECIALES AD MATREM.</ab>
+<p n="102">Ad vos, reverenda mater, sicut ad specialem portum recurro supplicans vestre lacrimabiliter pietati ut filium quem in corpore vestro portastis, lactastis uberibus, laboribus et exercitiis nutrivistis, non dimittatis fame ac nuditate perire. Nam pater meus, immo non pater sed vitricus, non recordatur mei nec michi procurat in aliquo subvenire. Credit forte me adulterinum esse, unde vestre detrahit honestati. Succurrere igitur michi pietas materna dignetur et austeritatem paternam studeat mitigare, alioquin dimisso studio ibo in regionem longinquam nunquam ad propria reversurus.</p>
+</div>
+<div type="epistola" n="7">
+<ab type="head" n="r188">7. <pb n="42"/>LITTERE SPECIALES AD FRATRES CUM VARIATIONE REGULARI.</ab>
+<p n="103">A fraternitate vestra sepius postulavi, misi vobis litteras et remisi, pertinatiam vestram supplicationibus propulsavi, ut michi de bonis paternis deberetis oportuna subsidia ministrare, quod facere penitus recusastis. Nunc autem vos prece qua possum exoro quatinus michi taliter destinare necessaria procuretis quod meum inceptum finem congruum sortiatur, vel: ut quod incepi fine valeam laudabili terminare, vel quod de me consequi mereamini gloriam et honorem, vel quod labor meus fructum pariat expectatum, vel: quod non compellar ab incepto studio resilire, vel: quod in studio possim decentius remorari, vel: tantam michi quantitatem peccunie destinetis de qua possim creditoribus qui me assidue persequuntur debitum Solvere, atque cum sociis sicut expedit permanere (vel: honorabiliter, si dives est; si vero pauper, competenter), vel: quod vestra possit liberalitas commendari, vel: quod apud omnes vestra liberalitas commendetur, vel: quod non peream sub onere usurarum, vel: quod usurarum oneri non succumbam. Item si michi non miseritis oportuna, domum regrediar et vobiscum hereditaria iura usque ad novissimum quadrantem partibor, vel: relinquam studium et ordinem clericalem et tunc apparebit si aliquis vestrum erit ausus denegare michi portionem hereditatis paterne.</p>
+</div>
+<div type="epistola" n="8">
+<ab type="head" n="r189">8. NOTULA IN QUA DISTINGUNTUR DIVERSI EFFECTUS USURE.</ab>
+<p n="104">Dici potest quomodo usura de semine fenoris gravidetur, crescat assidue, cum debitor dormiat ipsa vigilet, sit tanquam rubigo que ferrum consumit, sit tanquam lepra que membra deturpat, sit velut tinea peccunie, sit tanquam impetigo consumens, sit velut sanguisuga, immo plus quoniam sanguisuga cutem dimittit quando est plena cruore, sed usura est tanquam hos inferni et sicut terra que non saciatur aqua, sit velut ydropisis et usurarius tanquam ydropicus cui omnis potatio sitim inducit.</p>
+</div>
+</div>
+<div type="capitolo" n="XVI">
+<pb n="43"/><ab type="head" n="r190">XVI. DE MISERIIS STUDENTIUM</ab>
+<div type="index" n="ind">
+<ab type="index" n="r191">1. DE SCOLARI QUI SIGNIFICAT CUM QUANTA MISERIA MENDICARE COGATUR.</ab>
+<ab type="index" n="r192">2. DE SCOLARI QUI EST CAPTUS A CREDITORIBUS ET MENDICAT.</ab>
+<ab type="index" n="r193">3. DE SCOLARI EGROTO QUI FECIT SE AD HOSPITALE PORTARI.</ab>
+<ab type="index" n="r194">4. RESPONSIO GENERALIS CUM VARIATIONE DE UNIVERSIS QUI MISERIAM PROPTER STUDIUM PATIUNTUR.</ab>
+<ab type="index" n="r195">5. DE HOSPITALARIIS QUI MALE TRACTANT INFIRMOS ET DE ILLIS QUI ABSCONDUNT PECUNIAM ET MENDICANT.</ab>
+</div>
+<div type="epistola" n="1">
+<ab type="head" n="r196">1. DE SCOLARI QUI SIGNIFICAT CUM QUANTA MISERIA MENDICARE COGATUR.</ab>
+<p n="105">Cogit me anxietas eximie paupertatis et abhominabilis inopia me compellit exordium promere lacrimosum et narrationum seriem pudorosam. Nam, cum deberem lectioni vacare et studiosius insistere scolasticis disciplinis, per hostia scolarium clamito mendicando. Insisto quippe reiterans aliquando vigesies «o boni domini» vel «karissimi», et non reporto nisi «vade cum Deo». Festino postmodum ad hostia laicorum a quibus frequentius repellor cum clamoribus et garritu, et si quandoque dicitur «expecta» exhibetur michi panis de triplici mixtura quem canes comedere perhorrescunt propter aristas spelte ibidem insertas, olera quidem repudiata, cuticule, nervi qui commasticari non possunt, mucillagines carnium, abiectibilia intestina, mice spinose, rapa, legumina, contemptibilia cibaria et vira dampnata sepius mendicantibus exhibentur. Discurro de nocte per civitatem, in manu dextra baculum, in sinistra pixidem, peram iuxta cingulum et cucurbitam ad modum scarsellule deferendo, baculo canibus resisto, sed pixis oleribus, pera panibus et cucurbita potibus deputatur. Cado frequenter in lutum Bononiense cuius fetor est odori sepulcrorum similis, et ita fedatus ad hospitium revertor satisfaciens latranti stomacho de perceptis. Est enim fames cibi cuiuslibet introductiva, quia ieiunus stomachus raro vulgaria spernere consuevit et esurienti anime amara etiam dulcia esse videntur. Verumtamen suspiro cum inspicio panem diversorum generum ponderum et colorum, et admiror quomodo in pixide atque cucurbita mea yle denuo sit inventa, quia in eis materie sunt informes et inequales commixtiones. Demum quid faciam penitus ignoro, tamen <pb n="44"/>ad pedes vestre misericordie recursum habeo singularem supplicans lacrimabiliter et exorans quatinus michi misero dignemini misericorditer misereri.</p>
+</div>
+<div type="epistola" n="2">
+<ab type="head" n="r197">2. DE SCOLARI QUI EST CAPTUS A CREDITORIBUS ET MENDICAT.</ab>
+<p n="106">Ve miserabile occurrit in principio epistole oratori, quia de ventre amaricato non valet provenire dulcedo. Sed dicam vel tacebo miseriam inauditam? Intimare quidem pudor est detestabilis et tacere dampnosum. Ex parte igitur dicam et ex parte silebo, ne magnitudo verecundie me confundat. Amore siquidem scientie litteralis ad tantam inopiam iam deveni, quod libros vendidi, vestes distraxi et animam creditoribus obligavi qui me per annum in compedibus ferreis tenuerunt. Cernentes demum quod dimittebar in carcere deperire, me cum ipsis vinculis mendicare permittunt, quod facere sepius erubesco, unde aliquando accipio radices herbarum et eas cum sale manduco, ut refocillem animam indigentem quia de tota Francia unum impetrare nequivi pastillum. Tam etiam biennium est elapsum quod non bibi vinum, nec lavi caput, nutrivi comam, barbam confovi, non removi ungues, pedibus nudis incedo, sufflo in digitos cum frigescunt vel manus teneo sub ascella. Cives mei sunt vermes, et pediculi super numerum excreverunt: nam quandoque palliolum depilatum regirant, unde si crucem haberent processionem facere viderentur. In sacco nempe meo sunt plures posterule quam in aliqua civitate per quas mures intrant et egrediuntur et cum de nocte ibi celebrant officium revolutiones inter paleas faciendo frequenter circumposita percutio loca, sed illi nolunt dimittere quod iure videntur hereditario possidere. Qualiter ergo subveniendum sit tam misero et tante miserie deputato vestra misericordia non ignorat.</p>
+</div>
+<div type="epistola" n="3">
+<ab type="head" n="r198">3. DE SCOLARI EGROTO QUI FECIT SE AD HOSPITALE PORTARI.</ab>
+<p n="107">Miserie mee seriem vobis aliquando meis litteris intimavi, nec unquam potui apud vos misericordiam invenire. Nunc vero quia sum ad pudorem extremum et miseriam finalem translatus, vestrum auxilium ulterius non requiro. Sane propter indigentiam rerum necessariarum cepi gra.viter infirmari et de tertiana dupplici quartanam incurri, quare feci me ad hospitale deferri, quia non erat qui michi aque frigide calicem exhiberet. Ceterum in hospitali fetent lectisternia, infirmorum gemitus egrotantium non sinunt quiescere animales, unde appetitum comedendi amisi. Qualiter <pb n="45"/>autem huiusmodi hospitalarii egrotis curent in necessariis providere non est per singula referendum quia in me iam virtus extinguitur naturalis: de febre quidem ethica ptisim incurri, unde consumitur substantialis humiditas cum laceratione pulmonis, quare ipsum pulmonem particulariter iam emitto. Supplico igitur quatinus me dignemini revidere antequam debitum humanitatis exsolvam, quoniam in proximo erit vite privatio et extinctio naturalis caloris. Desidero enim ut de corpusculo quod de lumbis vestris processit terre tributum reddatis.</p>
+</div>
+<div type="epistola" n="4">
+<ab type="head" n="r199">4. RESPONSIO GENERALIS CUM VARIATIONE DE UNIVERSIS QUI MISERIAM PROPTER STUDIUM PATIUNTUR.</ab>
+<p n="108">Responderi potest: «risum cum planctu miscuimus quando tuarum inspeximus seriem litterarum» vel «dolorem et compassionem nobis tuarum litterarum series minoravit quoniam sapienter apposuisti vulneri medicinam cum iocosius et solatiabilius tuas inopias intimasti» vel «tuarum series litterarum nobis iocum et materiam lacrimosam pariter attulerunt» vel «absinthii tui amaritudinem cum dulcedine mellis provide minorasti» vel «absinthii amaritudinem cum dulcedine mellis taliter miscuisti quod lacrimari compellimur pariter et ridere, sed ortamur ne murum tui propositi frangi permittas a machina paupertatis, quoniam arta et angusta via est que addiscentes ducit ad culmen scientie litteralis (vel ad scientie litteralis honorem, vel ad gloriam philosophice discipline). Dulce quidem cognoscitur per amarum et contrariorum est eadem disciplina. Nunquam enim gloriaretur nauta cum venit ad portum salutis, nisi marina pericula tolerasset. Naufragus quidem inenarrabiliter conletatur cum a naufragio nudus evadit. Et miles tunc tripudiat et exultat, cum victor exit de bello in quo plurimi perierunt. Et ille qui in agone contendit, si victor fuerit vel meruerit triumphare, plurimum gloriatur etiam si vulneratus discedat. In transitu quidem Alpium orridarum affligunt frigora transeuntes, unde cum postea sentiunt optatum calorem gaudentius calefiunt, et suavius locum penetrare calor videtur quem frigus occupaverat ex adverso. Item si glaciosa et pluviosa yemps aerem et corpora mortalium non turbaret, ver quod cum floribus et desiderabili amenitate accedit corda et vultus hominum non adeo serenaret. Item plures immo infiniti sua corpora fami, frigori, nuditati, flagellis, verberibus, ictibus et periculis diversis exponunt, ut eterna vel transitoria lucra valeant promereri (vel ut votum seu desiderium suum valeant adimplere) Ad hoc <pb n="46"/>enim Socrates dum iret ad scolas auri talentum proiecit in mare ut nullus crederet vel speraret se posse cum pecunia sapientiam adipisci. Nam divitie cum virtutibus simul esse non possunt, quia divitie lasciviam et virtutes continentiam et modestiam imitantur. Sed multi student non ut virtutibus meritorum clarescant sed ut valeant sub umbra studii lascivire. Pecuniosi quidem effici desiderant non ut largiantur, sed ut splendidius epulentur, et cum vanis et in vanitatibus acquisita consumant. Sane omnia que tollerari possunt amore scientie litteralis debent esse addiscenti iocunda, quia nil est quod tollerat respectu thesauri sapientie quem expectat, et maxime cum aperte sciatur quod sapientia non valet nummario pretio comparari, vel quod raro vel nunquam divites et pecuniosi merentur ascendere ad phylosophye tribunal. Profecto Boetius in carcere, Omerus in solitudine, Ovidius in exilio et Seneca in balneis carnaliter decedere per jnvidorum nequitiam potuerunt, sed non mori, quoniam eorum fama per sapientiam vivit, regnat, durat et perpetuari merebitur in eternum. Unde phylosophye munere predotati non moriuntur, immo post mortem revivunt, quoniam invidorum stimuli delitescunt. Tullius namque mutilata lingua perorat, nec obfuit Socrati sucus cicute nec Damasceno venenum. Verumtamen ea que sunt in eis transitoria transeunt et ad primordialem materiam revertuntur, sed in divitibus et potentibus machine mundialis nichil est nisi transitorium, unde talium recordatio sive fama penitus evanescit. Nam si quandoque de illis in memorialibus decalogis ponitur, fit ad perpetue infamie incrementum, sicut de crudelitate Neronis.</p>
+</div>
+<div type="epistola" n="5">
+<ab type="head" n="r200">5. DE HOSPITALARIIS QUI MALE TRACTANT INFIRMOS ET DE ILLIS QUI ABSCONDUNT PECUNIAM ET MENDICANT.</ab>
+<p n="109">Refero sine verecundia illorum qui student egrotantibus karitatis obsequia fideliter et utiliter exhibere quod multi sunt qui hospitalarii nominantur qui circa infirmantes provisionem congruam non exercent immo sub quadam simulatione per contraria cibaria, nociva pocula et alia que consueverunt dolosius machinari, multis et precipue illis quorum deposita reservant moriendi causas inducunt. Scolares insuper erubescant qui aurum et argentum abscondunt vel exponunt fenori ac usuris, et mendicare non cessant, unde fures et miseri ultra omnes miseros .esse videntur. Quid miserius, quid vituperabilius, quid contemptibilius, quid abhominabilius esse potest quam nulla interveniente inopia mendicare?</p>
+</div>
+</div>
+<div type="capitolo" n="XVII">
+<pb n="47"/><ab type="head" n="r201">XVII. DE BENEFICIIS ECCLESIASTICIS POSTULANDIS IN SCOLIS</ab>
+<div type="index" n="ind">
+<ab type="index" n="r202">1. LITTERE QUIBUS ALIQUIS CLERICUS QUI EST IN SCOLIS POSTULAT SIBI BENEFICIUM ECCLESIASTICUM EXHIBERI.</ab>
+<ab type="index" n="r203">2. RESPONSIO QUA RATIONES INDUCUNTUR QUOD STUDENTES BENEFICIA ECCLESIASTICA PERCIPERE NON DEBENT.</ab>
+<ab type="index" n="r204">3. QUOMODO CLERICI POSSUNT ET DEBENT IN SCOLIS ECCLESIASTICA BENEFICIA POSTULARE.</ab>
+</div>
+<div type="epistola" n="1">
+<ab type="head" n="r205">1. LITTERE QUIBUS ALIQUIS CLERICUS QUI EST IN SCOLIS POSTULAT SIBI BENEFICIUM ECCLESIASTICUM EXHIBERI.</ab>
+<p n="110">Cum licentia et benedictione vestra ivi ad studia litterarum in quibus die noctuque studere procuro arbitrans Deo et vobis obsequium exhibere ac ecclesie plurimum deservire, que claritate debet scientium illustrari. Quare cum summa fiducia universitatem vestram non dubito exorare, quantinus partem prebende que me contingit michi dignemini elargiri.</p>
+</div>
+<div type="epistola" n="2">
+<ab type="head" n="r206">2. RESPONSIO QUA RATIONES INDUCUNTUR QUOD STUDENTES BENEFICIA ECCLESIASTICA PERCIPERE NON DEBENT.</ab>
+<p n="111">Emulamur te Dei emulatione, et non insequimur nec persequimur scientiam litterarum, nec depreciamur sapientiam alicuius, sed loquimur cum Apostolo dicentes: «non plus sapere quam oportet» et «noli altum sapere sed time» quia in novissimo die omnes «lingue cessabunt» et «scientia destruetur». Scimus enim quod Christus non elegit philosophos non rethores sed preelegit simplices piscatores qui ecclesiam suam de simplicibus non de philosophis construxerunt. Perdidit enim Dominus sapientiam sapientum et scientiam scientium reprobavit, quia sapientes sunt qui faciunt mala et operari bene ignorant. Sufficit quidem sola sancti Spiritus gratia illis qui ei servire peroptant, unde qui Deo servit rex appellatur, quia servire Deo est regnare. Ergo ille qui occasione scientie litteralis coronam serviendi creatori deponit fit de rege servus, quia nemo militans Deo se debet negotiis secularibus implicare. Quod autem ea quibus apponis animum sint negotia secularia sic probatur. Ecce dum studes in liberalium artium disciplinis, delectaris in fabulis poetarum, dum obicis falsum esse verum sepius probare intendis, et cum fuerit sub velamine sophistice obiectionis respondenti probatum insultas, perstrepis, clamas, garris, percutis volas manuum, rides et derides, et ita <pb n="48"/>ostendis te in obiciendo fuisse victorem. Cum autem respondes non timescis dicere, mentiris, nugaris, et quandoque implicas, decipis, negas verum, et concedis falsum, non considerans quod de omni otioso verbo redditurus es in die iuditii rationem. Nam otiosum verbum est illud quod aut ad veritatem impugnandam aut ad lasciviam inducendam vel comunem utilitatem impediendam profertur. Preterea in causis velut mercenarius conducticius placitaris, exponis linguam venalem, inducis testes ad illicita iuramenta, et opprimere veritatem non curas, dummodo pars quam foves valeat per tuum patrocinium optinere. Sed non oportet servum Dei litigare quia iubetur ei non solum dimittere tunicam sed etiam proprium pallium auferre volenti. Ergo per mercedem temporalem vel transitoriam amicitiam non debes alienum tueri. Iubetur etiam sine intermissione orare, unde qui vitam suam studendo consumit, iussa scripture sacre contempnit. Deum si cuiuslibet studentis conscientia loqueretur diceret quod omnium studentium vota vel requirunt honores aut preconia laudum, seu liberum arbitrium delinquendi, quibus de causis noveris quod nichil tibi de rebus ecclesiasticis transmittemus, quoniam qui altario non servit de altario vite subsidia non debet habere.</p>
+</div>
+<div type="epistola" n="3">
+<ab type="head" n="r207">3. QUOMODO CLERICI POSSUNT ET DEBENT IN SCOLIS ECCLESIASTICA BENEFICIA POSTULARE.</ab>
+<p n="112">Posset allegare scolaris qualiter Deus contulerit sapientiam Salomoni, et immiserit in patriarchas atque prophetas spiritum prophetie, dederit Moysi legem quam scribi iussit in decem tabulis. Et ipsemet Christus fuit magister, docuit discipulos et turbas, et misit in apostolos scientie spiritum quo loquebantur variis linguis magnalia Deitatis. Item Paulus gloriatus est se didicisse legem ad pedes Gamalielis. Item Ieronimus sibi dentes fecit acui et limari, ad hoc quod Hebreorum et Chaldeorum ydioma rectius pronuntiare valeret. Sancti etiam patres de litteralibus exercitiis et studis commendantur. Item dici posset quod eccleSia penitus ab hereticis conculcaretur, si viri litterati eam non tuerentur gladio scientie litteralis. Nam viri litterati dicuntur luminaria quibus minus scientes illustrantur, dicuntur etiam bases cardines et columpne quibus ecclesia sustentatur.</p>
+</div>
+</div>
+<div type="capitolo" n="XVIII">
+<pb n="49"/><ab type="head" n="r208">XVIII. DE REVOCATIONIBUS</ab>
+<div type="index" n="ind">
+<ab type="index" n="r209">1. DE. SUBDITIS QUI PRELATUM REVOCARE INTENDUNT...</ab>
+<ab type="index" n="r210">2. DE REVOCATIONE ILLIUS QUI NIMIUM EST IN SCOLIS MORATUS.</ab>
+<ab type="index" n="r211">3. DE REVOCATIONE ILLIUS QUI REVERTI NON CURAT AD STUDIA LITTERARUM ET DICITUR QUOD IN TEMPORE SENECTUTIS ADDISCERE NON VALEBIT..</ab>
+<ab type="index" n="r212">4. DE UXORE FORMOSA QUE REVOCAT MARITUM LITTERARUM STUDIO INSUDANTEM.</ab>
+<ab type="index" n="r213">5. DE ALIQUO AMICO QUI STUDENTI CONSULIT QUOD. REVERTATUR AD UXOREM, ALIOQUIN FIET QUOD SCIRE NON VELLET.</ab>
+</div>
+<div type="epistola" n="1">
+<ab type="head" n="r214">1. DE SUBDITIS QUI PRELATUM REVOCARE INTENDUNT.</ab>
+<p n="113">Expectans expectavit ecclesia Maguntina venerabilissimum patrem suum dominum et pastorem sed non rediit, unde producit lacrimas et plangere non desistit, quia cunctis est presidiis orphanata. Quare turbe corruunt in clamores, flent vidue ac virgines, senes cum iunioribus lamentantur, quia propter absentiam vestram super carbones est decus ecclesie denigratum et gregem iam invadunt lupi rapaces. Festinare dignetur itaque sanctitas ad regressum, ut numerose populorum multitudines conletentur, et nos qui principalia membra sumus revidere caput nostrum cum ingenti letitia mereamur.</p>
+</div>
+<div type="epistola" n="2">
+<ab type="head" n="r215">2. DE REVOCATIONE ILLIUS QUI NIMIUM EST IN SCOLIS MORATUS.</ab>
+<p n="114">Revocare te duximus a studiis litterarum in quibus diutius et ultra debitum remansisti, semper beatitudinem scolasticam allegando. Ecce iam XXVIII annorum spatium est elapsum quod te dedicasti scolasticis disciplinis, quare nobis qui de te sperabamus habere confugium singulare nosceris displicere, quoniam firmiter credimus quod magis causa voluptatis quam scientie demoreris. Sed cur non erubescis in conspectu iuvenum apparere qui causa derisionis te patrem senectute confectum appellant, dicentes «In diebus novissimis legit hic testamentum pudoris?» Ceterum a <pb n="50"/>multis refertur, immo apud omnes et singulos iam plebescit, quod cum tua senectute ludit ridiculosa Venus, unde consulimus ut donec aliquid est in lumbis renum motus non debeas refrenare.</p>
+</div>
+<div type="epistola" n="3">
+<ab type="head" n="r216">3. DE REVOCATIONE ILLIUS QUI REVERTI NON CURAT AD STUDIA LITTERARUM ET DICITUR QUOD IN TEMPORE SENECTUTIS ADDISCERE NON VALEBIT.</ab>
+<p n="115">Tempore quolibet reverti ad studia litterarum polliceris, tamen amor patrie sic te detinuit in suspenso quod per X annorum spatium distulisti, non reducens ad memoriam quod dispositio etatis annose aliquem addiscere non permittit, quia tepescente naturali calore tepescit virtus ingenii naturalis. Sed credo firmiter quod cum Arturo in Britanniam reverteris et cum eo tuum studium celebrabis.</p>
+</div>
+<div type="epistola" n="4">
+<ab type="head" n="r217">4. DE UXORE FORMOSA QUE REVOCAT MARITUM LITTERARUM STUDIO INSUDANTEM.</ab>
+<p n="116">Ultra biennium promissionis federe penitus violato fecisti moram in scolis, nec quod sim femina et iuvenis recordaris. Unde cotidie ingemiSco quod super meum agrum ros vel pluvia non descendit, sed utinam arescat digitus qui potiri coniugali annulo non procurat. Sed scio quod legis in Codice alieno, unde si mora postposita non redieris, studere disposui aliquantulum in Digesto.</p>
+</div>
+<div type="epistola" n="5">
+<ab type="head" n="r218">5. DE ALIQUO AMICO QUI STUDENTI CONSULIT QUOD REVERTATUR AD UXOREM, ALIOQUIN FIET QUOD SCIRE NON VELLET.</ab>
+<p n="117">Audeo vestre consulere sapientie ut postposito studio litterarum ad propria reverti curetis, quoniam uxor vestra est plurimum abilis et formosa, unde sancti spiritus igne non uritur sed carnalis amoris, et multi student pariter et laborant ut fundum Cornelianum mereamini possidere in quo vobis plantabitur çucurbita ortulana.</p>
+</div>
+</div>
+</body></text>
+</TEI>
+</teiCorpus>
